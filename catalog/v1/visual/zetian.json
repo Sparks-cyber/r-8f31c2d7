@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.29.060529",
+  "catalog_version": "2026.11.29.114816",
   "data": [
     {
       "enabled": true,
@@ -40,6 +40,36 @@
       "splash_file": "Zetian-Empress-of-the-Sands.png",
       "tag_id": "collector",
       "tier": "Exquisite"
+    },
+    {
+      "enabled": true,
+      "id": "zetian-timeless-jade",
+      "portrait_file": "Zetian-Timeless-Jade.png",
+      "script_file": "Zetian-Timeless-Jade.zip",
+      "skin_name": "Timeless Jade",
+      "splash_file": "Zetian-Timeless-Jade.png",
+      "tag_id": "epic",
+      "tier": "Exceptional"
+    },
+    {
+      "enabled": true,
+      "id": "zetian-golden-luminance-painted-01",
+      "portrait_file": "Zetian-Golden-Luminance.png",
+      "script_file": "Zetian-Golden-Luminance.zip",
+      "skin_name": "Golden Luminance",
+      "splash_file": "Zetian-Golden-Luminance.png",
+      "tag_id": "painted",
+      "tier": "painted"
+    },
+    {
+      "enabled": true,
+      "id": "zetian-elysian-luminance-painted-02",
+      "portrait_file": "Zetian-Elysian-Luminance.png",
+      "script_file": "Zetian-Elysian-Luminance.zip",
+      "skin_name": "Elysian Luminance",
+      "splash_file": "Zetian-Elysian-Luminance.png",
+      "tag_id": "painted",
+      "tier": "painted"
     }
   ],
   "hero": {
@@ -52,5 +82,5 @@
   },
   "release_tag": "visual-zetian",
   "schema_version": 1,
-  "updated_at": "2026-11-29T06:05:29Z"
+  "updated_at": "2026-11-29T11:48:16Z"
 }
