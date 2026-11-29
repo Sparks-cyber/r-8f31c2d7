@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.03.172203",
+  "catalog_version": "2026.11.29.162051",
   "data": [
     {
       "enabled": true,
@@ -120,6 +120,17 @@
       "splash_file": "Freya-Spartan-Spirit.png",
       "tag_id": "starlight-star",
       "tier": "Exceptional"
+    },
+    {
+      "enabled": true,
+      "id": "freya-blaze-of-dawn",
+      "skin_name": "Blaze of Dawn",
+      "script_file": "Freya-Blaze-of-Dawn.zip",
+      "portrait_file": "Freya-Blaze-of-Dawn.png",
+      "splash_file": "Freya-Blaze-of-Dawn.png",
+      "tag_id": "prime",
+      "tier": "grand",
+      "archive_revision": "47afa259111c85413a4db56a448b4c1b578e9ceed2a600c5b0ba8fc0345c55fe"
     }
   ],
   "hero": {
@@ -132,5 +143,5 @@
   },
   "release_tag": "visual-freya",
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:22:03.996767Z"
+  "updated_at": "2026-11-29T16:20:51Z"
 }
