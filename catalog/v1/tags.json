@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.08.07.2",
-  "updated_at": "2026-08-07T00:00:00Z",
+  "catalog_version": "2026.11.29.181220",
+  "updated_at": "2026-11-29T18:12:20Z",
   "data": [
     {
       "id": "2nd-anniversary",
@@ -352,6 +352,11 @@
       "id": "m7",
       "name": "M7",
       "image": "/Heroes/Tags/M7.png"
+    },
+    {
+      "id": "m8",
+      "name": "M8",
+      "image": "/Heroes/Tags/M8.png"
     },
     {
       "id": "magical",
