@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T06:05:29Z",
+  "generated_at": "2026-11-29T12:20:26.232320+00:00",
   "skins": [
     {
       "id": "aamon-alhaitham",
@@ -792,10 +792,19 @@
       "source": "visual",
       "image": "/Heroes/Splash/Alpha-Revenant-of-Roses.png",
       "catalog": "alpha.json",
-      "script_endpoint": "visual-alpha/Alpha-Revenant-of-Roses.zip",
+      "script_endpoint": "visual-alpha/Alpha-Revenant-of-Roses-v2.zip",
       "enabled": true,
       "hero_id": 28,
-      "archive_revision": "2026.11.07.visual-fix-v1"
+      "archive_revision": "2026.11.07.visual-fix-v1",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "alpha-sea-gladiator",
@@ -1110,7 +1119,16 @@
       "script_endpoint": "visual-alucard/Alucard-Obsidian-Blade.zip",
       "enabled": true,
       "hero_id": 7,
-      "archive_revision": "2026.11.06.193000"
+      "archive_revision": "2026.11.06.193000",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "alucard-rengoku",
@@ -2805,7 +2823,7 @@
       "script_endpoint": "visual-bane/Bane-Castle-Master.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "bane-deep-sea-monster",
@@ -2820,7 +2838,7 @@
       "script_endpoint": "visual-bane/Bane-Deep-Sea-Monster.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "bane-kisame",
@@ -2850,22 +2868,22 @@
       "script_endpoint": "visual-bane/Bane-Lord-of-Scalding-Seas.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "bane-mr-krabs",
       "hero": "Bane",
       "name": "Mr. Krabs",
       "tier": "exquisite",
-      "skin_type": "spongebob-squarepants",
-      "tag_id": "spongebob-squarepants",
+      "skin_type": "spongebob",
+      "tag_id": "spongebob",
       "source": "visual",
       "image": "/Heroes/Splash/Bane-Mr-Krabs.png",
       "catalog": "bane.json",
       "script_endpoint": "visual-bane/Bane-Mr-Krabs.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "bane-shino",
@@ -2895,7 +2913,7 @@
       "script_endpoint": "visual-bane/Bane-Soul-Defiler.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "bane-underworld-outlaw",
@@ -2910,7 +2928,7 @@
       "script_endpoint": "visual-bane/Bane-Underworld-Outlaw.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "bane-warlord",
@@ -2925,7 +2943,7 @@
       "script_endpoint": "visual-bane/Bane-Warlord.zip",
       "enabled": true,
       "hero_id": 11,
-      "archive_revision": "2026.10.24.104806"
+      "archive_revision": "2026.10.03.172203"
     },
     {
       "id": "barats-armored-lizard",
@@ -6735,7 +6753,16 @@
       "script_endpoint": "visual-fanny/Fanny-Galactic-Starhawk.zip",
       "enabled": true,
       "hero_id": 17,
-      "archive_revision": "2026.11.05.second-form-v2"
+      "archive_revision": "2026.11.05.second-form-v2",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v1",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "fanny-heart-afloat",
@@ -8202,10 +8229,19 @@
       "source": "visual",
       "image": "/Heroes/Splash/Granger-Cosmic-Finality.png",
       "catalog": "granger.json",
-      "script_endpoint": "visual-granger/Granger-Cosmic-Finality.zip",
+      "script_endpoint": "visual-granger/Granger-Cosmic-Finality-v2.zip",
       "enabled": true,
       "hero_id": 79,
-      "archive_revision": "2026.11.07.visual-fix-v1"
+      "archive_revision": "2026.11.07.visual-fix-v1",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "granger-dimension-walker",
@@ -8637,7 +8673,7 @@
       "source": "visual",
       "image": "/Heroes/Splash/Guinevere-Chun-Li-Outfit-2.png",
       "catalog": "guinevere.json",
-      "script_endpoint": "visual-guinevere/Guinevere-Chun-Li-Outfit-2.zip",
+      "script_endpoint": "visual-guinevere/Guinevere-Chun-Li-2.zip",
       "enabled": true,
       "hero_id": 80,
       "archive_revision": "2026.10.03.172203"
@@ -12360,7 +12396,16 @@
       "script_endpoint": "visual-kagura/Kagura-Feast-of-Eternity.zip",
       "enabled": true,
       "hero_id": 25,
-      "archive_revision": "2026.11.14.kagura-current-routes-v2"
+      "archive_revision": "2026.11.07.visual-fix-v1",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "kagura-flower-season",
@@ -14370,7 +14415,16 @@
       "script_endpoint": "visual-lesley/Lesley-Angelic-Agent.zip",
       "enabled": true,
       "hero_id": 53,
-      "archive_revision": "2026.11.07.visual-fix-v1"
+      "archive_revision": "2026.11.07.visual-fix-v1",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "lesley-cheergunner",
@@ -15045,7 +15099,16 @@
       "script_endpoint": "visual-lukas/Lukas-Naruto-Uzumaki.zip",
       "enabled": true,
       "hero_id": 127,
-      "archive_revision": "2026.11.14.lukas-current-battle-v1"
+      "archive_revision": "2026.11.03.120000",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v1",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "lukas-orochi-chris",
@@ -19635,7 +19698,16 @@
       "script_endpoint": "visual-saber/Saber-Codename-Storm.zip",
       "enabled": true,
       "hero_id": 3,
-      "archive_revision": "2026.11.14.saber-route-v2"
+      "archive_revision": "2026.11.14.saber-route-v2",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      }
     },
     {
       "id": "saber-force-warrior",
@@ -22773,34 +22845,19 @@
       "archive_revision": "2026.10.03.172203"
     },
     {
-      "id": "zetian-heavenly-splendor",
+      "id": "zetian-elysian-luminance-painted-02",
       "hero": "Zetian",
-      "name": "Heavenly Splendor",
-      "tier": "common",
-      "skin_type": "standard",
-      "tag_id": null,
-      "source": "visual",
-      "image": "/Heroes/Splash/Zetian-Heavenly-Splendor.png",
+      "name": "Elysian Luminance",
+      "tier": "painted",
+      "skin_type": "painted",
+      "tag_id": "painted",
+      "source": "painted",
+      "image": "/Heroes/Splash/Zetian-Elysian-Luminance.png",
       "catalog": "zetian.json",
-      "script_endpoint": "visual-zetian/Zetian-Heavenly-Splendor.zip",
+      "script_endpoint": "visual-zetian/Zetian-Elysian-Luminance.zip",
       "enabled": true,
       "hero_id": 129,
-      "archive_revision": "2026.10.03.172203"
-    },
-    {
-      "id": "zetian-sunset-luminance",
-      "hero": "Zetian",
-      "name": "Sunset Luminance",
-      "tier": "exceptional",
-      "skin_type": "starlight-star",
-      "tag_id": "starlight-star",
-      "source": "visual",
-      "image": "/Heroes/Splash/Zetian-Sunset-Luminance.png",
-      "catalog": "zetian.json",
-      "script_endpoint": "visual-zetian/Zetian-Sunset-Luminance.zip",
-      "enabled": true,
-      "hero_id": 129,
-      "archive_revision": "2026.10.03.172203"
+      "archive_revision": "f841a20a6c43a64c3162d865667d85abc4aa4400b766726c21f02dd2b847eeb6"
     },
     {
       "id": "zetian-empress-of-the-sands",
@@ -22815,7 +22872,67 @@
       "script_endpoint": "visual-zetian/Zetian-Empress-of-the-Sands.zip",
       "enabled": true,
       "hero_id": 129,
-      "archive_revision": "2026.11.29.060529"
+      "archive_revision": "1c26cdc70b6a076d01964563385017e8a07b2c92e16694503e76ddf41be80382"
+    },
+    {
+      "id": "zetian-golden-luminance-painted-01",
+      "hero": "Zetian",
+      "name": "Golden Luminance",
+      "tier": "painted",
+      "skin_type": "painted",
+      "tag_id": "painted",
+      "source": "painted",
+      "image": "/Heroes/Splash/Zetian-Sunset-Luminance.png",
+      "catalog": "zetian.json",
+      "script_endpoint": "visual-zetian/Zetian-Golden-Luminance.zip",
+      "enabled": true,
+      "hero_id": 129,
+      "archive_revision": "5f77b6bbfe5f92093a35a0b5467f6729e41c7d28832c5d89b5097cfd7a9bb6b5"
+    },
+    {
+      "id": "zetian-heavenly-splendor",
+      "hero": "Zetian",
+      "name": "Heavenly Splendor",
+      "tier": "common",
+      "skin_type": "standard",
+      "tag_id": null,
+      "source": "visual",
+      "image": "/Heroes/Splash/Zetian-Heavenly-Splendor.png",
+      "catalog": "zetian.json",
+      "script_endpoint": "visual-zetian/Zetian-Heavenly-Splendor.zip",
+      "enabled": true,
+      "hero_id": 129,
+      "archive_revision": "e7a80f4dcde2a606ff8f83cab9027e1a1d0b4626aa6275c77ab55bac4f81689c"
+    },
+    {
+      "id": "zetian-sunset-luminance",
+      "hero": "Zetian",
+      "name": "Sunset Luminance",
+      "tier": "exceptional",
+      "skin_type": "starlight-star",
+      "tag_id": "starlight-star",
+      "source": "visual",
+      "image": "/Heroes/Splash/Zetian-Sunset-Luminance.png",
+      "catalog": "zetian.json",
+      "script_endpoint": "visual-zetian/Zetian-Sunset-Luminance.zip",
+      "enabled": true,
+      "hero_id": 129,
+      "archive_revision": "e108f0b854ca571810618346de93b6104af9105a2cfb241777116de1c36838a3"
+    },
+    {
+      "id": "zetian-timeless-jade",
+      "hero": "Zetian",
+      "name": "Timeless Jade",
+      "tier": "Exceptional",
+      "skin_type": "epic",
+      "tag_id": "epic",
+      "source": "visual",
+      "image": "/Heroes/Splash/Zetian-Timeless-Jade.png",
+      "catalog": "zetian.json",
+      "script_endpoint": "visual-zetian/Zetian-Timeless-Jade.zip",
+      "enabled": true,
+      "hero_id": 129,
+      "archive_revision": "bd5743191c16e621d773182a0dc02fc6635dcc8a74e1b0f7c31b8242f59bdf45"
     },
     {
       "id": "zhask-bone-flamen",
@@ -23269,9 +23386,9 @@
     }
   ],
   "counts": {
-    "total": 1551,
+    "total": 1554,
     "custom": 439,
-    "visual": 1007,
-    "painted": 105
+    "visual": 1008,
+    "painted": 107
   }
 }
