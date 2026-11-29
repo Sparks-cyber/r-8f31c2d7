@@ -2,5 +2,58 @@
   "title": "Skin Upgrade Creator",
   "hero": "Zetian",
   "role": "",
-  "skins": []
+  "skins": [
+    {
+      "name": "Basic",
+      "Default_name": "Heavenly Splendor",
+      "Splash_url": "Zetian-Heavenly-Splendor.png",
+      "script": "Zetian-Heavenly-Splendor-Backup.zip",
+      "Portrait_url": "Zetian-Heavenly-Splendor.png",
+      "Tags": null,
+      "targets": [
+        {
+          "name": "Empress of the Sands",
+          "Portrait_url": "Zetian-Empress-of-the-Sands.png",
+          "Splash_url": "Zetian-Empress-of-the-Sands.png",
+          "script": "Zetian-Heavenly-Splendor-Empress-of-the-Sands.zip"
+        }
+      ]
+    },
+    {
+      "name": "Epic",
+      "Default_name": "Timeless Jade",
+      "Splash_url": "Zetian-Timeless-Jade.png",
+      "script": null,
+      "Portrait_url": "Zetian-Timeless-Jade.png",
+      "Tags": [
+        "Epic.png"
+      ],
+      "targets": [
+        {
+          "name": "Empress of the Sands",
+          "Portrait_url": "Zetian-Empress-of-the-Sands.png",
+          "Splash_url": "Zetian-Empress-of-the-Sands.png",
+          "script": "Zetian-Timeless-Jade-Empress-of-the-Sands.zip"
+        }
+      ]
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Sunset Luminance",
+      "Splash_url": "Zetian-Sunset-Luminance.png",
+      "script": "Zetian-Sunset-Luminance-Backup.zip",
+      "Portrait_url": "Zetian-Sunset-Luminance.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Empress of the Sands",
+          "Portrait_url": "Zetian-Empress-of-the-Sands.png",
+          "Splash_url": "Zetian-Empress-of-the-Sands.png",
+          "script": "Zetian-Sunset-Luminance-Empress-of-the-Sands.zip"
+        }
+      ]
+    }
+  ]
 }
