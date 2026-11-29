@@ -1,10 +1,10 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-11-29T16:29:07+00:00",
+    "generated_at": "2026-11-29T16:30:16+00:00",
     "counts": {
-        "total": 1551,
-        "visual": 1007,
-        "painted": 105,
+        "total": 1555,
+        "visual": 1009,
+        "painted": 107,
         "custom": 439
     },
     "skins": [
@@ -798,7 +798,7 @@
             "source": "visual",
             "image": "/Heroes/Splash/Alpha-Revenant-of-Roses.png",
             "catalog": "alpha.json",
-            "script_endpoint": "visual-alpha/Alpha-Revenant-of-Roses-v2.zip",
+            "script_endpoint": "visual-alpha/Alpha-Revenant-of-Roses.zip",
             "enabled": true,
             "hero_id": 28,
             "archive_revision": "2026.11.07.visual-fix-v1",
@@ -6764,7 +6764,7 @@
                 "type": "second_form",
                 "embedded": true,
                 "route_file": "advanced_route.nxr",
-                "route_format": "nix-advanced-route-v1",
+                "route_format": "nix-advanced-route-v2",
                 "minimum_engine": 2,
                 "premium_required": true,
                 "restoration_protection_required": true
@@ -7473,7 +7473,7 @@
             "script_endpoint": "visual-freya/Freya-Beach-Sweetheart.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-blaze-of-dawn",
@@ -7503,7 +7503,7 @@
             "script_endpoint": "visual-freya/Freya-Christmas-Carnival.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-dark-rose",
@@ -7518,7 +7518,7 @@
             "script_endpoint": "visual-freya/Freya-Dark-Rose.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-dragon-hunter",
@@ -7533,7 +7533,7 @@
             "script_endpoint": "visual-freya/Freya-Dragon-Hunter.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-galactic-vanquisher",
@@ -7548,7 +7548,7 @@
             "script_endpoint": "visual-freya/Freya-Galactic-Vanquisher.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-gladiator",
@@ -7563,7 +7563,7 @@
             "script_endpoint": "visual-freya/Freya-Gladiator.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-raven-shogun",
@@ -7578,7 +7578,7 @@
             "script_endpoint": "visual-freya/Freya-Raven-Shogun.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-s-a-b-e-r-manhunter",
@@ -7593,7 +7593,7 @@
             "script_endpoint": "visual-freya/Freya-S-A-B-E-R-Manhunter.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-spartan-spirit",
@@ -7608,7 +7608,7 @@
             "script_endpoint": "visual-freya/Freya-Spartan-Spirit.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-starborn-resolve",
@@ -7623,7 +7623,7 @@
             "script_endpoint": "visual-freya/Freya-Starborn-Resolve.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "freya-war-angel",
@@ -7638,7 +7638,7 @@
             "script_endpoint": "visual-freya/Freya-War-Angel.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.162051"
         },
         {
             "id": "gatotkaca-arhat-king",
@@ -8250,10 +8250,10 @@
             "source": "visual",
             "image": "/Heroes/Splash/Granger-Cosmic-Finality.png",
             "catalog": "granger.json",
-            "script_endpoint": "visual-granger/Granger-Cosmic-Finality-v2.zip",
+            "script_endpoint": "visual-granger/Granger-Cosmic-Finality.zip",
             "enabled": true,
             "hero_id": 79,
-            "archive_revision": "2026.11.07.visual-fix-v1",
+            "archive_revision": "granger-cosmic-finality-2026.11.14-v2",
             "advanced_compatibility": {
                 "type": "second_form",
                 "embedded": true,
@@ -12417,7 +12417,7 @@
             "script_endpoint": "visual-kagura/Kagura-Feast-of-Eternity.zip",
             "enabled": true,
             "hero_id": 25,
-            "archive_revision": "2026.11.07.visual-fix-v1",
+            "archive_revision": "2026.11.14.kagura-current-routes-v2",
             "advanced_compatibility": {
                 "type": "second_form",
                 "embedded": true,
@@ -14436,7 +14436,7 @@
             "script_endpoint": "visual-lesley/Lesley-Angelic-Agent.zip",
             "enabled": true,
             "hero_id": 53,
-            "archive_revision": "2026.11.07.visual-fix-v1",
+            "archive_revision": "lesley-angelic-agent-2026.11.13-v2",
             "advanced_compatibility": {
                 "type": "second_form",
                 "embedded": true,
@@ -15120,12 +15120,12 @@
             "script_endpoint": "visual-lukas/Lukas-Naruto-Uzumaki.zip",
             "enabled": true,
             "hero_id": 127,
-            "archive_revision": "2026.11.03.120000",
+            "archive_revision": "2026.11.14.lukas-current-battle-v1",
             "advanced_compatibility": {
                 "type": "second_form",
                 "embedded": true,
                 "route_file": "advanced_route.nxr",
-                "route_format": "nix-advanced-route-v1",
+                "route_format": "nix-advanced-route-v2",
                 "minimum_engine": 2,
                 "premium_required": true,
                 "restoration_protection_required": true
@@ -17724,7 +17724,16 @@
             "script_endpoint": "visual-obsidia/Obsidia-Imperatrix-Arashi.zip",
             "enabled": true,
             "hero_id": 130,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.10.03.172203",
+            "advanced_compatibility": {
+                "type": "second_form",
+                "embedded": true,
+                "route_file": "advanced_route.nxr",
+                "route_format": "nix-advanced-route-v2",
+                "minimum_engine": 2,
+                "premium_required": true,
+                "restoration_protection_required": true
+            }
         },
         {
             "id": "obsidia-magitech-wraith",
@@ -20559,9 +20568,9 @@
             "id": "suyou-frostblade-duelist",
             "hero": "Suyou",
             "name": "Frostblade Duelist",
-            "tier": "grand",
-            "skin_type": "standard",
-            "tag_id": null,
+            "tier": "exceptional",
+            "skin_type": "starlight-star",
+            "tag_id": "starlight-star",
             "source": "visual",
             "image": "/Heroes/Splash/Suyou-Frostblade-Duelist.png",
             "catalog": "suyou.json",
@@ -22866,6 +22875,51 @@
             "archive_revision": "2026.10.03.172203"
         },
         {
+            "id": "zetian-elysian-luminance-painted-02",
+            "hero": "Zetian",
+            "name": "Elysian Luminance",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Zetian-Elysian-Luminance.png",
+            "catalog": "zetian.json",
+            "script_endpoint": "visual-zetian/Zetian-Elysian-Luminance.zip",
+            "enabled": true,
+            "hero_id": 129,
+            "archive_revision": "f841a20a6c43a64c3162d865667d85abc4aa4400b766726c21f02dd2b847eeb6"
+        },
+        {
+            "id": "zetian-empress-of-the-sands",
+            "hero": "Zetian",
+            "name": "Empress of the Sands",
+            "tier": "Exquisite",
+            "skin_type": "collector",
+            "tag_id": "collector",
+            "source": "visual",
+            "image": "/Heroes/Splash/Zetian-Empress-of-the-Sands.png",
+            "catalog": "zetian.json",
+            "script_endpoint": "visual-zetian/Zetian-Empress-of-the-Sands.zip",
+            "enabled": true,
+            "hero_id": 129,
+            "archive_revision": "1c26cdc70b6a076d01964563385017e8a07b2c92e16694503e76ddf41be80382"
+        },
+        {
+            "id": "zetian-golden-luminance-painted-01",
+            "hero": "Zetian",
+            "name": "Golden Luminance",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Zetian-Sunset-Luminance.png",
+            "catalog": "zetian.json",
+            "script_endpoint": "visual-zetian/Zetian-Golden-Luminance.zip",
+            "enabled": true,
+            "hero_id": 129,
+            "archive_revision": "5f77b6bbfe5f92093a35a0b5467f6729e41c7d28832c5d89b5097cfd7a9bb6b5"
+        },
+        {
             "id": "zetian-heavenly-splendor",
             "hero": "Zetian",
             "name": "Heavenly Splendor",
@@ -22878,7 +22932,7 @@
             "script_endpoint": "visual-zetian/Zetian-Heavenly-Splendor.zip",
             "enabled": true,
             "hero_id": 129,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "e7a80f4dcde2a606ff8f83cab9027e1a1d0b4626aa6275c77ab55bac4f81689c"
         },
         {
             "id": "zetian-sunset-luminance",
@@ -22893,7 +22947,22 @@
             "script_endpoint": "visual-zetian/Zetian-Sunset-Luminance.zip",
             "enabled": true,
             "hero_id": 129,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "e108f0b854ca571810618346de93b6104af9105a2cfb241777116de1c36838a3"
+        },
+        {
+            "id": "zetian-timeless-jade",
+            "hero": "Zetian",
+            "name": "Timeless Jade",
+            "tier": "Exceptional",
+            "skin_type": "epic",
+            "tag_id": "epic",
+            "source": "visual",
+            "image": "/Heroes/Splash/Zetian-Timeless-Jade.png",
+            "catalog": "zetian.json",
+            "script_endpoint": "visual-zetian/Zetian-Timeless-Jade.zip",
+            "enabled": true,
+            "hero_id": 129,
+            "archive_revision": "bd5743191c16e621d773182a0dc02fc6635dcc8a74e1b0f7c31b8242f59bdf45"
         },
         {
             "id": "zhask-bone-flamen",
