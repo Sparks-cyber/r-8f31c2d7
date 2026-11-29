@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.29.162051",
+  "catalog_version": "2026.11.29.180359",
   "data": [
     {
       "enabled": true,
@@ -131,6 +131,17 @@
       "tag_id": "prime",
       "tier": "grand",
       "archive_revision": "47afa259111c85413a4db56a448b4c1b578e9ceed2a600c5b0ba8fc0345c55fe"
+    },
+    {
+      "enabled": true,
+      "id": "freya-ardent-blaze",
+      "skin_name": "Ardent Blaze",
+      "script_file": "Freya-Ardent-Blaze.zip",
+      "portrait_file": "Freya-Ardent-Blaze.png",
+      "splash_file": "Freya-Ardent-Blaze.png",
+      "tag_id": "m8",
+      "tier": "grand",
+      "archive_revision": "d407532f93b36cf63d18cefde94fee647044e9721dd62df120c7e0571e804482"
     }
   ],
   "hero": {
@@ -143,5 +154,5 @@
   },
   "release_tag": "visual-freya",
   "schema_version": 1,
-  "updated_at": "2026-11-29T16:20:51Z"
+  "updated_at": "2026-11-29T18:03:59Z"
 }
