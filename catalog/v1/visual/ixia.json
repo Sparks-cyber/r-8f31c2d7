@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.03.172203",
+  "catalog_version": "2026.11.29.203723",
   "data": [
     {
       "enabled": true,
@@ -60,6 +60,17 @@
       "splash_file": "Ixia-Dynamic-Style.png",
       "tag_id": "painted",
       "tier": "Exceptional"
+    },
+    {
+      "enabled": true,
+      "id": "ixia-gilded-warden",
+      "skin_name": "Gilded Warden",
+      "portrait_file": "Ixia-Gilded-Warden.png",
+      "splash_file": null,
+      "tag_id": "collector",
+      "tier": "exquisite",
+      "script_file": "Ixia-Gilded-Warden.zip",
+      "archive_revision": "59f5e01505f9b86ae2c537112c754137fe818b1a0cfa347b05eca029d258ca07"
     }
   ],
   "hero": {
@@ -72,5 +83,5 @@
   },
   "release_tag": "visual-ixia",
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:22:03.996767Z"
+  "updated_at": "2026-11-29T20:37:23Z"
 }
