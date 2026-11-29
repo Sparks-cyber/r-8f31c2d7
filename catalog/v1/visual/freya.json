@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.29.180445",
+  "catalog_version": "2026.11.29.181220",
   "data": [
     {
       "enabled": true,
@@ -139,7 +139,7 @@
       "script_file": "Freya-Ardent-Blaze.zip",
       "portrait_file": "Freya-Ardent-Blaze.png",
       "splash_file": "Freya-Ardent-Blaze.png",
-      "tag_id": null,
+      "tag_id": "m8",
       "tier": "grand",
       "archive_revision": "d407532f93b36cf63d18cefde94fee647044e9721dd62df120c7e0571e804482"
     }
@@ -154,5 +154,5 @@
   },
   "release_tag": "visual-freya",
   "schema_version": 1,
-  "updated_at": "2026-11-29T18:04:45Z"
+  "updated_at": "2026-11-29T18:12:20Z"
 }
