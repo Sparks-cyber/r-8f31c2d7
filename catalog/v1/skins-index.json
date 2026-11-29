@@ -1,10 +1,10 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-11-29T20:00:39+00:00",
+    "generated_at": "2026-11-29T21:33:36+00:00",
     "counts": {
-        "total": 1556,
-        "visual": 1010,
-        "painted": 107,
+        "total": 1561,
+        "visual": 1012,
+        "painted": 110,
         "custom": 439
     },
     "skins": [
@@ -7488,7 +7488,7 @@
             "script_endpoint": "visual-freya/Freya-Beach-Sweetheart.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-blaze-of-dawn",
@@ -7518,7 +7518,7 @@
             "script_endpoint": "visual-freya/Freya-Christmas-Carnival.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-dark-rose",
@@ -7533,7 +7533,7 @@
             "script_endpoint": "visual-freya/Freya-Dark-Rose.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-dragon-hunter",
@@ -7548,7 +7548,22 @@
             "script_endpoint": "visual-freya/Freya-Dragon-Hunter.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
+        },
+        {
+            "id": "freya-ethereal-blaze-painted-01",
+            "hero": "Freya",
+            "name": "Ethereal Blaze",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Freya-Ethereal-Blaze.png",
+            "catalog": "freya.json",
+            "script_endpoint": "visual-freya/Freya-Ethereal-Blaze.zip",
+            "enabled": true,
+            "hero_id": 22,
+            "archive_revision": "f1225d350876d5293bcbccd79e1221088fc0bcc12e9c746f8809feb180eaf1c8"
         },
         {
             "id": "freya-galactic-vanquisher",
@@ -7563,7 +7578,7 @@
             "script_endpoint": "visual-freya/Freya-Galactic-Vanquisher.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-gladiator",
@@ -7578,7 +7593,7 @@
             "script_endpoint": "visual-freya/Freya-Gladiator.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-raven-shogun",
@@ -7593,7 +7608,7 @@
             "script_endpoint": "visual-freya/Freya-Raven-Shogun.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-s-a-b-e-r-manhunter",
@@ -7608,7 +7623,7 @@
             "script_endpoint": "visual-freya/Freya-S-A-B-E-R-Manhunter.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-spartan-spirit",
@@ -7623,7 +7638,7 @@
             "script_endpoint": "visual-freya/Freya-Spartan-Spirit.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-starborn-resolve",
@@ -7638,7 +7653,7 @@
             "script_endpoint": "visual-freya/Freya-Starborn-Resolve.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "freya-war-angel",
@@ -7653,7 +7668,7 @@
             "script_endpoint": "visual-freya/Freya-War-Angel.zip",
             "enabled": true,
             "hero_id": 22,
-            "archive_revision": "2026.11.29.181220"
+            "archive_revision": "2026.11.29.195934"
         },
         {
             "id": "gatotkaca-arhat-king",
@@ -10887,7 +10902,7 @@
             "script_endpoint": "visual-ixia/Ixia-Dynamic-Flair.zip",
             "enabled": true,
             "hero_id": 121,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.203955"
         },
         {
             "id": "ixia-dynamic-streak",
@@ -10902,7 +10917,7 @@
             "script_endpoint": "visual-ixia/Ixia-Dynamic-Streak.zip",
             "enabled": true,
             "hero_id": 121,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.203955"
         },
         {
             "id": "ixia-dynamic-style-painted-02",
@@ -10917,7 +10932,22 @@
             "script_endpoint": "visual-ixia/Ixia-Dynamic-Style.zip",
             "enabled": true,
             "hero_id": 121,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.203955"
+        },
+        {
+            "id": "ixia-gilded-warden",
+            "hero": "Ixia",
+            "name": "Gilded Warden",
+            "tier": "exquisite",
+            "skin_type": "collector",
+            "tag_id": "collector",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ixia-Gilded-Warden.png",
+            "catalog": "ixia.json",
+            "script_endpoint": "visual-ixia/Ixia-Gilded-Warden.zip",
+            "enabled": true,
+            "hero_id": 121,
+            "archive_revision": "59f5e01505f9b86ae2c537112c754137fe818b1a0cfa347b05eca029d258ca07"
         },
         {
             "id": "ixia-invoker-s-command",
@@ -10932,7 +10962,7 @@
             "script_endpoint": "visual-ixia/Ixia-Invoker-s-Command.zip",
             "enabled": true,
             "hero_id": 121,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.203955"
         },
         {
             "id": "ixia-shifting-sand",
@@ -10947,7 +10977,7 @@
             "script_endpoint": "visual-ixia/Ixia-Shifting-Sand.zip",
             "enabled": true,
             "hero_id": 121,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.203955"
         },
         {
             "id": "jawhead-candy-bear",
@@ -15120,7 +15150,22 @@
             "script_endpoint": "visual-lukas/Lukas-Ardent-Roar.zip",
             "enabled": true,
             "hero_id": 127,
-            "archive_revision": "2026.11.03.120000"
+            "archive_revision": "2026.11.29.211452"
+        },
+        {
+            "id": "lukas-jadehorn-reckoner",
+            "hero": "Lukas",
+            "name": "Jadehorn Reckoner",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Lukas-Wildfang-Reckoner.png",
+            "catalog": "lukas.json",
+            "script_endpoint": "visual-lukas/Lukas-Jadehorn-Reckoner.zip",
+            "enabled": true,
+            "hero_id": 127,
+            "archive_revision": "695bb2d32260658151e6bbb981e7a4c15257e83b9c780d67a5a7a533beb14357"
         },
         {
             "id": "lukas-naruto-uzumaki",
@@ -15160,6 +15205,36 @@
             "enabled": true,
             "hero_id": 127,
             "archive_revision": "2026.08.29.000000"
+        },
+        {
+            "id": "lukas-wildfang-reckoner-colour02",
+            "hero": "Lukas",
+            "name": "Wildfang Reckoner",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Lukas-Wildfang-Reckoner-Colour02.png",
+            "catalog": "lukas.json",
+            "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner-Colour02.zip",
+            "enabled": true,
+            "hero_id": 127,
+            "archive_revision": "1c1abfa85ef4b6b61a8c943c8661d57b350a0a7f166f9f1458375bea43a69fd0"
+        },
+        {
+            "id": "lukas-wildfang-reckoner",
+            "hero": "Lukas",
+            "name": "Wildfang Reckoner",
+            "tier": "exceptional",
+            "skin_type": "starlight-star",
+            "tag_id": "starlight-star",
+            "source": "visual",
+            "image": "/Heroes/Splash/Lukas-Wildfang-Reckoner.png",
+            "catalog": "lukas.json",
+            "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner.zip",
+            "enabled": true,
+            "hero_id": 127,
+            "archive_revision": "d84b279a4ad1e43bf4d0f5e131a8b8495aa46bcf041fe43097c79ba91eb1ac9c"
         },
         {
             "id": "lunox-ash-blossom",
