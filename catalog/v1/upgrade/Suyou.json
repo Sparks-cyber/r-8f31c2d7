@@ -22,6 +22,20 @@
           "Portrait_url": "Suyou-Frostblade-Duelist.png",
           "Splash_url": "Suyou-Frostblade-Duelist.png",
           "script": "Suyou-Venerated-Vigilance-Frostblade-Duelist.zip"
+        },
+        {
+          "name": "Frostblade Duelist Colour01",
+          "Portrait_url": "Suyou-Frostblade-Duelist-Colour01.png",
+          "Splash_url": "Suyou-Frostblade-Duelist-Colour01.png",
+          "script": "Suyou-Venerated-Vigilance-Frostblade-Duelist-Colour01.zip",
+          "archive_revision": "bd77ca5db9f3ba19710f2871ae6e25e0df2100aa777e3f29a8096c17ee5e3b1c"
+        },
+        {
+          "name": "Frostblade Duelist Colour02",
+          "Portrait_url": "Suyou-Frostblade-Duelist-Colour02.png",
+          "Splash_url": "Suyou-Frostblade-Duelist.png",
+          "script": "Suyou-Venerated-Vigilance-Frostblade-Duelist-Colour02.zip",
+          "archive_revision": "7c524e7ea0ce0cc3c1b1217633ff54e4187318de80b74e18023b621a458674da"
         }
       ]
     },
@@ -46,6 +60,50 @@
           "Portrait_url": "Suyou-Frostblade-Duelist.png",
           "Splash_url": "Suyou-Frostblade-Duelist.png",
           "script": "Suyou-Sasuke-Uchiha-Frostblade-Duelist.zip"
+        }
+      ]
+    },
+    {
+      "name": "Epic",
+      "Default_name": "Project Immortal",
+      "Portrait_url": "Suyou-Project-Immortal.png",
+      "Splash_url": null,
+      "targets": [
+        {
+          "name": "Frostblade Duelist Colour01",
+          "Portrait_url": "Suyou-Frostblade-Duelist-Colour01.png",
+          "Splash_url": "Suyou-Frostblade-Duelist-Colour01.png",
+          "script": "Suyou-Project-Immortal-Frostblade-Duelist-Colour01.zip",
+          "archive_revision": "d40a50cb51dfab5e0c4a086f873e12ef507f05b0e6a7549d817236db00411bed"
+        },
+        {
+          "name": "Frostblade Duelist Colour02",
+          "Portrait_url": "Suyou-Frostblade-Duelist-Colour02.png",
+          "Splash_url": "Suyou-Frostblade-Duelist.png",
+          "script": "Suyou-Project-Immortal-Frostblade-Duelist-Colour02.zip",
+          "archive_revision": "84c466ce99cbfb9f84c05e8895cd1c7300f1bd4030ac9c5c5b36aaaf1ae2791a"
+        }
+      ]
+    },
+    {
+      "name": "StarLight",
+      "Default_name": "Frostblade Duelist",
+      "Portrait_url": "Suyou-Frostblade-Duelist.png",
+      "Splash_url": "Suyou-Frostblade-Duelist.png",
+      "targets": [
+        {
+          "name": "Frostblade Duelist Colour01",
+          "Portrait_url": "Suyou-Frostblade-Duelist-Colour01.png",
+          "Splash_url": "Suyou-Frostblade-Duelist-Colour01.png",
+          "script": "Suyou-Frostblade-Duelist-Frostblade-Duelist-Colour01.zip",
+          "archive_revision": "6959135f5c5d06d61704aadf2c1a044eb05175a8956cc6fe26b8a0389934d907"
+        },
+        {
+          "name": "Frostblade Duelist Colour02",
+          "Portrait_url": "Suyou-Frostblade-Duelist-Colour02.png",
+          "Splash_url": "Suyou-Frostblade-Duelist.png",
+          "script": "Suyou-Frostblade-Duelist-Frostblade-Duelist-Colour02.zip",
+          "archive_revision": "46c5fee5c275961239d1f61e3def6db1a362f0bb8066c749f410d5b816fbe236"
         }
       ]
     }
