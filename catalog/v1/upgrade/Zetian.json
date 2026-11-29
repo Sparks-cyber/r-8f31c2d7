@@ -16,6 +16,30 @@
           "Portrait_url": "Zetian-Empress-of-the-Sands.png",
           "Splash_url": "Zetian-Empress-of-the-Sands.png",
           "script": "Zetian-Heavenly-Splendor-Empress-of-the-Sands.zip"
+        },
+        {
+          "name": "Timeless Jade",
+          "Portrait_url": "Zetian-Timeless-Jade.png",
+          "Splash_url": "Zetian-Timeless-Jade.png",
+          "script": "Zetian-Heavenly-Splendor-Timeless-Jade.zip"
+        },
+        {
+          "name": "Sunset Luminance",
+          "Portrait_url": "Zetian-Sunset-Luminance.png",
+          "Splash_url": "Zetian-Sunset-Luminance.png",
+          "script": "Zetian-Heavenly-Splendor-Sunset-Luminance.zip"
+        },
+        {
+          "name": "Golden Luminance",
+          "Portrait_url": "Zetian-Golden-Luminance.png",
+          "Splash_url": "Zetian-Golden-Luminance.png",
+          "script": "Zetian-Heavenly-Splendor-Golden-Luminance.zip"
+        },
+        {
+          "name": "Elysian Luminance",
+          "Portrait_url": "Zetian-Elysian-Luminance.png",
+          "Splash_url": "Zetian-Elysian-Luminance.png",
+          "script": "Zetian-Heavenly-Splendor-Elysian-Luminance.zip"
         }
       ]
     },
@@ -23,7 +47,7 @@
       "name": "Epic",
       "Default_name": "Timeless Jade",
       "Splash_url": "Zetian-Timeless-Jade.png",
-      "script": null,
+      "script": "Zetian-Timeless-Jade-Backup.zip",
       "Portrait_url": "Zetian-Timeless-Jade.png",
       "Tags": [
         "Epic.png"
@@ -34,6 +58,18 @@
           "Portrait_url": "Zetian-Empress-of-the-Sands.png",
           "Splash_url": "Zetian-Empress-of-the-Sands.png",
           "script": "Zetian-Timeless-Jade-Empress-of-the-Sands.zip"
+        },
+        {
+          "name": "Golden Luminance",
+          "Portrait_url": "Zetian-Golden-Luminance.png",
+          "Splash_url": "Zetian-Golden-Luminance.png",
+          "script": "Zetian-Timeless-Jade-Golden-Luminance.zip"
+        },
+        {
+          "name": "Elysian Luminance",
+          "Portrait_url": "Zetian-Elysian-Luminance.png",
+          "Splash_url": "Zetian-Elysian-Luminance.png",
+          "script": "Zetian-Timeless-Jade-Elysian-Luminance.zip"
         }
       ]
     },
@@ -52,6 +88,54 @@
           "Portrait_url": "Zetian-Empress-of-the-Sands.png",
           "Splash_url": "Zetian-Empress-of-the-Sands.png",
           "script": "Zetian-Sunset-Luminance-Empress-of-the-Sands.zip"
+        },
+        {
+          "name": "Heavenly Splendor",
+          "Portrait_url": "Zetian-Heavenly-Splendor.png",
+          "Splash_url": "Zetian-Heavenly-Splendor.png",
+          "script": "Zetian-Sunset-Luminance-Heavenly-Splendor.zip"
+        },
+        {
+          "name": "Timeless Jade",
+          "Portrait_url": "Zetian-Timeless-Jade.png",
+          "Splash_url": "Zetian-Timeless-Jade.png",
+          "script": "Zetian-Sunset-Luminance-Timeless-Jade.zip"
+        },
+        {
+          "name": "Golden Luminance",
+          "Portrait_url": "Zetian-Golden-Luminance.png",
+          "Splash_url": "Zetian-Golden-Luminance.png",
+          "script": "Zetian-Sunset-Luminance-Golden-Luminance.zip"
+        },
+        {
+          "name": "Elysian Luminance",
+          "Portrait_url": "Zetian-Elysian-Luminance.png",
+          "Splash_url": "Zetian-Elysian-Luminance.png",
+          "script": "Zetian-Sunset-Luminance-Elysian-Luminance.zip"
+        }
+      ]
+    },
+    {
+      "name": "Collector",
+      "Default_name": "Empress of the Sands",
+      "Splash_url": "Zetian-Empress-of-the-Sands.png",
+      "script": "Zetian-Empress-of-the-Sands-Backup.zip",
+      "Portrait_url": "Zetian-Empress-of-the-Sands.png",
+      "Tags": [
+        "Collector.png"
+      ],
+      "targets": [
+        {
+          "name": "Golden Luminance",
+          "Portrait_url": "Zetian-Golden-Luminance.png",
+          "Splash_url": "Zetian-Golden-Luminance.png",
+          "script": "Zetian-Empress-of-the-Sands-Golden-Luminance.zip"
+        },
+        {
+          "name": "Elysian Luminance",
+          "Portrait_url": "Zetian-Elysian-Luminance.png",
+          "Splash_url": "Zetian-Elysian-Luminance.png",
+          "script": "Zetian-Empress-of-the-Sands-Elysian-Luminance.zip"
         }
       ]
     }
