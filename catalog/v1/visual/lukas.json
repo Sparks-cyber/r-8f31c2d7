@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.03.120000",
+  "catalog_version": "2026.11.29.211041",
   "data": [
     {
       "enabled": true,
@@ -40,6 +40,39 @@
       "splash_file": "Lukas-Naruto-Uzumaki.png",
       "tag_id": "naruto-shippuden",
       "tier": "grand"
+    },
+    {
+      "enabled": true,
+      "id": "lukas-wildfang-reckoner",
+      "skin_name": "Wildfang Reckoner",
+      "portrait_file": "Lukas-Wildfang-Reckoner.png",
+      "splash_file": "Lukas-Wildfang-Reckoner.png",
+      "tag_id": "starlight-star",
+      "tier": "exceptional",
+      "script_file": "Lukas-Wildfang-Reckoner.zip",
+      "archive_revision": "d84b279a4ad1e43bf4d0f5e131a8b8495aa46bcf041fe43097c79ba91eb1ac9c"
+    },
+    {
+      "enabled": true,
+      "id": "lukas-jadehorn-reckoner",
+      "skin_name": "Jadehorn Reckoner",
+      "portrait_file": "Lukas-Jadehorn-Reckoner.png",
+      "splash_file": "Lukas-Wildfang-Reckoner.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "script_file": "Lukas-Jadehorn-Reckoner.zip",
+      "archive_revision": "695bb2d32260658151e6bbb981e7a4c15257e83b9c780d67a5a7a533beb14357"
+    },
+    {
+      "enabled": true,
+      "id": "lukas-wildfang-reckoner-colour02",
+      "skin_name": "Wildfang Reckoner Colour02",
+      "portrait_file": "Lukas-Wildfang-Reckoner-Colour02.png",
+      "splash_file": "Lukas-Wildfang-Reckoner-Colour02.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "script_file": "Lukas-Wildfang-Reckoner-Colour02.zip",
+      "archive_revision": "1c1abfa85ef4b6b61a8c943c8661d57b350a0a7f166f9f1458375bea43a69fd0"
     }
   ],
   "hero": {
@@ -52,5 +85,5 @@
   },
   "release_tag": "visual-lukas",
   "schema_version": 1,
-  "updated_at": "2026-11-08"
+  "updated_at": "2026-11-29T21:10:41Z"
 }
