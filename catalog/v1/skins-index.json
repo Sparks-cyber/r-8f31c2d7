@@ -1,9 +1,9 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-11-29T16:24:56+00:00",
+    "generated_at": "2026-11-29T16:29:07+00:00",
     "counts": {
-        "total": 1550,
-        "visual": 1006,
+        "total": 1551,
+        "visual": 1007,
         "painted": 105,
         "custom": 439
     },
@@ -7474,6 +7474,21 @@
             "enabled": true,
             "hero_id": 22,
             "archive_revision": "2026.10.03.172203"
+        },
+        {
+            "id": "freya-blaze-of-dawn",
+            "hero": "Freya",
+            "name": "Blaze of Dawn",
+            "tier": "grand",
+            "skin_type": "prime",
+            "tag_id": "prime",
+            "source": "visual",
+            "image": "/Heroes/Splash/Freya-Blaze-of-Dawn.png",
+            "catalog": "freya.json",
+            "script_endpoint": "visual-freya/Freya-Blaze-of-Dawn.zip",
+            "enabled": true,
+            "hero_id": 22,
+            "archive_revision": "47afa259111c85413a4db56a448b4c1b578e9ceed2a600c5b0ba8fc0345c55fe"
         },
         {
             "id": "freya-christmas-carnival",
