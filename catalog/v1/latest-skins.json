@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.141613",
-    "updated_at": "2026-11-30T14:16:13+00:00",
+    "catalog_version": "2026.11.30.141620",
+    "updated_at": "2026-11-30T14:16:20+00:00",
     "data": [
         {
             "id": "suyou-frostblade-duelist",
@@ -11,9 +11,9 @@
             "tier": "painted",
             "tag_id": "painted",
             "tag_endpoint": "Heroes/Tags/Painted.png",
-            "splash_endpoint": "Heroes/Splash/Suyou-Frostblade-Duelist-Colour01.png",
-            "script_endpoint": "visual-suyou/Suyou-Frostblade-Duelist-Colour01.zip",
-            "sort_order": -1,
+            "splash_endpoint": "Heroes/Splash/Suyou-Frostblade-Duelist.png",
+            "script_endpoint": "visual-suyou/Suyou-Frostblade-Duelist-Colour02.zip",
+            "sort_order": -2,
             "enabled": true
         },
         {
