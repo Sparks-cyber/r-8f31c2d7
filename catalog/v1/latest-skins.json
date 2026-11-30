@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.141642",
-    "updated_at": "2026-11-30T14:16:42+00:00",
+    "catalog_version": "2026.11.30.141650",
+    "updated_at": "2026-11-30T14:16:50+00:00",
     "data": [
+        {
+            "id": "franco-carnival-of-fright",
+            "hero_id": 10,
+            "hero_name": "Franco",
+            "skin_name": "Carnival of Fright",
+            "tier": "painted",
+            "tag_id": "painted",
+            "tag_endpoint": "Heroes/Tags/Painted.png",
+            "splash_endpoint": "Heroes/Splash/Franco-Carnival-of-Dread.png",
+            "script_endpoint": "visual-franco/Franco-Carnival-of-Dread-Colour01.zip",
+            "sort_order": -4,
+            "enabled": true
+        },
         {
             "id": "franco-carnival-of-dread",
             "hero_id": 10,
