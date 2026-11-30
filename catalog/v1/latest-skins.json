@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.141620",
-    "updated_at": "2026-11-30T14:16:20+00:00",
+    "catalog_version": "2026.11.30.141642",
+    "updated_at": "2026-11-30T14:16:42+00:00",
     "data": [
+        {
+            "id": "franco-carnival-of-dread",
+            "hero_id": 10,
+            "hero_name": "Franco",
+            "skin_name": "Carnival of Dread",
+            "tier": "exceptional",
+            "tag_id": "starlight-star",
+            "tag_endpoint": "Heroes/Tags/Starlight%20Star.png",
+            "splash_endpoint": "Heroes/Splash/Franco-Carnival-of-Dread.png",
+            "script_endpoint": "visual-franco/Franco-Carnival-of-Dread.zip",
+            "sort_order": -3,
+            "enabled": true
+        },
         {
             "id": "suyou-frostblade-duelist",
             "hero_id": 126,
