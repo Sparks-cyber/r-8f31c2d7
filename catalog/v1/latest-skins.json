@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.142924",
-    "updated_at": "2026-11-30T14:29:24+00:00",
+    "catalog_version": "2026.11.30.142930",
+    "updated_at": "2026-11-30T14:29:30+00:00",
     "data": [
+        {
+            "id": "lukas-wildfang-reckoner",
+            "hero_id": 127,
+            "hero_name": "Lukas",
+            "skin_name": "Wildfang Reckoner",
+            "tier": "painted",
+            "tag_id": "painted",
+            "tag_endpoint": "Heroes/Tags/Painted.png",
+            "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner-Colour02.png",
+            "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner-Colour02.zip",
+            "sort_order": -8,
+            "enabled": true
+        },
         {
             "id": "lukas-jadehorn-reckoner",
             "hero_id": 127,
@@ -14,19 +27,6 @@
             "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner.png",
             "script_endpoint": "visual-lukas/Lukas-Jadehorn-Reckoner.zip",
             "sort_order": -7,
-            "enabled": true
-        },
-        {
-            "id": "lukas-wildfang-reckoner",
-            "hero_id": 127,
-            "hero_name": "Lukas",
-            "skin_name": "Wildfang Reckoner",
-            "tier": "exceptional",
-            "tag_id": "starlight-star",
-            "tag_endpoint": "Heroes/Tags/Starlight%20Star.png",
-            "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner.png",
-            "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner.zip",
-            "sort_order": -6,
             "enabled": true
         },
         {
