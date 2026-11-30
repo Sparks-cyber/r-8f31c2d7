@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.145331",
-    "updated_at": "2026-11-30T14:53:31+00:00",
+    "catalog_version": "2026.11.30.145342",
+    "updated_at": "2026-11-30T14:53:42+00:00",
     "data": [
         {
             "id": "freya-blaze-of-dawn",
@@ -82,19 +82,6 @@
             "enabled": true
         },
         {
-            "id": "lukas-starfury-reckoner",
-            "hero_id": 127,
-            "hero_name": "Lukas",
-            "skin_name": "Starfury Reckoner",
-            "tier": "painted",
-            "tag_id": "painted",
-            "tag_endpoint": "Heroes/Tags/Painted.png",
-            "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner-Colour02.png",
-            "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner-Colour02.zip",
-            "sort_order": 7,
-            "enabled": true
-        },
-        {
             "id": "lukas-wildfang-reckoner",
             "hero_id": 127,
             "hero_name": "Lukas",
@@ -104,6 +91,19 @@
             "tag_endpoint": "Heroes/Tags/Starlight%20Star.png",
             "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner.png",
             "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner.zip",
+            "sort_order": 7,
+            "enabled": true
+        },
+        {
+            "id": "lukas-starfury-reckoner",
+            "hero_id": 127,
+            "hero_name": "Lukas",
+            "skin_name": "Starfury Reckoner",
+            "tier": "painted",
+            "tag_id": "painted",
+            "tag_endpoint": "Heroes/Tags/Painted.png",
+            "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner-Colour02.png",
+            "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner-Colour02.zip",
             "sort_order": 8,
             "enabled": true
         },
