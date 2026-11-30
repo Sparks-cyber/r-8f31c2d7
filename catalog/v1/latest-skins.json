@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.143320",
-    "updated_at": "2026-11-30T14:33:20+00:00",
+    "catalog_version": "2026.11.30.143445",
+    "updated_at": "2026-11-30T14:34:45+00:00",
     "data": [
+        {
+            "id": "freya-ethereal-blaze",
+            "hero_id": 22,
+            "hero_name": "Freya",
+            "skin_name": "Ethereal Blaze",
+            "tier": "painted",
+            "tag_id": "painted",
+            "tag_endpoint": "Heroes/Tags/Painted.png",
+            "splash_endpoint": "Heroes/Splash/Freya-Ethereal-Blaze.png",
+            "script_endpoint": "visual-freya/Freya-Ethereal-Blaze.zip",
+            "sort_order": -11,
+            "enabled": true
+        },
         {
             "id": "freya-ardent-blaze",
             "hero_id": 22,
