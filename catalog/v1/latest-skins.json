@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.142930",
-    "updated_at": "2026-11-30T14:29:30+00:00",
+    "catalog_version": "2026.11.30.143308",
+    "updated_at": "2026-11-30T14:33:08+00:00",
     "data": [
+        {
+            "id": "freya-blaze-of-dawn",
+            "hero_id": 22,
+            "hero_name": "Freya",
+            "skin_name": "Blaze of Dawn",
+            "tier": "grand",
+            "tag_id": "prime",
+            "tag_endpoint": "Heroes/Tags/Prime.png",
+            "splash_endpoint": "Heroes/Splash/Freya-Blaze-of-Dawn.png",
+            "script_endpoint": "visual-freya/Freya-Blaze-of-Dawn.zip",
+            "sort_order": -9,
+            "enabled": true
+        },
         {
             "id": "lukas-wildfang-reckoner",
             "hero_id": 127,
