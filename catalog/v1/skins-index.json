@@ -1,10 +1,10 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-11-29T21:33:36+00:00",
+    "generated_at": "2026-11-30T06:56:30+00:00",
     "counts": {
-        "total": 1561,
+        "total": 1563,
         "visual": 1012,
-        "painted": 110,
+        "painted": 112,
         "custom": 439
     },
     "skins": [
@@ -20667,7 +20667,37 @@
             "script_endpoint": "visual-suyou/Suyou-Frostblade-Duelist.zip",
             "enabled": true,
             "hero_id": 126,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.215353"
+        },
+        {
+            "id": "suyou-frostblade-duelist-colour01",
+            "hero": "Suyou",
+            "name": "Frostblade Duelist Colour01",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Suyou-Frostblade-Duelist-Colour01.png",
+            "catalog": "suyou.json",
+            "script_endpoint": "visual-suyou/Suyou-Frostblade-Duelist-Colour01.zip",
+            "enabled": true,
+            "hero_id": 126,
+            "archive_revision": "5e37e434207b66c05674244ad2594e197294041bb7b55618ae9176225b7de622"
+        },
+        {
+            "id": "suyou-frostblade-duelist-colour02",
+            "hero": "Suyou",
+            "name": "Frostblade Duelist Colour02",
+            "tier": "painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Suyou-Frostblade-Duelist.png",
+            "catalog": "suyou.json",
+            "script_endpoint": "visual-suyou/Suyou-Frostblade-Duelist-Colour02.zip",
+            "enabled": true,
+            "hero_id": 126,
+            "archive_revision": "c645a0ddb68cec6e0b513b34504a6121e4daf40be4fab9ab6c6657132d8344dd"
         },
         {
             "id": "suyou-sasuke-uchiha",
@@ -20682,7 +20712,7 @@
             "script_endpoint": "visual-suyou/Suyou-Sasuke-Uchiha.zip",
             "enabled": true,
             "hero_id": 126,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.215353"
         },
         {
             "id": "suyou-sasuke-v2",
@@ -20712,7 +20742,7 @@
             "script_endpoint": "visual-suyou/Suyou-Venerated-Vigilance.zip",
             "enabled": true,
             "hero_id": 126,
-            "archive_revision": "2026.10.03.172203"
+            "archive_revision": "2026.11.29.215353"
         },
         {
             "id": "suyou-yuta",
