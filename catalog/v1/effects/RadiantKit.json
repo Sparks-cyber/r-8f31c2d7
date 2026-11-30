@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.11.13.1",
-  "updated_at": "2026-11-13T00:00:00Z",
+  "catalog_version": "2026.11.30.1",
+  "updated_at": "2026-11-30T11:23:37.469002+00:00",
   "category": {
     "id": "radiant-kits",
     "title": "Radiant Kits",
@@ -42,6 +42,13 @@
       "description": "Install the King of Hell Radiant resource kit for Franco.",
       "image": "/Effects/RadiantKits/Franco%20-%20King%20of%20Hell%20-%20Radiant.png",
       "script": "/Effects/RadiantKits/Franco%20-%20King%20of%20Hell%20-%20Radiant.zip"
+    },
+    {
+      "id": "freya-blaze-of-dawn-radiant",
+      "name": "Freya - Blaze of Dawn",
+      "description": "Install the Blaze of Dawn Radiant resource kit for Freya.",
+      "image": "/Effects/RadiantKits/Freya%20-%20Blaze%20of%20Dawn%20-%20Radiant.png",
+      "script": "/Effects/RadiantKits/Freya%20-%20Blaze%20of%20Dawn%20-%20Radiant.zip"
     },
     {
       "id": "freya-galactic-vanquisher-radiant",
