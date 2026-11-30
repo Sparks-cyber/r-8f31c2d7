@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.143754",
-    "updated_at": "2026-11-30T14:37:54+00:00",
+    "catalog_version": "2026.11.30.143817",
+    "updated_at": "2026-11-30T14:38:17+00:00",
     "data": [
+        {
+            "id": "zetian-golden-luminance",
+            "hero_id": 129,
+            "hero_name": "Zetian",
+            "skin_name": "Golden Luminance",
+            "tier": "painted",
+            "tag_id": "painted",
+            "tag_endpoint": "Heroes/Tags/Painted.png",
+            "splash_endpoint": "Heroes/Splash/Zetian-Sunset-Luminance.png",
+            "script_endpoint": "visual-zetian/Zetian-Golden-Luminance.zip",
+            "sort_order": -2,
+            "enabled": true
+        },
         {
             "id": "lukas-starfury-reckoner",
             "hero_id": 127,
