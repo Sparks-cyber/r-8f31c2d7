@@ -1,5 +1,5 @@
 {
-    "catalog_version": "2026.11.30.065908",
+    "catalog_version": "2026.11.30.065921",
     "data": [
         {
             "enabled": true,
@@ -55,7 +55,7 @@
         {
             "enabled": true,
             "id": "suyou-frostblade-duelist-colour02",
-            "skin_name": "Frostblade Duelist Colour02",
+            "skin_name": "Frostblade Duelist",
             "portrait_file": "Suyou-Frostblade-Duelist-Colour02.png",
             "splash_file": "Suyou-Frostblade-Duelist.png",
             "tag_id": "painted",
@@ -75,5 +75,5 @@
     },
     "release_tag": "visual-suyou",
     "schema_version": 1,
-    "updated_at": "2026-11-30T06:59:08+00:00"
+    "updated_at": "2026-11-30T06:59:21+00:00"
 }
