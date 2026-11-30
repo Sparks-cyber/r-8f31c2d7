@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.143817",
-    "updated_at": "2026-11-30T14:38:17+00:00",
+    "catalog_version": "2026.11.30.143825",
+    "updated_at": "2026-11-30T14:38:25+00:00",
     "data": [
+        {
+            "id": "zetian-elysian-luminance",
+            "hero_id": 129,
+            "hero_name": "Zetian",
+            "skin_name": "Elysian Luminance",
+            "tier": "painted",
+            "tag_id": "painted",
+            "tag_endpoint": "Heroes/Tags/Painted.png",
+            "splash_endpoint": "Heroes/Splash/Zetian-Elysian-Luminance.png",
+            "script_endpoint": "visual-zetian/Zetian-Elysian-Luminance.zip",
+            "sort_order": -3,
+            "enabled": true
+        },
         {
             "id": "zetian-golden-luminance",
             "hero_id": 129,
