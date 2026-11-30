@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.143308",
-    "updated_at": "2026-11-30T14:33:08+00:00",
+    "catalog_version": "2026.11.30.143320",
+    "updated_at": "2026-11-30T14:33:20+00:00",
     "data": [
+        {
+            "id": "freya-ardent-blaze",
+            "hero_id": 22,
+            "hero_name": "Freya",
+            "skin_name": "Ardent Blaze",
+            "tier": "grand",
+            "tag_id": "m8",
+            "tag_endpoint": "Heroes/Tags/M8.png",
+            "splash_endpoint": "Heroes/Splash/Freya-Ardent-Blaze.png",
+            "script_endpoint": "visual-freya/Freya-Ardent-Blaze.zip",
+            "sort_order": -10,
+            "enabled": true
+        },
         {
             "id": "freya-blaze-of-dawn",
             "hero_id": 22,
