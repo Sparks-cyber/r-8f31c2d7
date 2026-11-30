@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.03.172203",
+  "catalog_version": "2026.11.30.083914",
   "data": [
     {
       "enabled": true,
@@ -120,6 +120,39 @@
       "splash_file": "Franco-Luminous-Nightmare.png",
       "tag_id": "special",
       "tier": "Exceptional"
+    },
+    {
+      "enabled": true,
+      "id": "franco-carnival-of-dread",
+      "skin_name": "Carnival of Dread",
+      "portrait_file": "Franco-Carnival-of-Dread.png",
+      "splash_file": "Franco-Carnival-of-Dread.png",
+      "tag_id": "starlight-star",
+      "tier": "exceptional",
+      "script_file": "Franco-Carnival-of-Dread.zip",
+      "archive_revision": "799c3b156eca52e427e9173ec05598eabb0e7484b1554f0b655cbbfc08e0fef5"
+    },
+    {
+      "enabled": true,
+      "id": "franco-carnival-of-dread-colour01",
+      "skin_name": "Carnival of Dread Colour01",
+      "portrait_file": "Franco-Carnival-of-Dread-Colour01.png",
+      "splash_file": "Franco-Carnival-of-Dread.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "script_file": "Franco-Carnival-of-Dread-Colour01.zip",
+      "archive_revision": "bf64b36aabb10abc2ff2c96c2d4f060e5587941a0eec14e3f1646acc8247ed5b"
+    },
+    {
+      "enabled": true,
+      "id": "franco-carnival-of-dread-colour02",
+      "skin_name": "Carnival of Dread Colour02",
+      "portrait_file": "Franco-Carnival-of-Dread-Colour02.png",
+      "splash_file": "Franco-Carnival-of-Dread-Colour02.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "script_file": "Franco-Carnival-of-Dread-Colour02.zip",
+      "archive_revision": "c6b869128c92a14ade3f31462cc4e0dbb23f70c29396bc36c775285fcf3d8ea2"
     }
   ],
   "hero": {
@@ -132,5 +165,5 @@
   },
   "release_tag": "visual-franco",
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:22:03.996767Z"
+  "updated_at": "2026-11-30T08:39:14Z"
 }
