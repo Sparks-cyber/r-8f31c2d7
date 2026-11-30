@@ -1,8 +1,21 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.11.30.143825",
-    "updated_at": "2026-11-30T14:38:25+00:00",
+    "catalog_version": "2026.11.30.143833",
+    "updated_at": "2026-11-30T14:38:33+00:00",
     "data": [
+        {
+            "id": "zetian-timeless-jade",
+            "hero_id": 129,
+            "hero_name": "Zetian",
+            "skin_name": "Timeless Jade",
+            "tier": "Exceptional",
+            "tag_id": "epic",
+            "tag_endpoint": "Heroes/Tags/Epic.png",
+            "splash_endpoint": "Heroes/Splash/Zetian-Timeless-Jade.png",
+            "script_endpoint": "visual-zetian/Zetian-Timeless-Jade.zip",
+            "sort_order": -4,
+            "enabled": true
+        },
         {
             "id": "zetian-elysian-luminance",
             "hero_id": 129,
