@@ -1,89 +1,89 @@
 {
-  "catalog_version": "2026.11.29.211452",
-  "data": [
-    {
-      "enabled": true,
-      "id": "lukas-backup",
-      "portrait_file": "Lukas-Default.png",
-      "script_file": "Lukas-Backup.zip",
-      "skin_name": "Beast of Light",
-      "splash_file": "Lukas-Default.png",
-      "tag_id": null,
-      "tier": "Default"
-    },
-    {
-      "enabled": true,
-      "id": "lukas-ardent-roar",
-      "portrait_file": "Lukas-Ardent-Roar.png",
-      "script_file": "Lukas-Ardent-Roar.zip",
-      "skin_name": "Ardent Roar",
-      "splash_file": "Lukas-Ardent-Roar.png",
-      "tag_id": null,
-      "tier": "common"
-    },
-    {
-      "enabled": true,
-      "id": "lukas-naruto-uzumaki",
-      "archive_revision": "2026.11.14.lukas-current-battle-v1",
-      "advanced_compatibility": {
-        "type": "second_form",
-        "embedded": true,
-        "route_file": "advanced_route.nxr",
-        "route_format": "nix-advanced-route-v2",
-        "minimum_engine": 2,
-        "premium_required": true,
-        "restoration_protection_required": true
-      },
-      "portrait_file": "Lukas-Naruto-Uzumaki.png",
-      "script_file": "Lukas-Naruto-Uzumaki.zip",
-      "skin_name": "Naruto Uzumaki",
-      "splash_file": "Lukas-Naruto-Uzumaki.png",
-      "tag_id": "naruto-shippuden",
-      "tier": "grand"
-    },
-    {
-      "enabled": true,
-      "id": "lukas-wildfang-reckoner",
-      "skin_name": "Wildfang Reckoner",
-      "portrait_file": "Lukas-Wildfang-Reckoner.png",
-      "splash_file": "Lukas-Wildfang-Reckoner.png",
-      "tag_id": "starlight-star",
-      "tier": "exceptional",
-      "script_file": "Lukas-Wildfang-Reckoner.zip",
-      "archive_revision": "d84b279a4ad1e43bf4d0f5e131a8b8495aa46bcf041fe43097c79ba91eb1ac9c"
-    },
-    {
-      "enabled": true,
-      "id": "lukas-jadehorn-reckoner",
-      "skin_name": "Jadehorn Reckoner",
-      "portrait_file": "Lukas-Jadehorn-Reckoner.png",
-      "splash_file": "Lukas-Wildfang-Reckoner.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "script_file": "Lukas-Jadehorn-Reckoner.zip",
-      "archive_revision": "695bb2d32260658151e6bbb981e7a4c15257e83b9c780d67a5a7a533beb14357"
-    },
-    {
-      "enabled": true,
-      "id": "lukas-wildfang-reckoner-colour02",
-      "skin_name": "Wildfang Reckoner",
-      "portrait_file": "Lukas-Wildfang-Reckoner-Colour02.png",
-      "splash_file": "Lukas-Wildfang-Reckoner-Colour02.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "script_file": "Lukas-Wildfang-Reckoner-Colour02.zip",
-      "archive_revision": "1c1abfa85ef4b6b61a8c943c8661d57b350a0a7f166f9f1458375bea43a69fd0"
-    }
-  ],
-  "hero": {
-    "id": 127,
-    "name": "Lukas",
-    "roles": [
-      "Fighter"
+    "catalog_version": "2026.11.30.143655",
+    "data": [
+        {
+            "enabled": true,
+            "id": "lukas-backup",
+            "portrait_file": "Lukas-Default.png",
+            "script_file": "Lukas-Backup.zip",
+            "skin_name": "Beast of Light",
+            "splash_file": "Lukas-Default.png",
+            "tag_id": null,
+            "tier": "Default"
+        },
+        {
+            "enabled": true,
+            "id": "lukas-ardent-roar",
+            "portrait_file": "Lukas-Ardent-Roar.png",
+            "script_file": "Lukas-Ardent-Roar.zip",
+            "skin_name": "Ardent Roar",
+            "splash_file": "Lukas-Ardent-Roar.png",
+            "tag_id": null,
+            "tier": "common"
+        },
+        {
+            "enabled": true,
+            "id": "lukas-naruto-uzumaki",
+            "archive_revision": "2026.11.14.lukas-current-battle-v1",
+            "advanced_compatibility": {
+                "type": "second_form",
+                "embedded": true,
+                "route_file": "advanced_route.nxr",
+                "route_format": "nix-advanced-route-v2",
+                "minimum_engine": 2,
+                "premium_required": true,
+                "restoration_protection_required": true
+            },
+            "portrait_file": "Lukas-Naruto-Uzumaki.png",
+            "script_file": "Lukas-Naruto-Uzumaki.zip",
+            "skin_name": "Naruto Uzumaki",
+            "splash_file": "Lukas-Naruto-Uzumaki.png",
+            "tag_id": "naruto-shippuden",
+            "tier": "grand"
+        },
+        {
+            "enabled": true,
+            "id": "lukas-wildfang-reckoner",
+            "skin_name": "Wildfang Reckoner",
+            "portrait_file": "Lukas-Wildfang-Reckoner.png",
+            "splash_file": "Lukas-Wildfang-Reckoner.png",
+            "tag_id": "starlight-star",
+            "tier": "exceptional",
+            "script_file": "Lukas-Wildfang-Reckoner.zip",
+            "archive_revision": "d84b279a4ad1e43bf4d0f5e131a8b8495aa46bcf041fe43097c79ba91eb1ac9c"
+        },
+        {
+            "enabled": true,
+            "id": "lukas-jadehorn-reckoner",
+            "skin_name": "Jadehorn Reckoner",
+            "portrait_file": "Lukas-Jadehorn-Reckoner.png",
+            "splash_file": "Lukas-Wildfang-Reckoner.png",
+            "tag_id": "painted",
+            "tier": "painted",
+            "script_file": "Lukas-Jadehorn-Reckoner.zip",
+            "archive_revision": "695bb2d32260658151e6bbb981e7a4c15257e83b9c780d67a5a7a533beb14357"
+        },
+        {
+            "enabled": true,
+            "id": "lukas-wildfang-reckoner-colour02",
+            "skin_name": "Starfury Reckoner",
+            "portrait_file": "Lukas-Wildfang-Reckoner-Colour02.png",
+            "splash_file": "Lukas-Wildfang-Reckoner-Colour02.png",
+            "tag_id": "painted",
+            "tier": "painted",
+            "script_file": "Lukas-Wildfang-Reckoner-Colour02.zip",
+            "archive_revision": "1c1abfa85ef4b6b61a8c943c8661d57b350a0a7f166f9f1458375bea43a69fd0"
+        }
     ],
-    "slug": "lukas"
-  },
-  "release_tag": "visual-lukas",
-  "schema_version": 1,
-  "updated_at": "2026-11-29T21:14:52Z"
+    "hero": {
+        "id": 127,
+        "name": "Lukas",
+        "roles": [
+            "Fighter"
+        ],
+        "slug": "lukas"
+    },
+    "release_tag": "visual-lukas",
+    "schema_version": 1,
+    "updated_at": "2026-11-30T14:36:55+00:00"
 }
