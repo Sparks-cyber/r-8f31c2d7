@@ -9,7 +9,8 @@
       "skin_name": "Ocean Goddess",
       "splash_file": "Kadita-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Atlantean Princess",
       "splash_file": "Kadita-Atlantean-Princess.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Kadita-Atlantean-Princess.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "White Robin",
       "splash_file": "Kadita-White-Robin.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kadita-White-Robin.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Hydromancer",
       "splash_file": "Kadita-Hydromancer.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kadita-Hydromancer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Heart of the Sea",
       "splash_file": "Kadita-Heart-of-the-Sea.png",
       "tag_id": "create",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Kadita-Heart-of-the-Sea.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Maiden of the Tide",
       "splash_file": "Kadita-Maiden-of-the-Tide.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kadita-Maiden-of-the-Tide.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Violet Orchid",
       "splash_file": "Kadita - Violet Orchid.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Lady of the Tide",
       "splash_file": "Kadita - Lady of the Tide.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Kadita-Lady-of-the-Tide.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Muse of the Tide",
       "splash_file": "Kadita-Muse-of-the-Tide.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Steel Elf",
       "splash_file": "Lolita-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Soldier in Training",
       "splash_file": "Lolita-Soldier-in-Training.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lolita-Soldier-in-Training.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Impish Trickster",
       "splash_file": "Lolita-Impish-Trickster.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lolita-Impish-Trickster.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Lion Dance",
       "splash_file": "Lolita-Lion-Dance.png",
       "tag_id": "lunar-fest",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lolita-Lion-Dance.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Special Op",
       "splash_file": "Lolita-Special-Op.png",
       "tag_id": "special",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lolita-Special-Op.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Genki Slam",
       "splash_file": "Lolita-Genki-Slam.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lolita-Genki-Slam.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Starwatcher",
       "splash_file": "Lolita-Starwatcher.png",
       "tag_id": "rising",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Lolita-Starwatcher.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Astro Mallet",
       "splash_file": "Lolita-Astro-Mallet.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lolita-Astro-Mallet.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Angelic Fan",
       "splash_file": "Lolita-Angelic-Fan.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lolita-Angelic-Fan.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Pumpkin Smash",
       "splash_file": "Lolita-Pumpkin-Smash.png",
       "tag_id": "halloween",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

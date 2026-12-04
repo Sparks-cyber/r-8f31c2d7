@@ -9,7 +9,8 @@
       "skin_name": "Holy Blade",
       "splash_file": "Gusion-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Moonlight Sonata",
       "splash_file": "Gusion-Moonlight-Sonata.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gusion-Moonlight-Sonata.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Hairstylist",
       "splash_file": "Gusion-Hairstylist.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gusion-Hairstylist.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Cyber Ops",
       "splash_file": "Gusion-Cyber-Ops.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gusion-Cyber-Ops.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Dangerous Liaison",
       "splash_file": "Gusion-Dangerous-Liaison.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gusion-Dangerous-Liaison.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "V.E.N.O.M. Emperor Scorpion",
       "splash_file": "Gusion-V-E-N-O-M-Emperor-Scorpion.png",
       "tag_id": "venom",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Gusion-V-E-N-O-M-Emperor-Scorpion.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "K'",
       "splash_file": "Gusion-K.png",
       "tag_id": "kof",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Gusion-K.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Cosmic Gleam",
       "splash_file": "Gusion-Cosmic-Gleam.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Gusion-Cosmic-Gleam.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Night Owl",
       "splash_file": "Gusion-Night-Owl.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Gusion-Night-Owl.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Soul Revelation",
       "splash_file": "Gusion-Soul-Revelation.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Gusion-Soul-Revelation.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Dimension Walker",
       "splash_file": "Gusion-Dimension-Walker.png",
       "tag_id": "11-11",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Gusion-Dimension-Walker.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Desert Spider",
       "splash_file": "Gusion-Desert-Spider.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gusion-Desert-Spider.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Minato Namikaze",
       "splash_file": "Gusion-Minato-Namikaze.png",
       "tag_id": "naruto-shippuden",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Gusion-Minato-Namikaze.png"
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Romantic Liaison",
       "splash_file": "Gusion-Romantic-Liaison.png",
       "tag_id": "valentine",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -149,7 +163,8 @@
       "skin_name": "Gothic Hairstylist",
       "splash_file": "Gusion-Gothic-Hairstylist.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -159,7 +174,8 @@
       "skin_name": "Royal Spider",
       "splash_file": "Gusion - Royal Spider.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Gusion-Royal-Spider.png"
     },
     {
       "enabled": true,
@@ -169,7 +185,8 @@
       "skin_name": "Emerald Spider",
       "splash_file": "Gusion - Emerald Spider.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Gusion-Emerald-Spider.png"
     }
   ],
   "hero": {

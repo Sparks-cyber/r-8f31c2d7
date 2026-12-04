@@ -9,7 +9,8 @@
       "skin_name": "Astrologer",
       "splash_file": "Esmeralda-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Ruddy Dusk",
       "splash_file": "Esmeralda-Ruddy-Dusk.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Poison Vine",
       "splash_file": "Esmeralda-Poison-Vine.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Esmeralda-Poison-Vine.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Lady Thief",
       "splash_file": "Esmeralda-Lady-Thief.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Esmeralda-Lady-Thief.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Cleopatra",
       "splash_file": "Esmeralda-Cleopatra.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Esmeralda-Cleopatra.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Blazing Shadow",
       "splash_file": "Esmeralda-Blazing-Shadow.png",
       "tag_id": "blazing-bounties",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Esmeralda-Blazing-Shadow.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "The Foreseer",
       "splash_file": "Esmeralda-The-Foreseer.png",
       "tag_id": "dawning-stars",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Esmeralda-The-Foreseer.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Light Envoy",
       "splash_file": "Esmeralda-Light-Envoy.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Esmeralda-Light-Envoy.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Astral Muse",
       "splash_file": "Esmeralda-Astral-Muse.png",
       "tag_id": "allstar-2024",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Esmeralda-Astral-Muse.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Petal's Razor",
       "splash_file": "Esmeralda-Petal-s-Razor.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Esmeralda-Petal-s-Razor.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Scene Stealer",
       "splash_file": "Esmeralda - Scene Stealer.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Stellar Muse",
       "splash_file": "Esmeralda - Stellar Muse.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
     }
   ],
   "hero": {

@@ -15,21 +15,25 @@
           "name": "Magician Girl",
           "Portrait_url": "Carmilla-Magician-Girl.png",
           "Splash_url": "Carmilla-Magician-Girl.png",
-          "script": "Carmilla-Wisteria-Countess-Magician-Girl.zip"
+          "script": "Carmilla-Wisteria-Countess-Magician-Girl.zip",
+          "head_url": "/Heads/Carmilla-Magician-Girl.png"
         },
         {
           "name": "Phantom Countess",
           "Portrait_url": "Carmilla-Phantom-Countess.png",
           "Splash_url": "Carmilla-Phantom-Countess.png",
-          "script": "Carmilla-Wisteria-Countess-Phantom-Countess.zip"
+          "script": "Carmilla-Wisteria-Countess-Phantom-Countess.zip",
+          "head_url": "/Heads/Carmilla-Phantom-Countess.png"
         },
         {
           "name": "Astral Arcana",
           "Portrait_url": "Carmilla-Astral-Arcana.png",
           "Splash_url": "Carmilla-Astral-Arcana.png",
-          "script": "Carmilla-Wisteria-Countess-Astral-Arcana.zip"
+          "script": "Carmilla-Wisteria-Countess-Astral-Arcana.zip",
+          "head_url": "/Heads/Carmilla-Astral-Arcana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Carmilla-Wisteria-Countess.png"
     },
     {
       "name": "Elite",
@@ -45,15 +49,18 @@
           "name": "Wisteria Countess",
           "Portrait_url": "Carmilla-Wisteria-Countess.png",
           "Splash_url": "Carmilla-Wisteria-Countess.png",
-          "script": "Carmilla-Magician-Girl-Wisteria-Countess.zip"
+          "script": "Carmilla-Magician-Girl-Wisteria-Countess.zip",
+          "head_url": "/Heads/Carmilla-Wisteria-Countess.png"
         },
         {
           "name": "Phantom Countess",
           "Portrait_url": "Carmilla-Phantom-Countess.png",
           "Splash_url": "Carmilla-Phantom-Countess.png",
-          "script": "Carmilla-Magician-Girl-Phantom-Countess.zip"
+          "script": "Carmilla-Magician-Girl-Phantom-Countess.zip",
+          "head_url": "/Heads/Carmilla-Phantom-Countess.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Carmilla-Magician-Girl.png"
     },
     {
       "name": "Valentine",
@@ -69,21 +76,25 @@
           "name": "Wisteria Countess",
           "Portrait_url": "Carmilla-Wisteria-Countess.png",
           "Splash_url": "Carmilla-Wisteria-Countess.png",
-          "script": "Carmilla-Phantom-Countess-Wisteria-Countess.zip"
+          "script": "Carmilla-Phantom-Countess-Wisteria-Countess.zip",
+          "head_url": "/Heads/Carmilla-Wisteria-Countess.png"
         },
         {
           "name": "Magician Girl",
           "Portrait_url": "Carmilla-Magician-Girl.png",
           "Splash_url": "Carmilla-Magician-Girl.png",
-          "script": "Carmilla-Phantom-Countess-Magician-Girl.zip"
+          "script": "Carmilla-Phantom-Countess-Magician-Girl.zip",
+          "head_url": "/Heads/Carmilla-Magician-Girl.png"
         },
         {
           "name": "Astral Arcana",
           "Portrait_url": "Carmilla-Astral-Arcana.png",
           "Splash_url": "Carmilla-Astral-Arcana.png",
-          "script": "Carmilla-Phantom-Countess-Astral-Arcana.zip"
+          "script": "Carmilla-Phantom-Countess-Astral-Arcana.zip",
+          "head_url": "/Heads/Carmilla-Astral-Arcana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Carmilla-Phantom-Countess.png"
     },
     {
       "name": "Epic",
@@ -99,21 +110,25 @@
           "name": "Wisteria Countess",
           "Portrait_url": "Carmilla-Wisteria-Countess.png",
           "Splash_url": "Carmilla-Wisteria-Countess.png",
-          "script": "Carmilla-Astral-Arcana-Wisteria-Countess.zip"
+          "script": "Carmilla-Astral-Arcana-Wisteria-Countess.zip",
+          "head_url": "/Heads/Carmilla-Wisteria-Countess.png"
         },
         {
           "name": "Magician Girl",
           "Portrait_url": "Carmilla-Magician-Girl.png",
           "Splash_url": "Carmilla-Magician-Girl.png",
-          "script": "Carmilla-Astral-Arcana-Magician-Girl.zip"
+          "script": "Carmilla-Astral-Arcana-Magician-Girl.zip",
+          "head_url": "/Heads/Carmilla-Magician-Girl.png"
         },
         {
           "name": "Phantom Countess",
           "Portrait_url": "Carmilla-Phantom-Countess.png",
           "Splash_url": "Carmilla-Phantom-Countess.png",
-          "script": "Carmilla-Astral-Arcana-Phantom-Countess.zip"
+          "script": "Carmilla-Astral-Arcana-Phantom-Countess.zip",
+          "head_url": "/Heads/Carmilla-Phantom-Countess.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Carmilla-Astral-Arcana.png"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "skin_name": "Windtalker",
       "splash_file": "Vale-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Cerulean Winds",
       "splash_file": "Vale-Cerulean-Winds.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Vale-Cerulean-Winds.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Blizzard Storm",
       "splash_file": "Vale-Blizzard-Storm.png",
       "tag_id": "dawning-stars",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Vale-Blizzard-Storm.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Kannagi",
       "splash_file": "Vale-Kannagi.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Vale-Kannagi.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Soaring Devata",
       "splash_file": "Vale-Soaring-Devata.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Vale-Soaring-Devata.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Supernal Tempest",
       "splash_file": "Vale-Supernal-Tempest.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Vale-Supernal-Tempest.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Keeper of the Winds",
       "splash_file": "Vale-Keeper-of-the-Winds.png",
       "tag_id": "epic",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Vale-Keeper-of-the-Winds.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Concerto of Light",
       "splash_file": "Vale-Concerto-of-Light.png",
       "tag_id": "annual-starlight",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Vale-Concerto-of-Light.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Gaara",
       "splash_file": "Vale-Gaara.png",
       "tag_id": "elite",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Vale-Gaara.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Windborne Waltz",
       "splash_file": "Vale-Windborne-Waltz.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Vale-Windborne-Waltz.png"
     }
   ],
   "hero": {

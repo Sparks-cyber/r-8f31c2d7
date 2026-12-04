@@ -9,7 +9,8 @@
       "skin_name": "Ms. Violet",
       "splash_file": "Guinevere-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Fleur de Bleau",
       "splash_file": "Guinevere-Fleur-de-Bleau.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Guinevere-Fleur-de-Bleau.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Athena Asamiya",
       "splash_file": "Guinevere-Athena-Asamiya.png",
       "tag_id": "kof",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Guinevere-Athena-Asamiya.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Lotus",
       "splash_file": "Guinevere-Lotus.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Guinevere-Lotus.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Amethyst Dance",
       "splash_file": "Guinevere-Amethyst-Dance.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Guinevere-Amethyst-Dance.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Lady Crane",
       "splash_file": "Guinevere-Lady-Crane.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Guinevere-Lady-Crane.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Sakura Wishes",
       "splash_file": "Guinevere-Sakura-Wishes.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Guinevere-Sakura-Wishes.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Summer Breeze",
       "splash_file": "Guinevere-Summer-Breeze.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Guinevere-Summer-Breeze.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Psion of Tomorrow",
       "splash_file": "Guinevere-Psion-of-Tomorrow.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Guinevere-Psion-of-Tomorrow.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Elegant Butterfly",
       "splash_file": "Guinevere-Elegant-Butterfly.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Guinevere-Elegant-Butterfly.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Daybreak Halo",
       "splash_file": "Guinevere-Daybreak-Halo.png",
       "tag_id": "the-aspirants",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Guinevere-Daybreak-Halo.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Chun-Li (Outfit 2)",
       "splash_file": "Guinevere-Chun-Li-Outfit-2.png",
       "tag_id": "street-fighter",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Guinevere-Chun-Li-Outfit-2.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Scarlet Dance",
       "splash_file": "Guinevere - Scarlet Dance.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Chun-Li (Outfit 1)",
       "splash_file": "Guinevere-Chun-Li-Outfit-1.png",
       "tag_id": "painted",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Guinevere-Chun-Li-Outfit-1.png"
     }
   ],
   "hero": {

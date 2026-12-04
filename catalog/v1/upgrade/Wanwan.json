@@ -15,33 +15,39 @@
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-Darting-Star-Shoujo-Commander.zip"
+          "script": "Wanwan-Darting-Star-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-Darting-Star-Teen-Pop.zip"
+          "script": "Wanwan-Darting-Star-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-Darting-Star-Pixel-Blast.zip"
+          "script": "Wanwan-Darting-Star-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Darting-Star-E-girl.zip"
+          "script": "Wanwan-Darting-Star-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-Darting-Star-Flying-Swallow.zip"
+          "script": "Wanwan-Darting-Star-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-Darting-Star.png"
     },
     {
       "name": "Elite",
@@ -57,39 +63,46 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-Shoujo-Commander-Darting-Star.zip"
+          "script": "Wanwan-Shoujo-Commander-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-Shoujo-Commander-Pixel-Blast.zip"
+          "script": "Wanwan-Shoujo-Commander-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Shoujo-Commander-E-girl.zip"
+          "script": "Wanwan-Shoujo-Commander-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-Shoujo-Commander-Flying-Swallow.zip"
+          "script": "Wanwan-Shoujo-Commander-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Summer Splash",
           "Portrait_url": "Wanwan-Summer-Splash.png",
           "Splash_url": "Wanwan-Summer-Splash.png",
-          "script": "Wanwan-Shoujo-Commander-Summer-Splash.zip"
+          "script": "Wanwan-Shoujo-Commander-Summer-Splash.zip",
+          "head_url": "/Heads/Wanwan-Summer-Splash.png"
         },
         {
           "name": "Azure Commander",
           "Portrait_url": "Wanwan-Azure-Commander.png",
           "Splash_url": "Wanwan-Azure-Commander.png",
-          "script": "Wanwan-Shoujo-Commander-Azure-Commander.zip"
+          "script": "Wanwan-Shoujo-Commander-Azure-Commander.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
     },
     {
       "name": "Starlight",
@@ -105,45 +118,53 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-Teen-Pop-Darting-Star.zip"
+          "script": "Wanwan-Teen-Pop-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-Teen-Pop-Shoujo-Commander.zip"
+          "script": "Wanwan-Teen-Pop-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-Teen-Pop-Pixel-Blast.zip"
+          "script": "Wanwan-Teen-Pop-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Teen-Pop-E-girl.zip"
+          "script": "Wanwan-Teen-Pop-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-Teen-Pop-Flying-Swallow.zip"
+          "script": "Wanwan-Teen-Pop-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Summer Splash",
           "Portrait_url": "Wanwan-Summer-Splash.png",
           "Splash_url": "Wanwan-Summer-Splash.png",
-          "script": "Wanwan-Teen-Pop-Summer-Splash.zip"
+          "script": "Wanwan-Teen-Pop-Summer-Splash.zip",
+          "head_url": "/Heads/Wanwan-Summer-Splash.png"
         },
         {
           "name": "Azure Commander",
           "Portrait_url": "Wanwan-Azure-Commander.png",
           "Splash_url": "Wanwan-Azure-Commander.png",
-          "script": "Wanwan-Teen-Pop-Azure-Commander.zip"
+          "script": "Wanwan-Teen-Pop-Azure-Commander.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-Teen-Pop.png"
     },
     {
       "name": "Collector",
@@ -159,39 +180,46 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-Pixel-Blast-Darting-Star.zip"
+          "script": "Wanwan-Pixel-Blast-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-Pixel-Blast-Shoujo-Commander.zip"
+          "script": "Wanwan-Pixel-Blast-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-Pixel-Blast-Teen-Pop.zip"
+          "script": "Wanwan-Pixel-Blast-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Pixel-Blast-E-girl.zip"
+          "script": "Wanwan-Pixel-Blast-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-Pixel-Blast-Flying-Swallow.zip"
+          "script": "Wanwan-Pixel-Blast-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Summer Splash",
           "Portrait_url": "Wanwan-Summer-Splash.png",
           "Splash_url": "Wanwan-Summer-Splash.png",
-          "script": "Wanwan-Pixel-Blast-Summer-Splash.zip"
+          "script": "Wanwan-Pixel-Blast-Summer-Splash.zip",
+          "head_url": "/Heads/Wanwan-Summer-Splash.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-Pixel-Blast.png"
     },
     {
       "name": "MPL",
@@ -207,39 +235,46 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-E-girl-Darting-Star.zip"
+          "script": "Wanwan-E-girl-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-E-girl-Shoujo-Commander.zip"
+          "script": "Wanwan-E-girl-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-E-girl-Teen-Pop.zip"
+          "script": "Wanwan-E-girl-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-E-girl-Pixel-Blast.zip"
+          "script": "Wanwan-E-girl-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-E-girl-Flying-Swallow.zip"
+          "script": "Wanwan-E-girl-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Azure Commander",
           "Portrait_url": "Wanwan-Azure-Commander.png",
           "Splash_url": "Wanwan-Azure-Commander.png",
-          "script": "Wanwan-E-girl-Azure-Commander.zip"
+          "script": "Wanwan-E-girl-Azure-Commander.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-E-girl.png"
     },
     {
       "name": "M-World",
@@ -255,51 +290,60 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-M-World-Wanwan-Darting-Star.zip"
+          "script": "Wanwan-M-World-Wanwan-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-M-World-Wanwan-Shoujo-Commander.zip"
+          "script": "Wanwan-M-World-Wanwan-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-M-World-Wanwan-Teen-Pop.zip"
+          "script": "Wanwan-M-World-Wanwan-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-M-World-Wanwan-Pixel-Blast.zip"
+          "script": "Wanwan-M-World-Wanwan-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-M-World-Wanwan-E-girl.zip"
+          "script": "Wanwan-M-World-Wanwan-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-M-World-Wanwan-Flying-Swallow.zip"
+          "script": "Wanwan-M-World-Wanwan-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Summer Splash",
           "Portrait_url": "Wanwan-Summer-Splash.png",
           "Splash_url": "Wanwan-Summer-Splash.png",
-          "script": "Wanwan-M-World-Wanwan-Summer-Splash.zip"
+          "script": "Wanwan-M-World-Wanwan-Summer-Splash.zip",
+          "head_url": "/Heads/Wanwan-Summer-Splash.png"
         },
         {
           "name": "Azure Commander",
           "Portrait_url": "Wanwan-Azure-Commander.png",
           "Splash_url": "Wanwan-Azure-Commander.png",
-          "script": "Wanwan-M-World-Wanwan-Azure-Commander.zip"
+          "script": "Wanwan-M-World-Wanwan-Azure-Commander.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-M-World-Wanwan.png"
     },
     {
       "name": "Double 11",
@@ -315,45 +359,53 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-Flying-Swallow-Darting-Star.zip"
+          "script": "Wanwan-Flying-Swallow-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-Flying-Swallow-Shoujo-Commander.zip"
+          "script": "Wanwan-Flying-Swallow-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-Flying-Swallow-Teen-Pop.zip"
+          "script": "Wanwan-Flying-Swallow-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-Flying-Swallow-Pixel-Blast.zip"
+          "script": "Wanwan-Flying-Swallow-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Flying-Swallow-E-girl.zip"
+          "script": "Wanwan-Flying-Swallow-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Summer Splash",
           "Portrait_url": "Wanwan-Summer-Splash.png",
           "Splash_url": "Wanwan-Summer-Splash.png",
-          "script": "Wanwan-Flying-Swallow-Summer-Splash.zip"
+          "script": "Wanwan-Flying-Swallow-Summer-Splash.zip",
+          "head_url": "/Heads/Wanwan-Summer-Splash.png"
         },
         {
           "name": "Azure Commander",
           "Portrait_url": "Wanwan-Azure-Commander.png",
           "Splash_url": "Wanwan-Azure-Commander.png",
-          "script": "Wanwan-Flying-Swallow-Azure-Commander.zip"
+          "script": "Wanwan-Flying-Swallow-Azure-Commander.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-Flying-Swallow.png"
     },
     {
       "name": "Summer",
@@ -369,45 +421,53 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-Summer-Splash-Darting-Star.zip"
+          "script": "Wanwan-Summer-Splash-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-Summer-Splash-Shoujo-Commander.zip"
+          "script": "Wanwan-Summer-Splash-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-Summer-Splash-Teen-Pop.zip"
+          "script": "Wanwan-Summer-Splash-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-Summer-Splash-Pixel-Blast.zip"
+          "script": "Wanwan-Summer-Splash-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Summer-Splash-E-girl.zip"
+          "script": "Wanwan-Summer-Splash-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-Summer-Splash-Flying-Swallow.zip"
+          "script": "Wanwan-Summer-Splash-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Azure Commander",
           "Portrait_url": "Wanwan-Azure-Commander.png",
           "Splash_url": "Wanwan-Azure-Commander.png",
-          "script": "Wanwan-Summer-Splash-Azure-Commander.zip"
+          "script": "Wanwan-Summer-Splash-Azure-Commander.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Wanwan-Summer-Splash.png"
     },
     {
       "name": "Elite",
@@ -423,45 +483,53 @@
           "name": "Darting Star",
           "Portrait_url": "Wanwan-Darting-Star.png",
           "Splash_url": "Wanwan-Darting-Star.png",
-          "script": "Wanwan-Azure-Commander-Darting-Star.zip"
+          "script": "Wanwan-Azure-Commander-Darting-Star.zip",
+          "head_url": "/Heads/Wanwan-Darting-Star.png"
         },
         {
           "name": "Shoujo Commander",
           "Portrait_url": "Wanwan-Shoujo-Commander.png",
           "Splash_url": "Wanwan-Shoujo-Commander.png",
-          "script": "Wanwan-Azure-Commander-Shoujo-Commander.zip"
+          "script": "Wanwan-Azure-Commander-Shoujo-Commander.zip",
+          "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
         },
         {
           "name": "Teen Pop",
           "Portrait_url": "Wanwan-Teen-Pop.png",
           "Splash_url": "Wanwan-Teen-Pop.png",
-          "script": "Wanwan-Azure-Commander-Teen-Pop.zip"
+          "script": "Wanwan-Azure-Commander-Teen-Pop.zip",
+          "head_url": "/Heads/Wanwan-Teen-Pop.png"
         },
         {
           "name": "Pixel Blast",
           "Portrait_url": "Wanwan-Pixel-Blast.png",
           "Splash_url": "Wanwan-Pixel-Blast.png",
-          "script": "Wanwan-Azure-Commander-Pixel-Blast.zip"
+          "script": "Wanwan-Azure-Commander-Pixel-Blast.zip",
+          "head_url": "/Heads/Wanwan-Pixel-Blast.png"
         },
         {
           "name": "E-girl",
           "Portrait_url": "Wanwan-E-girl.png",
           "Splash_url": "Wanwan-E-girl.png",
-          "script": "Wanwan-Azure-Commander-E-girl.zip"
+          "script": "Wanwan-Azure-Commander-E-girl.zip",
+          "head_url": "/Heads/Wanwan-E-girl.png"
         },
         {
           "name": "Flying Swallow",
           "Portrait_url": "Wanwan-Flying-Swallow.png",
           "Splash_url": "Wanwan-Flying-Swallow.png",
-          "script": "Wanwan-Azure-Commander-Flying-Swallow.zip"
+          "script": "Wanwan-Azure-Commander-Flying-Swallow.zip",
+          "head_url": "/Heads/Wanwan-Flying-Swallow.png"
         },
         {
           "name": "Summer Splash",
           "Portrait_url": "Wanwan-Summer-Splash.png",
           "Splash_url": "Wanwan-Summer-Splash.png",
-          "script": "Wanwan-Azure-Commander-Summer-Splash.zip"
+          "script": "Wanwan-Azure-Commander-Summer-Splash.zip",
+          "head_url": "/Heads/Wanwan-Summer-Splash.png"
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

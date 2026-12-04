@@ -15,57 +15,67 @@
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Power-Source-Ghoul-s-Fury.zip"
+          "script": "Balmond-Power-Source-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Power-Source-Savage-Hunter.zip"
+          "script": "Balmond-Power-Source-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Power-Source-God-of-Mountains.zip"
+          "script": "Balmond-Power-Source-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Power-Source-Savage-Pointguard.zip"
+          "script": "Balmond-Power-Source-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Power-Source-Bioroid.zip"
+          "script": "Balmond-Power-Source-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Power-Source-Infernal-Warlord.zip"
+          "script": "Balmond-Power-Source-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Power-Source-Razor-Edge.zip"
+          "script": "Balmond-Power-Source-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Power-Source-Mighty-Pointguard.zip"
+          "script": "Balmond-Power-Source-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Power-Source-Vulcan-Lionheart.zip"
+          "script": "Balmond-Power-Source-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Power-Source.png"
     },
     {
       "name": "Elite",
@@ -81,57 +91,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Ghoul-s-Fury-Power-Source.zip"
+          "script": "Balmond-Ghoul-s-Fury-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Ghoul-s-Fury-Savage-Hunter.zip"
+          "script": "Balmond-Ghoul-s-Fury-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Ghoul-s-Fury-God-of-Mountains.zip"
+          "script": "Balmond-Ghoul-s-Fury-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Ghoul-s-Fury-Savage-Pointguard.zip"
+          "script": "Balmond-Ghoul-s-Fury-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Ghoul-s-Fury-Bioroid.zip"
+          "script": "Balmond-Ghoul-s-Fury-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Ghoul-s-Fury-Infernal-Warlord.zip"
+          "script": "Balmond-Ghoul-s-Fury-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Ghoul-s-Fury-Razor-Edge.zip"
+          "script": "Balmond-Ghoul-s-Fury-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Ghoul-s-Fury-Mighty-Pointguard.zip"
+          "script": "Balmond-Ghoul-s-Fury-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Ghoul-s-Fury-Vulcan-Lionheart.zip"
+          "script": "Balmond-Ghoul-s-Fury-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
     },
     {
       "name": "Elite",
@@ -147,57 +167,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Savage-Hunter-Power-Source.zip"
+          "script": "Balmond-Savage-Hunter-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Savage-Hunter-Ghoul-s-Fury.zip"
+          "script": "Balmond-Savage-Hunter-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Savage-Hunter-God-of-Mountains.zip"
+          "script": "Balmond-Savage-Hunter-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Savage-Hunter-Savage-Pointguard.zip"
+          "script": "Balmond-Savage-Hunter-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Savage-Hunter-Bioroid.zip"
+          "script": "Balmond-Savage-Hunter-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Savage-Hunter-Infernal-Warlord.zip"
+          "script": "Balmond-Savage-Hunter-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Savage-Hunter-Razor-Edge.zip"
+          "script": "Balmond-Savage-Hunter-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Savage-Hunter-Mighty-Pointguard.zip"
+          "script": "Balmond-Savage-Hunter-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Savage-Hunter-Vulcan-Lionheart.zip"
+          "script": "Balmond-Savage-Hunter-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Savage-Hunter.png"
     },
     {
       "name": "Collector",
@@ -213,57 +243,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-God-of-Mountains-Power-Source.zip"
+          "script": "Balmond-God-of-Mountains-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-God-of-Mountains-Ghoul-s-Fury.zip"
+          "script": "Balmond-God-of-Mountains-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-God-of-Mountains-Savage-Hunter.zip"
+          "script": "Balmond-God-of-Mountains-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-God-of-Mountains-Savage-Pointguard.zip"
+          "script": "Balmond-God-of-Mountains-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-God-of-Mountains-Bioroid.zip"
+          "script": "Balmond-God-of-Mountains-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-God-of-Mountains-Infernal-Warlord.zip"
+          "script": "Balmond-God-of-Mountains-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-God-of-Mountains-Razor-Edge.zip"
+          "script": "Balmond-God-of-Mountains-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-God-of-Mountains-Mighty-Pointguard.zip"
+          "script": "Balmond-God-of-Mountains-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-God-of-Mountains-Vulcan-Lionheart.zip"
+          "script": "Balmond-God-of-Mountains-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-God-of-Mountains.png"
     },
     {
       "name": "Special",
@@ -279,57 +319,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Savage-Pointguard-Power-Source.zip"
+          "script": "Balmond-Savage-Pointguard-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Savage-Pointguard-Ghoul-s-Fury.zip"
+          "script": "Balmond-Savage-Pointguard-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Savage-Pointguard-Savage-Hunter.zip"
+          "script": "Balmond-Savage-Pointguard-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Savage-Pointguard-God-of-Mountains.zip"
+          "script": "Balmond-Savage-Pointguard-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Savage-Pointguard-Bioroid.zip"
+          "script": "Balmond-Savage-Pointguard-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Savage-Pointguard-Infernal-Warlord.zip"
+          "script": "Balmond-Savage-Pointguard-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Savage-Pointguard-Razor-Edge.zip"
+          "script": "Balmond-Savage-Pointguard-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Savage-Pointguard-Mighty-Pointguard.zip"
+          "script": "Balmond-Savage-Pointguard-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Savage-Pointguard-Vulcan-Lionheart.zip"
+          "script": "Balmond-Savage-Pointguard-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Savage-Pointguard.png"
     },
     {
       "name": "Starlight",
@@ -345,57 +395,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Bioroid-Power-Source.zip"
+          "script": "Balmond-Bioroid-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Bioroid-Ghoul-s-Fury.zip"
+          "script": "Balmond-Bioroid-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Bioroid-Savage-Hunter.zip"
+          "script": "Balmond-Bioroid-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Bioroid-God-of-Mountains.zip"
+          "script": "Balmond-Bioroid-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Bioroid-Savage-Pointguard.zip"
+          "script": "Balmond-Bioroid-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Bioroid-Infernal-Warlord.zip"
+          "script": "Balmond-Bioroid-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Bioroid-Razor-Edge.zip"
+          "script": "Balmond-Bioroid-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Bioroid-Mighty-Pointguard.zip"
+          "script": "Balmond-Bioroid-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Bioroid-Vulcan-Lionheart.zip"
+          "script": "Balmond-Bioroid-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Bioroid.png"
     },
     {
       "name": "Epic",
@@ -411,51 +471,60 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Infernal-Warlord-Power-Source.zip"
+          "script": "Balmond-Infernal-Warlord-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Infernal-Warlord-Ghoul-s-Fury.zip"
+          "script": "Balmond-Infernal-Warlord-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Infernal-Warlord-Savage-Hunter.zip"
+          "script": "Balmond-Infernal-Warlord-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Infernal-Warlord-God-of-Mountains.zip"
+          "script": "Balmond-Infernal-Warlord-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Infernal-Warlord-Savage-Pointguard.zip"
+          "script": "Balmond-Infernal-Warlord-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Infernal-Warlord-Bioroid.zip"
+          "script": "Balmond-Infernal-Warlord-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Infernal-Warlord-Mighty-Pointguard.zip"
+          "script": "Balmond-Infernal-Warlord-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Infernal-Warlord-Vulcan-Lionheart.zip"
+          "script": "Balmond-Infernal-Warlord-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Infernal-Warlord.png"
     },
     {
       "name": "Special",
@@ -471,57 +540,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Razor-Edge-Power-Source.zip"
+          "script": "Balmond-Razor-Edge-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Razor-Edge-Ghoul-s-Fury.zip"
+          "script": "Balmond-Razor-Edge-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Razor-Edge-Savage-Hunter.zip"
+          "script": "Balmond-Razor-Edge-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Razor-Edge-God-of-Mountains.zip"
+          "script": "Balmond-Razor-Edge-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Razor-Edge-Savage-Pointguard.zip"
+          "script": "Balmond-Razor-Edge-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Razor-Edge-Bioroid.zip"
+          "script": "Balmond-Razor-Edge-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Razor-Edge-Infernal-Warlord.zip"
+          "script": "Balmond-Razor-Edge-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Razor-Edge-Mighty-Pointguard.zip"
+          "script": "Balmond-Razor-Edge-Mighty-Pointguard.zip",
+          "head_url": null
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Razor-Edge-Vulcan-Lionheart.zip"
+          "script": "Balmond-Razor-Edge-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Razor-Edge.png"
     },
     {
       "name": "Starlight",
@@ -537,57 +616,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Mighty-Pointguard-Power-Source.zip"
+          "script": "Balmond-Mighty-Pointguard-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Mighty-Pointguard-Ghoul-s-Fury.zip"
+          "script": "Balmond-Mighty-Pointguard-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Mighty-Pointguard-Savage-Hunter.zip"
+          "script": "Balmond-Mighty-Pointguard-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Mighty-Pointguard-God-of-Mountains.zip"
+          "script": "Balmond-Mighty-Pointguard-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Mighty-Pointguard-Savage-Pointguard.zip"
+          "script": "Balmond-Mighty-Pointguard-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Mighty-Pointguard-Bioroid.zip"
+          "script": "Balmond-Mighty-Pointguard-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Mighty-Pointguard-Infernal-Warlord.zip"
+          "script": "Balmond-Mighty-Pointguard-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Mighty-Pointguard-Razor-Edge.zip"
+          "script": "Balmond-Mighty-Pointguard-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Vulcan Lionheart",
           "Portrait_url": "Balmond-Vulcan-Lionheart.png",
           "Splash_url": "Balmond-Vulcan-Lionheart.png",
-          "script": "Balmond-Mighty-Pointguard-Vulcan-Lionheart.zip"
+          "script": "Balmond-Mighty-Pointguard-Vulcan-Lionheart.zip",
+          "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Collector",
@@ -603,57 +692,67 @@
           "name": "Power Source",
           "Portrait_url": "Balmond-Power-Source.png",
           "Splash_url": "Balmond-Power-Source.png",
-          "script": "Balmond-Vulcan-Lionheart-Power-Source.zip"
+          "script": "Balmond-Vulcan-Lionheart-Power-Source.zip",
+          "head_url": "/Heads/Balmond-Power-Source.png"
         },
         {
           "name": "Ghoul's Fury",
           "Portrait_url": "Balmond-Ghoul-s-Fury.png",
           "Splash_url": "Balmond-Ghoul-s-Fury.png",
-          "script": "Balmond-Vulcan-Lionheart-Ghoul-s-Fury.zip"
+          "script": "Balmond-Vulcan-Lionheart-Ghoul-s-Fury.zip",
+          "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
         },
         {
           "name": "Savage Hunter",
           "Portrait_url": "Balmond-Savage-Hunter.png",
           "Splash_url": "Balmond-Savage-Hunter.png",
-          "script": "Balmond-Vulcan-Lionheart-Savage-Hunter.zip"
+          "script": "Balmond-Vulcan-Lionheart-Savage-Hunter.zip",
+          "head_url": "/Heads/Balmond-Savage-Hunter.png"
         },
         {
           "name": "God of Mountains",
           "Portrait_url": "Balmond-God-of-Mountains.png",
           "Splash_url": "Balmond-God-of-Mountains.png",
-          "script": "Balmond-Vulcan-Lionheart-God-of-Mountains.zip"
+          "script": "Balmond-Vulcan-Lionheart-God-of-Mountains.zip",
+          "head_url": "/Heads/Balmond-God-of-Mountains.png"
         },
         {
           "name": "Savage Pointguard",
           "Portrait_url": "Balmond-Savage-Pointguard.png",
           "Splash_url": "Balmond-Savage-Pointguard.png",
-          "script": "Balmond-Vulcan-Lionheart-Savage-Pointguard.zip"
+          "script": "Balmond-Vulcan-Lionheart-Savage-Pointguard.zip",
+          "head_url": "/Heads/Balmond-Savage-Pointguard.png"
         },
         {
           "name": "Bioroid",
           "Portrait_url": "Balmond-Bioroid.png",
           "Splash_url": "Balmond-Bioroid.png",
-          "script": "Balmond-Vulcan-Lionheart-Bioroid.zip"
+          "script": "Balmond-Vulcan-Lionheart-Bioroid.zip",
+          "head_url": "/Heads/Balmond-Bioroid.png"
         },
         {
           "name": "Infernal Warlord",
           "Portrait_url": "Balmond-Infernal-Warlord.png",
           "Splash_url": "Balmond-Infernal-Warlord.png",
-          "script": "Balmond-Vulcan-Lionheart-Infernal-Warlord.zip"
+          "script": "Balmond-Vulcan-Lionheart-Infernal-Warlord.zip",
+          "head_url": "/Heads/Balmond-Infernal-Warlord.png"
         },
         {
           "name": "Razor Edge",
           "Portrait_url": "Balmond-Razor-Edge.png",
           "Splash_url": "Balmond-Razor-Edge.png",
-          "script": "Balmond-Vulcan-Lionheart-Razor-Edge.zip"
+          "script": "Balmond-Vulcan-Lionheart-Razor-Edge.zip",
+          "head_url": "/Heads/Balmond-Razor-Edge.png"
         },
         {
           "name": "Mighty Pointguard",
           "Portrait_url": "Balmond-Mighty-Pointguard.png",
           "Splash_url": "Balmond-Mighty-Pointguard.png",
-          "script": "Balmond-Vulcan-Lionheart-Mighty-Pointguard.zip"
+          "script": "Balmond-Vulcan-Lionheart-Mighty-Pointguard.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
     }
   ]
 }

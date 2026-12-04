@@ -15,33 +15,39 @@
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Ruddy-Dusk-Poison-Vine.zip"
+          "script": "Esmeralda-Ruddy-Dusk-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Lady Thief",
           "Portrait_url": "Esmeralda-Lady-Thief.png",
           "Splash_url": "Esmeralda-Lady-Thief.png",
-          "script": "Esmeralda-Ruddy-Dusk-Lady-Thief.zip"
+          "script": "Esmeralda-Ruddy-Dusk-Lady-Thief.zip",
+          "head_url": "/Heads/Esmeralda-Lady-Thief.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-Ruddy-Dusk-Light-Envoy.zip"
+          "script": "Esmeralda-Ruddy-Dusk-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-Ruddy-Dusk-Stellar-Muse.zip"
+          "script": "Esmeralda-Ruddy-Dusk-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Ruddy-Dusk-Scene-Stealer.zip"
+          "script": "Esmeralda-Ruddy-Dusk-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
     },
     {
       "name": "Elite",
@@ -57,51 +63,60 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Poison-Vine-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Poison-Vine-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Lady Thief",
           "Portrait_url": "Esmeralda-Lady-Thief.png",
           "Splash_url": "Esmeralda-Lady-Thief.png",
-          "script": "Esmeralda-Poison-Vine-Lady-Thief.zip"
+          "script": "Esmeralda-Poison-Vine-Lady-Thief.zip",
+          "head_url": "/Heads/Esmeralda-Lady-Thief.png"
         },
         {
           "name": "Cleopatra",
           "Portrait_url": "Esmeralda-Cleopatra.png",
           "Splash_url": "Esmeralda-Cleopatra.png",
-          "script": "Esmeralda-Poison-Vine-Cleopatra.zip"
+          "script": "Esmeralda-Poison-Vine-Cleopatra.zip",
+          "head_url": "/Heads/Esmeralda-Cleopatra.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Poison-Vine-The-Foreseer.zip"
+          "script": "Esmeralda-Poison-Vine-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-Poison-Vine-Light-Envoy.zip"
+          "script": "Esmeralda-Poison-Vine-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Astral Muse",
           "Portrait_url": "Esmeralda-Astral-Muse.png",
           "Splash_url": "Esmeralda-Astral-Muse.png",
-          "script": "Esmeralda-Poison-Vine-Astral-Muse.zip"
+          "script": "Esmeralda-Poison-Vine-Astral-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Astral-Muse.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-Poison-Vine-Stellar-Muse.zip"
+          "script": "Esmeralda-Poison-Vine-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Poison-Vine-Scene-Stealer.zip"
+          "script": "Esmeralda-Poison-Vine-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Poison-Vine.png"
     },
     {
       "name": "Valentine",
@@ -117,45 +132,53 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Lady-Thief-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Lady-Thief-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Lady-Thief-Poison-Vine.zip"
+          "script": "Esmeralda-Lady-Thief-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Cleopatra",
           "Portrait_url": "Esmeralda-Cleopatra.png",
           "Splash_url": "Esmeralda-Cleopatra.png",
-          "script": "Esmeralda-Lady-Thief-Cleopatra.zip"
+          "script": "Esmeralda-Lady-Thief-Cleopatra.zip",
+          "head_url": "/Heads/Esmeralda-Cleopatra.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Lady-Thief-The-Foreseer.zip"
+          "script": "Esmeralda-Lady-Thief-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Astral Muse",
           "Portrait_url": "Esmeralda-Astral-Muse.png",
           "Splash_url": "Esmeralda-Astral-Muse.png",
-          "script": "Esmeralda-Lady-Thief-Astral-Muse.zip"
+          "script": "Esmeralda-Lady-Thief-Astral-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Astral-Muse.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-Lady-Thief-Stellar-Muse.zip"
+          "script": "Esmeralda-Lady-Thief-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Lady-Thief-Scene-Stealer.zip"
+          "script": "Esmeralda-Lady-Thief-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Lady-Thief.png"
     },
     {
       "name": "Starlight",
@@ -171,45 +194,53 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Cleopatra-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Cleopatra-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Cleopatra-Poison-Vine.zip"
+          "script": "Esmeralda-Cleopatra-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Lady Thief",
           "Portrait_url": "Esmeralda-Lady-Thief.png",
           "Splash_url": "Esmeralda-Lady-Thief.png",
-          "script": "Esmeralda-Cleopatra-Lady-Thief.zip"
+          "script": "Esmeralda-Cleopatra-Lady-Thief.zip",
+          "head_url": "/Heads/Esmeralda-Lady-Thief.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Cleopatra-The-Foreseer.zip"
+          "script": "Esmeralda-Cleopatra-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-Cleopatra-Light-Envoy.zip"
+          "script": "Esmeralda-Cleopatra-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-Cleopatra-Stellar-Muse.zip"
+          "script": "Esmeralda-Cleopatra-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Cleopatra-Scene-Stealer.zip"
+          "script": "Esmeralda-Cleopatra-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Cleopatra.png"
     },
     {
       "name": "Blazing Bounties",
@@ -225,51 +256,60 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Blazing-Shadow-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Blazing-Shadow-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Blazing-Shadow-Poison-Vine.zip"
+          "script": "Esmeralda-Blazing-Shadow-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Lady Thief",
           "Portrait_url": "Esmeralda-Lady-Thief.png",
           "Splash_url": "Esmeralda-Lady-Thief.png",
-          "script": "Esmeralda-Blazing-Shadow-Lady-Thief.zip"
+          "script": "Esmeralda-Blazing-Shadow-Lady-Thief.zip",
+          "head_url": "/Heads/Esmeralda-Lady-Thief.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Blazing-Shadow-The-Foreseer.zip"
+          "script": "Esmeralda-Blazing-Shadow-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-Blazing-Shadow-Light-Envoy.zip"
+          "script": "Esmeralda-Blazing-Shadow-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Astral Muse",
           "Portrait_url": "Esmeralda-Astral-Muse.png",
           "Splash_url": "Esmeralda-Astral-Muse.png",
-          "script": "Esmeralda-Blazing-Shadow-Astral-Muse.zip"
+          "script": "Esmeralda-Blazing-Shadow-Astral-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Astral-Muse.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-Blazing-Shadow-Stellar-Muse.zip"
+          "script": "Esmeralda-Blazing-Shadow-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Blazing-Shadow-Scene-Stealer.zip"
+          "script": "Esmeralda-Blazing-Shadow-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Blazing-Shadow.png"
     },
     {
       "name": "Dawning Stars",
@@ -285,39 +325,46 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-The-Foreseer-Ruddy-Dusk.zip"
+          "script": "Esmeralda-The-Foreseer-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-The-Foreseer-Poison-Vine.zip"
+          "script": "Esmeralda-The-Foreseer-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Lady Thief",
           "Portrait_url": "Esmeralda-Lady-Thief.png",
           "Splash_url": "Esmeralda-Lady-Thief.png",
-          "script": "Esmeralda-The-Foreseer-Lady-Thief.zip"
+          "script": "Esmeralda-The-Foreseer-Lady-Thief.zip",
+          "head_url": "/Heads/Esmeralda-Lady-Thief.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-The-Foreseer-Light-Envoy.zip"
+          "script": "Esmeralda-The-Foreseer-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-The-Foreseer-Stellar-Muse.zip"
+          "script": "Esmeralda-The-Foreseer-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-The-Foreseer-Scene-Stealer.zip"
+          "script": "Esmeralda-The-Foreseer-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-The-Foreseer.png"
     },
     {
       "name": "Collector",
@@ -333,51 +380,60 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Light-Envoy-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Light-Envoy-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Light-Envoy-Poison-Vine.zip"
+          "script": "Esmeralda-Light-Envoy-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Lady Thief",
           "Portrait_url": "Esmeralda-Lady-Thief.png",
           "Splash_url": "Esmeralda-Lady-Thief.png",
-          "script": "Esmeralda-Light-Envoy-Lady-Thief.zip"
+          "script": "Esmeralda-Light-Envoy-Lady-Thief.zip",
+          "head_url": "/Heads/Esmeralda-Lady-Thief.png"
         },
         {
           "name": "Cleopatra",
           "Portrait_url": "Esmeralda-Cleopatra.png",
           "Splash_url": "Esmeralda-Cleopatra.png",
-          "script": "Esmeralda-Light-Envoy-Cleopatra.zip"
+          "script": "Esmeralda-Light-Envoy-Cleopatra.zip",
+          "head_url": "/Heads/Esmeralda-Cleopatra.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Light-Envoy-The-Foreseer.zip"
+          "script": "Esmeralda-Light-Envoy-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Astral Muse",
           "Portrait_url": "Esmeralda-Astral-Muse.png",
           "Splash_url": "Esmeralda-Astral-Muse.png",
-          "script": "Esmeralda-Light-Envoy-Astral-Muse.zip"
+          "script": "Esmeralda-Light-Envoy-Astral-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Astral-Muse.png"
         },
         {
           "name": "Stellar Muse",
           "Portrait_url": "Esmeralda-Stellar-Muse.png",
           "Splash_url": "Esmeralda - Stellar Muse.jpg",
-          "script": "Esmeralda-Light-Envoy-Stellar-Muse.zip"
+          "script": "Esmeralda-Light-Envoy-Stellar-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Stellar-Muse.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Light-Envoy-Scene-Stealer.zip"
+          "script": "Esmeralda-Light-Envoy-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Light-Envoy.png"
     },
     {
       "name": "AS 2024",
@@ -393,39 +449,46 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Astral-Muse-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Astral-Muse-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Astral-Muse-Poison-Vine.zip"
+          "script": "Esmeralda-Astral-Muse-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Cleopatra",
           "Portrait_url": "Esmeralda-Cleopatra.png",
           "Splash_url": "Esmeralda-Cleopatra.png",
-          "script": "Esmeralda-Astral-Muse-Cleopatra.zip"
+          "script": "Esmeralda-Astral-Muse-Cleopatra.zip",
+          "head_url": "/Heads/Esmeralda-Cleopatra.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Astral-Muse-The-Foreseer.zip"
+          "script": "Esmeralda-Astral-Muse-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-Astral-Muse-Light-Envoy.zip"
+          "script": "Esmeralda-Astral-Muse-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Scene Stealer",
           "Portrait_url": "Esmeralda-Scene-Stealer.png",
           "Splash_url": "Esmeralda - Scene Stealer.jpg",
-          "script": "Esmeralda-Astral-Muse-Scene-Stealer.zip"
+          "script": "Esmeralda-Astral-Muse-Scene-Stealer.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Esmeralda-Astral-Muse.png"
     },
     {
       "name": "Painted",
@@ -441,39 +504,46 @@
           "name": "Ruddy Dusk",
           "Portrait_url": "Esmeralda-Ruddy-Dusk.png",
           "Splash_url": "Esmeralda-Ruddy-Dusk.png",
-          "script": "Esmeralda-Scene-Stealer-Ruddy-Dusk.zip"
+          "script": "Esmeralda-Scene-Stealer-Ruddy-Dusk.zip",
+          "head_url": "/Heads/Esmeralda-Ruddy-Dusk.png"
         },
         {
           "name": "Poison Vine",
           "Portrait_url": "Esmeralda-Poison-Vine.png",
           "Splash_url": "Esmeralda-Poison-Vine.png",
-          "script": "Esmeralda-Scene-Stealer-Poison-Vine.zip"
+          "script": "Esmeralda-Scene-Stealer-Poison-Vine.zip",
+          "head_url": "/Heads/Esmeralda-Poison-Vine.png"
         },
         {
           "name": "Cleopatra",
           "Portrait_url": "Esmeralda-Cleopatra.png",
           "Splash_url": "Esmeralda-Cleopatra.png",
-          "script": "Esmeralda-Scene-Stealer-Cleopatra.zip"
+          "script": "Esmeralda-Scene-Stealer-Cleopatra.zip",
+          "head_url": "/Heads/Esmeralda-Cleopatra.png"
         },
         {
           "name": "The Foreseer",
           "Portrait_url": "Esmeralda-The-Foreseer.png",
           "Splash_url": "Esmeralda-The-Foreseer.png",
-          "script": "Esmeralda-Scene-Stealer-The-Foreseer.zip"
+          "script": "Esmeralda-Scene-Stealer-The-Foreseer.zip",
+          "head_url": "/Heads/Esmeralda-The-Foreseer.png"
         },
         {
           "name": "Light Envoy",
           "Portrait_url": "Esmeralda-Light-Envoy.png",
           "Splash_url": "Esmeralda-Light-Envoy.png",
-          "script": "Esmeralda-Scene-Stealer-Light-Envoy.zip"
+          "script": "Esmeralda-Scene-Stealer-Light-Envoy.zip",
+          "head_url": "/Heads/Esmeralda-Light-Envoy.png"
         },
         {
           "name": "Astral Muse",
           "Portrait_url": "Esmeralda-Astral-Muse.png",
           "Splash_url": "Esmeralda-Astral-Muse.png",
-          "script": "Esmeralda-Scene-Stealer-Astral-Muse.zip"
+          "script": "Esmeralda-Scene-Stealer-Astral-Muse.zip",
+          "head_url": "/Heads/Esmeralda-Astral-Muse.png"
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

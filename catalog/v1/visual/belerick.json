@@ -9,7 +9,8 @@
       "skin_name": "Guard of Nature",
       "splash_file": "Belerick-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Tiger's Claw",
       "splash_file": "Belerick-Tiger-s-Claw.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Belerick-Tiger-s-Claw.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Torch Guardian",
       "splash_file": "Belerick-Torch-Guardian.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Belerick-Torch-Guardian.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "The Deep One",
       "splash_file": "Belerick-The-Deep-One.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Belerick-The-Deep-One.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Emerald Guardian",
       "splash_file": "Belerick-Emerald-Guardian.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Belerick-Emerald-Guardian.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Arbiter of Stars",
       "splash_file": "Belerick-Arbiter-of-Stars.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Belerick-Arbiter-of-Stars.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Deep Reef",
       "splash_file": "Belerick-Deep-Reef.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

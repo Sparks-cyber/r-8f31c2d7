@@ -9,7 +9,8 @@
       "skin_name": "Moonlight Archer",
       "splash_file": "Miya-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Burning Bow",
       "splash_file": "Miya-Burning-Bow.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Miya-Burning-Bow.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Christmas Carnival",
       "splash_file": "Miya-Christmas-Carnival.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Captain Thorns",
       "splash_file": "Miya-Captain-Thorns.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Miya-Captain-Thorns.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Honor",
       "splash_file": "Miya-Honor.png",
       "tag_id": "limited",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Miya-Honor.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Modena Butterfly",
       "splash_file": "Miya-Modena-Butterfly.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Miya-Modena-Butterfly.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Sweet Fantasy",
       "splash_file": "Miya-Sweet-Fantasy.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Miya-Sweet-Fantasy.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Suzuhime",
       "splash_file": "Miya-Suzuhime.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Miya-Suzuhime.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Jungle Ranger",
       "splash_file": "Miya-Jungle-Ranger.png",
       "tag_id": "special",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Miya-Jungle-Ranger.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Moon Priestess",
       "splash_file": "Miya-Moon-Priestess.png",
       "tag_id": "5th-anniversary",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Miya-Moon-Priestess.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Doom Catalyst",
       "splash_file": "Miya-Doom-Catalyst.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Miya-Doom-Catalyst.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Atomic Pop Miya",
       "splash_file": "Miya-Atomic-Pop-Miya.png",
       "tag_id": "atomic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Miya-Atomic-Pop-Miya.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Nightowl Huntress",
       "splash_file": "Miya-Nightowl-Huntress.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Miya-Nightowl-Huntress.png"
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Arrow of Springs",
       "splash_file": "Miya-Arrow-of-Springs.png",
       "tag_id": "seasons",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -149,7 +163,8 @@
       "skin_name": "Tranquil Bow",
       "splash_file": "Miya-Tranquil-Bow.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -159,7 +174,8 @@
       "skin_name": "Nightowl Warden",
       "splash_file": "Miya - Nightowl Warden.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Miya-Nightowl-Warden.png"
     },
     {
       "enabled": true,
@@ -169,7 +185,8 @@
       "skin_name": "Nightowl Sentinel",
       "splash_file": "Miya - Nightowl Sentinel.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Miya-Nightowl-Sentinel.png"
     }
   ],
   "hero": {

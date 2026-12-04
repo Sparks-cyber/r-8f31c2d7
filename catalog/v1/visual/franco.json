@@ -9,7 +9,8 @@
       "skin_name": "Frozen Warrior",
       "splash_file": "Franco-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Masterchef",
       "splash_file": "Franco-Masterchef.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Franco-Masterchef.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Apocalypse",
       "splash_file": "Franco-Apocalypse.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Franco-Apocalypse.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Locomotive",
       "splash_file": "Franco-Locomotive.png",
       "tag_id": "s9",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Franco-Locomotive.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Wheatfield Nightmare",
       "splash_file": "Franco-Wheatfield-Nightmare.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Valhalla Ruler",
       "splash_file": "Franco-Valhalla-Ruler.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Franco-Valhalla-Ruler.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Blazing Axe",
       "splash_file": "Franco-Blazing-Axe.png",
       "tag_id": "blazing-bounties",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Franco-Blazing-Axe.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Bone Crusher",
       "splash_file": "Franco-Bone-Crusher.png",
       "tag_id": "special",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Franco-Bone-Crusher.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "King of Hell",
       "splash_file": "Franco-King-of-Hell.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Franco-King-of-Hell.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Quantum Vanguard",
       "splash_file": "Franco-Quantum-Vanguard.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Franco-Quantum-Vanguard.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Captain of the Lost",
       "splash_file": "Franco-Captain-of-the-Lost.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Franco-Captain-of-the-Lost.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Luminous Nightmare",
       "splash_file": "Franco-Luminous-Nightmare.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -130,7 +142,8 @@
       "tag_id": "starlight-star",
       "tier": "exceptional",
       "script_file": "Franco-Carnival-of-Dread.zip",
-      "archive_revision": "799c3b156eca52e427e9173ec05598eabb0e7484b1554f0b655cbbfc08e0fef5"
+      "archive_revision": "799c3b156eca52e427e9173ec05598eabb0e7484b1554f0b655cbbfc08e0fef5",
+      "head_url": "/Heads/Franco-Carnival-of-Dread.png"
     },
     {
       "enabled": true,
@@ -141,7 +154,8 @@
       "tag_id": "painted",
       "tier": "painted",
       "script_file": "Franco-Carnival-of-Dread-Colour01.zip",
-      "archive_revision": "bf64b36aabb10abc2ff2c96c2d4f060e5587941a0eec14e3f1646acc8247ed5b"
+      "archive_revision": "bf64b36aabb10abc2ff2c96c2d4f060e5587941a0eec14e3f1646acc8247ed5b",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -152,7 +166,8 @@
       "tag_id": "painted",
       "tier": "painted",
       "script_file": "Franco-Carnival-of-Dread-Colour02.zip",
-      "archive_revision": "c6b869128c92a14ade3f31462cc4e0dbb23f70c29396bc36c775285fcf3d8ea2"
+      "archive_revision": "c6b869128c92a14ade3f31462cc4e0dbb23f70c29396bc36c775285fcf3d8ea2",
+      "head_url": null
     }
   ],
   "hero": {

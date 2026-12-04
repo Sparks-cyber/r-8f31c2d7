@@ -9,7 +9,8 @@
       "skin_name": "Warrior of Dawn",
       "splash_file": "Tigreal-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Dark Guardian",
       "splash_file": "Tigreal-Dark-Guardian.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Tigreal-Dark-Guardian.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Fallen Guard",
       "splash_file": "Tigreal-Fallen-Guard.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Tigreal-Fallen-Guard.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Wyrmslayer",
       "splash_file": "Tigreal-Wyrmslayer.png",
       "tag_id": "s10",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Tigreal-Wyrmslayer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Lightborn - Defender",
       "splash_file": "Tigreal-Lightborn-Defender.png",
       "tag_id": "lightborn",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Gold Baron",
       "splash_file": "Tigreal-Gold-Baron.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Tigreal-Gold-Baron.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Galactic Marshal",
       "splash_file": "Tigreal-Galactic-Marshal.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Pasha of Justice",
       "splash_file": "Tigreal-Pasha-of-Justice.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Steel Guardian",
       "splash_file": "Tigreal-Steel-Guardian.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Tigreal-Steel-Guardian.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Celestial General",
       "splash_file": "Tigreal-Celestial-General.png",
       "tag_id": "special",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Tigreal-Celestial-General.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Fallen Dominator",
       "splash_file": "Tigreal - Fallen Dominator.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

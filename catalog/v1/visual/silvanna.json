@@ -9,7 +9,8 @@
       "skin_name": "Imperial Knightess",
       "splash_file": "Silvanna-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Hallowed Lance",
       "splash_file": "Silvanna-Hallowed-Lance.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Silvanna-Hallowed-Lance.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Midnight Justice",
       "splash_file": "Silvanna-Midnight-Justice.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Silvanna-Midnight-Justice.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Pure Heroine",
       "splash_file": "Silvanna-Pure-Heroine.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Silvanna-Pure-Heroine.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Queen Frost",
       "splash_file": "Silvanna-Queen-Frost.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Silvanna-Queen-Frost.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Future Cop",
       "splash_file": "Silvanna-Future-Cop.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Silvanna-Future-Cop.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Verdant Lancer",
       "splash_file": "Silvanna-Verdant-Lancer.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Silvanna-Verdant-Lancer.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Alluring Mystique",
       "splash_file": "Silvanna-Alluring-Mystique.png",
       "tag_id": "valentine",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Silvanna-Alluring-Mystique.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Classroom Charm",
       "splash_file": "Silvanna-Classroom-Charm.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Silvanna-Classroom-Charm.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Meowkin Warden",
       "splash_file": "Silvanna-Meowkin-Warden.png",
       "tag_id": "mystic-meow",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Silvanna-Meowkin-Warden.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Classroom Glam",
       "splash_file": "Silvanna - Classroom Glam.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Silvanna-Classroom-Glam.png"
     }
   ],
   "hero": {

@@ -15,21 +15,25 @@
           "name": "Hardlight Artificer",
           "Portrait_url": "Xavier-Hardlight-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Verdict-of-Light-Hardlight-Artificer.zip"
+          "script": "Xavier-Verdict-of-Light-Hardlight-Artificer.zip",
+          "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
         },
         {
           "name": "Beyond the Clouds Xavier",
           "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
           "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
-          "script": "Xavier-Verdict-of-Light-Beyond-the-Clouds-Xavier.zip"
+          "script": "Xavier-Verdict-of-Light-Beyond-the-Clouds-Xavier.zip",
+          "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
         },
         {
           "name": "Lightwave Artificer Painted 01",
           "Portrait_url": "Xavier-Lightwave-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Verdict-of-Light-Lightwave-Artificer-Painted-01.zip"
+          "script": "Xavier-Verdict-of-Light-Lightwave-Artificer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Xavier-Verdict-of-Light.png"
     },
     {
       "name": "Jujutsu Kaisen",
@@ -45,33 +49,39 @@
           "name": "Verdict of Light",
           "Portrait_url": "Xavier-Verdict-of-Light.png",
           "Splash_url": "Xavier-Verdict-of-Light.png",
-          "script": "Xavier-Satoru-Gojo-Verdict-of-Light.zip"
+          "script": "Xavier-Satoru-Gojo-Verdict-of-Light.zip",
+          "head_url": "/Heads/Xavier-Verdict-of-Light.png"
         },
         {
           "name": "Hardlight Artificer",
           "Portrait_url": "Xavier-Hardlight-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Satoru-Gojo-Hardlight-Artificer.zip"
+          "script": "Xavier-Satoru-Gojo-Hardlight-Artificer.zip",
+          "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
         },
         {
           "name": "Beyond the Clouds Xavier",
           "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
           "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
-          "script": "Xavier-Satoru-Gojo-Beyond-the-Clouds-Xavier.zip"
+          "script": "Xavier-Satoru-Gojo-Beyond-the-Clouds-Xavier.zip",
+          "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
         },
         {
           "name": "Lightwave Artificer Painted 01",
           "Portrait_url": "Xavier-Lightwave-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Satoru-Gojo-Lightwave-Artificer-Painted-01.zip"
+          "script": "Xavier-Satoru-Gojo-Lightwave-Artificer-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Holotech Artificer",
           "Portrait_url": "Xavier-Holotech-Artificer.png",
           "Splash_url": "Xavier - Holotech Artificer.jpg",
-          "script": "Xavier-Satoru-Gojo-Holotech-Artificer.zip"
+          "script": "Xavier-Satoru-Gojo-Holotech-Artificer.zip",
+          "head_url": "/Heads/Xavier-Holotech-Artificer.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Xavier-Satoru-Gojo.png"
     },
     {
       "name": "Starlight",
@@ -87,15 +97,18 @@
           "name": "Verdict of Light",
           "Portrait_url": "Xavier-Verdict-of-Light.png",
           "Splash_url": "Xavier-Verdict-of-Light.png",
-          "script": "Xavier-Hardlight-Artificer-Verdict-of-Light.zip"
+          "script": "Xavier-Hardlight-Artificer-Verdict-of-Light.zip",
+          "head_url": "/Heads/Xavier-Verdict-of-Light.png"
         },
         {
           "name": "Beyond the Clouds Xavier",
           "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
           "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
-          "script": "Xavier-Hardlight-Artificer-Beyond-the-Clouds-Xavier.zip"
+          "script": "Xavier-Hardlight-Artificer-Beyond-the-Clouds-Xavier.zip",
+          "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
     },
     {
       "name": "Clouds",
@@ -111,27 +124,32 @@
           "name": "Verdict of Light",
           "Portrait_url": "Xavier-Verdict-of-Light.png",
           "Splash_url": "Xavier-Verdict-of-Light.png",
-          "script": "Xavier-Beyond-the-Clouds-Xavier-Verdict-of-Light.zip"
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Verdict-of-Light.zip",
+          "head_url": "/Heads/Xavier-Verdict-of-Light.png"
         },
         {
           "name": "Hardlight Artificer",
           "Portrait_url": "Xavier-Hardlight-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Beyond-the-Clouds-Xavier-Hardlight-Artificer.zip"
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Hardlight-Artificer.zip",
+          "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
         },
         {
           "name": "Lightwave Artificer Painted 01",
           "Portrait_url": "Xavier-Lightwave-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Beyond-the-Clouds-Xavier-Lightwave-Artificer-Painted-01.zip"
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Lightwave-Artificer-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Holotech Artificer",
           "Portrait_url": "Xavier-Holotech-Artificer.png",
           "Splash_url": "Xavier - Holotech Artificer.jpg",
-          "script": "Xavier-Beyond-the-Clouds-Xavier-Holotech-Artificer.zip"
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Holotech-Artificer.zip",
+          "head_url": "/Heads/Xavier-Holotech-Artificer.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
     },
     {
       "name": "Starlight",
@@ -147,15 +165,18 @@
           "name": "Lightwave Artificer Painted 01",
           "Portrait_url": "Xavier-Lightwave-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Lightwave-Artificer-Skin-05-Lightwave-Artificer-Painted-01.zip"
+          "script": "Xavier-Lightwave-Artificer-Skin-05-Lightwave-Artificer-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Holotech Artificer",
           "Portrait_url": "Xavier-Holotech-Artificer.png",
           "Splash_url": "Xavier - Holotech Artificer.jpg",
-          "script": "Xavier-Lightwave-Artificer-Skin-05-Holotech-Artificer.zip"
+          "script": "Xavier-Lightwave-Artificer-Skin-05-Holotech-Artificer.zip",
+          "head_url": "/Heads/Xavier-Holotech-Artificer.png"
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

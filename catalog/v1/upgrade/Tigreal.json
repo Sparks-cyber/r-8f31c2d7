@@ -17,33 +17,39 @@
           "name": "Fallen Guard",
           "Portrait_url": "Tigreal-Fallen-Guard.png",
           "Splash_url": "Tigreal-Fallen-Guard.png",
-          "script": "Tigreal-Dark-Guardian-Fallen-Guard.zip"
+          "script": "Tigreal-Dark-Guardian-Fallen-Guard.zip",
+          "head_url": "/Heads/Tigreal-Fallen-Guard.png"
         },
         {
           "name": "Wyrmslayer",
           "Portrait_url": "Tigreal-Wyrmslayer.png",
           "Splash_url": "Tigreal-Wyrmslayer.png",
-          "script": "Tigreal-Dark-Guardian-Wyrmslayer.zip"
+          "script": "Tigreal-Dark-Guardian-Wyrmslayer.zip",
+          "head_url": "/Heads/Tigreal-Wyrmslayer.png"
         },
         {
           "name": "Lightborn - Defender",
           "Portrait_url": "Tigreal-Lightborn-Defender.png",
           "Splash_url": "Tigreal-Lightborn-Defender.png",
-          "script": "Tigreal-Dark-Guardian-Lightborn-Defender.zip"
+          "script": "Tigreal-Dark-Guardian-Lightborn-Defender.zip",
+          "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
         },
         {
           "name": "Galactic Marshal",
           "Portrait_url": "Tigreal-Galactic-Marshal.png",
           "Splash_url": "Tigreal-Galactic-Marshal.png",
-          "script": "Tigreal-Dark-Guardian-Galactic-Marshal.zip"
+          "script": "Tigreal-Dark-Guardian-Galactic-Marshal.zip",
+          "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
         },
         {
           "name": "Fallen Dominator",
           "Portrait_url": "Tigreal-Fallen-Dominator.png",
           "Splash_url": "Tigreal - Fallen Dominator.jpg",
-          "script": "Tigreal-Dark-Guardian-Fallen-Dominator.zip"
+          "script": "Tigreal-Dark-Guardian-Fallen-Dominator.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Dark-Guardian.png"
     },
     {
       "name": "Elite",
@@ -59,39 +65,46 @@
           "name": "Dark Guardian",
           "Portrait_url": "Tigreal-Dark-Guardian.png",
           "Splash_url": "Tigreal-Dark-Guardian.png",
-          "script": "Tigreal-Fallen-Guard-Dark-Guardian.zip"
+          "script": "Tigreal-Fallen-Guard-Dark-Guardian.zip",
+          "head_url": "/Heads/Tigreal-Dark-Guardian.png"
         },
         {
           "name": "Wyrmslayer",
           "Portrait_url": "Tigreal-Wyrmslayer.png",
           "Splash_url": "Tigreal-Wyrmslayer.png",
-          "script": "Tigreal-Fallen-Guard-Wyrmslayer.zip"
+          "script": "Tigreal-Fallen-Guard-Wyrmslayer.zip",
+          "head_url": "/Heads/Tigreal-Wyrmslayer.png"
         },
         {
           "name": "Lightborn - Defender",
           "Portrait_url": "Tigreal-Lightborn-Defender.png",
           "Splash_url": "Tigreal-Lightborn-Defender.png",
-          "script": "Tigreal-Fallen-Guard-Lightborn-Defender.zip"
+          "script": "Tigreal-Fallen-Guard-Lightborn-Defender.zip",
+          "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
         },
         {
           "name": "Gold Baron",
           "Portrait_url": "Tigreal-Gold-Baron.png",
           "Splash_url": "Tigreal-Gold-Baron.png",
-          "script": "Tigreal-Fallen-Guard-Gold-Baron.zip"
+          "script": "Tigreal-Fallen-Guard-Gold-Baron.zip",
+          "head_url": "/Heads/Tigreal-Gold-Baron.png"
         },
         {
           "name": "Galactic Marshal",
           "Portrait_url": "Tigreal-Galactic-Marshal.png",
           "Splash_url": "Tigreal-Galactic-Marshal.png",
-          "script": "Tigreal-Fallen-Guard-Galactic-Marshal.zip"
+          "script": "Tigreal-Fallen-Guard-Galactic-Marshal.zip",
+          "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
         },
         {
           "name": "Pasha of Justice",
           "Portrait_url": "Tigreal-Pasha-of-Justice.png",
           "Splash_url": "Tigreal-Pasha-of-Justice.png",
-          "script": "Tigreal-Fallen-Guard-Pasha-of-Justice.zip"
+          "script": "Tigreal-Fallen-Guard-Pasha-of-Justice.zip",
+          "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Fallen-Guard.png"
     },
     {
       "name": "Season",
@@ -107,45 +120,53 @@
           "name": "Dark Guardian",
           "Portrait_url": "Tigreal-Dark-Guardian.png",
           "Splash_url": "Tigreal-Dark-Guardian.png",
-          "script": "Tigreal-Wyrmslayer-Dark-Guardian.zip"
+          "script": "Tigreal-Wyrmslayer-Dark-Guardian.zip",
+          "head_url": "/Heads/Tigreal-Dark-Guardian.png"
         },
         {
           "name": "Fallen Guard",
           "Portrait_url": "Tigreal-Fallen-Guard.png",
           "Splash_url": "Tigreal-Fallen-Guard.png",
-          "script": "Tigreal-Wyrmslayer-Fallen-Guard.zip"
+          "script": "Tigreal-Wyrmslayer-Fallen-Guard.zip",
+          "head_url": "/Heads/Tigreal-Fallen-Guard.png"
         },
         {
           "name": "Lightborn - Defender",
           "Portrait_url": "Tigreal-Lightborn-Defender.png",
           "Splash_url": "Tigreal-Lightborn-Defender.png",
-          "script": "Tigreal-Wyrmslayer-Lightborn-Defender.zip"
+          "script": "Tigreal-Wyrmslayer-Lightborn-Defender.zip",
+          "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
         },
         {
           "name": "Gold Baron",
           "Portrait_url": "Tigreal-Gold-Baron.png",
           "Splash_url": "Tigreal-Gold-Baron.png",
-          "script": "Tigreal-Wyrmslayer-Gold-Baron.zip"
+          "script": "Tigreal-Wyrmslayer-Gold-Baron.zip",
+          "head_url": "/Heads/Tigreal-Gold-Baron.png"
         },
         {
           "name": "Galactic Marshal",
           "Portrait_url": "Tigreal-Galactic-Marshal.png",
           "Splash_url": "Tigreal-Galactic-Marshal.png",
-          "script": "Tigreal-Wyrmslayer-Galactic-Marshal.zip"
+          "script": "Tigreal-Wyrmslayer-Galactic-Marshal.zip",
+          "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
         },
         {
           "name": "Pasha of Justice",
           "Portrait_url": "Tigreal-Pasha-of-Justice.png",
           "Splash_url": "Tigreal-Pasha-of-Justice.png",
-          "script": "Tigreal-Wyrmslayer-Pasha-of-Justice.zip"
+          "script": "Tigreal-Wyrmslayer-Pasha-of-Justice.zip",
+          "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
         },
         {
           "name": "Fallen Dominator",
           "Portrait_url": "Tigreal-Fallen-Dominator.png",
           "Splash_url": "Tigreal - Fallen Dominator.jpg",
-          "script": "Tigreal-Wyrmslayer-Fallen-Dominator.zip"
+          "script": "Tigreal-Wyrmslayer-Fallen-Dominator.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Wyrmslayer.png"
     },
     {
       "name": "Lightborn",
@@ -161,45 +182,53 @@
           "name": "Dark Guardian",
           "Portrait_url": "Tigreal-Dark-Guardian.png",
           "Splash_url": "Tigreal-Dark-Guardian.png",
-          "script": "Tigreal-Lightborn-Defender-Dark-Guardian.zip"
+          "script": "Tigreal-Lightborn-Defender-Dark-Guardian.zip",
+          "head_url": "/Heads/Tigreal-Dark-Guardian.png"
         },
         {
           "name": "Fallen Guard",
           "Portrait_url": "Tigreal-Fallen-Guard.png",
           "Splash_url": "Tigreal-Fallen-Guard.png",
-          "script": "Tigreal-Lightborn-Defender-Fallen-Guard.zip"
+          "script": "Tigreal-Lightborn-Defender-Fallen-Guard.zip",
+          "head_url": "/Heads/Tigreal-Fallen-Guard.png"
         },
         {
           "name": "Wyrmslayer",
           "Portrait_url": "Tigreal-Wyrmslayer.png",
           "Splash_url": "Tigreal-Wyrmslayer.png",
-          "script": "Tigreal-Lightborn-Defender-Wyrmslayer.zip"
+          "script": "Tigreal-Lightborn-Defender-Wyrmslayer.zip",
+          "head_url": "/Heads/Tigreal-Wyrmslayer.png"
         },
         {
           "name": "Gold Baron",
           "Portrait_url": "Tigreal-Gold-Baron.png",
           "Splash_url": "Tigreal-Gold-Baron.png",
-          "script": "Tigreal-Lightborn-Defender-Gold-Baron.zip"
+          "script": "Tigreal-Lightborn-Defender-Gold-Baron.zip",
+          "head_url": "/Heads/Tigreal-Gold-Baron.png"
         },
         {
           "name": "Galactic Marshal",
           "Portrait_url": "Tigreal-Galactic-Marshal.png",
           "Splash_url": "Tigreal-Galactic-Marshal.png",
-          "script": "Tigreal-Lightborn-Defender-Galactic-Marshal.zip"
+          "script": "Tigreal-Lightborn-Defender-Galactic-Marshal.zip",
+          "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
         },
         {
           "name": "Pasha of Justice",
           "Portrait_url": "Tigreal-Pasha-of-Justice.png",
           "Splash_url": "Tigreal-Pasha-of-Justice.png",
-          "script": "Tigreal-Lightborn-Defender-Pasha-of-Justice.zip"
+          "script": "Tigreal-Lightborn-Defender-Pasha-of-Justice.zip",
+          "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
         },
         {
           "name": "Fallen Dominator",
           "Portrait_url": "Tigreal-Fallen-Dominator.png",
           "Splash_url": "Tigreal - Fallen Dominator.jpg",
-          "script": "Tigreal-Lightborn-Defender-Fallen-Dominator.zip"
+          "script": "Tigreal-Lightborn-Defender-Fallen-Dominator.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
     },
     {
       "name": "Special",
@@ -215,39 +244,46 @@
           "name": "Fallen Guard",
           "Portrait_url": "Tigreal-Fallen-Guard.png",
           "Splash_url": "Tigreal-Fallen-Guard.png",
-          "script": "Tigreal-Gold-Baron-Fallen-Guard.zip"
+          "script": "Tigreal-Gold-Baron-Fallen-Guard.zip",
+          "head_url": "/Heads/Tigreal-Fallen-Guard.png"
         },
         {
           "name": "Wyrmslayer",
           "Portrait_url": "Tigreal-Wyrmslayer.png",
           "Splash_url": "Tigreal-Wyrmslayer.png",
-          "script": "Tigreal-Gold-Baron-Wyrmslayer.zip"
+          "script": "Tigreal-Gold-Baron-Wyrmslayer.zip",
+          "head_url": "/Heads/Tigreal-Wyrmslayer.png"
         },
         {
           "name": "Lightborn - Defender",
           "Portrait_url": "Tigreal-Lightborn-Defender.png",
           "Splash_url": "Tigreal-Lightborn-Defender.png",
-          "script": "Tigreal-Gold-Baron-Lightborn-Defender.zip"
+          "script": "Tigreal-Gold-Baron-Lightborn-Defender.zip",
+          "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
         },
         {
           "name": "Galactic Marshal",
           "Portrait_url": "Tigreal-Galactic-Marshal.png",
           "Splash_url": "Tigreal-Galactic-Marshal.png",
-          "script": "Tigreal-Gold-Baron-Galactic-Marshal.zip"
+          "script": "Tigreal-Gold-Baron-Galactic-Marshal.zip",
+          "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
         },
         {
           "name": "Pasha of Justice",
           "Portrait_url": "Tigreal-Pasha-of-Justice.png",
           "Splash_url": "Tigreal-Pasha-of-Justice.png",
-          "script": "Tigreal-Gold-Baron-Pasha-of-Justice.zip"
+          "script": "Tigreal-Gold-Baron-Pasha-of-Justice.zip",
+          "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
         },
         {
           "name": "Fallen Dominator",
           "Portrait_url": "Tigreal-Fallen-Dominator.png",
           "Splash_url": "Tigreal - Fallen Dominator.jpg",
-          "script": "Tigreal-Gold-Baron-Fallen-Dominator.zip"
+          "script": "Tigreal-Gold-Baron-Fallen-Dominator.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Gold-Baron.png"
     },
     {
       "name": "Starlight",
@@ -263,45 +299,53 @@
           "name": "Dark Guardian",
           "Portrait_url": "Tigreal-Dark-Guardian.png",
           "Splash_url": "Tigreal-Dark-Guardian.png",
-          "script": "Tigreal-Galactic-Marshal-Dark-Guardian.zip"
+          "script": "Tigreal-Galactic-Marshal-Dark-Guardian.zip",
+          "head_url": "/Heads/Tigreal-Dark-Guardian.png"
         },
         {
           "name": "Fallen Guard",
           "Portrait_url": "Tigreal-Fallen-Guard.png",
           "Splash_url": "Tigreal-Fallen-Guard.png",
-          "script": "Tigreal-Galactic-Marshal-Fallen-Guard.zip"
+          "script": "Tigreal-Galactic-Marshal-Fallen-Guard.zip",
+          "head_url": "/Heads/Tigreal-Fallen-Guard.png"
         },
         {
           "name": "Wyrmslayer",
           "Portrait_url": "Tigreal-Wyrmslayer.png",
           "Splash_url": "Tigreal-Wyrmslayer.png",
-          "script": "Tigreal-Galactic-Marshal-Wyrmslayer.zip"
+          "script": "Tigreal-Galactic-Marshal-Wyrmslayer.zip",
+          "head_url": "/Heads/Tigreal-Wyrmslayer.png"
         },
         {
           "name": "Lightborn - Defender",
           "Portrait_url": "Tigreal-Lightborn-Defender.png",
           "Splash_url": "Tigreal-Lightborn-Defender.png",
-          "script": "Tigreal-Galactic-Marshal-Lightborn-Defender.zip"
+          "script": "Tigreal-Galactic-Marshal-Lightborn-Defender.zip",
+          "head_url": "/Heads/Tigreal-Lightborn-Defender.png"
         },
         {
           "name": "Gold Baron",
           "Portrait_url": "Tigreal-Gold-Baron.png",
           "Splash_url": "Tigreal-Gold-Baron.png",
-          "script": "Tigreal-Galactic-Marshal-Gold-Baron.zip"
+          "script": "Tigreal-Galactic-Marshal-Gold-Baron.zip",
+          "head_url": "/Heads/Tigreal-Gold-Baron.png"
         },
         {
           "name": "Pasha of Justice",
           "Portrait_url": "Tigreal-Pasha-of-Justice.png",
           "Splash_url": "Tigreal-Pasha-of-Justice.png",
-          "script": "Tigreal-Galactic-Marshal-Pasha-of-Justice.zip"
+          "script": "Tigreal-Galactic-Marshal-Pasha-of-Justice.zip",
+          "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
         },
         {
           "name": "Fallen Dominator",
           "Portrait_url": "Tigreal-Fallen-Dominator.png",
           "Splash_url": "Tigreal - Fallen Dominator.jpg",
-          "script": "Tigreal-Galactic-Marshal-Fallen-Dominator.zip"
+          "script": "Tigreal-Galactic-Marshal-Fallen-Dominator.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
     },
     {
       "name": "Special",
@@ -317,39 +361,46 @@
           "name": "Dark Guardian",
           "Portrait_url": "Tigreal-Dark-Guardian.png",
           "Splash_url": "Tigreal-Dark-Guardian.png",
-          "script": "Tigreal-Pasha-of-Justice-Dark-Guardian.zip"
+          "script": "Tigreal-Pasha-of-Justice-Dark-Guardian.zip",
+          "head_url": "/Heads/Tigreal-Dark-Guardian.png"
         },
         {
           "name": "Fallen Guard",
           "Portrait_url": "Tigreal-Fallen-Guard.png",
           "Splash_url": "Tigreal-Fallen-Guard.png",
-          "script": "Tigreal-Pasha-of-Justice-Fallen-Guard.zip"
+          "script": "Tigreal-Pasha-of-Justice-Fallen-Guard.zip",
+          "head_url": "/Heads/Tigreal-Fallen-Guard.png"
         },
         {
           "name": "Wyrmslayer",
           "Portrait_url": "Tigreal-Wyrmslayer.png",
           "Splash_url": "Tigreal-Wyrmslayer.png",
-          "script": "Tigreal-Pasha-of-Justice-Wyrmslayer.zip"
+          "script": "Tigreal-Pasha-of-Justice-Wyrmslayer.zip",
+          "head_url": "/Heads/Tigreal-Wyrmslayer.png"
         },
         {
           "name": "Gold Baron",
           "Portrait_url": "Tigreal-Gold-Baron.png",
           "Splash_url": "Tigreal-Gold-Baron.png",
-          "script": "Tigreal-Pasha-of-Justice-Gold-Baron.zip"
+          "script": "Tigreal-Pasha-of-Justice-Gold-Baron.zip",
+          "head_url": "/Heads/Tigreal-Gold-Baron.png"
         },
         {
           "name": "Galactic Marshal",
           "Portrait_url": "Tigreal-Galactic-Marshal.png",
           "Splash_url": "Tigreal-Galactic-Marshal.png",
-          "script": "Tigreal-Pasha-of-Justice-Galactic-Marshal.zip"
+          "script": "Tigreal-Pasha-of-Justice-Galactic-Marshal.zip",
+          "head_url": "/Heads/Tigreal-Galactic-Marshal.png"
         },
         {
           "name": "Fallen Dominator",
           "Portrait_url": "Tigreal-Fallen-Dominator.png",
           "Splash_url": "Tigreal - Fallen Dominator.jpg",
-          "script": "Tigreal-Pasha-of-Justice-Fallen-Dominator.zip"
+          "script": "Tigreal-Pasha-of-Justice-Fallen-Dominator.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Tigreal-Pasha-of-Justice.png"
     }
   ]
 }

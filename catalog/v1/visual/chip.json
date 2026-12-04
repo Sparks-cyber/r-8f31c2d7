@@ -9,7 +9,8 @@
       "skin_name": "Phase Technician",
       "splash_file": "Chip-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Nexus Engineer",
       "splash_file": "Chip-Nexus-Engineer.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Chip-Nexus-Engineer.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Badlands Hiatus",
       "splash_file": "Chip-Badlands-Hiatus.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Chip-Badlands-Hiatus.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Player One",
       "splash_file": "Chip-Player-One.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Chip-Player-One.png"
     }
   ],
   "hero": {

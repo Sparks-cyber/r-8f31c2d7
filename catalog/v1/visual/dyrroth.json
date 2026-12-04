@@ -9,7 +9,8 @@
       "skin_name": "Prince of the Abyss",
       "splash_file": "Dyrroth-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Scalebore",
       "splash_file": "Dyrroth-Scalebore.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Dyrroth-Scalebore.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Orochi Chris",
       "splash_file": "Dyrroth-Orochi-Chris.png",
       "tag_id": "kof",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Dyrroth-Orochi-Chris.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Ruins Scavenger",
       "splash_file": "Dyrroth-Ruins-Scavenger.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Dyrroth-Ruins-Scavenger.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "V.E.N.O.M. Cobra",
       "splash_file": "Dyrroth-V-E-N-O-M-Cobra.png",
       "tag_id": "venom",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Dyrroth-V-E-N-O-M-Cobra.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Naraka Flame",
       "splash_file": "Dyrroth-Naraka-Flame.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Dyrroth-Naraka-Flame.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Gon",
       "splash_file": "Dyrroth-Gon.png",
       "tag_id": "hunter-x-hunter",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Dyrroth-Gon.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Guile (Outfit 2)",
       "splash_file": "Dyrroth-Guile.png",
       "tag_id": "street-fighter",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Guile (Outfit 1)",
       "splash_file": "Dyrroth-Guile-Outfit-1.png",
       "tag_id": "painted",
-      "tier": "Unknown"
+      "tier": "Unknown",
+      "head_url": "/Heads/Dyrroth-Guile-Outfit-1.png"
     }
   ],
   "hero": {

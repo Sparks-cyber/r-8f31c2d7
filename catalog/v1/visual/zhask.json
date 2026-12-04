@@ -9,7 +9,8 @@
       "skin_name": "The King of Swarms",
       "splash_file": "Zhask-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Crystallized Predator",
       "splash_file": "Zhask-Crystallized-Predator.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Zhask-Crystallized-Predator.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Bone Flamen",
       "splash_file": "Zhask-Bone-Flamen.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Zhask-Bone-Flamen.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Cancer",
       "splash_file": "Zhask-Cancer.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Zhask-Cancer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Extraterrestrial",
       "splash_file": "Zhask-Extraterrestrial.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zhask-Extraterrestrial.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Death's Shadow",
       "splash_file": "Zhask-Death-s-Shadow.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zhask-Death-s-Shadow.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Death's Harbinger",
       "splash_file": "Zhask-Death-s-Harbinger.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Zhask-Death-s-Harbinger.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Terrant Deviant",
       "splash_file": "Zhask-Terrant-Deviant.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Death's Omen",
       "splash_file": "Zhask - Death's Omen.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Zhask-Death-s-Omen.png"
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Cosmic Wayfinder",
       "splash_file": "Nolan-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Voidwalker",
       "splash_file": "Nolan-Voidwalker.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Nolan-Voidwalker.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Fashion Mogul",
       "splash_file": "Nolan-Fashion-Mogul.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Nolan-Fashion-Mogul.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "The Navigator",
       "splash_file": "Nolan-The-Navigator.png",
       "tag_id": "nexus-sea",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Nolan-The-Navigator.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Spectral Strider",
       "splash_file": "Nolan-Spectral-Strider.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Nolan-Spectral-Strider.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Fashion Tycoon",
       "splash_file": "Nolan-Fashion-Tycoon.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Nolan-Fashion-Tycoon.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Fashion Magnate",
       "splash_file": "Nolan-Fashion-Magnate.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Nolan-Fashion-Magnate.png"
     }
   ],
   "hero": {

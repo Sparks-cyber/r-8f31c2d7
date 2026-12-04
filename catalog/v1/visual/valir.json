@@ -9,7 +9,8 @@
       "skin_name": "Son of Flames",
       "splash_file": "Valir-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Pale Flame",
       "splash_file": "Valir-Pale-Flame.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Valir-Pale-Flame.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Shikigami Sumonner",
       "splash_file": "Valir-Shikigami-Sumonner.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Dictator",
       "splash_file": "Valir-Dictator.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Valir-Dictator.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Draconic Flame",
       "splash_file": "Valir-Draconic-Flame.png",
       "tag_id": "dragon-tamer",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Valir-Draconic-Flame.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Demonlord",
       "splash_file": "Valir-Demonlord.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Valir-Demonlord.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Infernal Blaze",
       "splash_file": "Valir-Infernal-Blaze.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Valir-Infernal-Blaze.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Phoenix Ikki",
       "splash_file": "Valir-Phoenix-Ikki.png",
       "tag_id": "saint-seiya",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Valir-Phoenix-Ikki.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Leo Ikki",
       "splash_file": "Valir-Leo-Ikki.png",
       "tag_id": "saint-seiya",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Valir-Leo-Ikki.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Arcane Seeker",
       "splash_file": "Valir-Arcane-Seeker.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Valir-Arcane-Seeker.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Kyo Kusanagi",
       "splash_file": "Valir-Kyo-Kusanagi.png",
       "tag_id": "kof",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Ember Glaze",
       "splash_file": "Valir-Ember-Glaze.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Shikigami Envoy",
       "splash_file": "Valir-Shikigami-Envoy.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

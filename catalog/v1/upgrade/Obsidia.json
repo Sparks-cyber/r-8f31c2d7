@@ -15,9 +15,11 @@
           "name": "Imperatrix Arashi",
           "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
           "Splash_url": "Obsidia-Imperatrix-Arashi.png",
-          "script": "Obsidia-Undying-Remnants-Imperatrix-Arashi.zip"
+          "script": "Obsidia-Undying-Remnants-Imperatrix-Arashi.zip",
+          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Obsidia-Undying-Remnants.png"
     },
     {
       "name": "The Aspirants",
@@ -33,9 +35,11 @@
           "name": "Undying Remnants",
           "Portrait_url": "Obsidia-Undying-Remnants.png",
           "Splash_url": "Obsidia-Undying-Remnants.png",
-          "script": "Obsidia-Imperatrix-Arashi-Undying-Remnants.zip"
+          "script": "Obsidia-Imperatrix-Arashi-Undying-Remnants.zip",
+          "head_url": "/Heads/Obsidia-Undying-Remnants.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
     }
   ]
 }

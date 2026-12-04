@@ -9,7 +9,8 @@
       "skin_name": "Star Rebel",
       "splash_file": "Novaria-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Void Star",
       "splash_file": "Novaria-Void-Star.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Novaria-Void-Star.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Sugar Glaze",
       "splash_file": "Novaria-Sugar-Glaze.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Novaria-Sugar-Glaze.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Dragonsworn",
       "splash_file": "Novaria-Dragonsworn.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Novaria-Dragonsworn.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Lunar Scion",
       "splash_file": "Novaria-Lunar-Scion.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Novaria-Lunar-Scion.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Aqua Glaze",
       "splash_file": "Novaria-Aqua-Glaze.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Novaria-Aqua-Glaze.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Honey Glaze",
       "splash_file": "Novaria-Honey-Glaze.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Novaria-Honey-Glaze.png"
     }
   ],
   "hero": {

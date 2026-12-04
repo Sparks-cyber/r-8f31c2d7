@@ -9,7 +9,8 @@
       "skin_name": "Panda Warrior",
       "splash_file": "Akai-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Summer Party",
       "splash_file": "Akai-Summer-Party.png",
       "tag_id": "summer",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Akai-Summer-Party.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Monk",
       "splash_file": "Akai-Monk.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Akai-Monk.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Akazonae Samurai",
       "splash_file": "Akai-Akazonae-Samurai.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Akai-Akazonae-Samurai.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Imperial Assassin",
       "splash_file": "Akai-Imperial-Assassin.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Akai-Imperial-Assassin.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Stream Recluse",
       "splash_file": "Akai-Stream-Recluse.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Akai-Stream-Recluse.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Street Enforcer",
       "splash_file": "Akai-Street-Enforcer.png",
       "tag_id": "s19",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Akai-Street-Enforcer.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Kung Fu Panda",
       "splash_file": "Akai-Kung-Fu-Panda.png",
       "tag_id": "kung-fu-panda",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Akai-Kung-Fu-Panda.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Pumpkin Brawler",
       "splash_file": "Akai-Pumpkin-Brawler.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Akai-Pumpkin-Brawler.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Marvelous Maestro",
       "splash_file": "Akai-Marvelous-Maestro.png",
       "tag_id": "8th-anniversary",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Akai-Marvelous-Maestro.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Kung Fu Monk",
       "splash_file": "Akai - Kung Fu Monk.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

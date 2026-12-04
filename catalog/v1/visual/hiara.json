@@ -9,7 +9,8 @@
       "skin_name": "Fallen Scarlet",
       "splash_file": "Hiara-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Gilded Embers",
       "splash_file": "Hiara-Gilded-Embers.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hiara-Gilded-Embers.png"
     }
   ],
   "hero": {

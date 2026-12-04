@@ -9,7 +9,8 @@
       "skin_name": "Desert Scimitar",
       "splash_file": "Khaleed-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Prince of Sand",
       "splash_file": "Khaleed-Prince-of-Sand.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Khaleed-Prince-of-Sand.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Crescent Scimitar",
       "splash_file": "Khaleed-Crescent-Scimitar.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Khaleed-Crescent-Scimitar.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Wave Strider",
       "splash_file": "Khaleed-Wave-Strider.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Khaleed-Wave-Strider.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Desert Salamander",
       "splash_file": "Khaleed-Desert-Salamander.png",
       "tag_id": "s36",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Khaleed-Desert-Salamander.png"
     }
   ],
   "hero": {

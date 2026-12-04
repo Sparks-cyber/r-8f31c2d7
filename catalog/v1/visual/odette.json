@@ -9,7 +9,8 @@
       "skin_name": "Swan Princess",
       "splash_file": "Odette-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Black Swan",
       "splash_file": "Odette-Black-Swan.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Odette-Black-Swan.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Christmas Carnival",
       "splash_file": "Odette-Christmas-Carnival.png",
       "tag_id": "christmas",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Odette-Christmas-Carnival.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Mermaid Princess",
       "splash_file": "Odette-Mermaid-Princess.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Odette-Mermaid-Princess.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Butterfly Goddess",
       "splash_file": "Odette-Butterfly-Goddess.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Odette-Butterfly-Goddess.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Virgo",
       "splash_file": "Odette-Virgo.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Odette-Virgo.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Auspicious Charm",
       "splash_file": "Odette-Auspicious-Charm.png",
       "tag_id": "lunar-fest",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Odette-Auspicious-Charm.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Sage of the Currents",
       "splash_file": "Odette-Sage-of-the-Currents.png",
       "tag_id": "create",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Odette-Sage-of-the-Currents.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Wisdom of the Stars",
       "splash_file": "Odette-Wisdom-of-the-Stars.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Odette-Wisdom-of-the-Stars.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Song of Devotion",
       "splash_file": "Odette-Song-of-Devotion.png",
       "tag_id": "special",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Odette-Song-of-Devotion.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Butterfly Faerie",
       "splash_file": "Odette-Butterfly-Faerie.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Odette-Butterfly-Faerie.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Wisdom of Hearts",
       "splash_file": "Odette-Wisdom-of-Hearts.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Odette-Wisdom-of-Hearts.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Wisdom of Devotion",
       "splash_file": "Odette - Wisdom of Devotion.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Odette-Wisdom-of-Devotion.png"
     }
   ],
   "hero": {

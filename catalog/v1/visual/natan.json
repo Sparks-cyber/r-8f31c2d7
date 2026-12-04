@@ -9,7 +9,8 @@
       "skin_name": "Spacetime Walker",
       "splash_file": "Natan-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Time Wielder",
       "splash_file": "Natan-Time-Wielder.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Natan-Time-Wielder.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Chaos Hunter",
       "splash_file": "Natan-Chaos-Hunter.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Natan-Chaos-Hunter.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Captain Chrono",
       "splash_file": "Natan-Captain-Chrono.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Natan-Captain-Chrono.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Tidal Lord",
       "splash_file": "Natan-Tidal-Lord.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Natan-Tidal-Lord.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Temporal Vortex",
       "splash_file": "Natan-Temporal-Vortex.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Natan-Temporal-Vortex.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Archon of Knowledge",
       "splash_file": "Natan-Archon-of-Knowledge.png",
       "tag_id": "elite",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Natan-Archon-of-Knowledge.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Sanguine Steward",
       "splash_file": "Natan-Sanguine-Steward.png",
       "tag_id": "elite",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Natan-Sanguine-Steward.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Tempus Admiral",
       "splash_file": "Natan-Tempus-Admiral.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Natan-Tempus-Admiral.png"
     }
   ],
   "hero": {

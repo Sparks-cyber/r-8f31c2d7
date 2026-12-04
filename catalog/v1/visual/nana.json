@@ -9,7 +9,8 @@
       "skin_name": "Sweet Leonin",
       "splash_file": "Nana-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Clockwork Maid",
       "splash_file": "Nana-Clockwork-Maid.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Nana-Clockwork-Maid.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Graveyard Party",
       "splash_file": "Nana-Graveyard-Party.png",
       "tag_id": "s1",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Nana-Graveyard-Party.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Slumber Party",
       "splash_file": "Nana-Slumber-Party.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Nana-Slumber-Party.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Wind Fairy",
       "splash_file": "Nana-Wind-Fairy.png",
       "tag_id": "mpl",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Nana-Wind-Fairy.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Mecha Baby",
       "splash_file": "Nana-Mecha-Baby.png",
       "tag_id": "epic",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Nana-Mecha-Baby.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Summer Fun",
       "splash_file": "Nana-Summer-Fun.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Nana-Summer-Fun.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Aqua Pura",
       "splash_file": "Nana-Aqua-Pura.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Nana-Aqua-Pura.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Cyclone Clash",
       "splash_file": "Nana-Cyclone-Clash.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Nana-Cyclone-Clash.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Mistbender Nana",
       "splash_file": "Nana-Mistbender-Nana.png",
       "tag_id": "mistbenders",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Nana-Mistbender-Nana.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Stardust Dreamer",
       "splash_file": "Nana-Stardust-Dreamer.png",
       "tag_id": "epic-10th",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Nana-Stardust-Dreamer.png"
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Desert Tyrant",
       "splash_file": "Khufra-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Desert Owl",
       "splash_file": "Khufra-Desert-Owl.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Khufra-Desert-Owl.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Apophis",
       "splash_file": "Khufra-Apophis.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Khufra-Apophis.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Gentleman Thief",
       "splash_file": "Khufra-Gentleman-Thief.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Khufra-Gentleman-Thief.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Volcanic Overlord",
       "splash_file": "Khufra-Volcanic-Overlord.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Khufra-Volcanic-Overlord.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Dreadful Clown",
       "splash_file": "Khufra-Dreadful-Clown.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Khufra-Dreadful-Clown.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Iron Hook",
       "splash_file": "Khufra-Iron-Hook.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Khufra-Iron-Hook.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Cursed Scroll",
       "splash_file": "Khufra-Cursed-Scroll.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Khufra-Cursed-Scroll.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Classic Crook",
       "splash_file": "Khufra - Classic Crook.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

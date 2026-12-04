@@ -15,9 +15,11 @@
           "name": "Sakura Haruno",
           "Portrait_url": "Kalea-Sakura-Haruno.png",
           "Splash_url": "Kalea-Sakura-Haruno.png",
-          "script": "Kalea-Shimmering-Waves-Sakura-Haruno.zip"
+          "script": "Kalea-Shimmering-Waves-Sakura-Haruno.zip",
+          "head_url": "/Heads/Kalea-Sakura-Haruno.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kalea-Shimmering-Waves.png"
     },
     {
       "name": "Naruto",
@@ -33,9 +35,11 @@
           "name": "Shimmering Waves",
           "Portrait_url": "Kalea-Shimmering-Waves.png",
           "Splash_url": "Kalea-Shimmering-Waves.png",
-          "script": "Kalea-Sakura-Haruno-Shimmering-Waves.zip"
+          "script": "Kalea-Sakura-Haruno-Shimmering-Waves.zip",
+          "head_url": "/Heads/Kalea-Shimmering-Waves.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kalea-Sakura-Haruno.png"
     }
   ]
 }

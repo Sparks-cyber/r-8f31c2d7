@@ -9,7 +9,8 @@
       "skin_name": "Hoverjet Outrider",
       "splash_file": "Kimmy-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Steam Researcher",
       "splash_file": "Kimmy-Steam-Researcher.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Kimmy-Steam-Researcher.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Bio Frontier",
       "splash_file": "Kimmy-Bio-Frontier.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kimmy-Bio-Frontier.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Astrocat",
       "splash_file": "Kimmy-Astrocat.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Kimmy-Astrocat.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Charge Leader",
       "splash_file": "Kimmy-Charge-Leader.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kimmy-Charge-Leader.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Frost Wing",
       "splash_file": "Kimmy-Frost-Wing.png",
       "tag_id": "dragon-tamer",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Kimmy-Frost-Wing.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "First Order Jet Trooper",
       "splash_file": "Kimmy-First-Order-Jet-Trooper.png",
       "tag_id": "star-wars",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Rising Nova",
       "splash_file": "Kimmy-Rising-Nova.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kimmy-Rising-Nova.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "High Seas Cadet",
       "splash_file": "Kimmy-High-Seas-Cadet.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Starbound Sentry",
       "splash_file": "Kimmy-Starbound-Sentry.png",
       "tag_id": "special",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Kimmy-Starbound-Sentry.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Detonated Fuse",
       "splash_file": "Kimmy - Detonated Fuse.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

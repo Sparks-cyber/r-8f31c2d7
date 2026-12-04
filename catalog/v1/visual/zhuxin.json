@@ -9,7 +9,8 @@
       "skin_name": "Beacon of Spirits",
       "splash_file": "Zhuxin-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Ethereal Serenity",
       "splash_file": "Zhuxin-Ethereal-Serenity.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Zhuxin-Ethereal-Serenity.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Emberwisp Mystic",
       "splash_file": "Zhuxin-Emberwisp-Mystic.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zhuxin-Emberwisp-Mystic.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "P.ACE Zhuxin",
       "splash_file": "Zhuxin-P-ACE-Zhuxin.png",
       "tag_id": "lightborn",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Zhuxin-P-ACE-Zhuxin.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Soulwisp Mystic",
       "splash_file": "Zhuxin-Soulwisp-Mystic.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Zhuxin-Soulwisp-Mystic.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Skywisp Mystic",
       "splash_file": "Zhuxin - Skywisp Mystic.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Zhuxin-Skywisp-Mystic.png"
     }
   ],
   "hero": {

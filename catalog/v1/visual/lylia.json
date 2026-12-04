@@ -9,7 +9,8 @@
       "skin_name": "Little Witch",
       "splash_file": "Lylia-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "School Idol",
       "splash_file": "Lylia-School-Idol.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lylia-School-Idol.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Star Student",
       "splash_file": "Lylia-Star-Student.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lylia-Star-Student.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Future Star",
       "splash_file": "Lylia-Future-Star.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lylia-Future-Star.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Haunted Doll",
       "splash_file": "Lylia-Haunted-Doll.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lylia-Haunted-Doll.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Neobeast Lylia",
       "splash_file": "Lylia-Neobeast-Lylia.png",
       "tag_id": "neobeasts",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Magitech Arsenal",
       "splash_file": "Lylia-Magitech-Arsenal.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lylia-Magitech-Arsenal.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Phantasmal Revelry",
       "splash_file": "Lylia-Phantasmal-Revelry.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Lylia-Phantasmal-Revelry.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Magitech Blaster",
       "splash_file": "Lylia-Magitech-Blaster.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Lylia-Magitech-Blaster.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Witchcrafter",
       "splash_file": "Lylia - Witchcrafter.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Magitech Ordnance",
       "splash_file": "Lylia - Magitech Ordnance.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Rogue Appraiser",
       "splash_file": "Fredrinn-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Regal Renegade",
       "splash_file": "Fredrinn-Regal-Renegade.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Fredrinn-Regal-Renegade.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Jewel Connoisseur",
       "splash_file": "Fredrinn-Jewel-Connoisseur.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Fredrinn-Jewel-Connoisseur.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Neobeast Fredrinn",
       "splash_file": "Fredrinn-Neobeast-Fredrinn.png",
       "tag_id": "neobeasts",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Fredrinn-Neobeast-Fredrinn.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "SPARKLE Fredrinn",
       "splash_file": "Fredrinn-SPARKLE-Fredrinn.png",
       "tag_id": "sparkle",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Fredrinn-SPARKLE-Fredrinn.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Royal Marshal",
       "splash_file": "Fredrinn-Royal-Marshal.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Fredrinn-Royal-Marshal.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Winter Marshal",
       "splash_file": "Fredrinn-Winter-Marshal.png",
       "tag_id": "painted",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Fredrinn-Winter-Marshal.png"
     }
   ],
   "hero": {

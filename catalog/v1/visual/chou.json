@@ -9,7 +9,8 @@
       "skin_name": "Kung Fu Boy",
       "splash_file": "Chou-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Hip-hop Boy",
       "splash_file": "Chou-Hip-hop-Boy.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Chou-Hip-hop-Boy.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Dragon Boy",
       "splash_file": "Chou-Dragon-Boy.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Chou-Dragon-Boy.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "King of Muay Thai",
       "splash_file": "Chou-King-of-Muay-Thai.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Furious Tiger",
       "splash_file": "Chou-Furious-Tiger.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Chou-Furious-Tiger.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Iori Yagami",
       "splash_file": "Chou-Iori-Yagami.png",
       "tag_id": "kof",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Iori-Yagami.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Go Ballistic",
       "splash_file": "Chou-Go-Ballistic.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Chou-Go-Ballistic.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Thunderfist",
       "splash_file": "Chou-Thunderfist.png",
       "tag_id": "dawning-stars",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Thunderfist.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "S.T.U.N. Chou",
       "splash_file": "Chou-S-T-U-N-Chou.png",
       "tag_id": "stun",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Dragon Shiryu",
       "splash_file": "Chou-Dragon-Shiryu.png",
       "tag_id": "saint-seiya",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Chou-Dragon-Shiryu.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Libra Shiryu",
       "splash_file": "Chou-Libra-Shiryu.png",
       "tag_id": "saint-seiya",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Libra-Shiryu.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "ECHO",
       "splash_file": "Chou-ECHO.png",
       "tag_id": "elite",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Chou-ECHO.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Ken (Outfit 1)",
       "splash_file": "Chou-Ken-Outfit-1.png",
       "tag_id": "painted",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Ken-Outfit-1.png"
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Ken (Outfit 2)",
       "splash_file": "Chou-Ken-Outfit-2.png",
       "tag_id": "street-fighter",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Ken-Outfit-2.png"
     },
     {
       "enabled": true,
@@ -149,7 +163,8 @@
       "skin_name": "Starforger's Glory",
       "splash_file": "Chou-Starforger-s-Glory.png",
       "tag_id": "10th-anniversary",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Chou-Starforger-s-Glory.png"
     },
     {
       "enabled": true,
@@ -159,7 +174,8 @@
       "skin_name": "Undefeated Champion",
       "splash_file": "Chou-Undefeated-Champion.png",
       "tag_id": "painted",
-      "tier": "Painted"
+      "tier": "Painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -169,7 +185,8 @@
       "skin_name": "Red Tiger",
       "splash_file": "Chou-Red-Tiger.png",
       "tag_id": "painted",
-      "tier": "Painted"
+      "tier": "Painted",
+      "head_url": null
     }
   ],
   "hero": {

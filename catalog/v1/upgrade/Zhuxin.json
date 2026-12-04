@@ -15,15 +15,18 @@
           "name": "Emberwisp Mystic",
           "Portrait_url": "Zhuxin-Emberwisp-Mystic.png",
           "Splash_url": "Zhuxin-Emberwisp-Mystic.png",
-          "script": "Zhuxin-Ethereal-Serenity-Emberwisp-Mystic.zip"
+          "script": "Zhuxin-Ethereal-Serenity-Emberwisp-Mystic.zip",
+          "head_url": "/Heads/Zhuxin-Emberwisp-Mystic.png"
         },
         {
           "name": "Soulwisp Mystic Painted 02",
           "Portrait_url": "Zhuxin-Soulwisp-Mystic.png",
           "Splash_url": "Zhuxin-Emberwisp-Mystic.png",
-          "script": "Zhuxin-Ethereal-Serenity-Soulwisp-Mystic-Painted-02.zip"
+          "script": "Zhuxin-Ethereal-Serenity-Soulwisp-Mystic-Painted-02.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Zhuxin-Ethereal-Serenity.png"
     },
     {
       "name": "Starlight",
@@ -39,9 +42,11 @@
           "name": "Ethereal Serenity",
           "Portrait_url": "Zhuxin-Ethereal-Serenity.png",
           "Splash_url": "Zhuxin-Ethereal-Serenity.png",
-          "script": "Zhuxin-Emberwisp-Mystic-Ethereal-Serenity.zip"
+          "script": "Zhuxin-Emberwisp-Mystic-Ethereal-Serenity.zip",
+          "head_url": "/Heads/Zhuxin-Ethereal-Serenity.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Zhuxin-Emberwisp-Mystic.png"
     },
     {
       "name": "Starlight",
@@ -57,9 +62,11 @@
           "name": "Skywisp Mystic",
           "Portrait_url": "Zhuxin-Skywisp-Mystic.png",
           "Splash_url": "Zhuxin - Skywisp Mystic.jpg",
-          "script": "Zhuxin-Soulwisp-Mystic-Skin-04-Skywisp-Mystic.zip"
+          "script": "Zhuxin-Soulwisp-Mystic-Skin-04-Skywisp-Mystic.zip",
+          "head_url": "/Heads/Zhuxin-Skywisp-Mystic.png"
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

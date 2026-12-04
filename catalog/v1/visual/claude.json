@@ -9,7 +9,8 @@
       "skin_name": "Master Thief",
       "splash_file": "Claude-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Golden Bullet",
       "splash_file": "Claude-Golden-Bullet.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Claude-Golden-Bullet.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Plunderous Pirate",
       "splash_file": "Claude-Plunderous-Pirate.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Claude-Plunderous-Pirate.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Mecha Dragon",
       "splash_file": "Claude-Mecha-Dragon.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Claude-Mecha-Dragon.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Summer Chill",
       "splash_file": "Claude-Summer-Chill.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Claude-Summer-Chill.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Christmas Carnival",
       "splash_file": "Claude-Christmas-Carnival.png",
       "tag_id": "christmas",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Claude-Christmas-Carnival.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Earth's Mightiest",
       "splash_file": "Claude-Earth-s-Mightiest.png",
       "tag_id": "msc-2021",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Blazing Trace",
       "splash_file": "Claude-Blazing-Trace.png",
       "tag_id": "blazing-bounties",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Claude-Blazing-Trace.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Bad Bro",
       "splash_file": "Claude-Bad-Bro.png",
       "tag_id": "sanrio-characters",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Claude-Bad-Bro.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Heart Aflame",
       "splash_file": "Claude-Heart-Aflame.png",
       "tag_id": "valentine",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Claude-Heart-Aflame.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Challenger's Spark",
       "splash_file": "Claude-Challenger-s-Spark.png",
       "tag_id": "m6",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Claude-Challenger-s-Spark.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Cosmic Blaze",
       "splash_file": "Claude-Cosmic-Blaze.png",
       "tag_id": "prime",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Claude-Cosmic-Blaze.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "MSC Mightiest",
       "splash_file": "Claude-MSC-Mightiest.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Challenger's Flare",
       "splash_file": "Claude - Challenger's Flare.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Claude-Challenger-s-Flare.png"
     },
     {
       "enabled": true,
@@ -149,7 +163,8 @@
       "skin_name": "Chill Summer",
       "splash_file": "Claude-Chill-Summer.png",
       "tag_id": "painted",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

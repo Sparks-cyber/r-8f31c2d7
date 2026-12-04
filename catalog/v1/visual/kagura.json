@@ -9,7 +9,8 @@
       "skin_name": "Onmyouji Master",
       "splash_file": "Kagura-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Flower Season",
       "splash_file": "Kagura-Flower-Season.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Kagura-Flower-Season.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Cherry Witch",
       "splash_file": "Kagura-Cherry-Witch.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kagura-Cherry-Witch.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Summer Festival",
       "splash_file": "Kagura-Summer-Festival.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kagura-Summer-Festival.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Dragon Maiden",
       "splash_file": "Kagura-Dragon-Maiden.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Kagura-Dragon-Maiden.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Rainy Walk",
       "splash_file": "Kagura-Rainy-Walk.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kagura-Rainy-Walk.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Water Lily",
       "splash_file": "Kagura-Water-Lily.png",
       "tag_id": "annual-starlight",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Kagura-Water-Lily.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Exorcist Kagura",
       "splash_file": "Kagura-Exorcist-Kagura.png",
       "tag_id": "exorcists",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Beyond the Clouds Kagura",
       "splash_file": "Kagura-Beyond-the-Clouds-Kagura.png",
       "tag_id": "beyond-the-clouds",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Jade Blossom",
       "splash_file": "Kagura-Jade-Blossom.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Kagura-Jade-Blossom.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Lady Parasol",
       "splash_file": "Kagura-Lady-Parasol.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Kagura-Lady-Parasol.png"
     },
     {
       "enabled": true,
@@ -129,7 +140,8 @@
       "skin_name": "Feast of Eternity",
       "splash_file": "Kagura-Feast-of-Eternity.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
     },
     {
       "enabled": true,
@@ -139,7 +151,8 @@
       "skin_name": "Amethyst Wizard",
       "splash_file": "Kagura-Amethyst-Wizard.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -149,7 +162,8 @@
       "skin_name": "Pink Summer Festival",
       "splash_file": "Kagura-Pink-Summer-Festival.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

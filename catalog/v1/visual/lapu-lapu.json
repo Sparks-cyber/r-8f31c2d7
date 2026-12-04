@@ -9,7 +9,8 @@
       "skin_name": "Courageous Blade",
       "splash_file": "Lapu-Lapu-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Ancestral Blade",
       "splash_file": "Lapu-Lapu-Ancestral-Blade.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lapu-Lapu-Ancestral-Blade.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Imperial Champion",
       "splash_file": "Lapu-Lapu-Imperial-Champion.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lapu-Lapu-Imperial-Champion.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Vulcan",
       "splash_file": "Lapu-Lapu-Vulcan.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lapu-Lapu-Vulcan.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Special Force",
       "splash_file": "Lapu-Lapu-Special-Force.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lapu-Lapu-Special-Force.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Son of the Wild",
       "splash_file": "Lapu-Lapu-Son-of-the-Wild.png",
       "tag_id": "s28",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lapu-Lapu-Son-of-the-Wild.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Adlaw's Chosen",
       "splash_file": "Lapu-Lapu-Adlaw-s-Chosen.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Lapu-Lapu-Adlaw-s-Chosen.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Aurora Gaming PH",
       "splash_file": "Lapu-Lapu-Aurora-Gaming-PH.png",
       "tag_id": "champion",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Lapu-Lapu-Aurora-Gaming-PH.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Imperial Soldier",
       "splash_file": "Lapu-Lapu-Imperial-Soldier.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

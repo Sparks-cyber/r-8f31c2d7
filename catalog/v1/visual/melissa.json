@@ -9,7 +9,8 @@
       "skin_name": "Cursed Needle",
       "splash_file": "Melissa-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Twinge Weaver",
       "splash_file": "Melissa-Twinge-Weaver.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Melissa-Twinge-Weaver.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Nobara Kugisaki",
       "splash_file": "Melissa-Nobara-Kugisaki.png",
       "tag_id": "jujutsu-kaisen",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Melissa-Nobara-Kugisaki.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Nightwalker",
       "splash_file": "Melissa-Nightwalker.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Melissa-Nightwalker.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "SPARKLE Melissa",
       "splash_file": "Melissa-SPARKLE-Melissa.png",
       "tag_id": "sparkle",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Melissa-SPARKLE-Melissa.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Umbra Bloom",
       "splash_file": "Melissa-Umbra-Bloom.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Melissa-Umbra-Bloom.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Cursewalker",
       "splash_file": "Melissa-Cursewalker.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Melissa-Cursewalker.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "SHIMMER Melissa",
       "splash_file": "Melissa - SHIMMER Melissa.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Melissa-SHIMMER-Melissa.png"
     }
   ],
   "hero": {

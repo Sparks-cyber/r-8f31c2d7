@@ -15,21 +15,25 @@
           "name": "Royal Protector",
           "Portrait_url": "Joy-Royal-Protector.png",
           "Splash_url": "Joy-Royal-Protector.png",
-          "script": "Joy-Feline-Ranger-Royal-Protector.zip"
+          "script": "Joy-Feline-Ranger-Royal-Protector.zip",
+          "head_url": "/Heads/Joy-Royal-Protector.png"
         },
         {
           "name": "Exostar Scout",
           "Portrait_url": "Joy-Exostar-Scout.png",
           "Splash_url": "Joy-Exostar-Scout.png",
-          "script": "Joy-Feline-Ranger-Exostar-Scout.zip"
+          "script": "Joy-Feline-Ranger-Exostar-Scout.zip",
+          "head_url": "/Heads/Joy-Exostar-Scout.png"
         },
         {
           "name": "Exostar Ranger",
           "Portrait_url": "Joy-Exostar-Ranger.png",
           "Splash_url": "Joy-Exostar-Ranger.png",
-          "script": "Joy-Feline-Ranger-Exostar-Ranger.zip"
+          "script": "Joy-Feline-Ranger-Exostar-Ranger.zip",
+          "head_url": "/Heads/Joy-Exostar-Ranger.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Joy-Feline-Ranger.png"
     },
     {
       "name": "Elite",
@@ -45,27 +49,32 @@
           "name": "Feline Ranger",
           "Portrait_url": "Joy-Feline-Ranger.png",
           "Splash_url": "Joy-Feline-Ranger.png",
-          "script": "Joy-Royal-Protector-Feline-Ranger.zip"
+          "script": "Joy-Royal-Protector-Feline-Ranger.zip",
+          "head_url": "/Heads/Joy-Feline-Ranger.png"
         },
         {
           "name": "Exostar Scout",
           "Portrait_url": "Joy-Exostar-Scout.png",
           "Splash_url": "Joy-Exostar-Scout.png",
-          "script": "Joy-Royal-Protector-Exostar-Scout.zip"
+          "script": "Joy-Royal-Protector-Exostar-Scout.zip",
+          "head_url": "/Heads/Joy-Exostar-Scout.png"
         },
         {
           "name": "Exostar Runner",
           "Portrait_url": "Joy-Exostar-Runner.png",
           "Splash_url": "Joy - Exostar Runner.jpg",
-          "script": "Joy-Royal-Protector-Exostar-Runner.zip"
+          "script": "Joy-Royal-Protector-Exostar-Runner.zip",
+          "head_url": "/Heads/Joy-Exostar-Runner.png"
         },
         {
           "name": "Exostar Ranger",
           "Portrait_url": "Joy-Exostar-Ranger.png",
           "Splash_url": "Joy-Exostar-Ranger.png",
-          "script": "Joy-Royal-Protector-Exostar-Ranger.zip"
+          "script": "Joy-Royal-Protector-Exostar-Ranger.zip",
+          "head_url": "/Heads/Joy-Exostar-Ranger.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Joy-Royal-Protector.png"
     },
     {
       "name": "Starlight",
@@ -81,15 +90,18 @@
           "name": "Feline Ranger",
           "Portrait_url": "Joy-Feline-Ranger.png",
           "Splash_url": "Joy-Feline-Ranger.png",
-          "script": "Joy-Exostar-Scout-Feline-Ranger.zip"
+          "script": "Joy-Exostar-Scout-Feline-Ranger.zip",
+          "head_url": "/Heads/Joy-Feline-Ranger.png"
         },
         {
           "name": "Royal Protector",
           "Portrait_url": "Joy-Royal-Protector.png",
           "Splash_url": "Joy-Royal-Protector.png",
-          "script": "Joy-Exostar-Scout-Royal-Protector.zip"
+          "script": "Joy-Exostar-Scout-Royal-Protector.zip",
+          "head_url": "/Heads/Joy-Royal-Protector.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Joy-Exostar-Scout.png"
     }
   ]
 }

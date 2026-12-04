@@ -9,7 +9,8 @@
       "skin_name": "Swamp Spirits",
       "splash_file": "Gloo-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Verdant Enchanter",
       "splash_file": "Gloo-Verdant-Enchanter.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Gloo-Verdant-Enchanter.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Jellyman",
       "splash_file": "Gloo-Jellyman.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Gloo-Jellyman.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Patrick",
       "splash_file": "Gloo-Patrick.png",
       "tag_id": "elite",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Gloo-Patrick.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Abominable Snowgloo",
       "splash_file": "Gloo-Abominable-Snowgloo.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Gloo-Abominable-Snowgloo.png"
     }
   ],
   "hero": {

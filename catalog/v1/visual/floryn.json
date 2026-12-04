@@ -9,7 +9,8 @@
       "skin_name": "The Budding Hope",
       "splash_file": "Floryn-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Springtide",
       "splash_file": "Floryn-Springtide.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Floryn-Springtide.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Fluffy Dream",
       "splash_file": "Floryn-Fluffy-Dream.png",
       "tag_id": "sanrio-characters",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Floryn-Fluffy-Dream.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Paw Power",
       "splash_file": "Floryn-Paw-Power.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Floryn-Paw-Power.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Yatai Waitress",
       "splash_file": "Floryn-Yatai-Waitress.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Floryn-Yatai-Waitress.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Melody of Light",
       "splash_file": "Floryn-Melody-of-Light.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Floryn-Melody-of-Light.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Herald of Autumn",
       "splash_file": "Floryn-Herald-of-Autumn.png",
       "tag_id": "legend",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Floryn-Herald-of-Autumn.png"
     }
   ],
   "hero": {

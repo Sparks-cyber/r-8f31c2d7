@@ -1,79 +1,85 @@
 {
-    "catalog_version": "2026.11.30.065921",
-    "data": [
-        {
-            "enabled": true,
-            "id": "suyou-backup",
-            "portrait_file": "Suyou-Default.png",
-            "script_file": "Suyou-Backup.zip",
-            "skin_name": "Mask of the Immortal",
-            "splash_file": "Suyou-Default.png",
-            "tag_id": null,
-            "tier": "Default"
-        },
-        {
-            "enabled": true,
-            "id": "suyou-venerated-vigilance",
-            "portrait_file": "Suyou-Venerated-Vigilance.png",
-            "script_file": "Suyou-Venerated-Vigilance.zip",
-            "skin_name": "Venerated Vigilance",
-            "splash_file": "Suyou-Venerated-Vigilance.png",
-            "tag_id": null,
-            "tier": "common"
-        },
-        {
-            "enabled": true,
-            "id": "suyou-sasuke-uchiha",
-            "portrait_file": "Suyou-Sasuke-Uchiha.png",
-            "script_file": "Suyou-Sasuke-Uchiha.zip",
-            "skin_name": "Sasuke Uchiha",
-            "splash_file": "Suyou-Sasuke-Uchiha.png",
-            "tag_id": "naruto-shippuden",
-            "tier": "grand"
-        },
-        {
-            "enabled": true,
-            "id": "suyou-frostblade-duelist",
-            "portrait_file": "Suyou-Frostblade-Duelist.png",
-            "script_file": "Suyou-Frostblade-Duelist.zip",
-            "skin_name": "Frostblade Duelist",
-            "splash_file": "Suyou-Frostblade-Duelist.png",
-            "tag_id": "starlight-star",
-            "tier": "exceptional"
-        },
-        {
-            "enabled": true,
-            "id": "suyou-frostblade-duelist-colour01",
-            "skin_name": "Frostblade Duelist",
-            "portrait_file": "Suyou-Frostblade-Duelist-Colour01.png",
-            "splash_file": "Suyou-Frostblade-Duelist-Colour01.png",
-            "tag_id": "painted",
-            "tier": "painted",
-            "script_file": "Suyou-Frostblade-Duelist-Colour01.zip",
-            "archive_revision": "5e37e434207b66c05674244ad2594e197294041bb7b55618ae9176225b7de622"
-        },
-        {
-            "enabled": true,
-            "id": "suyou-frostblade-duelist-colour02",
-            "skin_name": "Frostblade Duelist",
-            "portrait_file": "Suyou-Frostblade-Duelist-Colour02.png",
-            "splash_file": "Suyou-Frostblade-Duelist.png",
-            "tag_id": "painted",
-            "tier": "painted",
-            "script_file": "Suyou-Frostblade-Duelist-Colour02.zip",
-            "archive_revision": "c645a0ddb68cec6e0b513b34504a6121e4daf40be4fab9ab6c6657132d8344dd"
-        }
-    ],
-    "hero": {
-        "id": 126,
-        "name": "Suyou",
-        "roles": [
-            "Assassin",
-            "Fighter"
-        ],
-        "slug": "suyou"
+  "catalog_version": "2026.11.30.065921",
+  "data": [
+    {
+      "enabled": true,
+      "id": "suyou-backup",
+      "portrait_file": "Suyou-Default.png",
+      "script_file": "Suyou-Backup.zip",
+      "skin_name": "Mask of the Immortal",
+      "splash_file": "Suyou-Default.png",
+      "tag_id": null,
+      "tier": "Default",
+      "head_url": null
     },
-    "release_tag": "visual-suyou",
-    "schema_version": 1,
-    "updated_at": "2026-11-30T06:59:21+00:00"
+    {
+      "enabled": true,
+      "id": "suyou-venerated-vigilance",
+      "portrait_file": "Suyou-Venerated-Vigilance.png",
+      "script_file": "Suyou-Venerated-Vigilance.zip",
+      "skin_name": "Venerated Vigilance",
+      "splash_file": "Suyou-Venerated-Vigilance.png",
+      "tag_id": null,
+      "tier": "common",
+      "head_url": "/Heads/Suyou-Venerated-Vigilance.png"
+    },
+    {
+      "enabled": true,
+      "id": "suyou-sasuke-uchiha",
+      "portrait_file": "Suyou-Sasuke-Uchiha.png",
+      "script_file": "Suyou-Sasuke-Uchiha.zip",
+      "skin_name": "Sasuke Uchiha",
+      "splash_file": "Suyou-Sasuke-Uchiha.png",
+      "tag_id": "naruto-shippuden",
+      "tier": "grand",
+      "head_url": "/Heads/Suyou-Sasuke-Uchiha.png"
+    },
+    {
+      "enabled": true,
+      "id": "suyou-frostblade-duelist",
+      "portrait_file": "Suyou-Frostblade-Duelist.png",
+      "script_file": "Suyou-Frostblade-Duelist.zip",
+      "skin_name": "Frostblade Duelist",
+      "splash_file": "Suyou-Frostblade-Duelist.png",
+      "tag_id": "starlight-star",
+      "tier": "exceptional",
+      "head_url": "/Heads/Suyou-Frostblade-Duelist.png"
+    },
+    {
+      "enabled": true,
+      "id": "suyou-frostblade-duelist-colour01",
+      "skin_name": "Frostblade Duelist",
+      "portrait_file": "Suyou-Frostblade-Duelist-Colour01.png",
+      "splash_file": "Suyou-Frostblade-Duelist-Colour01.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "script_file": "Suyou-Frostblade-Duelist-Colour01.zip",
+      "archive_revision": "5e37e434207b66c05674244ad2594e197294041bb7b55618ae9176225b7de622",
+      "head_url": "/Heads/Suyou-Frostblade-Duelist.png"
+    },
+    {
+      "enabled": true,
+      "id": "suyou-frostblade-duelist-colour02",
+      "skin_name": "Frostblade Duelist",
+      "portrait_file": "Suyou-Frostblade-Duelist-Colour02.png",
+      "splash_file": "Suyou-Frostblade-Duelist.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "script_file": "Suyou-Frostblade-Duelist-Colour02.zip",
+      "archive_revision": "c645a0ddb68cec6e0b513b34504a6121e4daf40be4fab9ab6c6657132d8344dd",
+      "head_url": "/Heads/Suyou-Frostblade-Duelist.png"
+    }
+  ],
+  "hero": {
+    "id": 126,
+    "name": "Suyou",
+    "roles": [
+      "Assassin",
+      "Fighter"
+    ],
+    "slug": "suyou"
+  },
+  "release_tag": "visual-suyou",
+  "schema_version": 1,
+  "updated_at": "2026-11-30T06:59:21+00:00"
 }

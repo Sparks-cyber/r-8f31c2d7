@@ -9,7 +9,8 @@
       "skin_name": "Bright Claw",
       "splash_file": "Natalia-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Glass Blade",
       "splash_file": "Natalia-Glass-Blade.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Natalia-Glass-Blade.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Phantom Dancer",
       "splash_file": "Natalia-Phantom-Dancer.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Natalia-Phantom-Dancer.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Deadly Mamba",
       "splash_file": "Natalia-Deadly-Mamba.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Natalia-Deadly-Mamba.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Midnight Raven",
       "splash_file": "Natalia-Midnight-Raven.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Natalia-Midnight-Raven.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Grim Strangler",
       "splash_file": "Natalia-Grim-Strangler.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Natalia-Grim-Strangler.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Cyber Spectre",
       "splash_file": "Natalia-Cyber-Spectre.png",
       "tag_id": "create",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Natalia-Cyber-Spectre.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Warrioress Paragon",
       "splash_file": "Natalia-Warrioress-Paragon.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Natalia-Warrioress-Paragon.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Soul Huntress",
       "splash_file": "Natalia-Soul-Huntress.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Natalia-Soul-Huntress.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Rogue Mamba",
       "splash_file": "Natalia-Rogue-Mamba.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Crimson Raven",
       "splash_file": "Natalia - Crimson Raven.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

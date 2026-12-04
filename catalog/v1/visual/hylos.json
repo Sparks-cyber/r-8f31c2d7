@@ -9,7 +9,8 @@
       "skin_name": "Grand Warden",
       "splash_file": "Hylos-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Abyssal Shaman",
       "splash_file": "Hylos-Abyssal-Shaman.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hylos-Abyssal-Shaman.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Phantom Seer",
       "splash_file": "Hylos-Phantom-Seer.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hylos-Phantom-Seer.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Jungle Watcher",
       "splash_file": "Hylos-Jungle-Watcher.png",
       "tag_id": "s13",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hylos-Jungle-Watcher.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Iron Steed",
       "splash_file": "Hylos-Iron-Steed.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Hylos-Iron-Steed.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Bloodhoof Marauder",
       "splash_file": "Hylos-Bloodhoof-Marauder.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hylos-Bloodhoof-Marauder.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Lord of the Tundra",
       "splash_file": "Hylos-Lord-of-the-Tundra.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Hylos-Lord-of-the-Tundra.png"
     }
   ],
   "hero": {

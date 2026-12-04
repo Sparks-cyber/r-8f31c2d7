@@ -9,7 +9,8 @@
       "skin_name": "Wild-oats Fist",
       "splash_file": "Masha-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Winter Guard",
       "splash_file": "Masha-Winter-Guard.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Masha-Winter-Guard.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Combat Maiden",
       "splash_file": "Masha-Combat-Maiden.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Masha-Combat-Maiden.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Dragon Armor",
       "splash_file": "Masha-Dragon-Armor.png",
       "tag_id": "dragon-tamer",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Masha-Dragon-Armor.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Spirited Gauntlet",
       "splash_file": "Masha-Spirited-Gauntlet.png",
       "tag_id": "s23",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Masha-Spirited-Gauntlet.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Rogue Talon",
       "splash_file": "Masha-Rogue-Talon.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Masha-Rogue-Talon.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Mai Shiranui",
       "splash_file": "Masha-Mai-Shiranui.png",
       "tag_id": "kof",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Masha-Mai-Shiranui.png"
     }
   ],
   "hero": {

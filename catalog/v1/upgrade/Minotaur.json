@@ -17,21 +17,25 @@
           "name": "Orbiter",
           "Portrait_url": "Minotaur-Orbiter.png",
           "Splash_url": "Minotaur-Orbiter.png",
-          "script": "Minotaur-Bursting-Yama-Orbiter.zip"
+          "script": "Minotaur-Bursting-Yama-Orbiter.zip",
+          "head_url": "/Heads/Minotaur-Orbiter.png"
         },
         {
           "name": "Sacred Hammer",
           "Portrait_url": "Minotaur-Sacred-Hammer.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Bursting-Yama-Sacred-Hammer.zip"
+          "script": "Minotaur-Bursting-Yama-Sacred-Hammer.zip",
+          "head_url": "/Heads/Minotaur-Sacred-Hammer.png"
         },
         {
           "name": "Hammer of Despair Painted 01",
           "Portrait_url": "Minotaur-Hammer-of-Despair.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Bursting-Yama-Hammer-of-Despair-Painted-01.zip"
+          "script": "Minotaur-Bursting-Yama-Hammer-of-Despair-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Minotaur-Bursting-Yama.png"
     },
     {
       "name": "Season",
@@ -47,33 +51,39 @@
           "name": "Bursting Yama",
           "Portrait_url": "Minotaur-Bursting-Yama.png",
           "Splash_url": "Minotaur-Bursting-Yama.png",
-          "script": "Minotaur-Orbiter-Bursting-Yama.zip"
+          "script": "Minotaur-Orbiter-Bursting-Yama.zip",
+          "head_url": "/Heads/Minotaur-Bursting-Yama.png"
         },
         {
           "name": "Sacred Hammer",
           "Portrait_url": "Minotaur-Sacred-Hammer.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Orbiter-Sacred-Hammer.zip"
+          "script": "Minotaur-Orbiter-Sacred-Hammer.zip",
+          "head_url": "/Heads/Minotaur-Sacred-Hammer.png"
         },
         {
           "name": "Taurus",
           "Portrait_url": "Minotaur-Taurus.png",
           "Splash_url": "Minotaur-Taurus.png",
-          "script": "Minotaur-Orbiter-Taurus.zip"
+          "script": "Minotaur-Orbiter-Taurus.zip",
+          "head_url": "/Heads/Minotaur-Taurus.png"
         },
         {
           "name": "Dreadnought",
           "Portrait_url": "Minotaur-Dreadnought.png",
           "Splash_url": "Minotaur-Dreadnought.png",
-          "script": "Minotaur-Orbiter-Dreadnought.zip"
+          "script": "Minotaur-Orbiter-Dreadnought.zip",
+          "head_url": "/Heads/Minotaur-Dreadnought.png"
         },
         {
           "name": "Hammer of Despair Painted 01",
           "Portrait_url": "Minotaur-Hammer-of-Despair.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Orbiter-Hammer-of-Despair-Painted-01.zip"
+          "script": "Minotaur-Orbiter-Hammer-of-Despair-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Minotaur-Orbiter.png"
     },
     {
       "name": "Elite",
@@ -89,27 +99,32 @@
           "name": "Bursting Yama",
           "Portrait_url": "Minotaur-Bursting-Yama.png",
           "Splash_url": "Minotaur-Bursting-Yama.png",
-          "script": "Minotaur-Sacred-Hammer-Bursting-Yama.zip"
+          "script": "Minotaur-Sacred-Hammer-Bursting-Yama.zip",
+          "head_url": "/Heads/Minotaur-Bursting-Yama.png"
         },
         {
           "name": "Orbiter",
           "Portrait_url": "Minotaur-Orbiter.png",
           "Splash_url": "Minotaur-Orbiter.png",
-          "script": "Minotaur-Sacred-Hammer-Orbiter.zip"
+          "script": "Minotaur-Sacred-Hammer-Orbiter.zip",
+          "head_url": "/Heads/Minotaur-Orbiter.png"
         },
         {
           "name": "Taurus",
           "Portrait_url": "Minotaur-Taurus.png",
           "Splash_url": "Minotaur-Taurus.png",
-          "script": "Minotaur-Sacred-Hammer-Taurus.zip"
+          "script": "Minotaur-Sacred-Hammer-Taurus.zip",
+          "head_url": "/Heads/Minotaur-Taurus.png"
         },
         {
           "name": "Dreadnought",
           "Portrait_url": "Minotaur-Dreadnought.png",
           "Splash_url": "Minotaur-Dreadnought.png",
-          "script": "Minotaur-Sacred-Hammer-Dreadnought.zip"
+          "script": "Minotaur-Sacred-Hammer-Dreadnought.zip",
+          "head_url": "/Heads/Minotaur-Dreadnought.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Minotaur-Sacred-Hammer.png"
     },
     {
       "name": "Zodiac",
@@ -125,27 +140,32 @@
           "name": "Bursting Yama",
           "Portrait_url": "Minotaur-Bursting-Yama.png",
           "Splash_url": "Minotaur-Bursting-Yama.png",
-          "script": "Minotaur-Taurus-Bursting-Yama.zip"
+          "script": "Minotaur-Taurus-Bursting-Yama.zip",
+          "head_url": "/Heads/Minotaur-Bursting-Yama.png"
         },
         {
           "name": "Sacred Hammer",
           "Portrait_url": "Minotaur-Sacred-Hammer.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Taurus-Sacred-Hammer.zip"
+          "script": "Minotaur-Taurus-Sacred-Hammer.zip",
+          "head_url": "/Heads/Minotaur-Sacred-Hammer.png"
         },
         {
           "name": "Dreadnought",
           "Portrait_url": "Minotaur-Dreadnought.png",
           "Splash_url": "Minotaur-Dreadnought.png",
-          "script": "Minotaur-Taurus-Dreadnought.zip"
+          "script": "Minotaur-Taurus-Dreadnought.zip",
+          "head_url": "/Heads/Minotaur-Dreadnought.png"
         },
         {
           "name": "Hammer of Despair Painted 01",
           "Portrait_url": "Minotaur-Hammer-of-Despair.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Taurus-Hammer-of-Despair-Painted-01.zip"
+          "script": "Minotaur-Taurus-Hammer-of-Despair-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Minotaur-Taurus.png"
     },
     {
       "name": "Special",
@@ -161,27 +181,32 @@
           "name": "Bursting Yama",
           "Portrait_url": "Minotaur-Bursting-Yama.png",
           "Splash_url": "Minotaur-Bursting-Yama.png",
-          "script": "Minotaur-Dreadnought-Bursting-Yama.zip"
+          "script": "Minotaur-Dreadnought-Bursting-Yama.zip",
+          "head_url": "/Heads/Minotaur-Bursting-Yama.png"
         },
         {
           "name": "Orbiter",
           "Portrait_url": "Minotaur-Orbiter.png",
           "Splash_url": "Minotaur-Orbiter.png",
-          "script": "Minotaur-Dreadnought-Orbiter.zip"
+          "script": "Minotaur-Dreadnought-Orbiter.zip",
+          "head_url": "/Heads/Minotaur-Orbiter.png"
         },
         {
           "name": "Taurus",
           "Portrait_url": "Minotaur-Taurus.png",
           "Splash_url": "Minotaur-Taurus.png",
-          "script": "Minotaur-Dreadnought-Taurus.zip"
+          "script": "Minotaur-Dreadnought-Taurus.zip",
+          "head_url": "/Heads/Minotaur-Taurus.png"
         },
         {
           "name": "Hammer of Despair Painted 01",
           "Portrait_url": "Minotaur-Hammer-of-Despair.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Dreadnought-Hammer-of-Despair-Painted-01.zip"
+          "script": "Minotaur-Dreadnought-Hammer-of-Despair-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Minotaur-Dreadnought.png"
     },
     {
       "name": "Elite",
@@ -197,9 +222,11 @@
           "name": "Hammer of Despair Painted 01",
           "Portrait_url": "Minotaur-Hammer-of-Despair.png",
           "Splash_url": "Minotaur-Sacred-Hammer.png",
-          "script": "Minotaur-Hammer-of-Despair-Skin-06-Hammer-of-Despair-Painted-01.zip"
+          "script": "Minotaur-Hammer-of-Despair-Skin-06-Hammer-of-Despair-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

@@ -9,7 +9,8 @@
       "skin_name": "Son of Minos",
       "splash_file": "Minotaur-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Bursting Yama",
       "splash_file": "Minotaur-Bursting-Yama.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Minotaur-Bursting-Yama.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Orbiter",
       "splash_file": "Minotaur-Orbiter.png",
       "tag_id": "s4",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Minotaur-Orbiter.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Sacred Hammer",
       "splash_file": "Minotaur-Sacred-Hammer.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Minotaur-Sacred-Hammer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Taurus",
       "splash_file": "Minotaur-Taurus.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Minotaur-Taurus.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Dreadnought",
       "splash_file": "Minotaur-Dreadnought.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Minotaur-Dreadnought.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Nether Overseer",
       "splash_file": "Minotaur-Nether-Overseer.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Minotaur-Nether-Overseer.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Hammer of Despair",
       "splash_file": "Minotaur-Hammer-of-Despair.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Blade of Enmity",
       "splash_file": "Alpha-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Onimusha Commander",
       "splash_file": "Alpha-Onimusha-Commander.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Alpha-Onimusha-Commander.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Fierce Dragon",
       "splash_file": "Alpha-Fierce-Dragon.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Alpha-Fierce-Dragon.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Sea Gladiator",
       "splash_file": "Alpha-Sea-Gladiator.png",
       "tag_id": "s6",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Alpha-Sea-Gladiator.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Crimson Warrior",
       "splash_file": "Alpha-Crimson-Warrior.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Alpha-Crimson-Warrior.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "General Void",
       "splash_file": "Alpha-General-Void.png",
       "tag_id": "abyss",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Alpha-General-Void.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Star Enforcer",
       "splash_file": "Alpha-Star-Enforcer.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Alpha-Star-Enforcer.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Mecha-King Perseus",
       "splash_file": "Alpha-Mecha-King-Perseus.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
     },
     {
       "enabled": true,
@@ -98,7 +106,8 @@
       "skin_name": "Revenant of Roses",
       "splash_file": "Alpha-Revenant-of-Roses.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
     },
     {
       "enabled": true,
@@ -108,7 +117,8 @@
       "skin_name": "Galactic Enforcer",
       "splash_file": "Alpha-Galactic-Enforcer.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
     }
   ],
   "hero": {

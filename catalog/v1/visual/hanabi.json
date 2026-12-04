@@ -9,7 +9,8 @@
       "skin_name": "Scarlet Flower",
       "splash_file": "Hanabi-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Resplendent Iris",
       "splash_file": "Hanabi-Resplendent-Iris.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Viper",
       "splash_file": "Hanabi-Viper.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hanabi-Viper.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "V.E.N.O.M. Nephila",
       "splash_file": "Hanabi-V-E-N-O-M-Nephila.png",
       "tag_id": "venom",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Fiery Moth",
       "splash_file": "Hanabi-Fiery-Moth.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hanabi-Fiery-Moth.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Rakshesha",
       "splash_file": "Hanabi-Rakshesha.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Hanabi-Rakshesha.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Field Op",
       "splash_file": "Hanabi-Field-Op.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hanabi-Field-Op.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Riverland Phoenix",
       "splash_file": "Hanabi-Riverland-Phoenix.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Moonlit Ninja",
       "splash_file": "Hanabi-Moonlit-Ninja.png",
       "tag_id": "allstar",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Vessel of Rage",
       "splash_file": "Hanabi-Vessel-of-Rage.png",
       "tag_id": "soul-vessels",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Chic Glamour",
       "splash_file": "Hanabi-Chic-Glamour.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hanabi-Chic-Glamour.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Neonscape Icon",
       "splash_file": "Hanabi-Neonscape-Icon.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hanabi-Neonscape-Icon.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Twin Crescent",
       "splash_file": "Hanabi-Twin-Crescent.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hanabi-Twin-Crescent.png"
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Emerald Viper",
       "splash_file": "Hanabi - Emerald Viper.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

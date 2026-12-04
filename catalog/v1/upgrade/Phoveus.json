@@ -15,15 +15,18 @@
           "name": "Matrix Maverick",
           "Portrait_url": "Phoveus-Matrix-Maverick.png",
           "Splash_url": "Phoveus-Matrix-Maverick.png",
-          "script": "Phoveus-Monolith-Watcher-Matrix-Maverick.zip"
+          "script": "Phoveus-Monolith-Watcher-Matrix-Maverick.zip",
+          "head_url": "/Heads/Phoveus-Matrix-Maverick.png"
         },
         {
           "name": "Matrix Raider",
           "Portrait_url": "Phoveus-Matrix-Raider.png",
           "Splash_url": "Phoveus - Matrix Raider.jpg",
-          "script": "Phoveus-Monolith-Watcher-Matrix-Raider.zip"
+          "script": "Phoveus-Monolith-Watcher-Matrix-Raider.zip",
+          "head_url": "/Heads/Phoveus-Matrix-Raider.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Phoveus-Monolith-Watcher.png"
     },
     {
       "name": "Starlight",
@@ -39,9 +42,11 @@
           "name": "Monolith Watcher",
           "Portrait_url": "Phoveus-Monolith-Watcher.png",
           "Splash_url": "Phoveus-Monolith-Watcher.png",
-          "script": "Phoveus-Matrix-Maverick-Monolith-Watcher.zip"
+          "script": "Phoveus-Matrix-Maverick-Monolith-Watcher.zip",
+          "head_url": "/Heads/Phoveus-Monolith-Watcher.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Phoveus-Matrix-Maverick.png"
     }
   ]
 }

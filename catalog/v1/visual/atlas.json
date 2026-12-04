@@ -9,7 +9,8 @@
       "skin_name": "Ocean Gladiator",
       "splash_file": "Atlas-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Reactor Core",
       "splash_file": "Atlas-Reactor-Core.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Atlas-Reactor-Core.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Fuel Turbine",
       "splash_file": "Atlas-Fuel-Turbine.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Atlas-Fuel-Turbine.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Space Mech",
       "splash_file": "Atlas-Space-Mech.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Atlas-Space-Mech.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Rune Sentinel",
       "splash_file": "Atlas-Rune-Sentinel.png",
       "tag_id": "msc-2023",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Atlas-Rune-Sentinel.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Mecha Infernus",
       "splash_file": "Atlas-Mecha-Infernus.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Atlas-Mecha-Infernus.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Sunken Curse",
       "splash_file": "Atlas-Sunken-Curse.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Atlas-Sunken-Curse.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Maelstrom Lurker",
       "splash_file": "Atlas-Maelstrom-Lurker.png",
       "tag_id": null,
-      "tier": "Unknown"
+      "tier": "Unknown",
+      "head_url": "/Heads/Atlas-Maelstrom-Lurker.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Battle Turbine",
       "splash_file": "Atlas-Battle-Turbine.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Ancient Guard",
       "splash_file": "Edith-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Celestial Safeguard",
       "splash_file": "Edith-Celestial-Safeguard.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Edith-Celestial-Safeguard.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Ancient Warden",
       "splash_file": "Edith-Ancient-Warden.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Edith-Ancient-Warden.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Red Bastion",
       "splash_file": "Edith-Red-Bastion.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Edith-Red-Bastion.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Beyond the Clouds Edith",
       "splash_file": "Edith-Beyond-the-Clouds-Edith.png",
       "tag_id": "beyond-the-clouds",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Edith-Beyond-the-Clouds-Edith.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Prismatic Sentinel",
       "splash_file": "Edith-Prismatic-Sentinel.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Edith-Prismatic-Sentinel.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Verdan Knight",
       "splash_file": "Edith-Verdan-Knight.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Golden Warden",
       "splash_file": "Edith-Golden-Warden.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Edith-Golden-Warden.png"
     }
   ],
   "hero": {

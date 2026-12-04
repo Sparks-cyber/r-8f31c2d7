@@ -15,13 +15,15 @@
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Royal-Musketeer-Cheergunner.zip"
+          "script": "Lesley-Royal-Musketeer-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Royal-Musketeer-Stellaris-Ghost.zip"
+          "script": "Lesley-Royal-Musketeer-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Angelic Agent",
@@ -37,39 +39,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Royal-Musketeer-Lethal-Lady.zip"
+          "script": "Lesley-Royal-Musketeer-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Royal-Musketeer-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Royal-Musketeer-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Royal-Musketeer-Deadeye-Spectre.zip"
+          "script": "Lesley-Royal-Musketeer-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Royal-Musketeer-Meowkin-Hunter.zip"
+          "script": "Lesley-Royal-Musketeer-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Royal-Musketeer-Duchess-of-Tides.zip"
+          "script": "Lesley-Royal-Musketeer-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Royal-Musketeer.png"
     },
     {
       "name": "Elite",
@@ -85,25 +94,29 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-General-Rosa-Royal-Musketeer.zip"
+          "script": "Lesley-General-Rosa-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-General-Rosa-Cheergunner.zip"
+          "script": "Lesley-General-Rosa-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-General-Rosa-Stellaris-Ghost.zip"
+          "script": "Lesley-General-Rosa-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-General-Rosa-Dangerous-Love.zip"
+          "script": "Lesley-General-Rosa-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -119,39 +132,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-General-Rosa-Lethal-Lady.zip"
+          "script": "Lesley-General-Rosa-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-General-Rosa-Falcon-Mistress.zip"
+          "script": "Lesley-General-Rosa-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-General-Rosa-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-General-Rosa-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-General-Rosa-Meowkin-Hunter.zip"
+          "script": "Lesley-General-Rosa-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-General-Rosa-Duchess-of-Tides.zip"
+          "script": "Lesley-General-Rosa-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-General-Rosa.png"
     },
     {
       "name": "Special",
@@ -167,25 +187,29 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Cheergunner-Royal-Musketeer.zip"
+          "script": "Lesley-Cheergunner-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Cheergunner-General-Rosa.zip"
+          "script": "Lesley-Cheergunner-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Cheergunner-Stellaris-Ghost.zip"
+          "script": "Lesley-Cheergunner-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Cheergunner-Dangerous-Love.zip"
+          "script": "Lesley-Cheergunner-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -201,39 +225,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Cheergunner-Lethal-Lady.zip"
+          "script": "Lesley-Cheergunner-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Cheergunner-Falcon-Mistress.zip"
+          "script": "Lesley-Cheergunner-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Cheergunner-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Cheergunner-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Cheergunner-Deadeye-Spectre.zip"
+          "script": "Lesley-Cheergunner-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Cheergunner-Duchess-of-Tides.zip"
+          "script": "Lesley-Cheergunner-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Cheergunner.png"
     },
     {
       "name": "Luckybox",
@@ -249,25 +280,29 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Stellaris-Ghost-Royal-Musketeer.zip"
+          "script": "Lesley-Stellaris-Ghost-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Stellaris-Ghost-General-Rosa.zip"
+          "script": "Lesley-Stellaris-Ghost-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Stellaris-Ghost-Cheergunner.zip"
+          "script": "Lesley-Stellaris-Ghost-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Stellaris-Ghost-Dangerous-Love.zip"
+          "script": "Lesley-Stellaris-Ghost-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -283,39 +318,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Stellaris-Ghost-Lethal-Lady.zip"
+          "script": "Lesley-Stellaris-Ghost-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Stellaris-Ghost-Falcon-Mistress.zip"
+          "script": "Lesley-Stellaris-Ghost-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Stellaris-Ghost-Deadeye-Spectre.zip"
+          "script": "Lesley-Stellaris-Ghost-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Stellaris-Ghost-Meowkin-Hunter.zip"
+          "script": "Lesley-Stellaris-Ghost-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Stellaris-Ghost-Duchess-of-Tides.zip"
+          "script": "Lesley-Stellaris-Ghost-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
     },
     {
       "name": "Valentine",
@@ -331,19 +373,22 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Dangerous-Love-Royal-Musketeer.zip"
+          "script": "Lesley-Dangerous-Love-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Dangerous-Love-General-Rosa.zip"
+          "script": "Lesley-Dangerous-Love-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Dangerous-Love-Stellaris-Ghost.zip"
+          "script": "Lesley-Dangerous-Love-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Angelic Agent",
@@ -359,45 +404,53 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Dangerous-Love-Lethal-Lady.zip"
+          "script": "Lesley-Dangerous-Love-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Dangerous-Love-Falcon-Mistress.zip"
+          "script": "Lesley-Dangerous-Love-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Dangerous-Love-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Dangerous-Love-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Dangerous-Love-Deadeye-Spectre.zip"
+          "script": "Lesley-Dangerous-Love-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Dangerous-Love-Meowkin-Hunter.zip"
+          "script": "Lesley-Dangerous-Love-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Dangerous-Love-Duchess-of-Tides.zip"
+          "script": "Lesley-Dangerous-Love-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Dangerous-Love.png"
     },
     {
       "name": "Legend",
@@ -413,69 +466,81 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Angelic-Agent-Royal-Musketeer.zip"
+          "script": "Lesley-Angelic-Agent-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Angelic-Agent-General-Rosa.zip"
+          "script": "Lesley-Angelic-Agent-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Angelic-Agent-Cheergunner.zip"
+          "script": "Lesley-Angelic-Agent-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Angelic-Agent-Stellaris-Ghost.zip"
+          "script": "Lesley-Angelic-Agent-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Angelic-Agent-Dangerous-Love.zip"
+          "script": "Lesley-Angelic-Agent-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Angelic-Agent-Lethal-Lady.zip"
+          "script": "Lesley-Angelic-Agent-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Angelic-Agent-Falcon-Mistress.zip"
+          "script": "Lesley-Angelic-Agent-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Angelic-Agent-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Angelic-Agent-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Angelic-Agent-Deadeye-Spectre.zip"
+          "script": "Lesley-Angelic-Agent-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Angelic-Agent-Meowkin-Hunter.zip"
+          "script": "Lesley-Angelic-Agent-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Angelic-Agent-Duchess-of-Tides.zip"
+          "script": "Lesley-Angelic-Agent-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Starlight",
@@ -491,31 +556,36 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Lethal-Lady-Royal-Musketeer.zip"
+          "script": "Lesley-Lethal-Lady-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Lethal-Lady-General-Rosa.zip"
+          "script": "Lesley-Lethal-Lady-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Lethal-Lady-Cheergunner.zip"
+          "script": "Lesley-Lethal-Lady-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Lethal-Lady-Stellaris-Ghost.zip"
+          "script": "Lesley-Lethal-Lady-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Lethal-Lady-Dangerous-Love.zip"
+          "script": "Lesley-Lethal-Lady-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -531,39 +601,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Lethal-Lady-Falcon-Mistress.zip"
+          "script": "Lesley-Lethal-Lady-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Lethal-Lady-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Lethal-Lady-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Lethal-Lady-Deadeye-Spectre.zip"
+          "script": "Lesley-Lethal-Lady-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Lethal-Lady-Meowkin-Hunter.zip"
+          "script": "Lesley-Lethal-Lady-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Lethal-Lady-Duchess-of-Tides.zip"
+          "script": "Lesley-Lethal-Lady-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Lethal-Lady.png"
     },
     {
       "name": "Collector",
@@ -579,31 +656,36 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Falcon-Mistress-Royal-Musketeer.zip"
+          "script": "Lesley-Falcon-Mistress-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Falcon-Mistress-General-Rosa.zip"
+          "script": "Lesley-Falcon-Mistress-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Falcon-Mistress-Cheergunner.zip"
+          "script": "Lesley-Falcon-Mistress-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Falcon-Mistress-Stellaris-Ghost.zip"
+          "script": "Lesley-Falcon-Mistress-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Falcon-Mistress-Dangerous-Love.zip"
+          "script": "Lesley-Falcon-Mistress-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -619,39 +701,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Falcon-Mistress-Lethal-Lady.zip"
+          "script": "Lesley-Falcon-Mistress-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Falcon-Mistress-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Falcon-Mistress-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Falcon-Mistress-Deadeye-Spectre.zip"
+          "script": "Lesley-Falcon-Mistress-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Falcon-Mistress-Meowkin-Hunter.zip"
+          "script": "Lesley-Falcon-Mistress-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Falcon-Mistress-Duchess-of-Tides.zip"
+          "script": "Lesley-Falcon-Mistress-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Falcon-Mistress.png"
     },
     {
       "name": "Annual Starlight",
@@ -667,31 +756,36 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Royal-Musketeer.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Hawk-eyed-Sniper-General-Rosa.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Cheergunner.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Stellaris-Ghost.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Dangerous-Love.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -707,39 +801,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Lethal-Lady.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Falcon-Mistress.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Deadeye-Spectre.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Meowkin-Hunter.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Hawk-eyed-Sniper-Duchess-of-Tides.zip"
+          "script": "Lesley-Hawk-eyed-Sniper-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
     },
     {
       "name": "The Aspirants",
@@ -755,31 +856,36 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Deadeye-Spectre-Royal-Musketeer.zip"
+          "script": "Lesley-Deadeye-Spectre-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Deadeye-Spectre-General-Rosa.zip"
+          "script": "Lesley-Deadeye-Spectre-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Deadeye-Spectre-Cheergunner.zip"
+          "script": "Lesley-Deadeye-Spectre-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Deadeye-Spectre-Stellaris-Ghost.zip"
+          "script": "Lesley-Deadeye-Spectre-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Deadeye-Spectre-Dangerous-Love.zip"
+          "script": "Lesley-Deadeye-Spectre-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -795,39 +901,46 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Deadeye-Spectre-Lethal-Lady.zip"
+          "script": "Lesley-Deadeye-Spectre-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Deadeye-Spectre-Falcon-Mistress.zip"
+          "script": "Lesley-Deadeye-Spectre-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Deadeye-Spectre-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Deadeye-Spectre-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Deadeye-Spectre-Meowkin-Hunter.zip"
+          "script": "Lesley-Deadeye-Spectre-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Deadeye-Spectre-Duchess-of-Tides.zip"
+          "script": "Lesley-Deadeye-Spectre-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
     },
     {
       "name": "Mystic Meow",
@@ -843,31 +956,36 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Meowkin-Hunter-Royal-Musketeer.zip"
+          "script": "Lesley-Meowkin-Hunter-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Meowkin-Hunter-General-Rosa.zip"
+          "script": "Lesley-Meowkin-Hunter-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Meowkin-Hunter-Cheergunner.zip"
+          "script": "Lesley-Meowkin-Hunter-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Meowkin-Hunter-Stellaris-Ghost.zip"
+          "script": "Lesley-Meowkin-Hunter-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Meowkin-Hunter-Dangerous-Love.zip"
+          "script": "Lesley-Meowkin-Hunter-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Angelic Agent",
@@ -883,33 +1001,39 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": null
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Meowkin-Hunter-Lethal-Lady.zip"
+          "script": "Lesley-Meowkin-Hunter-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Falcon Mistress",
           "Portrait_url": "Lesley-Falcon-Mistress.png",
           "Splash_url": "Lesley-Falcon-Mistress.png",
-          "script": "Lesley-Meowkin-Hunter-Falcon-Mistress.zip"
+          "script": "Lesley-Meowkin-Hunter-Falcon-Mistress.zip",
+          "head_url": "/Heads/Lesley-Falcon-Mistress.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Meowkin-Hunter-Deadeye-Spectre.zip"
+          "script": "Lesley-Meowkin-Hunter-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Duchess of Tides",
           "Portrait_url": "Lesley-Duchess-of-Tides.png",
           "Splash_url": "Lesley-Duchess-of-Tides.png",
-          "script": "Lesley-Meowkin-Hunter-Duchess-of-Tides.zip"
+          "script": "Lesley-Meowkin-Hunter-Duchess-of-Tides.zip",
+          "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
     },
     {
       "name": "Covenant",
@@ -925,57 +1049,67 @@
           "name": "Royal Musketeer",
           "Portrait_url": "Lesley-Royal-Musketeer.png",
           "Splash_url": "Lesley-Royal-Musketeer.png",
-          "script": "Lesley-Duchess-of-Tides-Royal-Musketeer.zip"
+          "script": "Lesley-Duchess-of-Tides-Royal-Musketeer.zip",
+          "head_url": "/Heads/Lesley-Royal-Musketeer.png"
         },
         {
           "name": "General Rosa",
           "Portrait_url": "Lesley-General-Rosa.png",
           "Splash_url": "Lesley-General-Rosa.png",
-          "script": "Lesley-Duchess-of-Tides-General-Rosa.zip"
+          "script": "Lesley-Duchess-of-Tides-General-Rosa.zip",
+          "head_url": "/Heads/Lesley-General-Rosa.png"
         },
         {
           "name": "Cheergunner",
           "Portrait_url": "Lesley-Cheergunner.png",
           "Splash_url": "Lesley-Cheergunner.png",
-          "script": "Lesley-Duchess-of-Tides-Cheergunner.zip"
+          "script": "Lesley-Duchess-of-Tides-Cheergunner.zip",
+          "head_url": "/Heads/Lesley-Cheergunner.png"
         },
         {
           "name": "Stellaris Ghost",
           "Portrait_url": "Lesley-Stellaris-Ghost.png",
           "Splash_url": "Lesley-Stellaris-Ghost.png",
-          "script": "Lesley-Duchess-of-Tides-Stellaris-Ghost.zip"
+          "script": "Lesley-Duchess-of-Tides-Stellaris-Ghost.zip",
+          "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
         },
         {
           "name": "Dangerous Love",
           "Portrait_url": "Lesley-Dangerous-Love.png",
           "Splash_url": "Lesley-Dangerous-Love.png",
-          "script": "Lesley-Duchess-of-Tides-Dangerous-Love.zip"
+          "script": "Lesley-Duchess-of-Tides-Dangerous-Love.zip",
+          "head_url": "/Heads/Lesley-Dangerous-Love.png"
         },
         {
           "name": "Lethal Lady",
           "Portrait_url": "Lesley-Lethal-Lady.png",
           "Splash_url": "Lesley-Lethal-Lady.png",
-          "script": "Lesley-Duchess-of-Tides-Lethal-Lady.zip"
+          "script": "Lesley-Duchess-of-Tides-Lethal-Lady.zip",
+          "head_url": "/Heads/Lesley-Lethal-Lady.png"
         },
         {
           "name": "Hawk-eyed Sniper",
           "Portrait_url": "Lesley-Hawk-eyed-Sniper.png",
           "Splash_url": "Lesley-Hawk-eyed-Sniper.png",
-          "script": "Lesley-Duchess-of-Tides-Hawk-eyed-Sniper.zip"
+          "script": "Lesley-Duchess-of-Tides-Hawk-eyed-Sniper.zip",
+          "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
         },
         {
           "name": "Deadeye Spectre",
           "Portrait_url": "Lesley-Deadeye-Spectre.png",
           "Splash_url": "Lesley-Deadeye-Spectre.png",
-          "script": "Lesley-Duchess-of-Tides-Deadeye-Spectre.zip"
+          "script": "Lesley-Duchess-of-Tides-Deadeye-Spectre.zip",
+          "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         },
         {
           "name": "Meowkin Hunter",
           "Portrait_url": "Lesley-Meowkin-Hunter.png",
           "Splash_url": "Lesley-Meowkin-Hunter.png",
-          "script": "Lesley-Duchess-of-Tides-Meowkin-Hunter.zip"
+          "script": "Lesley-Duchess-of-Tides-Meowkin-Hunter.zip",
+          "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
     }
   ]
 }

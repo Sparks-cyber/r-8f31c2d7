@@ -9,7 +9,8 @@
       "skin_name": "Shifting Cloud",
       "splash_file": "Sora-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Azure Cloud",
       "splash_file": "Sora-Azure-Cloud.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Sora-Azure-Cloud.png"
     }
   ],
   "hero": {

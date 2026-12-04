@@ -9,7 +9,8 @@
       "skin_name": "Agile Tiger",
       "splash_file": "Wanwan-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Darting Star",
       "splash_file": "Wanwan-Darting-Star.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Wanwan-Darting-Star.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Shoujo Commander",
       "splash_file": "Wanwan-Shoujo-Commander.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Wanwan-Shoujo-Commander.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Teen Pop",
       "splash_file": "Wanwan-Teen-Pop.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Wanwan-Teen-Pop.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Pixel Blast",
       "splash_file": "Wanwan-Pixel-Blast.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Wanwan-Pixel-Blast.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "E-girl",
       "splash_file": "Wanwan-E-girl.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Wanwan-E-girl.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "M-World Wanwan",
       "splash_file": "Wanwan-M-World-Wanwan.png",
       "tag_id": "m-world",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Wanwan-M-World-Wanwan.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Flying Swallow",
       "splash_file": "Wanwan-Flying-Swallow.png",
       "tag_id": "11-11",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Wanwan-Flying-Swallow.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Summer Splash",
       "splash_file": "Wanwan-Summer-Splash.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Wanwan-Summer-Splash.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Azure Commander",
       "splash_file": "Wanwan-Azure-Commander.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     }
   ],
   "hero": {

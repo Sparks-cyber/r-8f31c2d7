@@ -9,7 +9,8 @@
       "skin_name": "Spear of Dragon",
       "splash_file": "Zilong-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Elite Warrior",
       "splash_file": "Zilong-Elite-Warrior.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Zilong-Elite-Warrior.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Glorious General",
       "splash_file": "Zilong-Glorious-General.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Zilong-Glorious-General.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Eastern Warrior",
       "splash_file": "Zilong-Eastern-Warrior.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zilong-Eastern-Warrior.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Blazing Lancer",
       "splash_file": "Zilong-Blazing-Lancer.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Zilong-Blazing-Lancer.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Changbanpo Commander",
       "splash_file": "Zilong-Changbanpo-Commander.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Christmas Carnival",
       "splash_file": "Zilong-Christmas-Carnival.png",
       "tag_id": "christmas",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zilong-Christmas-Carnival.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Loyal Spear",
       "splash_file": "Zilong-Loyal-Spear.png",
       "tag_id": "special",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Zilong-Loyal-Spear.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Summer Waves",
       "splash_file": "Zilong-Summer-Waves.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zilong-Summer-Waves.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Empyrean Paladin",
       "splash_file": "Zilong-Empyrean-Paladin.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Storm Rider",
       "splash_file": "Zilong-Storm-Rider.png",
       "tag_id": "stun",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Zilong-Storm-Rider.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Dragon of Prosperity",
       "splash_file": "Zilong-Dragon-of-Prosperity.png",
       "tag_id": "lunar-fest",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Ascendant of Flame",
       "splash_file": "Zilong-Ascendant-of-Flame.png",
       "tag_id": "create",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
     },
     {
       "enabled": true,
@@ -139,7 +152,8 @@
       "skin_name": "Dragon Warrior",
       "splash_file": "Zilong-Elite-Warrior.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

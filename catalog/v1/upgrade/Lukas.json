@@ -24,30 +24,35 @@
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "script": "Lukas-Ardent-Roar-Naruto-Uzumaki.zip"
+          "script": "Lukas-Ardent-Roar-Naruto-Uzumaki.zip",
+          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png"
         },
         {
           "name": "Wildfang Reckoner",
           "Portrait_url": "Lukas-Wildfang-Reckoner.png",
           "Splash_url": "Lukas-Wildfang-Reckoner.png",
           "script": "Lukas-Ardent-Roar-Wildfang-Reckoner.zip",
-          "archive_revision": "ba0957e8504d69ca6600ba02de11d25f11c21e863866820f3963ebaa06e2cbaf"
+          "archive_revision": "ba0957e8504d69ca6600ba02de11d25f11c21e863866820f3963ebaa06e2cbaf",
+          "head_url": "/Heads/Lukas-Wildfang-Reckoner.png"
         },
         {
           "name": "Jadehorn Reckoner",
           "Portrait_url": "Lukas-Jadehorn-Reckoner.png",
           "Splash_url": "Lukas-Wildfang-Reckoner.png",
           "script": "Lukas-Ardent-Roar-Jadehorn-Reckoner.zip",
-          "archive_revision": "ece204fa1eea05f432d3cc86e1463f39df1602fb0e8ed6b60809805fe27d42f8"
+          "archive_revision": "ece204fa1eea05f432d3cc86e1463f39df1602fb0e8ed6b60809805fe27d42f8",
+          "head_url": null
         },
         {
           "name": "Wildfang Reckoner (Painted)",
           "Portrait_url": "Lukas-Wildfang-Reckoner-Colour02.png",
           "Splash_url": "Lukas-Wildfang-Reckoner-Colour02.png",
           "script": "Lukas-Ardent-Roar-Wildfang-Reckoner-Colour02.zip",
-          "archive_revision": "f49e755f887ad1075809168c4b4b9176c5ecc01583f53437db7a90a7a9114ad7"
+          "archive_revision": "f49e755f887ad1075809168c4b4b9176c5ecc01583f53437db7a90a7a9114ad7",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Lukas-Ardent-Roar.png"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "skin_name": "Paenlong Legend",
       "splash_file": "Yi-Sun-shin-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Major General",
       "splash_file": "Yi-Sun-shin-Major-General.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yi-Sun-shin-Major-General.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Apocalypse Agent",
       "splash_file": "Yi-Sun-shin-Apocalypse-Agent.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yi-Sun-shin-Apocalypse-Agent.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Roguish Ranger",
       "splash_file": "Yi-Sun-shin-Roguish-Ranger.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yi-Sun-shin-Roguish-Ranger.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Lone Destructor",
       "splash_file": "Yi-Sun-shin-Lone-Destructor.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Yi-Sun-shin-Lone-Destructor.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Azure Sentry",
       "splash_file": "Yi-Sun-shin-Azure-Sentry.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Yi-Sun-shin-Azure-Sentry.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Fleet Warden",
       "splash_file": "Yi-Sun-shin-Fleet-Warden.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Yi-Sun-shin-Fleet-Warden.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Surging Torrent",
       "splash_file": "Yi-Sun-shin-Surging-Torrent.png",
       "tag_id": "s31",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yi-Sun-shin-Surging-Torrent.png"
     },
     {
       "enabled": false,
@@ -89,7 +97,8 @@
       "skin_name": "Wavebreaker",
       "splash_file": "Yi-Sun-shin-Wavebreaker.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Yi-Sun-shin-Wavebreaker.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Tactical Specialist",
       "splash_file": "Yi-Sun-shin-Apocalypse-Agent.png",
       "tag_id": "painted",
-      "tier": "common"
+      "tier": "common",
+      "head_url": null
     }
   ],
   "hero": {

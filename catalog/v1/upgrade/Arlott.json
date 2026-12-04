@@ -15,15 +15,18 @@
           "name": "Fury of the Deep",
           "Portrait_url": "Arlott-Fury-of-the-Deep.png",
           "Splash_url": "Arlott-Fury-of-the-Deep.png",
-          "script": "Arlott-Wandering-Spear-Fury-of-the-Deep.zip"
+          "script": "Arlott-Wandering-Spear-Fury-of-the-Deep.zip",
+          "head_url": "/Heads/Arlott-Fury-of-the-Deep.png"
         },
         {
           "name": "Aeon of Twilight",
           "Portrait_url": "Arlott-Aeon-of-Twilight.png",
           "Splash_url": "Arlott-Aeon-of-Twilight.png",
-          "script": "Arlott-Wandering-Spear-Aeon-of-Twilight.zip"
+          "script": "Arlott-Wandering-Spear-Aeon-of-Twilight.zip",
+          "head_url": "/Heads/Arlott-Aeon-of-Twilight.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Arlott-Wandering-Spear.png"
     },
     {
       "name": "Starlight",
@@ -39,15 +42,18 @@
           "name": "Wandering Spear",
           "Portrait_url": "Arlott-Wandering-Spear.png",
           "Splash_url": "Arlott-Wandering-Spear.png",
-          "script": "Arlott-Fury-of-the-Deep-Wandering-Spear.zip"
+          "script": "Arlott-Fury-of-the-Deep-Wandering-Spear.zip",
+          "head_url": "/Heads/Arlott-Wandering-Spear.png"
         },
         {
           "name": "Aeon of Twilight",
           "Portrait_url": "Arlott-Aeon-of-Twilight.png",
           "Splash_url": "Arlott-Aeon-of-Twilight.png",
-          "script": "Arlott-Fury-of-the-Deep-Aeon-of-Twilight.zip"
+          "script": "Arlott-Fury-of-the-Deep-Aeon-of-Twilight.zip",
+          "head_url": "/Heads/Arlott-Aeon-of-Twilight.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Arlott-Fury-of-the-Deep.png"
     },
     {
       "name": "Collector",
@@ -63,15 +69,18 @@
           "name": "Wandering Spear",
           "Portrait_url": "Arlott-Wandering-Spear.png",
           "Splash_url": "Arlott-Wandering-Spear.png",
-          "script": "Arlott-Aeon-of-Twilight-Wandering-Spear.zip"
+          "script": "Arlott-Aeon-of-Twilight-Wandering-Spear.zip",
+          "head_url": "/Heads/Arlott-Wandering-Spear.png"
         },
         {
           "name": "Fury of the Deep",
           "Portrait_url": "Arlott-Fury-of-the-Deep.png",
           "Splash_url": "Arlott-Fury-of-the-Deep.png",
-          "script": "Arlott-Aeon-of-Twilight-Fury-of-the-Deep.zip"
+          "script": "Arlott-Aeon-of-Twilight-Fury-of-the-Deep.zip",
+          "head_url": "/Heads/Arlott-Fury-of-the-Deep.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Arlott-Aeon-of-Twilight.png"
     }
   ]
 }

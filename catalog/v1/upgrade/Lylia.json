@@ -15,51 +15,60 @@
           "name": "Star Student",
           "Portrait_url": "Lylia-Star-Student.png",
           "Splash_url": "Lylia-Star-Student.png",
-          "script": "Lylia-School-Idol-Star-Student.zip"
+          "script": "Lylia-School-Idol-Star-Student.zip",
+          "head_url": "/Heads/Lylia-Star-Student.png"
         },
         {
           "name": "Future Star",
           "Portrait_url": "Lylia-Future-Star.png",
           "Splash_url": "Lylia-Future-Star.png",
-          "script": "Lylia-School-Idol-Future-Star.zip"
+          "script": "Lylia-School-Idol-Future-Star.zip",
+          "head_url": "/Heads/Lylia-Future-Star.png"
         },
         {
           "name": "Haunted Doll",
           "Portrait_url": "Lylia-Haunted-Doll.png",
           "Splash_url": "Lylia-Haunted-Doll.png",
-          "script": "Lylia-School-Idol-Haunted-Doll.zip"
+          "script": "Lylia-School-Idol-Haunted-Doll.zip",
+          "head_url": "/Heads/Lylia-Haunted-Doll.png"
         },
         {
           "name": "Neobeast Lylia",
           "Portrait_url": "Lylia-Neobeast-Lylia.png",
           "Splash_url": "Lylia-Neobeast-Lylia.png",
-          "script": "Lylia-School-Idol-Neobeast-Lylia.zip"
+          "script": "Lylia-School-Idol-Neobeast-Lylia.zip",
+          "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
         },
         {
           "name": "Magitech Arsenal",
           "Portrait_url": "Lylia-Magitech-Arsenal.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-School-Idol-Magitech-Arsenal.zip"
+          "script": "Lylia-School-Idol-Magitech-Arsenal.zip",
+          "head_url": "/Heads/Lylia-Magitech-Arsenal.png"
         },
         {
           "name": "Witchcrafter",
           "Portrait_url": "Lylia-Witchcrafter.png",
           "Splash_url": "Lylia - Witchcrafter.jpg",
-          "script": "Lylia-School-Idol-Witchcrafter.zip"
+          "script": "Lylia-School-Idol-Witchcrafter.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Blaster Painted 01",
           "Portrait_url": "Lylia-Magitech-Blaster.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-School-Idol-Magitech-Blaster-Painted-01.zip"
+          "script": "Lylia-School-Idol-Magitech-Blaster-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Ordnance",
           "Portrait_url": "Lylia-Magitech-Ordnance.png",
           "Splash_url": "Lylia - Magitech Ordnance.jpg",
-          "script": "Lylia-School-Idol-Magitech-Ordnance.zip"
+          "script": "Lylia-School-Idol-Magitech-Ordnance.zip",
+          "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lylia-School-Idol.png"
     },
     {
       "name": "Elite",
@@ -75,45 +84,53 @@
           "name": "School Idol",
           "Portrait_url": "Lylia-School-Idol.png",
           "Splash_url": "Lylia-School-Idol.png",
-          "script": "Lylia-Star-Student-School-Idol.zip"
+          "script": "Lylia-Star-Student-School-Idol.zip",
+          "head_url": "/Heads/Lylia-School-Idol.png"
         },
         {
           "name": "Future Star",
           "Portrait_url": "Lylia-Future-Star.png",
           "Splash_url": "Lylia-Future-Star.png",
-          "script": "Lylia-Star-Student-Future-Star.zip"
+          "script": "Lylia-Star-Student-Future-Star.zip",
+          "head_url": "/Heads/Lylia-Future-Star.png"
         },
         {
           "name": "Haunted Doll",
           "Portrait_url": "Lylia-Haunted-Doll.png",
           "Splash_url": "Lylia-Haunted-Doll.png",
-          "script": "Lylia-Star-Student-Haunted-Doll.zip"
+          "script": "Lylia-Star-Student-Haunted-Doll.zip",
+          "head_url": "/Heads/Lylia-Haunted-Doll.png"
         },
         {
           "name": "Neobeast Lylia",
           "Portrait_url": "Lylia-Neobeast-Lylia.png",
           "Splash_url": "Lylia-Neobeast-Lylia.png",
-          "script": "Lylia-Star-Student-Neobeast-Lylia.zip"
+          "script": "Lylia-Star-Student-Neobeast-Lylia.zip",
+          "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
         },
         {
           "name": "Magitech Arsenal",
           "Portrait_url": "Lylia-Magitech-Arsenal.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Star-Student-Magitech-Arsenal.zip"
+          "script": "Lylia-Star-Student-Magitech-Arsenal.zip",
+          "head_url": "/Heads/Lylia-Magitech-Arsenal.png"
         },
         {
           "name": "Magitech Blaster Painted 01",
           "Portrait_url": "Lylia-Magitech-Blaster.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Star-Student-Magitech-Blaster-Painted-01.zip"
+          "script": "Lylia-Star-Student-Magitech-Blaster-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Ordnance",
           "Portrait_url": "Lylia-Magitech-Ordnance.png",
           "Splash_url": "Lylia - Magitech Ordnance.jpg",
-          "script": "Lylia-Star-Student-Magitech-Ordnance.zip"
+          "script": "Lylia-Star-Student-Magitech-Ordnance.zip",
+          "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lylia-Star-Student.png"
     },
     {
       "name": "Special",
@@ -129,45 +146,53 @@
           "name": "School Idol",
           "Portrait_url": "Lylia-School-Idol.png",
           "Splash_url": "Lylia-School-Idol.png",
-          "script": "Lylia-Future-Star-School-Idol.zip"
+          "script": "Lylia-Future-Star-School-Idol.zip",
+          "head_url": "/Heads/Lylia-School-Idol.png"
         },
         {
           "name": "Star Student",
           "Portrait_url": "Lylia-Star-Student.png",
           "Splash_url": "Lylia-Star-Student.png",
-          "script": "Lylia-Future-Star-Star-Student.zip"
+          "script": "Lylia-Future-Star-Star-Student.zip",
+          "head_url": "/Heads/Lylia-Star-Student.png"
         },
         {
           "name": "Neobeast Lylia",
           "Portrait_url": "Lylia-Neobeast-Lylia.png",
           "Splash_url": "Lylia-Neobeast-Lylia.png",
-          "script": "Lylia-Future-Star-Neobeast-Lylia.zip"
+          "script": "Lylia-Future-Star-Neobeast-Lylia.zip",
+          "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
         },
         {
           "name": "Magitech Arsenal",
           "Portrait_url": "Lylia-Magitech-Arsenal.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Future-Star-Magitech-Arsenal.zip"
+          "script": "Lylia-Future-Star-Magitech-Arsenal.zip",
+          "head_url": "/Heads/Lylia-Magitech-Arsenal.png"
         },
         {
           "name": "Witchcrafter",
           "Portrait_url": "Lylia-Witchcrafter.png",
           "Splash_url": "Lylia - Witchcrafter.jpg",
-          "script": "Lylia-Future-Star-Witchcrafter.zip"
+          "script": "Lylia-Future-Star-Witchcrafter.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Blaster Painted 01",
           "Portrait_url": "Lylia-Magitech-Blaster.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Future-Star-Magitech-Blaster-Painted-01.zip"
+          "script": "Lylia-Future-Star-Magitech-Blaster-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Ordnance",
           "Portrait_url": "Lylia-Magitech-Ordnance.png",
           "Splash_url": "Lylia - Magitech Ordnance.jpg",
-          "script": "Lylia-Future-Star-Magitech-Ordnance.zip"
+          "script": "Lylia-Future-Star-Magitech-Ordnance.zip",
+          "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lylia-Future-Star.png"
     },
     {
       "name": "Halloween",
@@ -183,51 +208,60 @@
           "name": "School Idol",
           "Portrait_url": "Lylia-School-Idol.png",
           "Splash_url": "Lylia-School-Idol.png",
-          "script": "Lylia-Haunted-Doll-School-Idol.zip"
+          "script": "Lylia-Haunted-Doll-School-Idol.zip",
+          "head_url": "/Heads/Lylia-School-Idol.png"
         },
         {
           "name": "Star Student",
           "Portrait_url": "Lylia-Star-Student.png",
           "Splash_url": "Lylia-Star-Student.png",
-          "script": "Lylia-Haunted-Doll-Star-Student.zip"
+          "script": "Lylia-Haunted-Doll-Star-Student.zip",
+          "head_url": "/Heads/Lylia-Star-Student.png"
         },
         {
           "name": "Future Star",
           "Portrait_url": "Lylia-Future-Star.png",
           "Splash_url": "Lylia-Future-Star.png",
-          "script": "Lylia-Haunted-Doll-Future-Star.zip"
+          "script": "Lylia-Haunted-Doll-Future-Star.zip",
+          "head_url": "/Heads/Lylia-Future-Star.png"
         },
         {
           "name": "Neobeast Lylia",
           "Portrait_url": "Lylia-Neobeast-Lylia.png",
           "Splash_url": "Lylia-Neobeast-Lylia.png",
-          "script": "Lylia-Haunted-Doll-Neobeast-Lylia.zip"
+          "script": "Lylia-Haunted-Doll-Neobeast-Lylia.zip",
+          "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
         },
         {
           "name": "Magitech Arsenal",
           "Portrait_url": "Lylia-Magitech-Arsenal.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Haunted-Doll-Magitech-Arsenal.zip"
+          "script": "Lylia-Haunted-Doll-Magitech-Arsenal.zip",
+          "head_url": "/Heads/Lylia-Magitech-Arsenal.png"
         },
         {
           "name": "Witchcrafter",
           "Portrait_url": "Lylia-Witchcrafter.png",
           "Splash_url": "Lylia - Witchcrafter.jpg",
-          "script": "Lylia-Haunted-Doll-Witchcrafter.zip"
+          "script": "Lylia-Haunted-Doll-Witchcrafter.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Blaster Painted 01",
           "Portrait_url": "Lylia-Magitech-Blaster.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Haunted-Doll-Magitech-Blaster-Painted-01.zip"
+          "script": "Lylia-Haunted-Doll-Magitech-Blaster-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Ordnance",
           "Portrait_url": "Lylia-Magitech-Ordnance.png",
           "Splash_url": "Lylia - Magitech Ordnance.jpg",
-          "script": "Lylia-Haunted-Doll-Magitech-Ordnance.zip"
+          "script": "Lylia-Haunted-Doll-Magitech-Ordnance.zip",
+          "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lylia-Haunted-Doll.png"
     },
     {
       "name": "Neobeast",
@@ -243,45 +277,53 @@
           "name": "School Idol",
           "Portrait_url": "Lylia-School-Idol.png",
           "Splash_url": "Lylia-School-Idol.png",
-          "script": "Lylia-Neobeast-Lylia-School-Idol.zip"
+          "script": "Lylia-Neobeast-Lylia-School-Idol.zip",
+          "head_url": "/Heads/Lylia-School-Idol.png"
         },
         {
           "name": "Star Student",
           "Portrait_url": "Lylia-Star-Student.png",
           "Splash_url": "Lylia-Star-Student.png",
-          "script": "Lylia-Neobeast-Lylia-Star-Student.zip"
+          "script": "Lylia-Neobeast-Lylia-Star-Student.zip",
+          "head_url": "/Heads/Lylia-Star-Student.png"
         },
         {
           "name": "Future Star",
           "Portrait_url": "Lylia-Future-Star.png",
           "Splash_url": "Lylia-Future-Star.png",
-          "script": "Lylia-Neobeast-Lylia-Future-Star.zip"
+          "script": "Lylia-Neobeast-Lylia-Future-Star.zip",
+          "head_url": "/Heads/Lylia-Future-Star.png"
         },
         {
           "name": "Haunted Doll",
           "Portrait_url": "Lylia-Haunted-Doll.png",
           "Splash_url": "Lylia-Haunted-Doll.png",
-          "script": "Lylia-Neobeast-Lylia-Haunted-Doll.zip"
+          "script": "Lylia-Neobeast-Lylia-Haunted-Doll.zip",
+          "head_url": "/Heads/Lylia-Haunted-Doll.png"
         },
         {
           "name": "Witchcrafter",
           "Portrait_url": "Lylia-Witchcrafter.png",
           "Splash_url": "Lylia - Witchcrafter.jpg",
-          "script": "Lylia-Neobeast-Lylia-Witchcrafter.zip"
+          "script": "Lylia-Neobeast-Lylia-Witchcrafter.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Blaster Painted 01",
           "Portrait_url": "Lylia-Magitech-Blaster.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Neobeast-Lylia-Magitech-Blaster-Painted-01.zip"
+          "script": "Lylia-Neobeast-Lylia-Magitech-Blaster-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Ordnance",
           "Portrait_url": "Lylia-Magitech-Ordnance.png",
           "Splash_url": "Lylia - Magitech Ordnance.jpg",
-          "script": "Lylia-Neobeast-Lylia-Magitech-Ordnance.zip"
+          "script": "Lylia-Neobeast-Lylia-Magitech-Ordnance.zip",
+          "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
     },
     {
       "name": "Starlight",
@@ -297,39 +339,46 @@
           "name": "School Idol",
           "Portrait_url": "Lylia-School-Idol.png",
           "Splash_url": "Lylia-School-Idol.png",
-          "script": "Lylia-Magitech-Arsenal-School-Idol.zip"
+          "script": "Lylia-Magitech-Arsenal-School-Idol.zip",
+          "head_url": "/Heads/Lylia-School-Idol.png"
         },
         {
           "name": "Star Student",
           "Portrait_url": "Lylia-Star-Student.png",
           "Splash_url": "Lylia-Star-Student.png",
-          "script": "Lylia-Magitech-Arsenal-Star-Student.zip"
+          "script": "Lylia-Magitech-Arsenal-Star-Student.zip",
+          "head_url": "/Heads/Lylia-Star-Student.png"
         },
         {
           "name": "Future Star",
           "Portrait_url": "Lylia-Future-Star.png",
           "Splash_url": "Lylia-Future-Star.png",
-          "script": "Lylia-Magitech-Arsenal-Future-Star.zip"
+          "script": "Lylia-Magitech-Arsenal-Future-Star.zip",
+          "head_url": "/Heads/Lylia-Future-Star.png"
         },
         {
           "name": "Haunted Doll",
           "Portrait_url": "Lylia-Haunted-Doll.png",
           "Splash_url": "Lylia-Haunted-Doll.png",
-          "script": "Lylia-Magitech-Arsenal-Haunted-Doll.zip"
+          "script": "Lylia-Magitech-Arsenal-Haunted-Doll.zip",
+          "head_url": "/Heads/Lylia-Haunted-Doll.png"
         },
         {
           "name": "Neobeast Lylia",
           "Portrait_url": "Lylia-Neobeast-Lylia.png",
           "Splash_url": "Lylia-Neobeast-Lylia.png",
-          "script": "Lylia-Magitech-Arsenal-Neobeast-Lylia.zip"
+          "script": "Lylia-Magitech-Arsenal-Neobeast-Lylia.zip",
+          "head_url": "/Heads/Lylia-Neobeast-Lylia.png"
         },
         {
           "name": "Witchcrafter",
           "Portrait_url": "Lylia-Witchcrafter.png",
           "Splash_url": "Lylia - Witchcrafter.jpg",
-          "script": "Lylia-Magitech-Arsenal-Witchcrafter.zip"
+          "script": "Lylia-Magitech-Arsenal-Witchcrafter.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Lylia-Magitech-Arsenal.png"
     },
     {
       "name": "Starlight",
@@ -345,21 +394,25 @@
           "name": "Witchcrafter",
           "Portrait_url": "Lylia-Witchcrafter.png",
           "Splash_url": "Lylia - Witchcrafter.jpg",
-          "script": "Lylia-Magitech-Blaster-Skin-08-Witchcrafter.zip"
+          "script": "Lylia-Magitech-Blaster-Skin-08-Witchcrafter.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Blaster Painted 01",
           "Portrait_url": "Lylia-Magitech-Blaster.png",
           "Splash_url": "Lylia-Magitech-Arsenal.png",
-          "script": "Lylia-Magitech-Blaster-Skin-08-Magitech-Blaster-Painted-01.zip"
+          "script": "Lylia-Magitech-Blaster-Skin-08-Magitech-Blaster-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Magitech Ordnance",
           "Portrait_url": "Lylia-Magitech-Ordnance.png",
           "Splash_url": "Lylia - Magitech Ordnance.jpg",
-          "script": "Lylia-Magitech-Blaster-Skin-08-Magitech-Ordnance.zip"
+          "script": "Lylia-Magitech-Blaster-Skin-08-Magitech-Ordnance.zip",
+          "head_url": "/Heads/Lylia-Magitech-Ordnance.png"
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

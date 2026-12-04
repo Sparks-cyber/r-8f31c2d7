@@ -15,21 +15,25 @@
           "name": "Barren Pioneer",
           "Portrait_url": "Aulus-Barren-Pioneer.png",
           "Splash_url": "Aulus-Barren-Pioneer.png",
-          "script": "Aulus-Berserker-Barren-Pioneer.zip"
+          "script": "Aulus-Berserker-Barren-Pioneer.zip",
+          "head_url": "/Heads/Aulus-Barren-Pioneer.png"
         },
         {
           "name": "War Lion",
           "Portrait_url": "Aulus-War-Lion.png",
           "Splash_url": "Aulus-War-Lion.png",
-          "script": "Aulus-Berserker-War-Lion.zip"
+          "script": "Aulus-Berserker-War-Lion.zip",
+          "head_url": "/Heads/Aulus-War-Lion.png"
         },
         {
           "name": "Ironmane Reaver",
           "Portrait_url": "Aulus-Ironmane-Reaver.png",
           "Splash_url": "Aulus-Ironmane-Reaver.png",
-          "script": "Aulus-Berserker-Ironmane-Reaver.zip"
+          "script": "Aulus-Berserker-Ironmane-Reaver.zip",
+          "head_url": "/Heads/Aulus-Ironmane-Reaver.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Aulus-Berserker.png"
     },
     {
       "name": "Elite",
@@ -45,21 +49,25 @@
           "name": "Berserker",
           "Portrait_url": "Aulus-Berserker.png",
           "Splash_url": "Aulus-Berserker.png",
-          "script": "Aulus-Barren-Pioneer-Berserker.zip"
+          "script": "Aulus-Barren-Pioneer-Berserker.zip",
+          "head_url": "/Heads/Aulus-Berserker.png"
         },
         {
           "name": "War Lion",
           "Portrait_url": "Aulus-War-Lion.png",
           "Splash_url": "Aulus-War-Lion.png",
-          "script": "Aulus-Barren-Pioneer-War-Lion.zip"
+          "script": "Aulus-Barren-Pioneer-War-Lion.zip",
+          "head_url": "/Heads/Aulus-War-Lion.png"
         },
         {
           "name": "Ironmane Reaver",
           "Portrait_url": "Aulus-Ironmane-Reaver.png",
           "Splash_url": "Aulus-Ironmane-Reaver.png",
-          "script": "Aulus-Barren-Pioneer-Ironmane-Reaver.zip"
+          "script": "Aulus-Barren-Pioneer-Ironmane-Reaver.zip",
+          "head_url": "/Heads/Aulus-Ironmane-Reaver.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Aulus-Barren-Pioneer.png"
     },
     {
       "name": "Special",
@@ -75,21 +83,25 @@
           "name": "Berserker",
           "Portrait_url": "Aulus-Berserker.png",
           "Splash_url": "Aulus-Berserker.png",
-          "script": "Aulus-War-Lion-Berserker.zip"
+          "script": "Aulus-War-Lion-Berserker.zip",
+          "head_url": "/Heads/Aulus-Berserker.png"
         },
         {
           "name": "Barren Pioneer",
           "Portrait_url": "Aulus-Barren-Pioneer.png",
           "Splash_url": "Aulus-Barren-Pioneer.png",
-          "script": "Aulus-War-Lion-Barren-Pioneer.zip"
+          "script": "Aulus-War-Lion-Barren-Pioneer.zip",
+          "head_url": "/Heads/Aulus-Barren-Pioneer.png"
         },
         {
           "name": "Ironmane Reaver",
           "Portrait_url": "Aulus-Ironmane-Reaver.png",
           "Splash_url": "Aulus-Ironmane-Reaver.png",
-          "script": "Aulus-War-Lion-Ironmane-Reaver.zip"
+          "script": "Aulus-War-Lion-Ironmane-Reaver.zip",
+          "head_url": "/Heads/Aulus-Ironmane-Reaver.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Aulus-War-Lion.png"
     },
     {
       "name": "Season",
@@ -105,21 +117,25 @@
           "name": "Berserker",
           "Portrait_url": "Aulus-Berserker.png",
           "Splash_url": "Aulus-Berserker.png",
-          "script": "Aulus-Ironmane-Reaver-Berserker.zip"
+          "script": "Aulus-Ironmane-Reaver-Berserker.zip",
+          "head_url": "/Heads/Aulus-Berserker.png"
         },
         {
           "name": "Barren Pioneer",
           "Portrait_url": "Aulus-Barren-Pioneer.png",
           "Splash_url": "Aulus-Barren-Pioneer.png",
-          "script": "Aulus-Ironmane-Reaver-Barren-Pioneer.zip"
+          "script": "Aulus-Ironmane-Reaver-Barren-Pioneer.zip",
+          "head_url": "/Heads/Aulus-Barren-Pioneer.png"
         },
         {
           "name": "War Lion",
           "Portrait_url": "Aulus-War-Lion.png",
           "Splash_url": "Aulus-War-Lion.png",
-          "script": "Aulus-Ironmane-Reaver-War-Lion.zip"
+          "script": "Aulus-Ironmane-Reaver-War-Lion.zip",
+          "head_url": "/Heads/Aulus-War-Lion.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Aulus-Ironmane-Reaver.png"
     }
   ]
 }

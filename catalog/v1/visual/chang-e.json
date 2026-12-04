@@ -9,7 +9,8 @@
       "skin_name": "Moon Palace Immortal",
       "splash_file": "Chang-e-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Moonstruck",
       "splash_file": "Chang-e-Moonstruck.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Chang-e-Moonstruck.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Crimson Moon",
       "splash_file": "Chang-e-Crimson-Moon.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Chang-e-Crimson-Moon.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Floral Elfo",
       "splash_file": "Chang-e-Floral-Elfo.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Chang-e-Floral-Elfo.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Lunar Magic",
       "splash_file": "Chang-e-Lunar-Magic.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Chang-e-Lunar-Magic.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Strawberry Parfait",
       "splash_file": "Chang-e-Strawberry-Parfait.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Chang-e-Strawberry-Parfait.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Vine Cradle",
       "splash_file": "Chang-e-Vine-Cradle.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Chang-e-Vine-Cradle.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Moon Artist",
       "splash_file": "Chang-e-Moon-Artist.png",
       "tag_id": "sanrio-characters",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Chang-e-Moon-Artist.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "New Moon",
       "splash_file": "Chang-e-New-Moon.png",
       "tag_id": "lunar-fest",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Chang-e-New-Moon.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Tech Tensai",
       "splash_file": "Chang-e-Tech-Tensai.png",
       "tag_id": "the-aspirants",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Chang-e-Tech-Tensai.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Moonglow Troupe",
       "splash_file": "Chang-e-Moonglow-Troupe.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Chang-e-Moonglow-Troupe.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Azure Moon",
       "splash_file": "Chang-e-Azure-Moon.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     }
   ],
   "hero": {

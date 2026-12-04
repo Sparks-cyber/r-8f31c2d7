@@ -15,33 +15,39 @@
           "name": "Flare",
           "Portrait_url": "Terizla-Flare.png",
           "Splash_url": "Terizla-Flare.png",
-          "script": "Terizla-Abyss-Guard-Flare.zip"
+          "script": "Terizla-Abyss-Guard-Flare.zip",
+          "head_url": "/Heads/Terizla-Flare.png"
         },
         {
           "name": "Hammer Giant",
           "Portrait_url": "Terizla-Hammer-Giant.png",
           "Splash_url": "Terizla-Hammer-Giant.png",
-          "script": "Terizla-Abyss-Guard-Hammer-Giant.zip"
+          "script": "Terizla-Abyss-Guard-Hammer-Giant.zip",
+          "head_url": null
         },
         {
           "name": "Rustwreck",
           "Portrait_url": "Terizla-Rustwreck.png",
           "Splash_url": "Terizla-Rustwreck.png",
-          "script": "Terizla-Abyss-Guard-Rustwreck.zip"
+          "script": "Terizla-Abyss-Guard-Rustwreck.zip",
+          "head_url": "/Heads/Terizla-Rustwreck.png"
         },
         {
           "name": "Flames of Judgement",
           "Portrait_url": "Terizla-Flames-of-Judgement.png",
           "Splash_url": "Terizla-Flames-of-Judgement.png",
-          "script": "Terizla-Abyss-Guard-Flames-of-Judgement.zip"
+          "script": "Terizla-Abyss-Guard-Flames-of-Judgement.zip",
+          "head_url": null
         },
         {
           "name": "Soulblight Tyrant",
           "Portrait_url": "Terizla-Soulblight-Tyrant.png",
           "Splash_url": "Terizla-Soulblight-Tyrant.png",
-          "script": "Terizla-Abyss-Guard-Soulblight-Tyrant.zip"
+          "script": "Terizla-Abyss-Guard-Soulblight-Tyrant.zip",
+          "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Terizla-Abyss-Guard.png"
     },
     {
       "name": "Elite",
@@ -57,33 +63,39 @@
           "name": "Abyss Guard",
           "Portrait_url": "Terizla-Abyss-Guard.png",
           "Splash_url": "Terizla-Abyss-Guard.png",
-          "script": "Terizla-Flare-Abyss-Guard.zip"
+          "script": "Terizla-Flare-Abyss-Guard.zip",
+          "head_url": "/Heads/Terizla-Abyss-Guard.png"
         },
         {
           "name": "Hammer Giant",
           "Portrait_url": "Terizla-Hammer-Giant.png",
           "Splash_url": "Terizla-Hammer-Giant.png",
-          "script": "Terizla-Flare-Hammer-Giant.zip"
+          "script": "Terizla-Flare-Hammer-Giant.zip",
+          "head_url": null
         },
         {
           "name": "Rustwreck",
           "Portrait_url": "Terizla-Rustwreck.png",
           "Splash_url": "Terizla-Rustwreck.png",
-          "script": "Terizla-Flare-Rustwreck.zip"
+          "script": "Terizla-Flare-Rustwreck.zip",
+          "head_url": "/Heads/Terizla-Rustwreck.png"
         },
         {
           "name": "Flames of Judgement",
           "Portrait_url": "Terizla-Flames-of-Judgement.png",
           "Splash_url": "Terizla-Flames-of-Judgement.png",
-          "script": "Terizla-Flare-Flames-of-Judgement.zip"
+          "script": "Terizla-Flare-Flames-of-Judgement.zip",
+          "head_url": null
         },
         {
           "name": "Soulblight Tyrant",
           "Portrait_url": "Terizla-Soulblight-Tyrant.png",
           "Splash_url": "Terizla-Soulblight-Tyrant.png",
-          "script": "Terizla-Flare-Soulblight-Tyrant.zip"
+          "script": "Terizla-Flare-Soulblight-Tyrant.zip",
+          "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Terizla-Flare.png"
     },
     {
       "name": "Special",
@@ -99,33 +111,39 @@
           "name": "Abyss Guard",
           "Portrait_url": "Terizla-Abyss-Guard.png",
           "Splash_url": "Terizla-Abyss-Guard.png",
-          "script": "Terizla-Hammer-Giant-Abyss-Guard.zip"
+          "script": "Terizla-Hammer-Giant-Abyss-Guard.zip",
+          "head_url": "/Heads/Terizla-Abyss-Guard.png"
         },
         {
           "name": "Flare",
           "Portrait_url": "Terizla-Flare.png",
           "Splash_url": "Terizla-Flare.png",
-          "script": "Terizla-Hammer-Giant-Flare.zip"
+          "script": "Terizla-Hammer-Giant-Flare.zip",
+          "head_url": "/Heads/Terizla-Flare.png"
         },
         {
           "name": "Rustwreck",
           "Portrait_url": "Terizla-Rustwreck.png",
           "Splash_url": "Terizla-Rustwreck.png",
-          "script": "Terizla-Hammer-Giant-Rustwreck.zip"
+          "script": "Terizla-Hammer-Giant-Rustwreck.zip",
+          "head_url": "/Heads/Terizla-Rustwreck.png"
         },
         {
           "name": "Flames of Judgement",
           "Portrait_url": "Terizla-Flames-of-Judgement.png",
           "Splash_url": "Terizla-Flames-of-Judgement.png",
-          "script": "Terizla-Hammer-Giant-Flames-of-Judgement.zip"
+          "script": "Terizla-Hammer-Giant-Flames-of-Judgement.zip",
+          "head_url": null
         },
         {
           "name": "Soulblight Tyrant",
           "Portrait_url": "Terizla-Soulblight-Tyrant.png",
           "Splash_url": "Terizla-Soulblight-Tyrant.png",
-          "script": "Terizla-Hammer-Giant-Soulblight-Tyrant.zip"
+          "script": "Terizla-Hammer-Giant-Soulblight-Tyrant.zip",
+          "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Season",
@@ -141,33 +159,39 @@
           "name": "Abyss Guard",
           "Portrait_url": "Terizla-Abyss-Guard.png",
           "Splash_url": "Terizla-Abyss-Guard.png",
-          "script": "Terizla-Rustwreck-Abyss-Guard.zip"
+          "script": "Terizla-Rustwreck-Abyss-Guard.zip",
+          "head_url": "/Heads/Terizla-Abyss-Guard.png"
         },
         {
           "name": "Flare",
           "Portrait_url": "Terizla-Flare.png",
           "Splash_url": "Terizla-Flare.png",
-          "script": "Terizla-Rustwreck-Flare.zip"
+          "script": "Terizla-Rustwreck-Flare.zip",
+          "head_url": "/Heads/Terizla-Flare.png"
         },
         {
           "name": "Hammer Giant",
           "Portrait_url": "Terizla-Hammer-Giant.png",
           "Splash_url": "Terizla-Hammer-Giant.png",
-          "script": "Terizla-Rustwreck-Hammer-Giant.zip"
+          "script": "Terizla-Rustwreck-Hammer-Giant.zip",
+          "head_url": null
         },
         {
           "name": "Flames of Judgement",
           "Portrait_url": "Terizla-Flames-of-Judgement.png",
           "Splash_url": "Terizla-Flames-of-Judgement.png",
-          "script": "Terizla-Rustwreck-Flames-of-Judgement.zip"
+          "script": "Terizla-Rustwreck-Flames-of-Judgement.zip",
+          "head_url": null
         },
         {
           "name": "Soulblight Tyrant",
           "Portrait_url": "Terizla-Soulblight-Tyrant.png",
           "Splash_url": "Terizla-Soulblight-Tyrant.png",
-          "script": "Terizla-Rustwreck-Soulblight-Tyrant.zip"
+          "script": "Terizla-Rustwreck-Soulblight-Tyrant.zip",
+          "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Terizla-Rustwreck.png"
     },
     {
       "name": "Epic",
@@ -183,33 +207,39 @@
           "name": "Abyss Guard",
           "Portrait_url": "Terizla-Abyss-Guard.png",
           "Splash_url": "Terizla-Abyss-Guard.png",
-          "script": "Terizla-Flames-of-Judgement-Abyss-Guard.zip"
+          "script": "Terizla-Flames-of-Judgement-Abyss-Guard.zip",
+          "head_url": "/Heads/Terizla-Abyss-Guard.png"
         },
         {
           "name": "Flare",
           "Portrait_url": "Terizla-Flare.png",
           "Splash_url": "Terizla-Flare.png",
-          "script": "Terizla-Flames-of-Judgement-Flare.zip"
+          "script": "Terizla-Flames-of-Judgement-Flare.zip",
+          "head_url": "/Heads/Terizla-Flare.png"
         },
         {
           "name": "Hammer Giant",
           "Portrait_url": "Terizla-Hammer-Giant.png",
           "Splash_url": "Terizla-Hammer-Giant.png",
-          "script": "Terizla-Flames-of-Judgement-Hammer-Giant.zip"
+          "script": "Terizla-Flames-of-Judgement-Hammer-Giant.zip",
+          "head_url": null
         },
         {
           "name": "Rustwreck",
           "Portrait_url": "Terizla-Rustwreck.png",
           "Splash_url": "Terizla-Rustwreck.png",
-          "script": "Terizla-Flames-of-Judgement-Rustwreck.zip"
+          "script": "Terizla-Flames-of-Judgement-Rustwreck.zip",
+          "head_url": "/Heads/Terizla-Rustwreck.png"
         },
         {
           "name": "Soulblight Tyrant",
           "Portrait_url": "Terizla-Soulblight-Tyrant.png",
           "Splash_url": "Terizla-Soulblight-Tyrant.png",
-          "script": "Terizla-Flames-of-Judgement-Soulblight-Tyrant.zip"
+          "script": "Terizla-Flames-of-Judgement-Soulblight-Tyrant.zip",
+          "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Collector",
@@ -225,33 +255,39 @@
           "name": "Abyss Guard",
           "Portrait_url": "Terizla-Abyss-Guard.png",
           "Splash_url": "Terizla-Abyss-Guard.png",
-          "script": "Terizla-Soulblight-Tyrant-Abyss-Guard.zip"
+          "script": "Terizla-Soulblight-Tyrant-Abyss-Guard.zip",
+          "head_url": "/Heads/Terizla-Abyss-Guard.png"
         },
         {
           "name": "Flare",
           "Portrait_url": "Terizla-Flare.png",
           "Splash_url": "Terizla-Flare.png",
-          "script": "Terizla-Soulblight-Tyrant-Flare.zip"
+          "script": "Terizla-Soulblight-Tyrant-Flare.zip",
+          "head_url": "/Heads/Terizla-Flare.png"
         },
         {
           "name": "Hammer Giant",
           "Portrait_url": "Terizla-Hammer-Giant.png",
           "Splash_url": "Terizla-Hammer-Giant.png",
-          "script": "Terizla-Soulblight-Tyrant-Hammer-Giant.zip"
+          "script": "Terizla-Soulblight-Tyrant-Hammer-Giant.zip",
+          "head_url": null
         },
         {
           "name": "Rustwreck",
           "Portrait_url": "Terizla-Rustwreck.png",
           "Splash_url": "Terizla-Rustwreck.png",
-          "script": "Terizla-Soulblight-Tyrant-Rustwreck.zip"
+          "script": "Terizla-Soulblight-Tyrant-Rustwreck.zip",
+          "head_url": "/Heads/Terizla-Rustwreck.png"
         },
         {
           "name": "Flames of Judgement",
           "Portrait_url": "Terizla-Flames-of-Judgement.png",
           "Splash_url": "Terizla-Flames-of-Judgement.png",
-          "script": "Terizla-Soulblight-Tyrant-Flames-of-Judgement.zip"
+          "script": "Terizla-Soulblight-Tyrant-Flames-of-Judgement.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
     }
   ]
 }

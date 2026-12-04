@@ -9,7 +9,8 @@
       "skin_name": "Firaga Armor",
       "splash_file": "X-Borg-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Blue Storm",
       "splash_file": "X-Borg-Blue-Storm.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/X-Borg-Blue-Storm.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Moto Drifter",
       "splash_file": "X-Borg-Moto-Drifter.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/X-Borg-Moto-Drifter.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Graffiti Fashion",
       "splash_file": "X-Borg-Graffiti-Fashion.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Tesla Maniac",
       "splash_file": "X-Borg-Tesla-Maniac.png",
       "tag_id": "11-11",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Bumblebee",
       "splash_file": "X-Borg-Bumblebee.png",
       "tag_id": "transformers",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/X-Borg-Bumblebee.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Pecados Rioter",
       "splash_file": "X-Borg-Pecados-Rioter.png",
       "tag_id": "mcgg",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Invoker's Flame",
       "splash_file": "X-Borg-Invoker-s-Flame.png",
       "tag_id": "metro-zero",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
     }
   ],
   "hero": {

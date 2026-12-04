@@ -9,7 +9,8 @@
       "skin_name": "The Lone Star",
       "splash_file": "Brody-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Nameless Stray",
       "splash_file": "Brody-Nameless-Stray.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Brody-Nameless-Stray.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "S.T.U.N. Brody",
       "splash_file": "Brody-S-T-U-N-Brody.png",
       "tag_id": "stun",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Brody-S-T-U-N-Brody.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Lethal Fang",
       "splash_file": "Brody-Lethal-Fang.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Brody-Lethal-Fang.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Ore-chemist",
       "splash_file": "Brody-Ore-chemist.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Brody-Ore-chemist.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Quantum Grip",
       "splash_file": "Brody-Quantum-Grip.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Brody-Quantum-Grip.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "APBren",
       "splash_file": "Brody-APBren.png",
       "tag_id": "champion",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Brody-APBren.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Neobeast Brody",
       "splash_file": "Brody-Neobeast-Brody.png",
       "tag_id": "neobeasts",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Brody-Neobeast-Brody.png"
     }
   ],
   "hero": {

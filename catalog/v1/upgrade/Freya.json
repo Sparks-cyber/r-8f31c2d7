@@ -15,78 +15,91 @@
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-Dark-Rose-Dragon-Hunter.zip"
+          "script": "Freya-Dark-Rose-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-Dark-Rose-Beach-Sweetheart.zip"
+          "script": "Freya-Dark-Rose-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Dark-Rose-War-Angel.zip"
+          "script": "Freya-Dark-Rose-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Dark-Rose-Gladiator.zip"
+          "script": "Freya-Dark-Rose-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-Dark-Rose-Christmas-Carnival.zip"
+          "script": "Freya-Dark-Rose-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-Dark-Rose-Raven-Shogun.zip"
+          "script": "Freya-Dark-Rose-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Dark-Rose-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Dark-Rose-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-Dark-Rose-Galactic-Vanquisher.zip"
+          "script": "Freya-Dark-Rose-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Dark-Rose-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Dark-Rose-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Dark-Rose-Blaze-of-Dawn.zip",
-          "archive_revision": "ee1daefea1759bf9494d5c1fd34f5a56a1c4a8f94eb210306160461d73eaede8"
+          "archive_revision": "ee1daefea1759bf9494d5c1fd34f5a56a1c4a8f94eb210306160461d73eaede8",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Dark-Rose-Ardent-Blaze.zip",
-          "archive_revision": "0070cec0175e7e0fab0b76d7a364d83894f94820215ca6df9606bd3409e3bdf1"
+          "archive_revision": "0070cec0175e7e0fab0b76d7a364d83894f94820215ca6df9606bd3409e3bdf1",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Dark-Rose-Ethereal-Blaze.zip",
-          "archive_revision": "b4e7af10573a242fd70176e3b04358e717931d67195b0990a6798cbb88b59bc3"
+          "archive_revision": "b4e7af10573a242fd70176e3b04358e717931d67195b0990a6798cbb88b59bc3",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Dark-Rose.png"
     },
     {
       "name": "Starlight",
@@ -102,78 +115,91 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-Dragon-Hunter-Dark-Rose.zip"
+          "script": "Freya-Dragon-Hunter-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-Dragon-Hunter-Beach-Sweetheart.zip"
+          "script": "Freya-Dragon-Hunter-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Dragon-Hunter-War-Angel.zip"
+          "script": "Freya-Dragon-Hunter-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Dragon-Hunter-Gladiator.zip"
+          "script": "Freya-Dragon-Hunter-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-Dragon-Hunter-Christmas-Carnival.zip"
+          "script": "Freya-Dragon-Hunter-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-Dragon-Hunter-Raven-Shogun.zip"
+          "script": "Freya-Dragon-Hunter-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Dragon-Hunter-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Dragon-Hunter-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-Dragon-Hunter-Galactic-Vanquisher.zip"
+          "script": "Freya-Dragon-Hunter-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Dragon-Hunter-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Dragon-Hunter-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Dragon-Hunter-Blaze-of-Dawn.zip",
-          "archive_revision": "f5918d6d58b9b800e43a89b5688fdd34482c79f0cf6b2917c9ea6e25e93b4ac8"
+          "archive_revision": "f5918d6d58b9b800e43a89b5688fdd34482c79f0cf6b2917c9ea6e25e93b4ac8",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Dragon-Hunter-Ardent-Blaze.zip",
-          "archive_revision": "24c18cd26766e7c2292d553f48c86393d0828bff40f04b7e106d7067e36afed8"
+          "archive_revision": "24c18cd26766e7c2292d553f48c86393d0828bff40f04b7e106d7067e36afed8",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Dragon-Hunter-Ethereal-Blaze.zip",
-          "archive_revision": "26d84a530079a96e7b9308e03593705eda8bb6311f3f7b751d36f5acc106ebed"
+          "archive_revision": "26d84a530079a96e7b9308e03593705eda8bb6311f3f7b751d36f5acc106ebed",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Dragon-Hunter.png"
     },
     {
       "name": "Summer",
@@ -189,78 +215,91 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-Beach-Sweetheart-Dark-Rose.zip"
+          "script": "Freya-Beach-Sweetheart-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-Beach-Sweetheart-Dragon-Hunter.zip"
+          "script": "Freya-Beach-Sweetheart-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Beach-Sweetheart-War-Angel.zip"
+          "script": "Freya-Beach-Sweetheart-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Beach-Sweetheart-Gladiator.zip"
+          "script": "Freya-Beach-Sweetheart-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-Beach-Sweetheart-Christmas-Carnival.zip"
+          "script": "Freya-Beach-Sweetheart-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-Beach-Sweetheart-Raven-Shogun.zip"
+          "script": "Freya-Beach-Sweetheart-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Beach-Sweetheart-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Beach-Sweetheart-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-Beach-Sweetheart-Galactic-Vanquisher.zip"
+          "script": "Freya-Beach-Sweetheart-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Beach-Sweetheart-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Beach-Sweetheart-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Beach-Sweetheart-Blaze-of-Dawn.zip",
-          "archive_revision": "93fe6a612d7fecb8c142bd610f2be70689c9f341e83b4b1bb1e46f6edaf5de08"
+          "archive_revision": "93fe6a612d7fecb8c142bd610f2be70689c9f341e83b4b1bb1e46f6edaf5de08",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Beach-Sweetheart-Ardent-Blaze.zip",
-          "archive_revision": "41216dab0bbd8407f6a08f728712a7742b3b063ce1dc93a27ee9c42e13bd4f93"
+          "archive_revision": "41216dab0bbd8407f6a08f728712a7742b3b063ce1dc93a27ee9c42e13bd4f93",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Beach-Sweetheart-Ethereal-Blaze.zip",
-          "archive_revision": "27397fba82277168155e9684772c364ccd5eff3906a1c35df27eaca66414c5ec"
+          "archive_revision": "27397fba82277168155e9684772c364ccd5eff3906a1c35df27eaca66414c5ec",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Beach-Sweetheart.png"
     },
     {
       "name": "Luckybox",
@@ -276,78 +315,91 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-War-Angel-Dark-Rose.zip"
+          "script": "Freya-War-Angel-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-War-Angel-Dragon-Hunter.zip"
+          "script": "Freya-War-Angel-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-War-Angel-Beach-Sweetheart.zip"
+          "script": "Freya-War-Angel-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-War-Angel-Gladiator.zip"
+          "script": "Freya-War-Angel-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-War-Angel-Christmas-Carnival.zip"
+          "script": "Freya-War-Angel-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-War-Angel-Raven-Shogun.zip"
+          "script": "Freya-War-Angel-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-War-Angel-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-War-Angel-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-War-Angel-Galactic-Vanquisher.zip"
+          "script": "Freya-War-Angel-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-War-Angel-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-War-Angel-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-War-Angel-Blaze-of-Dawn.zip",
-          "archive_revision": "0af89d0fb194bcca6411076d2978881b3c4b46cd8283eae1050271466cacd4ea"
+          "archive_revision": "0af89d0fb194bcca6411076d2978881b3c4b46cd8283eae1050271466cacd4ea",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-War-Angel-Ardent-Blaze.zip",
-          "archive_revision": "58776bd3da4ca185057b1d02f68b321b7c2fa90bcc31198e458dd2d7e43ad257"
+          "archive_revision": "58776bd3da4ca185057b1d02f68b321b7c2fa90bcc31198e458dd2d7e43ad257",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-War-Angel-Ethereal-Blaze.zip",
-          "archive_revision": "e863d4f32e71175da423129459179ec213b3e74373fd26e9238273d523484537"
+          "archive_revision": "e863d4f32e71175da423129459179ec213b3e74373fd26e9238273d523484537",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Elite",
@@ -363,72 +415,84 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-Gladiator-Dark-Rose.zip"
+          "script": "Freya-Gladiator-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-Gladiator-Dragon-Hunter.zip"
+          "script": "Freya-Gladiator-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-Gladiator-Beach-Sweetheart.zip"
+          "script": "Freya-Gladiator-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Gladiator-War-Angel.zip"
+          "script": "Freya-Gladiator-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-Gladiator-Christmas-Carnival.zip"
+          "script": "Freya-Gladiator-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-Gladiator-Raven-Shogun.zip"
+          "script": "Freya-Gladiator-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Gladiator-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Gladiator-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-Gladiator-Galactic-Vanquisher.zip"
+          "script": "Freya-Gladiator-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Gladiator-Blaze-of-Dawn.zip",
-          "archive_revision": "614aa15ef082f743202274c0ff463a60648d206ce3f8683a5a1e008a17b671d1"
+          "archive_revision": "614aa15ef082f743202274c0ff463a60648d206ce3f8683a5a1e008a17b671d1",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Gladiator-Ardent-Blaze.zip",
-          "archive_revision": "fb18a9bf18ed840b7515e50c59449184a9715729061d5d38e14d15f545c51aa9"
+          "archive_revision": "fb18a9bf18ed840b7515e50c59449184a9715729061d5d38e14d15f545c51aa9",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Gladiator-Ethereal-Blaze.zip",
-          "archive_revision": "1e8e91c7e11e3a777eaac2df4a92248e4159c3b8a2dbd1699550680039a4f578"
+          "archive_revision": "1e8e91c7e11e3a777eaac2df4a92248e4159c3b8a2dbd1699550680039a4f578",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Gladiator.png"
     },
     {
       "name": "Christmas",
@@ -444,78 +508,91 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-Christmas-Carnival-Dark-Rose.zip"
+          "script": "Freya-Christmas-Carnival-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-Christmas-Carnival-Dragon-Hunter.zip"
+          "script": "Freya-Christmas-Carnival-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-Christmas-Carnival-Beach-Sweetheart.zip"
+          "script": "Freya-Christmas-Carnival-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Christmas-Carnival-War-Angel.zip"
+          "script": "Freya-Christmas-Carnival-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Christmas-Carnival-Gladiator.zip"
+          "script": "Freya-Christmas-Carnival-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-Christmas-Carnival-Raven-Shogun.zip"
+          "script": "Freya-Christmas-Carnival-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Christmas-Carnival-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Christmas-Carnival-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-Christmas-Carnival-Galactic-Vanquisher.zip"
+          "script": "Freya-Christmas-Carnival-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Christmas-Carnival-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Christmas-Carnival-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Christmas-Carnival-Blaze-of-Dawn.zip",
-          "archive_revision": "af4f9ef8e4648380a685212f61b5d71317338b34eae4ae4b31dc9f9b312bceb1"
+          "archive_revision": "af4f9ef8e4648380a685212f61b5d71317338b34eae4ae4b31dc9f9b312bceb1",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Christmas-Carnival-Ardent-Blaze.zip",
-          "archive_revision": "0a2d6e097c21e1b601a0d602f08b38ee043f644ebea569fdea5ba89c3b93db6e"
+          "archive_revision": "0a2d6e097c21e1b601a0d602f08b38ee043f644ebea569fdea5ba89c3b93db6e",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Christmas-Carnival-Ethereal-Blaze.zip",
-          "archive_revision": "fbf27dedd5333a2ec9f44fb59a578293ef32515047b06b3b37d17d77a8eafbd6"
+          "archive_revision": "fbf27dedd5333a2ec9f44fb59a578293ef32515047b06b3b37d17d77a8eafbd6",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Christmas-Carnival.png"
     },
     {
       "name": "Epic",
@@ -531,78 +608,91 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-Raven-Shogun-Dark-Rose.zip"
+          "script": "Freya-Raven-Shogun-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-Raven-Shogun-Dragon-Hunter.zip"
+          "script": "Freya-Raven-Shogun-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-Raven-Shogun-Beach-Sweetheart.zip"
+          "script": "Freya-Raven-Shogun-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Raven-Shogun-War-Angel.zip"
+          "script": "Freya-Raven-Shogun-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Raven-Shogun-Gladiator.zip"
+          "script": "Freya-Raven-Shogun-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-Raven-Shogun-Christmas-Carnival.zip"
+          "script": "Freya-Raven-Shogun-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Raven-Shogun-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Raven-Shogun-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-Raven-Shogun-Galactic-Vanquisher.zip"
+          "script": "Freya-Raven-Shogun-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Raven-Shogun-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Raven-Shogun-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Raven-Shogun-Blaze-of-Dawn.zip",
-          "archive_revision": "89fea678cefb79fa5845617597f7c985d00e58e8dd782c86a921c4457ef756b4"
+          "archive_revision": "89fea678cefb79fa5845617597f7c985d00e58e8dd782c86a921c4457ef756b4",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Raven-Shogun-Ardent-Blaze.zip",
-          "archive_revision": "d5e8d09fd233427a5492e16fe0db4b01cc430ca37679618aeb45ad3c438a7057"
+          "archive_revision": "d5e8d09fd233427a5492e16fe0db4b01cc430ca37679618aeb45ad3c438a7057",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Raven-Shogun-Ethereal-Blaze.zip",
-          "archive_revision": "432ff34717db2fe9125dc74941fdac224aa95a6493639563c95bcf5ee67be819"
+          "archive_revision": "432ff34717db2fe9125dc74941fdac224aa95a6493639563c95bcf5ee67be819",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Raven-Shogun.png"
     },
     {
       "name": "S.A.B.E.R.",
@@ -618,78 +708,91 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Dark-Rose.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Dragon-Hunter.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Beach-Sweetheart.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-War-Angel.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Gladiator.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Christmas-Carnival.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Raven-Shogun.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "Galactic Vanquisher",
           "Portrait_url": "Freya-Galactic-Vanquisher.png",
           "Splash_url": "Freya-Galactic-Vanquisher.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Galactic-Vanquisher.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Galactic-Vanquisher.zip",
+          "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-S-A-B-E-R-Manhunter-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-S-A-B-E-R-Manhunter-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Blaze of Dawn",
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-S-A-B-E-R-Manhunter-Blaze-of-Dawn.zip",
-          "archive_revision": "d102d30b6c3fec1b29d203d2de9cb42d15eb754bab708a2ebb052b38936c306a"
+          "archive_revision": "d102d30b6c3fec1b29d203d2de9cb42d15eb754bab708a2ebb052b38936c306a",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-S-A-B-E-R-Manhunter-Ardent-Blaze.zip",
-          "archive_revision": "cc4eea5d78d9c2580e32150a7e17d18e431a90d0872789f564ce7f2bb8541955"
+          "archive_revision": "cc4eea5d78d9c2580e32150a7e17d18e431a90d0872789f564ce7f2bb8541955",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-S-A-B-E-R-Manhunter-Ethereal-Blaze.zip",
-          "archive_revision": "6e92ca8ad2814f7872ddb9aa37d26c02b8ced2e7f6a7bdb7908ec87be912e8d4"
+          "archive_revision": "6e92ca8ad2814f7872ddb9aa37d26c02b8ced2e7f6a7bdb7908ec87be912e8d4",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
     },
     {
       "name": "Legend",
@@ -705,57 +808,67 @@
           "name": "Dark Rose",
           "Portrait_url": "Freya-Dark-Rose.png",
           "Splash_url": "Freya-Dark-Rose.png",
-          "script": "Freya-Galactic-Vanquisher-Dark-Rose.zip"
+          "script": "Freya-Galactic-Vanquisher-Dark-Rose.zip",
+          "head_url": "/Heads/Freya-Dark-Rose.png"
         },
         {
           "name": "Dragon Hunter",
           "Portrait_url": "Freya-Dragon-Hunter.png",
           "Splash_url": "Freya-Dragon-Hunter.png",
-          "script": "Freya-Galactic-Vanquisher-Dragon-Hunter.zip"
+          "script": "Freya-Galactic-Vanquisher-Dragon-Hunter.zip",
+          "head_url": "/Heads/Freya-Dragon-Hunter.png"
         },
         {
           "name": "Beach Sweetheart",
           "Portrait_url": "Freya-Beach-Sweetheart.png",
           "Splash_url": "Freya-Beach-Sweetheart.png",
-          "script": "Freya-Galactic-Vanquisher-Beach-Sweetheart.zip"
+          "script": "Freya-Galactic-Vanquisher-Beach-Sweetheart.zip",
+          "head_url": "/Heads/Freya-Beach-Sweetheart.png"
         },
         {
           "name": "War Angel",
           "Portrait_url": "Freya-War-Angel.png",
           "Splash_url": "Freya-War-Angel.png",
-          "script": "Freya-Galactic-Vanquisher-War-Angel.zip"
+          "script": "Freya-Galactic-Vanquisher-War-Angel.zip",
+          "head_url": null
         },
         {
           "name": "Gladiator",
           "Portrait_url": "Freya-Gladiator.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Galactic-Vanquisher-Gladiator.zip"
+          "script": "Freya-Galactic-Vanquisher-Gladiator.zip",
+          "head_url": "/Heads/Freya-Gladiator.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Freya-Christmas-Carnival.png",
           "Splash_url": "Freya-Christmas-Carnival.png",
-          "script": "Freya-Galactic-Vanquisher-Christmas-Carnival.zip"
+          "script": "Freya-Galactic-Vanquisher-Christmas-Carnival.zip",
+          "head_url": "/Heads/Freya-Christmas-Carnival.png"
         },
         {
           "name": "Raven Shogun",
           "Portrait_url": "Freya-Raven-Shogun.png",
           "Splash_url": "Freya-Raven-Shogun.png",
-          "script": "Freya-Galactic-Vanquisher-Raven-Shogun.zip"
+          "script": "Freya-Galactic-Vanquisher-Raven-Shogun.zip",
+          "head_url": "/Heads/Freya-Raven-Shogun.png"
         },
         {
           "name": "S.A.B.E.R. Manhunter",
           "Portrait_url": "Freya-S-A-B-E-R-Manhunter.png",
           "Splash_url": "Freya-S-A-B-E-R-Manhunter.png",
-          "script": "Freya-Galactic-Vanquisher-S-A-B-E-R-Manhunter.zip"
+          "script": "Freya-Galactic-Vanquisher-S-A-B-E-R-Manhunter.zip",
+          "head_url": "/Heads/Freya-S-A-B-E-R-Manhunter.png"
         },
         {
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Galactic-Vanquisher-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Galactic-Vanquisher-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Galactic-Vanquisher.png"
     },
     {
       "name": "Starlight",
@@ -771,9 +884,11 @@
           "name": "Spartan Spirit Painted 01",
           "Portrait_url": "Freya-Spartan-Spirit.png",
           "Splash_url": "Freya-Gladiator.png",
-          "script": "Freya-Spartan-Spirit-Skin-10-Spartan-Spirit-Painted-01.zip"
+          "script": "Freya-Spartan-Spirit-Skin-10-Spartan-Spirit-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Starlight",
@@ -790,23 +905,27 @@
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Starborn-Resolve-Blaze-of-Dawn.zip",
-          "archive_revision": "89fbb6adc03a70eb4f26808f031b5da44ddb934da55b7e5cf915bc211a81ef38"
+          "archive_revision": "89fbb6adc03a70eb4f26808f031b5da44ddb934da55b7e5cf915bc211a81ef38",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
         {
           "name": "Ardent Blaze",
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Starborn-Resolve-Ardent-Blaze.zip",
-          "archive_revision": "b8fce122fe8c31ac3214f7c1325ae17c1d3b2c15a56c831925022069a9f56332"
+          "archive_revision": "b8fce122fe8c31ac3214f7c1325ae17c1d3b2c15a56c831925022069a9f56332",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Starborn-Resolve-Ethereal-Blaze.zip",
-          "archive_revision": "9ec6844be0848ac1b242c911ff8651222f13e297b89a472b149d55e55503907a"
+          "archive_revision": "9ec6844be0848ac1b242c911ff8651222f13e297b89a472b149d55e55503907a",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Starborn-Resolve.png"
     },
     {
       "name": "M8",
@@ -823,9 +942,11 @@
           "Portrait_url": "Freya-Blaze-of-Dawn.png",
           "Splash_url": "Freya-Blaze-of-Dawn.png",
           "script": "Freya-Ardent-Blaze-Blaze-of-Dawn.zip",
-          "archive_revision": "e697a367b840678b1dae796315b61e58bf201281f56eee896c264dd575ea734e"
+          "archive_revision": "e697a367b840678b1dae796315b61e58bf201281f56eee896c264dd575ea734e",
+          "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Ardent-Blaze.png"
     },
     {
       "name": "Prime",
@@ -842,16 +963,19 @@
           "Portrait_url": "Freya-Ardent-Blaze.png",
           "Splash_url": "Freya-Ardent-Blaze.png",
           "script": "Freya-Blaze-of-Dawn-Ardent-Blaze.zip",
-          "archive_revision": "f3efb4241edfeeff78211a638917e19daa95da6912b2dc5c68f74f7750fa31b3"
+          "archive_revision": "f3efb4241edfeeff78211a638917e19daa95da6912b2dc5c68f74f7750fa31b3",
+          "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
         {
           "name": "Ethereal Blaze",
           "Portrait_url": "Freya-Ethereal-Blaze.png",
           "Splash_url": "Freya-Ethereal-Blaze.png",
           "script": "Freya-Blaze-of-Dawn-Ethereal-Blaze.zip",
-          "archive_revision": "d5c9a1c5d207c20b73c7602506039949bab5801c6d894867509f679663639f37"
+          "archive_revision": "d5c9a1c5d207c20b73c7602506039949bab5801c6d894867509f679663639f37",
+          "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
     }
   ]
 }

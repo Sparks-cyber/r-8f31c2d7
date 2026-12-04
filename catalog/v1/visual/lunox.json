@@ -9,7 +9,8 @@
       "skin_name": "Twilight Goddess",
       "splash_file": "Lunox-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Bloody Mary",
       "splash_file": "Lunox-Bloody-Mary.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lunox-Bloody-Mary.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Cosmic Harmony",
       "splash_file": "Lunox-Cosmic-Harmony.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lunox-Cosmic-Harmony.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Ash Blossom",
       "splash_file": "Lunox-Ash-Blossom.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lunox-Ash-Blossom.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Libra",
       "splash_file": "Lunox-Libra.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Lunox-Libra.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Butterfly Seraphim",
       "splash_file": "Lunox-Butterfly-Seraphim.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Lunox-Butterfly-Seraphim.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Eyes of Eternity",
       "splash_file": "Lunox-Eyes-of-Eternity.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Lunox-Eyes-of-Eternity.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Dawn Revelation",
       "splash_file": "Lunox-Dawn-Revelation.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Lunox-Dawn-Revelation.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Divine Goddess",
       "splash_file": "Lunox-Divine-Goddess.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Lunox-Divine-Goddess.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Nature's Harmony",
       "splash_file": "Lunox-Nature-s-Harmony.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Lunox-Nature-s-Harmony.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Quantum Polarity",
       "splash_file": "Lunox-Quantum-Polarity.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Lunox-Quantum-Polarity.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Nature Harmony",
       "splash_file": "Lunox-Nature-Harmony.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     }
   ],
   "hero": {

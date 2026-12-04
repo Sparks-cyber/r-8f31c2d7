@@ -9,7 +9,8 @@
       "skin_name": "Contractor",
       "splash_file": "Aldous-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Red Mantle",
       "splash_file": "Aldous-Red-Mantle.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Aldous-Red-Mantle.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Death",
       "splash_file": "Aldous-Death.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Aldous-Death.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "The Insentient",
       "splash_file": "Aldous-The-Insentient.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Aldous-The-Insentient.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "King of Supremacy",
       "splash_file": "Aldous-King-of-Supremacy.png",
       "tag_id": "m1",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Aldous-King-of-Supremacy.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Blazing Force",
       "splash_file": "Aldous-Blazing-Force.png",
       "tag_id": "blazing-bounties",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Aldous-Blazing-Force.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Realm Watcher",
       "splash_file": "Aldous-Realm-Watcher.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Aldous-Realm-Watcher.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Starscream",
       "splash_file": "Aldous-Starscream.png",
       "tag_id": "transformers",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Aldous-Starscream.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Mistbender Aldous",
       "splash_file": "Aldous-Mistbender-Aldous.png",
       "tag_id": "mistbenders",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Aldous-Mistbender-Aldous.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Fathom Terror",
       "splash_file": "Aldous-Fathom-Terror.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Aldous-Fathom-Terror.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Vile Death",
       "splash_file": "Aldous-Vile-Death.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Oni Kabuto",
       "splash_file": "Aldous-Oni-Kabuto.png",
       "tag_id": "annual-starlight",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Aldous-Oni-Kabuto.png"
     }
   ],
   "hero": {

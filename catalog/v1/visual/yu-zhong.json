@@ -9,7 +9,8 @@
       "skin_name": "Black Dragon",
       "splash_file": "Yu-Zhong-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Emerald Dragon",
       "splash_file": "Yu-Zhong-Emerald-Dragon.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yu-Zhong-Emerald-Dragon.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Biohazard",
       "splash_file": "Yu-Zhong-Biohazard.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Yu-Zhong-Biohazard.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Blood Serpent",
       "splash_file": "Yu-Zhong-Blood-Serpent.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Yu-Zhong-Blood-Serpent.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Exorcist Yu Zhong",
       "splash_file": "Yu-Zhong-Exorcist-Yu-Zhong.png",
       "tag_id": "exorcists",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Yu-Zhong-Exorcist-Yu-Zhong.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Dragon's Shade",
       "splash_file": "Yu-Zhong-Dragon-s-Shade.png",
       "tag_id": "m5",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Yu-Zhong-Dragon-s-Shade.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Cosmic Dragon",
       "splash_file": "Yu-Zhong-Cosmic-Dragon.png",
       "tag_id": "prime",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Yu-Zhong-Cosmic-Dragon.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Tidescale Sealord",
       "splash_file": "Yu-Zhong-Tidescale-Sealord.png",
       "tag_id": "prime",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Yu-Zhong-Tidescale-Sealord.png"
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Shadow Ranger",
       "splash_file": "Benedetta-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Honor Blade",
       "splash_file": "Benedetta-Honor-Blade.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Benedetta-Honor-Blade.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Street Thrasher",
       "splash_file": "Benedetta-Street-Thrasher.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Benedetta-Street-Thrasher.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Death Oath",
       "splash_file": "Benedetta-Death-Oath.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Benedetta-Death-Oath.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Moonblade",
       "splash_file": "Benedetta-Moonblade.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Benedetta-Moonblade.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Panigale V4S Rider",
       "splash_file": "Benedetta-Panigale-V4S-Rider.png",
       "tag_id": "ducati",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Benedetta-Panigale-V4S-Rider.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Quantum Edge",
       "splash_file": "Benedetta-Quantum-Edge.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Benedetta-Quantum-Edge.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Phantom Mirage",
       "splash_file": "Benedetta-Phantom-Mirage.png",
       "tag_id": "covenant",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Benedetta-Phantom-Mirage.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Vessel of Pride",
       "splash_file": "Benedetta-Vessel-of-Pride.png",
       "tag_id": "soul-vessels",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Benedetta-Vessel-of-Pride.png"
     }
   ],
   "hero": {

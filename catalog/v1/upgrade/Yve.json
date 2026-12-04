@@ -15,21 +15,25 @@
           "name": "Ruin Protectress",
           "Portrait_url": "Yve-Ruin-Protectress.png",
           "Splash_url": "Yve-Ruin-Protectress.png",
-          "script": "Yve-Forest-Hymn-Ruin-Protectress.zip"
+          "script": "Yve-Forest-Hymn-Ruin-Protectress.zip",
+          "head_url": "/Heads/Yve-Ruin-Protectress.png"
         },
         {
           "name": "Flame Lotus",
           "Portrait_url": "Yve-Flame-Lotus.png",
           "Splash_url": "Yve-Flame-Lotus.png",
-          "script": "Yve-Forest-Hymn-Flame-Lotus.zip"
+          "script": "Yve-Forest-Hymn-Flame-Lotus.zip",
+          "head_url": "/Heads/Yve-Flame-Lotus.png"
         },
         {
           "name": "Radiant Lotus",
           "Portrait_url": "Yve-Radiant-Lotus.png",
           "Splash_url": "Yve-Radiant-Lotus.png",
-          "script": "Yve-Forest-Hymn-Radiant-Lotus.zip"
+          "script": "Yve-Forest-Hymn-Radiant-Lotus.zip",
+          "head_url": "/Heads/Yve-Radiant-Lotus.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Yve-Forest-Hymn.png"
     },
     {
       "name": "Elite",
@@ -45,21 +49,25 @@
           "name": "Forest Hymn",
           "Portrait_url": "Yve-Forest-Hymn.png",
           "Splash_url": "Yve-Forest-Hymn.png",
-          "script": "Yve-Ruin-Protectress-Forest-Hymn.zip"
+          "script": "Yve-Ruin-Protectress-Forest-Hymn.zip",
+          "head_url": "/Heads/Yve-Forest-Hymn.png"
         },
         {
           "name": "Flame Lotus",
           "Portrait_url": "Yve-Flame-Lotus.png",
           "Splash_url": "Yve-Flame-Lotus.png",
-          "script": "Yve-Ruin-Protectress-Flame-Lotus.zip"
+          "script": "Yve-Ruin-Protectress-Flame-Lotus.zip",
+          "head_url": "/Heads/Yve-Flame-Lotus.png"
         },
         {
           "name": "Radiant Lotus",
           "Portrait_url": "Yve-Radiant-Lotus.png",
           "Splash_url": "Yve-Radiant-Lotus.png",
-          "script": "Yve-Ruin-Protectress-Radiant-Lotus.zip"
+          "script": "Yve-Ruin-Protectress-Radiant-Lotus.zip",
+          "head_url": "/Heads/Yve-Radiant-Lotus.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Yve-Ruin-Protectress.png"
     },
     {
       "name": "Starlight",
@@ -75,15 +83,18 @@
           "name": "Forest Hymn",
           "Portrait_url": "Yve-Forest-Hymn.png",
           "Splash_url": "Yve-Forest-Hymn.png",
-          "script": "Yve-Flame-Lotus-Forest-Hymn.zip"
+          "script": "Yve-Flame-Lotus-Forest-Hymn.zip",
+          "head_url": "/Heads/Yve-Forest-Hymn.png"
         },
         {
           "name": "Ruin Protectress",
           "Portrait_url": "Yve-Ruin-Protectress.png",
           "Splash_url": "Yve-Ruin-Protectress.png",
-          "script": "Yve-Flame-Lotus-Ruin-Protectress.zip"
+          "script": "Yve-Flame-Lotus-Ruin-Protectress.zip",
+          "head_url": "/Heads/Yve-Ruin-Protectress.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Yve-Flame-Lotus.png"
     }
   ]
 }

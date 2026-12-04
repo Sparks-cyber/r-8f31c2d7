@@ -9,7 +9,8 @@
       "skin_name": "Mystic Tortoise",
       "splash_file": "Baxia-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Wild Totem",
       "splash_file": "Baxia-Wild-Totem.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Baxia-Wild-Totem.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Badass Roller",
       "splash_file": "Baxia-Badass-Roller.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Baxia-Badass-Roller.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Ba-tender",
       "splash_file": "Baxia-Ba-tender.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Black Tortoise",
       "splash_file": "Baxia-Black-Tortoise.png",
       "tag_id": "s30",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Baxia-Black-Tortoise.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Dauntless Shield",
       "splash_file": "Baxia-Dauntless-Shield.png",
       "tag_id": "m6",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Baxia-Dauntless-Shield.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Aegis of Honor",
       "splash_file": "Baxia-Aegis-of-Honor.png",
       "tag_id": "msc-2026",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Baxia-Aegis-of-Honor.png"
     }
   ],
   "hero": {

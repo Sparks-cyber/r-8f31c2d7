@@ -15,21 +15,25 @@
           "name": "Rune of Sentinel",
           "Portrait_url": "Atlas-Rune-of-Sentinel.png",
           "Splash_url": "Atlas-Rune-of-Sentinel.png",
-          "script": "Atlas-Reactor-Core-Rune-of-Sentinel.zip"
+          "script": "Atlas-Reactor-Core-Rune-of-Sentinel.zip",
+          "head_url": null
         },
         {
           "name": "Mecha Infernus",
           "Portrait_url": "Atlas-Mecha-Infernus.png",
           "Splash_url": "Atlas-Mecha-Infernus.png",
-          "script": "Atlas-Reactor-Core-Mecha-Infernus.zip"
+          "script": "Atlas-Reactor-Core-Mecha-Infernus.zip",
+          "head_url": "/Heads/Atlas-Mecha-Infernus.png"
         },
         {
           "name": "Battle Turbine",
           "Portrait_url": "Atlas-Battle-Turbine.png",
           "Splash_url": "Atlas-Battle-Turbine.png",
-          "script": "Atlas-Reactor-Core-Battle-Turbine.zip"
+          "script": "Atlas-Reactor-Core-Battle-Turbine.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Atlas-Reactor-Core.png"
     },
     {
       "name": "Elite",
@@ -45,33 +49,39 @@
           "name": "Reactor Core",
           "Portrait_url": "Atlas-Reactor-Core.png",
           "Splash_url": "Atlas-Reactor-Core.png",
-          "script": "Atlas-Fuel-Turbine-Reactor-Core.zip"
+          "script": "Atlas-Fuel-Turbine-Reactor-Core.zip",
+          "head_url": "/Heads/Atlas-Reactor-Core.png"
         },
         {
           "name": "Space Mech",
           "Portrait_url": "Atlas-Space-Mech.png",
           "Splash_url": "Atlas-Space-Mech.png",
-          "script": "Atlas-Fuel-Turbine-Space-Mech.zip"
+          "script": "Atlas-Fuel-Turbine-Space-Mech.zip",
+          "head_url": "/Heads/Atlas-Space-Mech.png"
         },
         {
           "name": "Rune of Sentinel",
           "Portrait_url": "Atlas-Rune-of-Sentinel.png",
           "Splash_url": "Atlas-Rune-of-Sentinel.png",
-          "script": "Atlas-Fuel-Turbine-Rune-of-Sentinel.zip"
+          "script": "Atlas-Fuel-Turbine-Rune-of-Sentinel.zip",
+          "head_url": null
         },
         {
           "name": "Mecha Infernus",
           "Portrait_url": "Atlas-Mecha-Infernus.png",
           "Splash_url": "Atlas-Mecha-Infernus.png",
-          "script": "Atlas-Fuel-Turbine-Mecha-Infernus.zip"
+          "script": "Atlas-Fuel-Turbine-Mecha-Infernus.zip",
+          "head_url": "/Heads/Atlas-Mecha-Infernus.png"
         },
         {
           "name": "Battle Turbine",
           "Portrait_url": "Atlas-Battle-Turbine.png",
           "Splash_url": "Atlas-Battle-Turbine.png",
-          "script": "Atlas-Fuel-Turbine-Battle-Turbine.zip"
+          "script": "Atlas-Fuel-Turbine-Battle-Turbine.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Atlas-Fuel-Turbine.png"
     },
     {
       "name": "Starlight",
@@ -87,27 +97,32 @@
           "name": "Reactor Core",
           "Portrait_url": "Atlas-Reactor-Core.png",
           "Splash_url": "Atlas-Reactor-Core.png",
-          "script": "Atlas-Space-Mech-Reactor-Core.zip"
+          "script": "Atlas-Space-Mech-Reactor-Core.zip",
+          "head_url": "/Heads/Atlas-Reactor-Core.png"
         },
         {
           "name": "Fuel Turbine",
           "Portrait_url": "Atlas-Fuel-Turbine.png",
           "Splash_url": "Atlas-Fuel-Turbine.png",
-          "script": "Atlas-Space-Mech-Fuel-Turbine.zip"
+          "script": "Atlas-Space-Mech-Fuel-Turbine.zip",
+          "head_url": "/Heads/Atlas-Fuel-Turbine.png"
         },
         {
           "name": "Mecha Infernus",
           "Portrait_url": "Atlas-Mecha-Infernus.png",
           "Splash_url": "Atlas-Mecha-Infernus.png",
-          "script": "Atlas-Space-Mech-Mecha-Infernus.zip"
+          "script": "Atlas-Space-Mech-Mecha-Infernus.zip",
+          "head_url": "/Heads/Atlas-Mecha-Infernus.png"
         },
         {
           "name": "Battle Turbine",
           "Portrait_url": "Atlas-Battle-Turbine.png",
           "Splash_url": "Atlas-Battle-Turbine.png",
-          "script": "Atlas-Space-Mech-Battle-Turbine.zip"
+          "script": "Atlas-Space-Mech-Battle-Turbine.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Atlas-Space-Mech.png"
     },
     {
       "name": "MSC 2023",
@@ -123,27 +138,32 @@
           "name": "Reactor Core",
           "Portrait_url": "Atlas-Reactor-Core.png",
           "Splash_url": "Atlas-Reactor-Core.png",
-          "script": "Atlas-Rune-of-Sentinel-Reactor-Core.zip"
+          "script": "Atlas-Rune-of-Sentinel-Reactor-Core.zip",
+          "head_url": "/Heads/Atlas-Reactor-Core.png"
         },
         {
           "name": "Fuel Turbine",
           "Portrait_url": "Atlas-Fuel-Turbine.png",
           "Splash_url": "Atlas-Fuel-Turbine.png",
-          "script": "Atlas-Rune-of-Sentinel-Fuel-Turbine.zip"
+          "script": "Atlas-Rune-of-Sentinel-Fuel-Turbine.zip",
+          "head_url": "/Heads/Atlas-Fuel-Turbine.png"
         },
         {
           "name": "Space Mech",
           "Portrait_url": "Atlas-Space-Mech.png",
           "Splash_url": "Atlas-Space-Mech.png",
-          "script": "Atlas-Rune-of-Sentinel-Space-Mech.zip"
+          "script": "Atlas-Rune-of-Sentinel-Space-Mech.zip",
+          "head_url": "/Heads/Atlas-Space-Mech.png"
         },
         {
           "name": "Mecha Infernus",
           "Portrait_url": "Atlas-Mecha-Infernus.png",
           "Splash_url": "Atlas-Mecha-Infernus.png",
-          "script": "Atlas-Rune-of-Sentinel-Mecha-Infernus.zip"
+          "script": "Atlas-Rune-of-Sentinel-Mecha-Infernus.zip",
+          "head_url": "/Heads/Atlas-Mecha-Infernus.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Collector",
@@ -159,27 +179,32 @@
           "name": "Reactor Core",
           "Portrait_url": "Atlas-Reactor-Core.png",
           "Splash_url": "Atlas-Reactor-Core.png",
-          "script": "Atlas-Mecha-Infernus-Reactor-Core.zip"
+          "script": "Atlas-Mecha-Infernus-Reactor-Core.zip",
+          "head_url": "/Heads/Atlas-Reactor-Core.png"
         },
         {
           "name": "Fuel Turbine",
           "Portrait_url": "Atlas-Fuel-Turbine.png",
           "Splash_url": "Atlas-Fuel-Turbine.png",
-          "script": "Atlas-Mecha-Infernus-Fuel-Turbine.zip"
+          "script": "Atlas-Mecha-Infernus-Fuel-Turbine.zip",
+          "head_url": "/Heads/Atlas-Fuel-Turbine.png"
         },
         {
           "name": "Space Mech",
           "Portrait_url": "Atlas-Space-Mech.png",
           "Splash_url": "Atlas-Space-Mech.png",
-          "script": "Atlas-Mecha-Infernus-Space-Mech.zip"
+          "script": "Atlas-Mecha-Infernus-Space-Mech.zip",
+          "head_url": "/Heads/Atlas-Space-Mech.png"
         },
         {
           "name": "Rune of Sentinel",
           "Portrait_url": "Atlas-Rune-of-Sentinel.png",
           "Splash_url": "Atlas-Rune-of-Sentinel.png",
-          "script": "Atlas-Mecha-Infernus-Rune-of-Sentinel.zip"
+          "script": "Atlas-Mecha-Infernus-Rune-of-Sentinel.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Atlas-Mecha-Infernus.png"
     },
     {
       "name": "Starlight",
@@ -195,33 +220,39 @@
           "name": "Reactor Core",
           "Portrait_url": "Atlas-Reactor-Core.png",
           "Splash_url": "Atlas-Reactor-Core.png",
-          "script": "Atlas-Battle-Turbine-Reactor-Core.zip"
+          "script": "Atlas-Battle-Turbine-Reactor-Core.zip",
+          "head_url": "/Heads/Atlas-Reactor-Core.png"
         },
         {
           "name": "Fuel Turbine",
           "Portrait_url": "Atlas-Fuel-Turbine.png",
           "Splash_url": "Atlas-Fuel-Turbine.png",
-          "script": "Atlas-Battle-Turbine-Fuel-Turbine.zip"
+          "script": "Atlas-Battle-Turbine-Fuel-Turbine.zip",
+          "head_url": "/Heads/Atlas-Fuel-Turbine.png"
         },
         {
           "name": "Space Mech",
           "Portrait_url": "Atlas-Space-Mech.png",
           "Splash_url": "Atlas-Space-Mech.png",
-          "script": "Atlas-Battle-Turbine-Space-Mech.zip"
+          "script": "Atlas-Battle-Turbine-Space-Mech.zip",
+          "head_url": "/Heads/Atlas-Space-Mech.png"
         },
         {
           "name": "Rune of Sentinel",
           "Portrait_url": "Atlas-Rune-of-Sentinel.png",
           "Splash_url": "Atlas-Rune-of-Sentinel.png",
-          "script": "Atlas-Battle-Turbine-Rune-of-Sentinel.zip"
+          "script": "Atlas-Battle-Turbine-Rune-of-Sentinel.zip",
+          "head_url": null
         },
         {
           "name": "Mecha Infernus",
           "Portrait_url": "Atlas-Mecha-Infernus.png",
           "Splash_url": "Atlas-Mecha-Infernus.png",
-          "script": "Atlas-Battle-Turbine-Mecha-Infernus.zip"
+          "script": "Atlas-Battle-Turbine-Mecha-Infernus.zip",
+          "head_url": "/Heads/Atlas-Mecha-Infernus.png"
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

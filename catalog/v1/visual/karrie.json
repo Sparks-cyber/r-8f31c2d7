@@ -9,7 +9,8 @@
       "skin_name": "Lost Star",
       "splash_file": "Karrie-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Rising Star",
       "splash_file": "Karrie-Rising-Star.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Karrie-Rising-Star.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Bladed Mantis",
       "splash_file": "Karrie-Bladed-Mantis.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Karrie-Bladed-Mantis.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Dragon Queen",
       "splash_file": "Karrie-Dragon-Queen.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Karrie-Dragon-Queen.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Jester",
       "splash_file": "Karrie-Jester.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Karrie-Jester.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Hawkwatch",
       "splash_file": "Karrie-Hawkwatch.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Karrie-Hawkwatch.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Gill-Girl",
       "splash_file": "Karrie-Gill-Girl.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Karrie-Gill-Girl.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Neon Lightwheel",
       "splash_file": "Karrie-Neon-Lightwheel.png",
       "tag_id": "annual-starlight",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Karrie-Neon-Lightwheel.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Wheel of Justice",
       "splash_file": "Karrie-Wheel-of-Justice.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Karrie-Wheel-of-Justice.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Ice Talon",
       "splash_file": "Karrie-Ice-Talon.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Karrie-Ice-Talon.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Breath of Naraka",
       "splash_file": "Karrie-Breath-of-Naraka.png",
       "tag_id": "kishin-densetsu",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Karrie-Breath-of-Naraka.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Quantum Razor",
       "splash_file": "Karrie-Quantum-Razor.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Karrie-Quantum-Razor.png"
     },
     {
       "enabled": true,
@@ -129,7 +141,8 @@
       "skin_name": "Fool",
       "splash_file": "Karrie-Fool.png",
       "tag_id": "halloween",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

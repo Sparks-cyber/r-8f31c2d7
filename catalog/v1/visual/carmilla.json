@@ -9,7 +9,8 @@
       "skin_name": "Shadow of Twilight",
       "splash_file": "Carmilla-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Wisteria Countess",
       "splash_file": "Carmilla-Wisteria-Countess.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Carmilla-Wisteria-Countess.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Magician Girl",
       "splash_file": "Carmilla-Magician-Girl.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Carmilla-Magician-Girl.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Phantom Countess",
       "splash_file": "Carmilla-Phantom-Countess.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Carmilla-Phantom-Countess.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Astral Arcana",
       "splash_file": "Carmilla-Astral-Arcana.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Carmilla-Astral-Arcana.png"
     }
   ],
   "hero": {

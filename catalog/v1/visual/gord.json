@@ -9,7 +9,8 @@
       "skin_name": "Professor of the Mystics",
       "splash_file": "Gord-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Professor of Hell",
       "splash_file": "Gord-Professor-of-Hell.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gord-Professor-of-Hell.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Christmas Carnival",
       "splash_file": "Gord-Christmas-Carnival.png",
       "tag_id": "christmas",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gord-Christmas-Carnival.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Conqueror",
       "splash_file": "Gord-Conqueror.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Gord-Conqueror.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "No.1 Controller",
       "splash_file": "Gord-No-1-Controller.png",
       "tag_id": "annual-starlight",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Gord-No-1-Controller.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "New Baron",
       "splash_file": "Gord-New-Baron.png",
       "tag_id": "s21",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gord-New-Baron.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Cyber Hacker",
       "splash_file": "Gord-Cyber-Hacker.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Gord-Cyber-Hacker.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Imperator Vitalis",
       "splash_file": "Gord-Imperator-Vitalis.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gord-Imperator-Vitalis.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Techno Hazard",
       "splash_file": "Gord-Techno-Hazard.png",
       "tag_id": "epic",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gord-Techno-Hazard.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Imperator Silas",
       "splash_file": "Gord-Imperator-Silas.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Gord-Imperator-Silas.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Imperator Stellaris",
       "splash_file": "Gord - Imperator Stellaris.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Gord-Imperator-Stellaris.png"
     }
   ],
   "hero": {

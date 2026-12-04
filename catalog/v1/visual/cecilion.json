@@ -9,7 +9,8 @@
       "skin_name": "Embrace of Night",
       "splash_file": "Cecilion-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Wisteria Count",
       "splash_file": "Cecilion-Wisteria-Count.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Cecilion-Wisteria-Count.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "The Illusionist",
       "splash_file": "Cecilion-The-Illusionist.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Cecilion-The-Illusionist.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Phantom Count",
       "splash_file": "Cecilion-Phantom-Count.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Cecilion-Phantom-Count.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Stargazer",
       "splash_file": "Cecilion-Stargazer.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Cecilion-Stargazer.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Crimson Wings",
       "splash_file": "Cecilion-Crimson-Wings.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Cecilion-Crimson-Wings.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Hisoka",
       "splash_file": "Cecilion-Hisoka.png",
       "tag_id": "hunter-x-hunter",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Cecilion-Hisoka.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Vessel of Gluttony",
       "splash_file": "Cecilion-Vessel-of-Gluttony.png",
       "tag_id": "soul-vessels",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Cecilion-Vessel-of-Gluttony.png"
     }
   ],
   "hero": {

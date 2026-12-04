@@ -9,7 +9,8 @@
       "skin_name": "Abyssal Witch",
       "splash_file": "Selena-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Wasp Queen",
       "splash_file": "Selena-Wasp-Queen.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Selena-Wasp-Queen.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Virus",
       "splash_file": "Selena-Virus.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Selena-Virus.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Gemini - Shadow",
       "splash_file": "Selena-Gemini-Shadow.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Selena-Gemini-Shadow.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Double Identity",
       "splash_file": "Selena-Double-Identity.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Selena-Double-Identity.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Thunder Flash",
       "splash_file": "Selena-Thunder-Flash.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Selena-Thunder-Flash.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Gothic Curse",
       "splash_file": "Selena-Gothic-Curse.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Selena-Gothic-Curse.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "S.T.U.N. Selena",
       "splash_file": "Selena-S-T-U-N-Selena.png",
       "tag_id": "stun",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Selena-S-T-U-N-Selena.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Lady Vengeance",
       "splash_file": "Selena-Lady-Vengeance.png",
       "tag_id": "abyss",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Selena-Lady-Vengeance.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Curse of Cinder",
       "splash_file": "Selena-Curse-of-Cinder.png",
       "tag_id": "zenith",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Selena-Curse-of-Cinder.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Silverbolt Raiko",
       "splash_file": "Selena-Silverbolt-Raiko.png",
       "tag_id": "the-aspirants",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Selena-Silverbolt-Raiko.png"
     }
   ],
   "hero": {

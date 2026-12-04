@@ -15,45 +15,53 @@
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Fire-Chief-Jeepney-Racer.zip"
+          "script": "Johnson-Fire-Chief-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Wreck King",
           "Portrait_url": "Johnson-Wreck-King.png",
           "Splash_url": "Johnson-Wreck-King.png",
-          "script": "Johnson-Fire-Chief-Wreck-King.zip"
+          "script": "Johnson-Fire-Chief-Wreck-King.zip",
+          "head_url": "/Heads/Johnson-Wreck-King.png"
         },
         {
           "name": "Death Ride",
           "Portrait_url": "Johnson-Death-Ride.png",
           "Splash_url": "Johnson-Death-Ride.png",
-          "script": "Johnson-Fire-Chief-Death-Ride.zip"
+          "script": "Johnson-Fire-Chief-Death-Ride.zip",
+          "head_url": "/Heads/Johnson-Death-Ride.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-Fire-Chief-Optimus-Prime.zip"
+          "script": "Johnson-Fire-Chief-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Starblazer",
           "Portrait_url": "Johnson-Starblazer.png",
           "Splash_url": "Johnson-Starblazer.png",
-          "script": "Johnson-Fire-Chief-Starblazer.zip"
+          "script": "Johnson-Fire-Chief-Starblazer.zip",
+          "head_url": "/Heads/Johnson-Starblazer.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-Fire-Chief-Sovereign-of-Realms.zip"
+          "script": "Johnson-Fire-Chief-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Fire-Chief-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Fire-Chief-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Fire-Chief.png"
     },
     {
       "name": "S.A.B.E.R.",
@@ -69,45 +77,53 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Fire-Chief.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Jeepney-Racer.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Death Ride",
           "Portrait_url": "Johnson-Death-Ride.png",
           "Splash_url": "Johnson-Death-Ride.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Death-Ride.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Death-Ride.zip",
+          "head_url": "/Heads/Johnson-Death-Ride.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Optimus-Prime.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Starblazer",
           "Portrait_url": "Johnson-Starblazer.png",
           "Splash_url": "Johnson-Starblazer.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Starblazer.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Starblazer.zip",
+          "head_url": "/Heads/Johnson-Starblazer.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Sovereign-of-Realms.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-S-A-B-E-R-Automata-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-S-A-B-E-R-Automata-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
     },
     {
       "name": "Elite",
@@ -123,33 +139,39 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-Jeepney-Racer-Fire-Chief.zip"
+          "script": "Johnson-Jeepney-Racer-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "S.A.B.E.R. Automata",
           "Portrait_url": "Johnson-S-A-B-E-R-Automata.png",
           "Splash_url": "Johnson-S-A-B-E-R-Automata.png",
-          "script": "Johnson-Jeepney-Racer-S-A-B-E-R-Automata.zip"
+          "script": "Johnson-Jeepney-Racer-S-A-B-E-R-Automata.zip",
+          "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
         },
         {
           "name": "Wreck King",
           "Portrait_url": "Johnson-Wreck-King.png",
           "Splash_url": "Johnson-Wreck-King.png",
-          "script": "Johnson-Jeepney-Racer-Wreck-King.zip"
+          "script": "Johnson-Jeepney-Racer-Wreck-King.zip",
+          "head_url": "/Heads/Johnson-Wreck-King.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-Jeepney-Racer-Optimus-Prime.zip"
+          "script": "Johnson-Jeepney-Racer-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-Jeepney-Racer-Sovereign-of-Realms.zip"
+          "script": "Johnson-Jeepney-Racer-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Jeepney-Racer.png"
     },
     {
       "name": "Luckybox",
@@ -165,51 +187,60 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-Wreck-King-Fire-Chief.zip"
+          "script": "Johnson-Wreck-King-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "S.A.B.E.R. Automata",
           "Portrait_url": "Johnson-S-A-B-E-R-Automata.png",
           "Splash_url": "Johnson-S-A-B-E-R-Automata.png",
-          "script": "Johnson-Wreck-King-S-A-B-E-R-Automata.zip"
+          "script": "Johnson-Wreck-King-S-A-B-E-R-Automata.zip",
+          "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
         },
         {
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Wreck-King-Jeepney-Racer.zip"
+          "script": "Johnson-Wreck-King-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Death Ride",
           "Portrait_url": "Johnson-Death-Ride.png",
           "Splash_url": "Johnson-Death-Ride.png",
-          "script": "Johnson-Wreck-King-Death-Ride.zip"
+          "script": "Johnson-Wreck-King-Death-Ride.zip",
+          "head_url": "/Heads/Johnson-Death-Ride.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-Wreck-King-Optimus-Prime.zip"
+          "script": "Johnson-Wreck-King-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Starblazer",
           "Portrait_url": "Johnson-Starblazer.png",
           "Splash_url": "Johnson-Starblazer.png",
-          "script": "Johnson-Wreck-King-Starblazer.zip"
+          "script": "Johnson-Wreck-King-Starblazer.zip",
+          "head_url": "/Heads/Johnson-Starblazer.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-Wreck-King-Sovereign-of-Realms.zip"
+          "script": "Johnson-Wreck-King-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Wreck-King-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Wreck-King-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Wreck-King.png"
     },
     {
       "name": "Special",
@@ -225,45 +256,53 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-Death-Ride-Fire-Chief.zip"
+          "script": "Johnson-Death-Ride-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "S.A.B.E.R. Automata",
           "Portrait_url": "Johnson-S-A-B-E-R-Automata.png",
           "Splash_url": "Johnson-S-A-B-E-R-Automata.png",
-          "script": "Johnson-Death-Ride-S-A-B-E-R-Automata.zip"
+          "script": "Johnson-Death-Ride-S-A-B-E-R-Automata.zip",
+          "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
         },
         {
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Death-Ride-Jeepney-Racer.zip"
+          "script": "Johnson-Death-Ride-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Wreck King",
           "Portrait_url": "Johnson-Wreck-King.png",
           "Splash_url": "Johnson-Wreck-King.png",
-          "script": "Johnson-Death-Ride-Wreck-King.zip"
+          "script": "Johnson-Death-Ride-Wreck-King.zip",
+          "head_url": "/Heads/Johnson-Wreck-King.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-Death-Ride-Optimus-Prime.zip"
+          "script": "Johnson-Death-Ride-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-Death-Ride-Sovereign-of-Realms.zip"
+          "script": "Johnson-Death-Ride-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Death-Ride-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Death-Ride-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Death-Ride.png"
     },
     {
       "name": "Transformers",
@@ -279,45 +318,53 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-Optimus-Prime-Fire-Chief.zip"
+          "script": "Johnson-Optimus-Prime-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "S.A.B.E.R. Automata",
           "Portrait_url": "Johnson-S-A-B-E-R-Automata.png",
           "Splash_url": "Johnson-S-A-B-E-R-Automata.png",
-          "script": "Johnson-Optimus-Prime-S-A-B-E-R-Automata.zip"
+          "script": "Johnson-Optimus-Prime-S-A-B-E-R-Automata.zip",
+          "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
         },
         {
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Optimus-Prime-Jeepney-Racer.zip"
+          "script": "Johnson-Optimus-Prime-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Wreck King",
           "Portrait_url": "Johnson-Wreck-King.png",
           "Splash_url": "Johnson-Wreck-King.png",
-          "script": "Johnson-Optimus-Prime-Wreck-King.zip"
+          "script": "Johnson-Optimus-Prime-Wreck-King.zip",
+          "head_url": "/Heads/Johnson-Wreck-King.png"
         },
         {
           "name": "Death Ride",
           "Portrait_url": "Johnson-Death-Ride.png",
           "Splash_url": "Johnson-Death-Ride.png",
-          "script": "Johnson-Optimus-Prime-Death-Ride.zip"
+          "script": "Johnson-Optimus-Prime-Death-Ride.zip",
+          "head_url": "/Heads/Johnson-Death-Ride.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-Optimus-Prime-Sovereign-of-Realms.zip"
+          "script": "Johnson-Optimus-Prime-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Optimus-Prime-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Optimus-Prime-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Optimus-Prime.png"
     },
     {
       "name": "7th Anniversary",
@@ -333,51 +380,60 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-Starblazer-Fire-Chief.zip"
+          "script": "Johnson-Starblazer-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "S.A.B.E.R. Automata",
           "Portrait_url": "Johnson-S-A-B-E-R-Automata.png",
           "Splash_url": "Johnson-S-A-B-E-R-Automata.png",
-          "script": "Johnson-Starblazer-S-A-B-E-R-Automata.zip"
+          "script": "Johnson-Starblazer-S-A-B-E-R-Automata.zip",
+          "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
         },
         {
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Starblazer-Jeepney-Racer.zip"
+          "script": "Johnson-Starblazer-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Wreck King",
           "Portrait_url": "Johnson-Wreck-King.png",
           "Splash_url": "Johnson-Wreck-King.png",
-          "script": "Johnson-Starblazer-Wreck-King.zip"
+          "script": "Johnson-Starblazer-Wreck-King.zip",
+          "head_url": "/Heads/Johnson-Wreck-King.png"
         },
         {
           "name": "Death Ride",
           "Portrait_url": "Johnson-Death-Ride.png",
           "Splash_url": "Johnson-Death-Ride.png",
-          "script": "Johnson-Starblazer-Death-Ride.zip"
+          "script": "Johnson-Starblazer-Death-Ride.zip",
+          "head_url": "/Heads/Johnson-Death-Ride.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-Starblazer-Optimus-Prime.zip"
+          "script": "Johnson-Starblazer-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Sovereign of Realms",
           "Portrait_url": "Johnson-Sovereign-of-Realms.png",
           "Splash_url": "Johnson-Sovereign-of-Realms.png",
-          "script": "Johnson-Starblazer-Sovereign-of-Realms.zip"
+          "script": "Johnson-Starblazer-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Starblazer-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Starblazer-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Starblazer.png"
     },
     {
       "name": "Legend",
@@ -393,51 +449,60 @@
           "name": "Fire Chief",
           "Portrait_url": "Johnson-Fire-Chief.png",
           "Splash_url": "Johnson-Fire-Chief.png",
-          "script": "Johnson-Sovereign-of-Realms-Fire-Chief.zip"
+          "script": "Johnson-Sovereign-of-Realms-Fire-Chief.zip",
+          "head_url": "/Heads/Johnson-Fire-Chief.png"
         },
         {
           "name": "S.A.B.E.R. Automata",
           "Portrait_url": "Johnson-S-A-B-E-R-Automata.png",
           "Splash_url": "Johnson-S-A-B-E-R-Automata.png",
-          "script": "Johnson-Sovereign-of-Realms-S-A-B-E-R-Automata.zip"
+          "script": "Johnson-Sovereign-of-Realms-S-A-B-E-R-Automata.zip",
+          "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
         },
         {
           "name": "Jeepney Racer",
           "Portrait_url": "Johnson-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Sovereign-of-Realms-Jeepney-Racer.zip"
+          "script": "Johnson-Sovereign-of-Realms-Jeepney-Racer.zip",
+          "head_url": "/Heads/Johnson-Jeepney-Racer.png"
         },
         {
           "name": "Wreck King",
           "Portrait_url": "Johnson-Wreck-King.png",
           "Splash_url": "Johnson-Wreck-King.png",
-          "script": "Johnson-Sovereign-of-Realms-Wreck-King.zip"
+          "script": "Johnson-Sovereign-of-Realms-Wreck-King.zip",
+          "head_url": "/Heads/Johnson-Wreck-King.png"
         },
         {
           "name": "Death Ride",
           "Portrait_url": "Johnson-Death-Ride.png",
           "Splash_url": "Johnson-Death-Ride.png",
-          "script": "Johnson-Sovereign-of-Realms-Death-Ride.zip"
+          "script": "Johnson-Sovereign-of-Realms-Death-Ride.zip",
+          "head_url": "/Heads/Johnson-Death-Ride.png"
         },
         {
           "name": "Optimus Prime",
           "Portrait_url": "Johnson-Optimus-Prime.png",
           "Splash_url": "Johnson-Optimus-Prime.png",
-          "script": "Johnson-Sovereign-of-Realms-Optimus-Prime.zip"
+          "script": "Johnson-Sovereign-of-Realms-Optimus-Prime.zip",
+          "head_url": "/Heads/Johnson-Optimus-Prime.png"
         },
         {
           "name": "Starblazer",
           "Portrait_url": "Johnson-Starblazer.png",
           "Splash_url": "Johnson-Starblazer.png",
-          "script": "Johnson-Sovereign-of-Realms-Starblazer.zip"
+          "script": "Johnson-Sovereign-of-Realms-Starblazer.zip",
+          "head_url": "/Heads/Johnson-Starblazer.png"
         },
         {
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Sovereign-of-Realms-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Sovereign-of-Realms-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
     },
     {
       "name": "Elite",
@@ -453,9 +518,11 @@
           "name": "Pink Jeepney Racer Painted 01",
           "Portrait_url": "Johnson-Pink-Jeepney-Racer.png",
           "Splash_url": "Johnson-Jeepney-Racer.png",
-          "script": "Johnson-Pink-Jeepney-Racer-Skin-09-Pink-Jeepney-Racer-Painted-01.zip"
+          "script": "Johnson-Pink-Jeepney-Racer-Skin-09-Pink-Jeepney-Racer-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

@@ -9,7 +9,8 @@
       "skin_name": "Scarlet Raven",
       "splash_file": "Julian-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Silent Edge",
       "splash_file": "Julian-Silent-Edge.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Julian-Silent-Edge.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Megumi Fushiguro",
       "splash_file": "Julian-Megumi-Fushiguro.png",
       "tag_id": "jujutsu-kaisen",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Julian-Megumi-Fushiguro.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Meowkin Tracker",
       "splash_file": "Julian-Meowkin-Tracker.png",
       "tag_id": "mystic-meow",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Julian-Meowkin-Tracker.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Kurapika",
       "splash_file": "Julian-Kurapika-of-Kurta.png",
       "tag_id": "hunter-x-hunter",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Itachi Uchiha",
       "splash_file": "Julian-Itachi-Uchiha.png",
       "tag_id": "naruto-shippuden",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Julian-Itachi-Uchiha.png"
     }
   ],
   "hero": {

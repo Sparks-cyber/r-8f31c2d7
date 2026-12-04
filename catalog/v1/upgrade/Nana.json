@@ -17,45 +17,53 @@
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Clockwork-Maid-Graveyard-Party.zip"
+          "script": "Nana-Clockwork-Maid-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Clockwork-Maid-Slumber-Party.zip"
+          "script": "Nana-Clockwork-Maid-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Clockwork-Maid-Wind-Fairy.zip"
+          "script": "Nana-Clockwork-Maid-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Clockwork-Maid-Mecha-Baby.zip"
+          "script": "Nana-Clockwork-Maid-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Clockwork-Maid-Sundress.zip"
+          "script": "Nana-Clockwork-Maid-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Clockwork-Maid-Aqua-Pura.zip"
+          "script": "Nana-Clockwork-Maid-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Clockwork-Maid-Mistbender-Nana.zip"
+          "script": "Nana-Clockwork-Maid-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Clockwork-Maid.png"
     },
     {
       "name": "Season",
@@ -71,51 +79,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Graveyard-Party-Clockwork-Maid.zip"
+          "script": "Nana-Graveyard-Party-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Graveyard-Party-Slumber-Party.zip"
+          "script": "Nana-Graveyard-Party-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Graveyard-Party-Wind-Fairy.zip"
+          "script": "Nana-Graveyard-Party-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Graveyard-Party-Mecha-Baby.zip"
+          "script": "Nana-Graveyard-Party-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Graveyard-Party-Sundress.zip"
+          "script": "Nana-Graveyard-Party-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Graveyard-Party-Aqua-Pura.zip"
+          "script": "Nana-Graveyard-Party-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Graveyard-Party-Cyclone-Clash.zip"
+          "script": "Nana-Graveyard-Party-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Graveyard-Party-Mistbender-Nana.zip"
+          "script": "Nana-Graveyard-Party-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Graveyard-Party.png"
     },
     {
       "name": "Elite",
@@ -131,51 +148,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Slumber-Party-Clockwork-Maid.zip"
+          "script": "Nana-Slumber-Party-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Slumber-Party-Graveyard-Party.zip"
+          "script": "Nana-Slumber-Party-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Slumber-Party-Wind-Fairy.zip"
+          "script": "Nana-Slumber-Party-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Slumber-Party-Mecha-Baby.zip"
+          "script": "Nana-Slumber-Party-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Slumber-Party-Sundress.zip"
+          "script": "Nana-Slumber-Party-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Slumber-Party-Aqua-Pura.zip"
+          "script": "Nana-Slumber-Party-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Slumber-Party-Cyclone-Clash.zip"
+          "script": "Nana-Slumber-Party-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Slumber-Party-Mistbender-Nana.zip"
+          "script": "Nana-Slumber-Party-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Slumber-Party.png"
     },
     {
       "name": "MPL",
@@ -191,45 +217,53 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Wind-Fairy-Clockwork-Maid.zip"
+          "script": "Nana-Wind-Fairy-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Wind-Fairy-Graveyard-Party.zip"
+          "script": "Nana-Wind-Fairy-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Wind-Fairy-Slumber-Party.zip"
+          "script": "Nana-Wind-Fairy-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Wind-Fairy-Mecha-Baby.zip"
+          "script": "Nana-Wind-Fairy-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Wind-Fairy-Sundress.zip"
+          "script": "Nana-Wind-Fairy-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Wind-Fairy-Cyclone-Clash.zip"
+          "script": "Nana-Wind-Fairy-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Wind-Fairy-Mistbender-Nana.zip"
+          "script": "Nana-Wind-Fairy-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Wind-Fairy.png"
     },
     {
       "name": "Epic",
@@ -245,51 +279,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Mecha-Baby-Clockwork-Maid.zip"
+          "script": "Nana-Mecha-Baby-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Mecha-Baby-Graveyard-Party.zip"
+          "script": "Nana-Mecha-Baby-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Mecha-Baby-Slumber-Party.zip"
+          "script": "Nana-Mecha-Baby-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Mecha-Baby-Wind-Fairy.zip"
+          "script": "Nana-Mecha-Baby-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Mecha-Baby-Sundress.zip"
+          "script": "Nana-Mecha-Baby-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Mecha-Baby-Aqua-Pura.zip"
+          "script": "Nana-Mecha-Baby-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Mecha-Baby-Cyclone-Clash.zip"
+          "script": "Nana-Mecha-Baby-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Mecha-Baby-Mistbender-Nana.zip"
+          "script": "Nana-Mecha-Baby-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Mecha-Baby.png"
     },
     {
       "name": "Summer",
@@ -305,51 +348,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Sundress-Clockwork-Maid.zip"
+          "script": "Nana-Sundress-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Sundress-Graveyard-Party.zip"
+          "script": "Nana-Sundress-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Sundress-Slumber-Party.zip"
+          "script": "Nana-Sundress-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Sundress-Wind-Fairy.zip"
+          "script": "Nana-Sundress-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Sundress-Mecha-Baby.zip"
+          "script": "Nana-Sundress-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Sundress-Aqua-Pura.zip"
+          "script": "Nana-Sundress-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Sundress-Cyclone-Clash.zip"
+          "script": "Nana-Sundress-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Sundress-Mistbender-Nana.zip"
+          "script": "Nana-Sundress-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Collector",
@@ -365,51 +417,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Aqua-Pura-Clockwork-Maid.zip"
+          "script": "Nana-Aqua-Pura-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Aqua-Pura-Graveyard-Party.zip"
+          "script": "Nana-Aqua-Pura-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Aqua-Pura-Slumber-Party.zip"
+          "script": "Nana-Aqua-Pura-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Aqua-Pura-Wind-Fairy.zip"
+          "script": "Nana-Aqua-Pura-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Aqua-Pura-Mecha-Baby.zip"
+          "script": "Nana-Aqua-Pura-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Aqua-Pura-Sundress.zip"
+          "script": "Nana-Aqua-Pura-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Aqua-Pura-Cyclone-Clash.zip"
+          "script": "Nana-Aqua-Pura-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Aqua-Pura-Mistbender-Nana.zip"
+          "script": "Nana-Aqua-Pura-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Aqua-Pura.png"
     },
     {
       "name": "Starlight",
@@ -425,51 +486,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Cyclone-Clash-Clockwork-Maid.zip"
+          "script": "Nana-Cyclone-Clash-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Cyclone-Clash-Graveyard-Party.zip"
+          "script": "Nana-Cyclone-Clash-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Cyclone-Clash-Slumber-Party.zip"
+          "script": "Nana-Cyclone-Clash-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Cyclone-Clash-Wind-Fairy.zip"
+          "script": "Nana-Cyclone-Clash-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Cyclone-Clash-Mecha-Baby.zip"
+          "script": "Nana-Cyclone-Clash-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Cyclone-Clash-Sundress.zip"
+          "script": "Nana-Cyclone-Clash-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Cyclone-Clash-Aqua-Pura.zip"
+          "script": "Nana-Cyclone-Clash-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Mistbender Nana",
           "Portrait_url": "Nana-Mistbender-Nana.png",
           "Splash_url": "Nana-Mistbender-Nana.png",
-          "script": "Nana-Cyclone-Clash-Mistbender-Nana.zip"
+          "script": "Nana-Cyclone-Clash-Mistbender-Nana.zip",
+          "head_url": "/Heads/Nana-Mistbender-Nana.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Cyclone-Clash.png"
     },
     {
       "name": "Mistbenders",
@@ -485,51 +555,60 @@
           "name": "Clockwork Maid",
           "Portrait_url": "Nana-Clockwork-Maid.png",
           "Splash_url": "Nana-Clockwork-Maid.png",
-          "script": "Nana-Mistbender-Nana-Clockwork-Maid.zip"
+          "script": "Nana-Mistbender-Nana-Clockwork-Maid.zip",
+          "head_url": "/Heads/Nana-Clockwork-Maid.png"
         },
         {
           "name": "Graveyard Party",
           "Portrait_url": "Nana-Graveyard-Party.png",
           "Splash_url": "Nana-Graveyard-Party.png",
-          "script": "Nana-Mistbender-Nana-Graveyard-Party.zip"
+          "script": "Nana-Mistbender-Nana-Graveyard-Party.zip",
+          "head_url": "/Heads/Nana-Graveyard-Party.png"
         },
         {
           "name": "Slumber Party",
           "Portrait_url": "Nana-Slumber-Party.png",
           "Splash_url": "Nana-Slumber-Party.png",
-          "script": "Nana-Mistbender-Nana-Slumber-Party.zip"
+          "script": "Nana-Mistbender-Nana-Slumber-Party.zip",
+          "head_url": "/Heads/Nana-Slumber-Party.png"
         },
         {
           "name": "Wind Fairy",
           "Portrait_url": "Nana-Wind-Fairy.png",
           "Splash_url": "Nana-Wind-Fairy.png",
-          "script": "Nana-Mistbender-Nana-Wind-Fairy.zip"
+          "script": "Nana-Mistbender-Nana-Wind-Fairy.zip",
+          "head_url": "/Heads/Nana-Wind-Fairy.png"
         },
         {
           "name": "Mecha Baby",
           "Portrait_url": "Nana-Mecha-Baby.png",
           "Splash_url": "Nana-Mecha-Baby.png",
-          "script": "Nana-Mistbender-Nana-Mecha-Baby.zip"
+          "script": "Nana-Mistbender-Nana-Mecha-Baby.zip",
+          "head_url": "/Heads/Nana-Mecha-Baby.png"
         },
         {
           "name": "Sundress",
           "Portrait_url": "Nana-Sundress.png",
           "Splash_url": "Nana-Sundress.png",
-          "script": "Nana-Mistbender-Nana-Sundress.zip"
+          "script": "Nana-Mistbender-Nana-Sundress.zip",
+          "head_url": null
         },
         {
           "name": "Aqua Pura",
           "Portrait_url": "Nana-Aqua-Pura.png",
           "Splash_url": "Nana-Aqua-Pura.png",
-          "script": "Nana-Mistbender-Nana-Aqua-Pura.zip"
+          "script": "Nana-Mistbender-Nana-Aqua-Pura.zip",
+          "head_url": "/Heads/Nana-Aqua-Pura.png"
         },
         {
           "name": "Cyclone Clash",
           "Portrait_url": "Nana-Cyclone-Clash.png",
           "Splash_url": "Nana-Cyclone-Clash.png",
-          "script": "Nana-Mistbender-Nana-Cyclone-Clash.zip"
+          "script": "Nana-Mistbender-Nana-Cyclone-Clash.zip",
+          "head_url": "/Heads/Nana-Cyclone-Clash.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Nana-Mistbender-Nana.png"
     }
   ]
 }

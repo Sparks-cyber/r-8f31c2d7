@@ -9,7 +9,8 @@
       "skin_name": "Power of Megalith",
       "splash_file": "Hilda-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Power of Wildness",
       "splash_file": "Hilda-Power-of-Wildness.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hilda-Power-of-Wildness.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Flower of the Wastes",
       "splash_file": "Hilda-Flower-of-the-Wastes.png",
       "tag_id": "s5",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hilda-Flower-of-the-Wastes.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Sacred Guard",
       "splash_file": "Hilda-Sacred-Guard.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Hilda-Sacred-Guard.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Aries",
       "splash_file": "Hilda-Aries.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Hilda-Aries.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Bass Craze",
       "splash_file": "Hilda-Bass-Craze.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hilda-Bass-Craze.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Guardian Battalion",
       "splash_file": "Hilda-Guardian-Battalion.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Hilda-Guardian-Battalion.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Carmine Craze",
       "splash_file": "Hilda-Carmine-Craze.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

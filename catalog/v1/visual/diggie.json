@@ -9,7 +9,8 @@
       "skin_name": "Timekeeper",
       "splash_file": "Diggie-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Pigeoneer",
       "splash_file": "Diggie-Pigeoneer.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Diggie-Pigeoneer.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Constellation",
       "splash_file": "Diggie-Constellation.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Diggie-Constellation.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Circus Clown",
       "splash_file": "Diggie-Circus-Clown.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Diggie-Circus-Clown.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Fairytaler",
       "splash_file": "Diggie-Fairytaler.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Diggie-Fairytaler.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Underwood Steward",
       "splash_file": "Diggie-Underwood-Steward.png",
       "tag_id": "s32",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Diggie-Underwood-Steward.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Astrologist",
       "splash_file": "Diggie - Astrologist.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

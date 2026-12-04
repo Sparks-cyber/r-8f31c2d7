@@ -9,7 +9,8 @@
       "skin_name": "Wild Engine",
       "splash_file": "Johnson-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Fire Chief",
       "splash_file": "Johnson-Fire-Chief.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Johnson-Fire-Chief.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "S.A.B.E.R. Automata",
       "splash_file": "Johnson-S-A-B-E-R-Automata.png",
       "tag_id": "saber",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Johnson-S-A-B-E-R-Automata.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Jeepney Racer",
       "splash_file": "Johnson-Jeepney-Racer.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Johnson-Jeepney-Racer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Wreck King",
       "splash_file": "Johnson-Wreck-King.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Johnson-Wreck-King.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Death Ride",
       "splash_file": "Johnson-Death-Ride.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Johnson-Death-Ride.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Optimus Prime",
       "splash_file": "Johnson-Optimus-Prime.png",
       "tag_id": "transformers",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Johnson-Optimus-Prime.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Starblazer",
       "splash_file": "Johnson-Starblazer.png",
       "tag_id": "7th-anniversary",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Johnson-Starblazer.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Sovereign of Realms",
       "splash_file": "Johnson-Sovereign-of-Realms.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Pink Jeepney Racer",
       "splash_file": "Johnson-Pink-Jeepney-Racer.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     }
   ],
   "hero": {

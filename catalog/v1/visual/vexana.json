@@ -9,7 +9,8 @@
       "skin_name": "Shimmer of Hope",
       "splash_file": "Vexana-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Lucent Beacon",
       "splash_file": "Vexana-Lucent-Beacon.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Vexana-Lucent-Beacon.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Sanguine Rose",
       "splash_file": "Vexana-Sanguine-Rose.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Vexana-Sanguine-Rose.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Cursed Shackle",
       "splash_file": "Vexana-Cursed-Shackle.png",
       "tag_id": "s12",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Vexana-Cursed-Shackle.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Circus Magician",
       "splash_file": "Vexana-Circus-Magician.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Vexana-Circus-Magician.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "The Sun Empress",
       "splash_file": "Vexana-The-Sun-Empress.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Vexana-The-Sun-Empress.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Twisted Fairytale",
       "splash_file": "Vexana-Twisted-Fairytale.png",
       "tag_id": "zenith",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Vexana-Twisted-Fairytale.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Twilight Star",
       "splash_file": "Vexana-Twilight-Star.png",
       "tag_id": "the-aspirants",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Vexana-Twilight-Star.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Eternal Vows",
       "splash_file": "Vexana-Eternal-Vows.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Vexana-Eternal-Vows.png"
     }
   ],
   "hero": {

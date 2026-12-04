@@ -9,7 +9,8 @@
       "skin_name": "Fortress Titan",
       "splash_file": "Grock-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Grave Guardian",
       "splash_file": "Grock-Grave-Guardian.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Grock-Grave-Guardian.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Castle Guard",
       "splash_file": "Grock-Castle-Guard.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Grock-Castle-Guard.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "V.E.N.O.M. Monitor Lizard",
       "splash_file": "Grock-V-E-N-O-M-Monitor-Lizard.png",
       "tag_id": "venom",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Grock-V-E-N-O-M-Monitor-Lizard.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Iceland Golem",
       "splash_file": "Grock-Iceland-Golem.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Grock-Iceland-Golem.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Codename: Rhino",
       "splash_file": "Grock-Codename-Rhino.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Grock-Codename-Rhino.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Ancient Golem",
       "splash_file": "Grock-Ancient-Golem.png",
       "tag_id": "s24",
-      "tier": "common"
+      "tier": "common",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Wasteland Psycho",
       "splash_file": "Grock-Wasteland-Psycho.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Grock-Wasteland-Psycho.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Tremor of the Deep",
       "splash_file": "Grock-Tremor-of-the-Deep.png",
       "tag_id": "special",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Grock-Tremor-of-the-Deep.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Titanic Illusion",
       "splash_file": "Grock-Titanic-Illusion.png",
       "tag_id": "beta-unreleased",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Colossus of Light",
       "splash_file": "Grock-Colossus-of-Light.png",
       "tag_id": "fmvp",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Grock-Colossus-of-Light.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Royal Guard",
       "splash_file": "Grock-Royal-Guard.png",
       "tag_id": "painted",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": null
     }
   ],
   "hero": {

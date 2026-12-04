@@ -9,7 +9,8 @@
       "skin_name": "Moon Elf King",
       "splash_file": "Estes-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Holy Priest",
       "splash_file": "Estes-Holy-Priest.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Estes-Holy-Priest.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Galaxy Dominator",
       "splash_file": "Estes-Galaxy-Dominator.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Estes-Galaxy-Dominator.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "White Crane",
       "splash_file": "Estes-White-Crane.png",
       "tag_id": "s9",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Estes-White-Crane.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Crow Bishop",
       "splash_file": "Estes-Crow-Bishop.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Estes-Crow-Bishop.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Rattan Dragon",
       "splash_file": "Estes-Rattan-Dragon.png",
       "tag_id": "dragon-tamer",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Estes-Rattan-Dragon.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Blacklist International",
       "splash_file": "Estes-Blacklist-International.png",
       "tag_id": "champion",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Estes-Blacklist-International.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Arcane Magistrate",
       "splash_file": "Estes-Arcane-Magistrate.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Estes-Arcane-Magistrate.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "SPARKLE Estes",
       "splash_file": "Estes-SPARKLE-Estes.png",
       "tag_id": "sparkle",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Estes-SPARKLE-Estes.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Red Crow",
       "splash_file": "Estes - Red Crow.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Arcane Judicator",
       "splash_file": "Estes - Arcane Judicator.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Buoyant Performer",
       "splash_file": "Cici-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Whimsical Carnival",
       "splash_file": "Cici-Whimsical-Carnival.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Cici-Whimsical-Carnival.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Circus Reverie",
       "splash_file": "Cici-Circus-Reverie.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Cici-Circus-Reverie.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "P.ACE Cici",
       "splash_file": "Cici-P-ACE-Cici.png",
       "tag_id": "lightborn",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Cici-P-ACE-Cici.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Circus Fantasy",
       "splash_file": "Cici-Circus-Fantasy.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Cici-Circus-Fantasy.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Circus Glamour",
       "splash_file": "Cici - Circus Glamour.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Cici-Circus-Glamour.png"
     }
   ],
   "hero": {

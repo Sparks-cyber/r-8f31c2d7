@@ -15,9 +15,11 @@
           "name": "Badlands Hiatus",
           "Portrait_url": "Chip-Badlands-Hiatus.png",
           "Splash_url": "Chip-Badlands-Hiatus.png",
-          "script": "Chip-Nexus-Engineer-Badlands-Hiatus.zip"
+          "script": "Chip-Nexus-Engineer-Badlands-Hiatus.zip",
+          "head_url": "/Heads/Chip-Badlands-Hiatus.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Chip-Nexus-Engineer.png"
     },
     {
       "name": "Elite",
@@ -33,9 +35,11 @@
           "name": "Nexus Engineer",
           "Portrait_url": "Chip-Nexus-Engineer.png",
           "Splash_url": "Chip-Nexus-Engineer.png",
-          "script": "Chip-Badlands-Hiatus-Nexus-Engineer.zip"
+          "script": "Chip-Badlands-Hiatus-Nexus-Engineer.zip",
+          "head_url": "/Heads/Chip-Nexus-Engineer.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Chip-Badlands-Hiatus.png"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "skin_name": "Starsoul Magician",
       "splash_file": "Cyclops-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Exorcist",
       "splash_file": "Cyclops-Exorcist.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Cyclops-Exorcist.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Super Adventurer",
       "splash_file": "Cyclops-Super-Adventurer.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Cyclops-Super-Adventurer.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "S.A.B.E.R. Enforcer",
       "splash_file": "Cyclops-S-A-B-E-R-Enforcer.png",
       "tag_id": "saber",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Cyclops-S-A-B-E-R-Enforcer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Deep Sea Rescuer",
       "splash_file": "Cyclops-Deep-Sea-Rescuer.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Cyclops-Deep-Sea-Rescuer.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Zombie Bambino",
       "splash_file": "Cyclops-Zombie-Bambino.png",
       "tag_id": "s17",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Cyclops-Zombie-Bambino.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Master Yoda",
       "splash_file": "Cyclops-Master-Yoda.png",
       "tag_id": "star-wars",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Cyclops-Master-Yoda.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Straw Doll",
       "splash_file": "Cyclops-Straw-Doll.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Cyclops-Straw-Doll.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Yokai Warlock",
       "splash_file": "Cyclops-Yokai-Warlock.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Cyclops-Yokai-Warlock.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "SpongeBob",
       "splash_file": "Cyclops-Spongebob.png",
       "tag_id": "spongebob-squarepants",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Cyclops-Spongebob.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Super Sportsman",
       "splash_file": "Cyclops - Super Sportsman.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

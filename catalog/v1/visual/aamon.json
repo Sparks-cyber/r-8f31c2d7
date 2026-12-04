@@ -9,7 +9,8 @@
       "skin_name": "Duke of Shards",
       "splash_file": "Aamon-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Night's Edge",
       "splash_file": "Aamon-Night-s-Edge.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Aamon-Night-s-Edge.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Noble Crest",
       "splash_file": "Aamon-Noble-Crest.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Aamon-Noble-Crest.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Cyber Assassin",
       "splash_file": "Aamon-Cyber-Assassin.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Aamon-Cyber-Assassin.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Vessel of Deceit",
       "splash_file": "Aamon-Vessel-of-Deceit.png",
       "tag_id": "soul-vessels",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Aamon-Vessel-of-Deceit.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Soul Reaver",
       "splash_file": "Aamon-Soul-Reaver.png",
       "tag_id": "collector",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Aamon-Soul-Reaver.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Falcon of Light",
       "splash_file": "Aamon-Falcon-of-Light.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Aamon-Falcon-of-Light.png"
     }
   ],
   "hero": {

@@ -15,63 +15,74 @@
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-Resplendent-Iris-Viper.zip"
+          "script": "Hanabi-Resplendent-Iris-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Resplendent-Iris-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Resplendent-Iris-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Resplendent-Iris-Fiery-Moth.zip"
+          "script": "Hanabi-Resplendent-Iris-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Resplendent-Iris-Rakshesha.zip"
+          "script": "Hanabi-Resplendent-Iris-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Resplendent-Iris-Field-Op.zip"
+          "script": "Hanabi-Resplendent-Iris-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Resplendent-Iris-Riverland-Phoenix.zip"
+          "script": "Hanabi-Resplendent-Iris-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Resplendent-Iris-Moonlit-Ninja.zip"
+          "script": "Hanabi-Resplendent-Iris-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Resplendent-Iris-Vessel-of-Rage.zip"
+          "script": "Hanabi-Resplendent-Iris-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Resplendent-Iris-Chic-Glamour.zip"
+          "script": "Hanabi-Resplendent-Iris-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Resplendent-Iris-Emerald-Viper.zip"
+          "script": "Hanabi-Resplendent-Iris-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
     },
     {
       "name": "Elite",
@@ -87,57 +98,67 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Viper-Resplendent-Iris.zip"
+          "script": "Hanabi-Viper-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Viper-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Viper-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Viper-Fiery-Moth.zip"
+          "script": "Hanabi-Viper-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Viper-Rakshesha.zip"
+          "script": "Hanabi-Viper-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Viper-Field-Op.zip"
+          "script": "Hanabi-Viper-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Viper-Riverland-Phoenix.zip"
+          "script": "Hanabi-Viper-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Viper-Moonlit-Ninja.zip"
+          "script": "Hanabi-Viper-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Viper-Vessel-of-Rage.zip"
+          "script": "Hanabi-Viper-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Viper-Chic-Glamour.zip"
+          "script": "Hanabi-Viper-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Viper.png"
     },
     {
       "name": "V.E.N.O.M.",
@@ -153,57 +174,67 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Resplendent-Iris.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Viper.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Fiery-Moth.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Field-Op.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Riverland-Phoenix.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Moonlit-Ninja.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Vessel-of-Rage.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Chic-Glamour.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-V-E-N-O-M-Nephila-Emerald-Viper.zip"
+          "script": "Hanabi-V-E-N-O-M-Nephila-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
     },
     {
       "name": "Starlight",
@@ -219,63 +250,74 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Fiery-Moth-Resplendent-Iris.zip"
+          "script": "Hanabi-Fiery-Moth-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-Fiery-Moth-Viper.zip"
+          "script": "Hanabi-Fiery-Moth-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Fiery-Moth-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Fiery-Moth-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Fiery-Moth-Rakshesha.zip"
+          "script": "Hanabi-Fiery-Moth-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Fiery-Moth-Field-Op.zip"
+          "script": "Hanabi-Fiery-Moth-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Fiery-Moth-Riverland-Phoenix.zip"
+          "script": "Hanabi-Fiery-Moth-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Fiery-Moth-Moonlit-Ninja.zip"
+          "script": "Hanabi-Fiery-Moth-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Fiery-Moth-Vessel-of-Rage.zip"
+          "script": "Hanabi-Fiery-Moth-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Fiery-Moth-Chic-Glamour.zip"
+          "script": "Hanabi-Fiery-Moth-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Fiery-Moth-Emerald-Viper.zip"
+          "script": "Hanabi-Fiery-Moth-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Fiery-Moth.png"
     },
     {
       "name": "Luckybox",
@@ -291,63 +333,74 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Rakshesha-Resplendent-Iris.zip"
+          "script": "Hanabi-Rakshesha-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-Rakshesha-Viper.zip"
+          "script": "Hanabi-Rakshesha-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Rakshesha-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Rakshesha-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Rakshesha-Fiery-Moth.zip"
+          "script": "Hanabi-Rakshesha-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Rakshesha-Field-Op.zip"
+          "script": "Hanabi-Rakshesha-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Rakshesha-Riverland-Phoenix.zip"
+          "script": "Hanabi-Rakshesha-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Rakshesha-Moonlit-Ninja.zip"
+          "script": "Hanabi-Rakshesha-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Rakshesha-Vessel-of-Rage.zip"
+          "script": "Hanabi-Rakshesha-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Rakshesha-Chic-Glamour.zip"
+          "script": "Hanabi-Rakshesha-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Rakshesha-Emerald-Viper.zip"
+          "script": "Hanabi-Rakshesha-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Rakshesha.png"
     },
     {
       "name": "Special",
@@ -363,57 +416,67 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Field-Op-Resplendent-Iris.zip"
+          "script": "Hanabi-Field-Op-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-Field-Op-Viper.zip"
+          "script": "Hanabi-Field-Op-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Field-Op-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Field-Op-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Field-Op-Fiery-Moth.zip"
+          "script": "Hanabi-Field-Op-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Field-Op-Rakshesha.zip"
+          "script": "Hanabi-Field-Op-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Field-Op-Riverland-Phoenix.zip"
+          "script": "Hanabi-Field-Op-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Field-Op-Vessel-of-Rage.zip"
+          "script": "Hanabi-Field-Op-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Field-Op-Chic-Glamour.zip"
+          "script": "Hanabi-Field-Op-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Field-Op-Emerald-Viper.zip"
+          "script": "Hanabi-Field-Op-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Field-Op.png"
     },
     {
       "name": "Collector",
@@ -429,63 +492,74 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Riverland-Phoenix-Resplendent-Iris.zip"
+          "script": "Hanabi-Riverland-Phoenix-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-Riverland-Phoenix-Viper.zip"
+          "script": "Hanabi-Riverland-Phoenix-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Riverland-Phoenix-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Riverland-Phoenix-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Riverland-Phoenix-Fiery-Moth.zip"
+          "script": "Hanabi-Riverland-Phoenix-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Riverland-Phoenix-Rakshesha.zip"
+          "script": "Hanabi-Riverland-Phoenix-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Riverland-Phoenix-Field-Op.zip"
+          "script": "Hanabi-Riverland-Phoenix-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Riverland-Phoenix-Moonlit-Ninja.zip"
+          "script": "Hanabi-Riverland-Phoenix-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Riverland-Phoenix-Vessel-of-Rage.zip"
+          "script": "Hanabi-Riverland-Phoenix-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Riverland-Phoenix-Chic-Glamour.zip"
+          "script": "Hanabi-Riverland-Phoenix-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Riverland-Phoenix-Emerald-Viper.zip"
+          "script": "Hanabi-Riverland-Phoenix-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
     },
     {
       "name": "ALLSTAR",
@@ -501,57 +575,67 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Moonlit-Ninja-Resplendent-Iris.zip"
+          "script": "Hanabi-Moonlit-Ninja-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Moonlit-Ninja-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Moonlit-Ninja-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Moonlit-Ninja-Fiery-Moth.zip"
+          "script": "Hanabi-Moonlit-Ninja-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Moonlit-Ninja-Rakshesha.zip"
+          "script": "Hanabi-Moonlit-Ninja-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Moonlit-Ninja-Field-Op.zip"
+          "script": "Hanabi-Moonlit-Ninja-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Moonlit-Ninja-Riverland-Phoenix.zip"
+          "script": "Hanabi-Moonlit-Ninja-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Moonlit-Ninja-Vessel-of-Rage.zip"
+          "script": "Hanabi-Moonlit-Ninja-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Moonlit-Ninja-Chic-Glamour.zip"
+          "script": "Hanabi-Moonlit-Ninja-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Moonlit-Ninja-Emerald-Viper.zip"
+          "script": "Hanabi-Moonlit-Ninja-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
     },
     {
       "name": "Soul Vessels",
@@ -567,57 +651,67 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Vessel-of-Rage-Resplendent-Iris.zip"
+          "script": "Hanabi-Vessel-of-Rage-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Vessel-of-Rage-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Vessel-of-Rage-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Vessel-of-Rage-Fiery-Moth.zip"
+          "script": "Hanabi-Vessel-of-Rage-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Vessel-of-Rage-Rakshesha.zip"
+          "script": "Hanabi-Vessel-of-Rage-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Vessel-of-Rage-Field-Op.zip"
+          "script": "Hanabi-Vessel-of-Rage-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Vessel-of-Rage-Riverland-Phoenix.zip"
+          "script": "Hanabi-Vessel-of-Rage-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Vessel-of-Rage-Moonlit-Ninja.zip"
+          "script": "Hanabi-Vessel-of-Rage-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Chic Glamour",
           "Portrait_url": "Hanabi-Chic-Glamour.png",
           "Splash_url": "Hanabi-Chic-Glamour.png",
-          "script": "Hanabi-Vessel-of-Rage-Chic-Glamour.zip"
+          "script": "Hanabi-Vessel-of-Rage-Chic-Glamour.zip",
+          "head_url": "/Heads/Hanabi-Chic-Glamour.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Vessel-of-Rage-Emerald-Viper.zip"
+          "script": "Hanabi-Vessel-of-Rage-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
     },
     {
       "name": "Starlight",
@@ -633,63 +727,74 @@
           "name": "Resplendent Iris",
           "Portrait_url": "Hanabi-Resplendent-Iris.png",
           "Splash_url": "Hanabi-Resplendent-Iris.png",
-          "script": "Hanabi-Chic-Glamour-Resplendent-Iris.zip"
+          "script": "Hanabi-Chic-Glamour-Resplendent-Iris.zip",
+          "head_url": "/Heads/Hanabi-Resplendent-Iris.png"
         },
         {
           "name": "Viper",
           "Portrait_url": "Hanabi-Viper.png",
           "Splash_url": "Hanabi-Viper.png",
-          "script": "Hanabi-Chic-Glamour-Viper.zip"
+          "script": "Hanabi-Chic-Glamour-Viper.zip",
+          "head_url": "/Heads/Hanabi-Viper.png"
         },
         {
           "name": "V.E.N.O.M. Nephila",
           "Portrait_url": "Hanabi-V-E-N-O-M-Nephila.png",
           "Splash_url": "Hanabi-V-E-N-O-M-Nephila.png",
-          "script": "Hanabi-Chic-Glamour-V-E-N-O-M-Nephila.zip"
+          "script": "Hanabi-Chic-Glamour-V-E-N-O-M-Nephila.zip",
+          "head_url": "/Heads/Hanabi-V-E-N-O-M-Nephila.png"
         },
         {
           "name": "Fiery Moth",
           "Portrait_url": "Hanabi-Fiery-Moth.png",
           "Splash_url": "Hanabi-Fiery-Moth.png",
-          "script": "Hanabi-Chic-Glamour-Fiery-Moth.zip"
+          "script": "Hanabi-Chic-Glamour-Fiery-Moth.zip",
+          "head_url": "/Heads/Hanabi-Fiery-Moth.png"
         },
         {
           "name": "Rakshesha",
           "Portrait_url": "Hanabi-Rakshesha.png",
           "Splash_url": "Hanabi-Rakshesha.png",
-          "script": "Hanabi-Chic-Glamour-Rakshesha.zip"
+          "script": "Hanabi-Chic-Glamour-Rakshesha.zip",
+          "head_url": "/Heads/Hanabi-Rakshesha.png"
         },
         {
           "name": "Field Op",
           "Portrait_url": "Hanabi-Field-Op.png",
           "Splash_url": "Hanabi-Field-Op.png",
-          "script": "Hanabi-Chic-Glamour-Field-Op.zip"
+          "script": "Hanabi-Chic-Glamour-Field-Op.zip",
+          "head_url": "/Heads/Hanabi-Field-Op.png"
         },
         {
           "name": "Riverland Phoenix",
           "Portrait_url": "Hanabi-Riverland-Phoenix.png",
           "Splash_url": "Hanabi-Riverland-Phoenix.png",
-          "script": "Hanabi-Chic-Glamour-Riverland-Phoenix.zip"
+          "script": "Hanabi-Chic-Glamour-Riverland-Phoenix.zip",
+          "head_url": "/Heads/Hanabi-Riverland-Phoenix.png"
         },
         {
           "name": "Moonlit Ninja",
           "Portrait_url": "Hanabi-Moonlit-Ninja.png",
           "Splash_url": "Hanabi-Moonlit-Ninja.png",
-          "script": "Hanabi-Chic-Glamour-Moonlit-Ninja.zip"
+          "script": "Hanabi-Chic-Glamour-Moonlit-Ninja.zip",
+          "head_url": "/Heads/Hanabi-Moonlit-Ninja.png"
         },
         {
           "name": "Vessel of Rage",
           "Portrait_url": "Hanabi-Vessel-of-Rage.png",
           "Splash_url": "Hanabi-Vessel-of-Rage.png",
-          "script": "Hanabi-Chic-Glamour-Vessel-of-Rage.zip"
+          "script": "Hanabi-Chic-Glamour-Vessel-of-Rage.zip",
+          "head_url": "/Heads/Hanabi-Vessel-of-Rage.png"
         },
         {
           "name": "Emerald Viper",
           "Portrait_url": "Hanabi-Emerald-Viper.png",
           "Splash_url": "Hanabi - Emerald Viper.jpg",
-          "script": "Hanabi-Chic-Glamour-Emerald-Viper.zip"
+          "script": "Hanabi-Chic-Glamour-Emerald-Viper.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Hanabi-Chic-Glamour.png"
     }
   ]
 }

@@ -9,7 +9,8 @@
       "skin_name": "Soul Photographer",
       "splash_file": "Marcel-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Split Shadows",
       "splash_file": "Marcel-Split-Shadows.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Marcel-Split-Shadows.png"
     }
   ],
   "hero": {

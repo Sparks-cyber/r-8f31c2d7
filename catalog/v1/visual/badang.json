@@ -9,7 +9,8 @@
       "skin_name": "Tribal Warrior",
       "splash_file": "Badang-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Ironfists",
       "splash_file": "Badang-Ironfists.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Badang-Ironfists.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Susanoo",
       "splash_file": "Badang-Susanoo.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Badang-Susanoo.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Leo",
       "splash_file": "Badang-Leo.png",
       "tag_id": "zodiac",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Badang-Leo.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Fist of Zen",
       "splash_file": "Badang-Fist-of-Zen.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Badang-Fist-of-Zen.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Pegasus Seiya",
       "splash_file": "Badang-Pegasus-Seiya.png",
       "tag_id": "saint-seiya",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Badang-Pegasus-Seiya.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Sagittarius Seiya",
       "splash_file": "Badang-Sagittarius-Seiya.png",
       "tag_id": "saint-seiya",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Badang-Sagittarius-Seiya.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Steel Arms",
       "splash_file": "Badang-Steel-Arms.png",
       "tag_id": "epic",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Badang-Steel-Arms.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Quantum Commando",
       "splash_file": "Badang-Quantum-Commando.png",
       "tag_id": "mpl",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Badang-Quantum-Commando.png"
     }
   ],
   "hero": {

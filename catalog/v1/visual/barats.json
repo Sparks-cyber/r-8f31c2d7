@@ -9,7 +9,8 @@
       "skin_name": "Dino Rider",
       "splash_file": "Barats-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Armored Lizard",
       "splash_file": "Barats-Armored-Lizard.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Barats-Armored-Lizard.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Toy Rex",
       "splash_file": "Barats-Toy-Rex.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Barats-Toy-Rex.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Baratstein",
       "splash_file": "Barats-Baratstein.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Barats-Baratstein.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "War Chief",
       "splash_file": "Barats-War-Chief.png",
       "tag_id": "s26",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Barats-War-Chief.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Sunken Predator",
       "splash_file": "Barats-Sunken-Predator.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Barats-Sunken-Predator.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Scalding Predator",
       "splash_file": "Barats-Scalding-Predator.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Barats-Scalding-Predator.png"
     }
   ],
   "hero": {

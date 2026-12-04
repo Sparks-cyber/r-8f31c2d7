@@ -9,7 +9,8 @@
       "skin_name": "Yin-yang Geomancer",
       "splash_file": "Luo-Yi-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Yin-yang Mage",
       "splash_file": "Luo-Yi-Yin-yang-Mage.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Luo-Yi-Yin-yang-Mage.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Tenko",
       "splash_file": "Luo-Yi-Tenko.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Luo-Yi-Tenko.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Dawning Fortune",
       "splash_file": "Luo-Yi-Dawning-Fortune.png",
       "tag_id": "lunar-fest",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Luo-Yi-Dawning-Fortune.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Siren Priestess",
       "splash_file": "Luo-Yi-Siren-Priestess.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Luo-Yi-Siren-Priestess.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Elysium Guardian",
       "splash_file": "Luo-Yi-Elysium-Guardian.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Luo-Yi-Elysium-Guardian.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Oracle of Sol",
       "splash_file": "Luo-Yi-Oracle-of-Sol.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Luo-Yi-Oracle-of-Sol.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Starborne Matron",
       "splash_file": "Luo-Yi-Starborne-Matron.png",
       "tag_id": "create",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Luo-Yi-Starborne-Matron.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Lady Dragon",
       "splash_file": "Luo-Yi-Lady-Dragon.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Luo-Yi-Lady-Dragon.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Moonlit Orchid",
       "splash_file": "Luo-Yi-Moonlit-Orchid.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": null
     }
   ],
   "hero": {

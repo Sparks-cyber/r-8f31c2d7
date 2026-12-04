@@ -9,7 +9,8 @@
       "skin_name": "Maiden of the Glacier",
       "splash_file": "Aurora-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Nature's Throne",
       "splash_file": "Aurora-Nature-s-Throne.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Aurora-Nature-s-Throne.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Heartbreak Empress",
       "splash_file": "Aurora-Heartbreak-Empress.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Aurora-Heartbreak-Empress.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Foxy Lady",
       "splash_file": "Aurora-Foxy-Lady.png",
       "tag_id": "epic",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Aurora-Foxy-Lady.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Aquarius",
       "splash_file": "Aurora-Aquarius.png",
       "tag_id": "zodiac",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Aurora-Aquarius.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Kula Diamond",
       "splash_file": "Aurora-Kula-Diamond.png",
       "tag_id": "kof",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Aurora-Kula-Diamond.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Veil of the Celestials",
       "splash_file": "Aurora-Veil-of-the-Celestials.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Aurora-Veil-of-the-Celestials.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Badlands Scrapper",
       "splash_file": "Aurora-Badlands-Scrapper.png",
       "tag_id": "beta-unreleased",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Candle's Vigil",
       "splash_file": "Aurora-Candle-s-Vigil.png",
       "tag_id": "epic",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Aurora-Candle-s-Vigil.png"
     }
   ],
   "hero": {

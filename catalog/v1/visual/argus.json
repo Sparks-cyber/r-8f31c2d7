@@ -9,7 +9,8 @@
       "skin_name": "Dark Angel",
       "splash_file": "Argus-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Light of Dawn",
       "splash_file": "Argus-Light-of-Dawn.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Argus-Light-of-Dawn.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Dark Draconic",
       "splash_file": "Argus-Dark-Draconic.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Argus-Dark-Draconic.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Catastrophe",
       "splash_file": "Argus-Catastrophe.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Argus-Catastrophe.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Darth Vader",
       "splash_file": "Argus-Darth-Vader.png",
       "tag_id": "star-wars",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Argus-Darth-Vader.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Winged Nightmare",
       "splash_file": "Argus-Winged-Nightmare.png",
       "tag_id": "s27",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Argus-Winged-Nightmare.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Raiden Maru",
       "splash_file": "Argus-Raiden-Maru.png",
       "tag_id": "collector",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Argus-Raiden-Maru.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Malediction",
       "splash_file": "Argus - Malediction.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

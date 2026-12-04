@@ -17,78 +17,91 @@
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Masterchef-Apocalypse.zip"
+          "script": "Franco-Masterchef-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Masterchef-Locomotive.zip"
+          "script": "Franco-Masterchef-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Masterchef-Wheatfield-Nightmare.zip"
+          "script": "Franco-Masterchef-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-Masterchef-Valhalla-Ruler.zip"
+          "script": "Franco-Masterchef-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Masterchef-Blazing-Axe.zip"
+          "script": "Franco-Masterchef-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Masterchef-Bone-Crusher.zip"
+          "script": "Franco-Masterchef-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Masterchef-King-of-Hell.zip"
+          "script": "Franco-Masterchef-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-Masterchef-Quantum-Vanguard.zip"
+          "script": "Franco-Masterchef-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Masterchef-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Masterchef-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Masterchef-Carnival-of-Dread.zip",
-          "archive_revision": "ddc65a454aa737a2d96a02c160fc273b6263e0d5c66898f6aa7d4ed404b103de"
+          "archive_revision": "ddc65a454aa737a2d96a02c160fc273b6263e0d5c66898f6aa7d4ed404b103de",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Masterchef-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "75670b29577a94e4ce331a4d28866d01c68d1f9cc4a1d975f3a0d8cfcb634e08"
+          "archive_revision": "75670b29577a94e4ce331a4d28866d01c68d1f9cc4a1d975f3a0d8cfcb634e08",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Masterchef-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "f985faa960d59e95f57b03757c5aad8f531cffb8e79ec8f86944a55287ca757f"
+          "archive_revision": "f985faa960d59e95f57b03757c5aad8f531cffb8e79ec8f86944a55287ca757f",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Masterchef.png"
     },
     {
       "name": "Starlight",
@@ -104,72 +117,84 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Apocalypse-Masterchef.zip"
+          "script": "Franco-Apocalypse-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Apocalypse-Locomotive.zip"
+          "script": "Franco-Apocalypse-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Apocalypse-Wheatfield-Nightmare.zip"
+          "script": "Franco-Apocalypse-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-Apocalypse-Valhalla-Ruler.zip"
+          "script": "Franco-Apocalypse-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Apocalypse-Blazing-Axe.zip"
+          "script": "Franco-Apocalypse-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Apocalypse-Bone-Crusher.zip"
+          "script": "Franco-Apocalypse-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Apocalypse-King-of-Hell.zip"
+          "script": "Franco-Apocalypse-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Apocalypse-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Apocalypse-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Apocalypse-Carnival-of-Dread.zip",
-          "archive_revision": "76925f4513918270642667a197005662345fa3f7c613277dc9b1469290cb2786"
+          "archive_revision": "76925f4513918270642667a197005662345fa3f7c613277dc9b1469290cb2786",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Apocalypse-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "c4cb9be2888372b597012564edf3b5e7ceec00f206339162904f11e8486cb08d"
+          "archive_revision": "c4cb9be2888372b597012564edf3b5e7ceec00f206339162904f11e8486cb08d",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Apocalypse-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "e89a806a7b3f49fe4775a63b7231057c913080b54ebef37c574399baeae3ec25"
+          "archive_revision": "e89a806a7b3f49fe4775a63b7231057c913080b54ebef37c574399baeae3ec25",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Apocalypse.png"
     },
     {
       "name": "Season",
@@ -185,78 +210,91 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Locomotive-Masterchef.zip"
+          "script": "Franco-Locomotive-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Locomotive-Apocalypse.zip"
+          "script": "Franco-Locomotive-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Locomotive-Wheatfield-Nightmare.zip"
+          "script": "Franco-Locomotive-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-Locomotive-Valhalla-Ruler.zip"
+          "script": "Franco-Locomotive-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Locomotive-Blazing-Axe.zip"
+          "script": "Franco-Locomotive-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Locomotive-Bone-Crusher.zip"
+          "script": "Franco-Locomotive-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Locomotive-King-of-Hell.zip"
+          "script": "Franco-Locomotive-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-Locomotive-Quantum-Vanguard.zip"
+          "script": "Franco-Locomotive-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Locomotive-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Locomotive-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Locomotive-Carnival-of-Dread.zip",
-          "archive_revision": "7a8ea6c6ceac6bbe482e8fc854c6c361cf56e64fcaa93d5cfdd3e55721a9932d"
+          "archive_revision": "7a8ea6c6ceac6bbe482e8fc854c6c361cf56e64fcaa93d5cfdd3e55721a9932d",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Locomotive-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "dcabee12f1ae0e931226e9cf94d135d4a9f02c046f0c5c4f8856d258042bf14f"
+          "archive_revision": "dcabee12f1ae0e931226e9cf94d135d4a9f02c046f0c5c4f8856d258042bf14f",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Locomotive-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "958b7d96ba3f83d720fc18c520a9784ee2d2601ed1e8378050ccf5f440e453f9"
+          "archive_revision": "958b7d96ba3f83d720fc18c520a9784ee2d2601ed1e8378050ccf5f440e453f9",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Locomotive.png"
     },
     {
       "name": "Halloween",
@@ -272,66 +310,77 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Wheatfield-Nightmare-Masterchef.zip"
+          "script": "Franco-Wheatfield-Nightmare-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Wheatfield-Nightmare-Apocalypse.zip"
+          "script": "Franco-Wheatfield-Nightmare-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Wheatfield-Nightmare-Locomotive.zip"
+          "script": "Franco-Wheatfield-Nightmare-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Wheatfield-Nightmare-Blazing-Axe.zip"
+          "script": "Franco-Wheatfield-Nightmare-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Wheatfield-Nightmare-Bone-Crusher.zip"
+          "script": "Franco-Wheatfield-Nightmare-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Wheatfield-Nightmare-King-of-Hell.zip"
+          "script": "Franco-Wheatfield-Nightmare-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-Wheatfield-Nightmare-Quantum-Vanguard.zip"
+          "script": "Franco-Wheatfield-Nightmare-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Wheatfield-Nightmare-Carnival-of-Dread.zip",
-          "archive_revision": "6552c19073856e50d4c863dfeb2c17720ad9e82a78665112728a16db767212a5"
+          "archive_revision": "6552c19073856e50d4c863dfeb2c17720ad9e82a78665112728a16db767212a5",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Wheatfield-Nightmare-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "00fd31969190450fdce2b08ca36416766d364a9f6ca2ae7fca2d09c42cb5b22b"
+          "archive_revision": "00fd31969190450fdce2b08ca36416766d364a9f6ca2ae7fca2d09c42cb5b22b",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Wheatfield-Nightmare-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "dd3372ca71fb6947e07c9a31b9d4204625888800e2ed7f5883055852ab785ca9"
+          "archive_revision": "dd3372ca71fb6947e07c9a31b9d4204625888800e2ed7f5883055852ab785ca9",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
     },
     {
       "name": "Luckybox",
@@ -347,78 +396,91 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Valhalla-Ruler-Masterchef.zip"
+          "script": "Franco-Valhalla-Ruler-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Valhalla-Ruler-Apocalypse.zip"
+          "script": "Franco-Valhalla-Ruler-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Valhalla-Ruler-Locomotive.zip"
+          "script": "Franco-Valhalla-Ruler-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Valhalla-Ruler-Wheatfield-Nightmare.zip"
+          "script": "Franco-Valhalla-Ruler-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Valhalla-Ruler-Blazing-Axe.zip"
+          "script": "Franco-Valhalla-Ruler-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Valhalla-Ruler-Bone-Crusher.zip"
+          "script": "Franco-Valhalla-Ruler-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Valhalla-Ruler-King-of-Hell.zip"
+          "script": "Franco-Valhalla-Ruler-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-Valhalla-Ruler-Quantum-Vanguard.zip"
+          "script": "Franco-Valhalla-Ruler-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Valhalla-Ruler-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Valhalla-Ruler-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Valhalla-Ruler-Carnival-of-Dread.zip",
-          "archive_revision": "cdc460bbc752c2382e3bee39665b3cab6c01c49f64c431336bc3c74de9abc97a"
+          "archive_revision": "cdc460bbc752c2382e3bee39665b3cab6c01c49f64c431336bc3c74de9abc97a",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Valhalla-Ruler-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "9122a5a1bc8fb2ed8c8ed863b33210bdf3693cf31275f44ab95e8c967cba3225"
+          "archive_revision": "9122a5a1bc8fb2ed8c8ed863b33210bdf3693cf31275f44ab95e8c967cba3225",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Valhalla-Ruler-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "11c9457dd98154696adde7c439133b6ec63cc91f6f0c64675cd217e072ee8641"
+          "archive_revision": "11c9457dd98154696adde7c439133b6ec63cc91f6f0c64675cd217e072ee8641",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Valhalla-Ruler.png"
     },
     {
       "name": "Blazing Bounties",
@@ -434,78 +496,91 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Blazing-Axe-Masterchef.zip"
+          "script": "Franco-Blazing-Axe-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Blazing-Axe-Apocalypse.zip"
+          "script": "Franco-Blazing-Axe-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Blazing-Axe-Locomotive.zip"
+          "script": "Franco-Blazing-Axe-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Blazing-Axe-Wheatfield-Nightmare.zip"
+          "script": "Franco-Blazing-Axe-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-Blazing-Axe-Valhalla-Ruler.zip"
+          "script": "Franco-Blazing-Axe-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Blazing-Axe-Bone-Crusher.zip"
+          "script": "Franco-Blazing-Axe-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Blazing-Axe-King-of-Hell.zip"
+          "script": "Franco-Blazing-Axe-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-Blazing-Axe-Quantum-Vanguard.zip"
+          "script": "Franco-Blazing-Axe-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Blazing-Axe-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Blazing-Axe-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Blazing-Axe-Carnival-of-Dread.zip",
-          "archive_revision": "87ea8380068849ec77067d8f5d87e92aa28ed3e2b32b6a2d781c961cd2929df8"
+          "archive_revision": "87ea8380068849ec77067d8f5d87e92aa28ed3e2b32b6a2d781c961cd2929df8",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Blazing-Axe-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "6bad5b7601e2fdd4f269ef367e1c01d9a85681a5ddd9b3b36f34d7c018e99d65"
+          "archive_revision": "6bad5b7601e2fdd4f269ef367e1c01d9a85681a5ddd9b3b36f34d7c018e99d65",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Blazing-Axe-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "12f9eb3847b098684263085ae0b2b75a1908177e08344aed4a99de7297ca33c1"
+          "archive_revision": "12f9eb3847b098684263085ae0b2b75a1908177e08344aed4a99de7297ca33c1",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Blazing-Axe.png"
     },
     {
       "name": "Basic",
@@ -519,78 +594,91 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Bone-Crusher-Masterchef.zip"
+          "script": "Franco-Bone-Crusher-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Bone-Crusher-Apocalypse.zip"
+          "script": "Franco-Bone-Crusher-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Bone-Crusher-Locomotive.zip"
+          "script": "Franco-Bone-Crusher-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Bone-Crusher-Wheatfield-Nightmare.zip"
+          "script": "Franco-Bone-Crusher-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-Bone-Crusher-Valhalla-Ruler.zip"
+          "script": "Franco-Bone-Crusher-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Bone-Crusher-Blazing-Axe.zip"
+          "script": "Franco-Bone-Crusher-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Bone-Crusher-King-of-Hell.zip"
+          "script": "Franco-Bone-Crusher-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-Bone-Crusher-Quantum-Vanguard.zip"
+          "script": "Franco-Bone-Crusher-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Bone-Crusher-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Bone-Crusher-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Bone-Crusher-Carnival-of-Dread.zip",
-          "archive_revision": "71332491e7f1243319430099461f68cfb05e92a71923595d382591cec2487c61"
+          "archive_revision": "71332491e7f1243319430099461f68cfb05e92a71923595d382591cec2487c61",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Bone-Crusher-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "0b252c8877d151e222a2f17fd44a1dcb514326fa8205abd67b3f8738b6332948"
+          "archive_revision": "0b252c8877d151e222a2f17fd44a1dcb514326fa8205abd67b3f8738b6332948",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Bone-Crusher-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "ea1419c89f163170be90bc7edd32babaa8166add2f09fb883c0818f19e25895b"
+          "archive_revision": "ea1419c89f163170be90bc7edd32babaa8166add2f09fb883c0818f19e25895b",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Bone-Crusher.png"
     },
     {
       "name": "Legend",
@@ -606,57 +694,67 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-King-of-Hell-Masterchef.zip"
+          "script": "Franco-King-of-Hell-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-King-of-Hell-Apocalypse.zip"
+          "script": "Franco-King-of-Hell-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-King-of-Hell-Locomotive.zip"
+          "script": "Franco-King-of-Hell-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-King-of-Hell-Wheatfield-Nightmare.zip"
+          "script": "Franco-King-of-Hell-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-King-of-Hell-Valhalla-Ruler.zip"
+          "script": "Franco-King-of-Hell-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-King-of-Hell-Blazing-Axe.zip"
+          "script": "Franco-King-of-Hell-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-King-of-Hell-Bone-Crusher.zip"
+          "script": "Franco-King-of-Hell-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "Quantum Vanguard",
           "Portrait_url": "Franco-Quantum-Vanguard.png",
           "Splash_url": "Franco-Quantum-Vanguard.png",
-          "script": "Franco-King-of-Hell-Quantum-Vanguard.zip"
+          "script": "Franco-King-of-Hell-Quantum-Vanguard.zip",
+          "head_url": "/Heads/Franco-Quantum-Vanguard.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-King-of-Hell-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-King-of-Hell-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-King-of-Hell.png"
     },
     {
       "name": "MPL",
@@ -672,78 +770,91 @@
           "name": "Masterchef",
           "Portrait_url": "Franco-Masterchef.png",
           "Splash_url": "Franco-Masterchef.png",
-          "script": "Franco-Quantum-Vanguard-Masterchef.zip"
+          "script": "Franco-Quantum-Vanguard-Masterchef.zip",
+          "head_url": "/Heads/Franco-Masterchef.png"
         },
         {
           "name": "Apocalypse",
           "Portrait_url": "Franco-Apocalypse.png",
           "Splash_url": "Franco-Apocalypse.png",
-          "script": "Franco-Quantum-Vanguard-Apocalypse.zip"
+          "script": "Franco-Quantum-Vanguard-Apocalypse.zip",
+          "head_url": "/Heads/Franco-Apocalypse.png"
         },
         {
           "name": "Locomotive",
           "Portrait_url": "Franco-Locomotive.png",
           "Splash_url": "Franco-Locomotive.png",
-          "script": "Franco-Quantum-Vanguard-Locomotive.zip"
+          "script": "Franco-Quantum-Vanguard-Locomotive.zip",
+          "head_url": "/Heads/Franco-Locomotive.png"
         },
         {
           "name": "Wheatfield Nightmare",
           "Portrait_url": "Franco-Wheatfield-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Quantum-Vanguard-Wheatfield-Nightmare.zip"
+          "script": "Franco-Quantum-Vanguard-Wheatfield-Nightmare.zip",
+          "head_url": "/Heads/Franco-Wheatfield-Nightmare.png"
         },
         {
           "name": "Valhalla Ruler",
           "Portrait_url": "Franco-Valhalla-Ruler.png",
           "Splash_url": "Franco-Valhalla-Ruler.png",
-          "script": "Franco-Quantum-Vanguard-Valhalla-Ruler.zip"
+          "script": "Franco-Quantum-Vanguard-Valhalla-Ruler.zip",
+          "head_url": "/Heads/Franco-Valhalla-Ruler.png"
         },
         {
           "name": "Blazing Axe",
           "Portrait_url": "Franco-Blazing-Axe.png",
           "Splash_url": "Franco-Blazing-Axe.png",
-          "script": "Franco-Quantum-Vanguard-Blazing-Axe.zip"
+          "script": "Franco-Quantum-Vanguard-Blazing-Axe.zip",
+          "head_url": "/Heads/Franco-Blazing-Axe.png"
         },
         {
           "name": "Bone Crusher",
           "Portrait_url": "Franco-Bone-Crusher.png",
           "Splash_url": "Franco-Bone-Crusher.png",
-          "script": "Franco-Quantum-Vanguard-Bone-Crusher.zip"
+          "script": "Franco-Quantum-Vanguard-Bone-Crusher.zip",
+          "head_url": "/Heads/Franco-Bone-Crusher.png"
         },
         {
           "name": "King of Hell",
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
-          "script": "Franco-Quantum-Vanguard-King-of-Hell.zip"
+          "script": "Franco-Quantum-Vanguard-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png"
         },
         {
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Quantum-Vanguard-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Quantum-Vanguard-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         },
         {
           "name": "Carnival of Dread",
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Quantum-Vanguard-Carnival-of-Dread.zip",
-          "archive_revision": "a4f662999d3a987436b29a6be9b0f8067761ad41474dae695bcb37fb62edf941"
+          "archive_revision": "a4f662999d3a987436b29a6be9b0f8067761ad41474dae695bcb37fb62edf941",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Quantum-Vanguard-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "2cc033414cd595aa81ed91d1a99a2f5bad7ac994908f8f596b096cfea05a3ed2"
+          "archive_revision": "2cc033414cd595aa81ed91d1a99a2f5bad7ac994908f8f596b096cfea05a3ed2",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Quantum-Vanguard-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "546b133345438330972992dd551ef8e34d77e36344c4615319a764cb2941c5d2"
+          "archive_revision": "546b133345438330972992dd551ef8e34d77e36344c4615319a764cb2941c5d2",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Quantum-Vanguard.png"
     },
     {
       "name": "Special",
@@ -759,9 +870,11 @@
           "name": "Luminous Nightmare Painted 01",
           "Portrait_url": "Franco-Luminous-Nightmare.png",
           "Splash_url": "Franco-Wheatfield-Nightmare.png",
-          "script": "Franco-Luminous-Nightmare-Skin-10-Luminous-Nightmare-Painted-01.zip"
+          "script": "Franco-Luminous-Nightmare-Skin-10-Luminous-Nightmare-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Epic",
@@ -777,23 +890,27 @@
           "Portrait_url": "Franco-Carnival-of-Dread.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Captain-of-the-Lost-Carnival-of-Dread.zip",
-          "archive_revision": "e7e0bf3ce21c00591fe9b41039284e468d9e53b86108c16793f1505ca6ad029a"
+          "archive_revision": "e7e0bf3ce21c00591fe9b41039284e468d9e53b86108c16793f1505ca6ad029a",
+          "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
         {
           "name": "Carnival of Fright",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour01.png",
           "Splash_url": "Franco-Carnival-of-Dread.png",
           "script": "Franco-Captain-of-the-Lost-Carnival-of-Dread-Colour01.zip",
-          "archive_revision": "0f26396432517fd97d57733959e0fe0112b8252fd30978c2ad8c8cffb46cc9c0"
+          "archive_revision": "0f26396432517fd97d57733959e0fe0112b8252fd30978c2ad8c8cffb46cc9c0",
+          "head_url": null
         },
         {
           "name": "Carnival of Horror",
           "Portrait_url": "Franco-Carnival-of-Dread-Colour02.png",
           "Splash_url": "Franco-Carnival-of-Dread-Colour02.png",
           "script": "Franco-Captain-of-the-Lost-Carnival-of-Dread-Colour02.zip",
-          "archive_revision": "56d5fc49a5529831447aca53efd06fecd5febc34e7910b7d700a56ec3726844b"
+          "archive_revision": "56d5fc49a5529831447aca53efd06fecd5febc34e7910b7d700a56ec3726844b",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Franco-Captain-of-the-Lost.png"
     }
   ]
 }

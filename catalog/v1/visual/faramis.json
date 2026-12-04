@@ -9,7 +9,8 @@
       "skin_name": "Soul Binder",
       "splash_file": "Faramis-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Dark Necro",
       "splash_file": "Faramis-Dark-Necro.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Faramis-Dark-Necro.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Royal Magus",
       "splash_file": "Faramis-Royal-Magus.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Faramis-Royal-Magus.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Summer Sparks",
       "splash_file": "Faramis-Summer-Sparks.png",
       "tag_id": "summer",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Faramis-Summer-Sparks.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Infernal Magister",
       "splash_file": "Faramis-Infernal-Magister.png",
       "tag_id": "mythic-2023",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Faramis-Infernal-Magister.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Enigmatic Wayfarer",
       "splash_file": "Faramis-Enigmatic-Wayfarer.png",
       "tag_id": "s37",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Faramis-Enigmatic-Wayfarer.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Enigmatic Wanderer",
       "splash_file": "Faramis-Enigmatic-Wanderer.png",
       "tag_id": "s37",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Faramis-Enigmatic-Wanderer.png"
     }
   ],
   "hero": {

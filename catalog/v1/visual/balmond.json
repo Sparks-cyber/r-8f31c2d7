@@ -9,7 +9,8 @@
       "skin_name": "Bloody Beast",
       "splash_file": "Balmond-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Power Source",
       "splash_file": "Balmond-Power-Source.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Balmond-Power-Source.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Ghoul's Fury",
       "splash_file": "Balmond-Ghoul-s-Fury.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Balmond-Ghoul-s-Fury.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Savage Hunter",
       "splash_file": "Balmond-Savage-Hunter.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Balmond-Savage-Hunter.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "God of Mountains",
       "splash_file": "Balmond-God-of-Mountains.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Balmond-God-of-Mountains.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Savage Pointguard",
       "splash_file": "Balmond-Savage-Pointguard.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Balmond-Savage-Pointguard.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Bioroid",
       "splash_file": "Balmond-Bioroid.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Balmond-Bioroid.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Infernal Warlord",
       "splash_file": "Balmond-Infernal-Warlord.png",
       "tag_id": "epic",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Balmond-Infernal-Warlord.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Razor Edge",
       "splash_file": "Balmond-Razor-Edge.png",
       "tag_id": "epic",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Balmond-Razor-Edge.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Mighty Pointguard",
       "splash_file": "Balmond-Mighty-Pointguard.png",
       "tag_id": "starlight-star",
-      "tier": "Painted"
+      "tier": "Painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Vulcan Lionheart",
       "splash_file": "Balmond-Vulcan-Lionheart.png",
       "tag_id": "collector",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
     }
   ],
   "hero": {

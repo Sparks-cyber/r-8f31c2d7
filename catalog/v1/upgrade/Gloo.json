@@ -15,9 +15,11 @@
           "name": "Jellyman",
           "Portrait_url": "Gloo-Jellyman.png",
           "Splash_url": "Gloo-Jellyman.png",
-          "script": "Gloo-Verdant-Enchanter-Jellyman.zip"
+          "script": "Gloo-Verdant-Enchanter-Jellyman.zip",
+          "head_url": "/Heads/Gloo-Jellyman.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Gloo-Verdant-Enchanter.png"
     },
     {
       "name": "Special",
@@ -33,9 +35,11 @@
           "name": "Verdant Enchanter",
           "Portrait_url": "Gloo-Verdant-Enchanter.png",
           "Splash_url": "Gloo-Verdant-Enchanter.png",
-          "script": "Gloo-Jellyman-Verdant-Enchanter.zip"
+          "script": "Gloo-Jellyman-Verdant-Enchanter.zip",
+          "head_url": "/Heads/Gloo-Verdant-Enchanter.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Gloo-Jellyman.png"
     }
   ]
 }

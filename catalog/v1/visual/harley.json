@@ -9,7 +9,8 @@
       "skin_name": "Mage Genius",
       "splash_file": "Harley-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Naughty Joker",
       "splash_file": "Harley-Naughty-Joker.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Harley-Naughty-Joker.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Royal Magister",
       "splash_file": "Harley-Royal-Magister.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Harley-Royal-Magister.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Referee",
       "splash_file": "Harley-Referee.png",
       "tag_id": "epic",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Harley-Referee.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Great Inventor",
       "splash_file": "Harley-Great-Inventor.png",
       "tag_id": "epic",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Harley-Great-Inventor.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "V.E.N.O.M. Octopus",
       "splash_file": "Harley-V-E-N-O-M-Octopus.png",
       "tag_id": "venom",
-      "tier": "Deluxe"
+      "tier": "Deluxe",
+      "head_url": "/Heads/Harley-V-E-N-O-M-Octopus.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Dream Caster",
       "splash_file": "Harley-Dream-Caster.png",
       "tag_id": "special",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Harley-Dream-Caster.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Pulsar Prodigy",
       "splash_file": "Harley-Pulsar-Prodigy.png",
       "tag_id": "epic",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Harley-Pulsar-Prodigy.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Star Magician",
       "splash_file": "Harley-Star-Magician.png",
       "tag_id": "special",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Harley-Star-Magician.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Dreaming Koi",
       "splash_file": "Harley-Dreaming-Koi.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Harley-Dreaming-Koi.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Morning Bloom",
       "splash_file": "Harley-Morning-Bloom.png",
       "tag_id": "special",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Harley-Morning-Bloom.png"
     }
   ],
   "hero": {

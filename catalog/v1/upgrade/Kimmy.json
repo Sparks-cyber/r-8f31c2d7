@@ -17,33 +17,39 @@
           "name": "Astrocat",
           "Portrait_url": "Kimmy-Astrocat.png",
           "Splash_url": "Kimmy-Astrocat.png",
-          "script": "Kimmy-Bio-Frontier-Astrocat.zip"
+          "script": "Kimmy-Bio-Frontier-Astrocat.zip",
+          "head_url": "/Heads/Kimmy-Astrocat.png"
         },
         {
           "name": "Charge Leader",
           "Portrait_url": "Kimmy-Charge-Leader.png",
           "Splash_url": "Kimmy-Charge-Leader.png",
-          "script": "Kimmy-Bio-Frontier-Charge-Leader.zip"
+          "script": "Kimmy-Bio-Frontier-Charge-Leader.zip",
+          "head_url": "/Heads/Kimmy-Charge-Leader.png"
         },
         {
           "name": "Frost Wing",
           "Portrait_url": "Kimmy-Frost-Wing.png",
           "Splash_url": "Kimmy-Frost-Wing.png",
-          "script": "Kimmy-Bio-Frontier-Frost-Wing.zip"
+          "script": "Kimmy-Bio-Frontier-Frost-Wing.zip",
+          "head_url": "/Heads/Kimmy-Frost-Wing.png"
         },
         {
           "name": "First Order Jet Trooper",
           "Portrait_url": "Kimmy-First-Order-Jet-Trooper.png",
           "Splash_url": "Kimmy-First-Order-Jet-Trooper.png",
-          "script": "Kimmy-Bio-Frontier-First-Order-Jet-Trooper.zip"
+          "script": "Kimmy-Bio-Frontier-First-Order-Jet-Trooper.zip",
+          "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
         },
         {
           "name": "High Seas Cadet",
           "Portrait_url": "Kimmy-High-Seas-Cadet.png",
           "Splash_url": "Kimmy-High-Seas-Cadet.png",
-          "script": "Kimmy-Bio-Frontier-High-Seas-Cadet.zip"
+          "script": "Kimmy-Bio-Frontier-High-Seas-Cadet.zip",
+          "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-Bio-Frontier.png"
     },
     {
       "name": "Luckybox",
@@ -59,27 +65,32 @@
           "name": "Bio Frontier",
           "Portrait_url": "Kimmy-Bio-Frontier.png",
           "Splash_url": "Kimmy-Bio-Frontier.png",
-          "script": "Kimmy-Astrocat-Bio-Frontier.zip"
+          "script": "Kimmy-Astrocat-Bio-Frontier.zip",
+          "head_url": "/Heads/Kimmy-Bio-Frontier.png"
         },
         {
           "name": "Charge Leader",
           "Portrait_url": "Kimmy-Charge-Leader.png",
           "Splash_url": "Kimmy-Charge-Leader.png",
-          "script": "Kimmy-Astrocat-Charge-Leader.zip"
+          "script": "Kimmy-Astrocat-Charge-Leader.zip",
+          "head_url": "/Heads/Kimmy-Charge-Leader.png"
         },
         {
           "name": "Frost Wing",
           "Portrait_url": "Kimmy-Frost-Wing.png",
           "Splash_url": "Kimmy-Frost-Wing.png",
-          "script": "Kimmy-Astrocat-Frost-Wing.zip"
+          "script": "Kimmy-Astrocat-Frost-Wing.zip",
+          "head_url": "/Heads/Kimmy-Frost-Wing.png"
         },
         {
           "name": "Rising Nova",
           "Portrait_url": "Kimmy-Rising-Nova.png",
           "Splash_url": "Kimmy-Rising-Nova.png",
-          "script": "Kimmy-Astrocat-Rising-Nova.zip"
+          "script": "Kimmy-Astrocat-Rising-Nova.zip",
+          "head_url": "/Heads/Kimmy-Rising-Nova.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-Astrocat.png"
     },
     {
       "name": "Special",
@@ -95,33 +106,39 @@
           "name": "Bio Frontier",
           "Portrait_url": "Kimmy-Bio-Frontier.png",
           "Splash_url": "Kimmy-Bio-Frontier.png",
-          "script": "Kimmy-Charge-Leader-Bio-Frontier.zip"
+          "script": "Kimmy-Charge-Leader-Bio-Frontier.zip",
+          "head_url": "/Heads/Kimmy-Bio-Frontier.png"
         },
         {
           "name": "Astrocat",
           "Portrait_url": "Kimmy-Astrocat.png",
           "Splash_url": "Kimmy-Astrocat.png",
-          "script": "Kimmy-Charge-Leader-Astrocat.zip"
+          "script": "Kimmy-Charge-Leader-Astrocat.zip",
+          "head_url": "/Heads/Kimmy-Astrocat.png"
         },
         {
           "name": "Frost Wing",
           "Portrait_url": "Kimmy-Frost-Wing.png",
           "Splash_url": "Kimmy-Frost-Wing.png",
-          "script": "Kimmy-Charge-Leader-Frost-Wing.zip"
+          "script": "Kimmy-Charge-Leader-Frost-Wing.zip",
+          "head_url": "/Heads/Kimmy-Frost-Wing.png"
         },
         {
           "name": "First Order Jet Trooper",
           "Portrait_url": "Kimmy-First-Order-Jet-Trooper.png",
           "Splash_url": "Kimmy-First-Order-Jet-Trooper.png",
-          "script": "Kimmy-Charge-Leader-First-Order-Jet-Trooper.zip"
+          "script": "Kimmy-Charge-Leader-First-Order-Jet-Trooper.zip",
+          "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
         },
         {
           "name": "High Seas Cadet",
           "Portrait_url": "Kimmy-High-Seas-Cadet.png",
           "Splash_url": "Kimmy-High-Seas-Cadet.png",
-          "script": "Kimmy-Charge-Leader-High-Seas-Cadet.zip"
+          "script": "Kimmy-Charge-Leader-High-Seas-Cadet.zip",
+          "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-Charge-Leader.png"
     },
     {
       "name": "Dragon Tamer",
@@ -137,39 +154,46 @@
           "name": "Bio Frontier",
           "Portrait_url": "Kimmy-Bio-Frontier.png",
           "Splash_url": "Kimmy-Bio-Frontier.png",
-          "script": "Kimmy-Frost-Wing-Bio-Frontier.zip"
+          "script": "Kimmy-Frost-Wing-Bio-Frontier.zip",
+          "head_url": "/Heads/Kimmy-Bio-Frontier.png"
         },
         {
           "name": "Astrocat",
           "Portrait_url": "Kimmy-Astrocat.png",
           "Splash_url": "Kimmy-Astrocat.png",
-          "script": "Kimmy-Frost-Wing-Astrocat.zip"
+          "script": "Kimmy-Frost-Wing-Astrocat.zip",
+          "head_url": "/Heads/Kimmy-Astrocat.png"
         },
         {
           "name": "Charge Leader",
           "Portrait_url": "Kimmy-Charge-Leader.png",
           "Splash_url": "Kimmy-Charge-Leader.png",
-          "script": "Kimmy-Frost-Wing-Charge-Leader.zip"
+          "script": "Kimmy-Frost-Wing-Charge-Leader.zip",
+          "head_url": "/Heads/Kimmy-Charge-Leader.png"
         },
         {
           "name": "First Order Jet Trooper",
           "Portrait_url": "Kimmy-First-Order-Jet-Trooper.png",
           "Splash_url": "Kimmy-First-Order-Jet-Trooper.png",
-          "script": "Kimmy-Frost-Wing-First-Order-Jet-Trooper.zip"
+          "script": "Kimmy-Frost-Wing-First-Order-Jet-Trooper.zip",
+          "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
         },
         {
           "name": "Rising Nova",
           "Portrait_url": "Kimmy-Rising-Nova.png",
           "Splash_url": "Kimmy-Rising-Nova.png",
-          "script": "Kimmy-Frost-Wing-Rising-Nova.zip"
+          "script": "Kimmy-Frost-Wing-Rising-Nova.zip",
+          "head_url": "/Heads/Kimmy-Rising-Nova.png"
         },
         {
           "name": "High Seas Cadet",
           "Portrait_url": "Kimmy-High-Seas-Cadet.png",
           "Splash_url": "Kimmy-High-Seas-Cadet.png",
-          "script": "Kimmy-Frost-Wing-High-Seas-Cadet.zip"
+          "script": "Kimmy-Frost-Wing-High-Seas-Cadet.zip",
+          "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-Frost-Wing.png"
     },
     {
       "name": "Star Wars",
@@ -185,39 +209,46 @@
           "name": "Bio Frontier",
           "Portrait_url": "Kimmy-Bio-Frontier.png",
           "Splash_url": "Kimmy-Bio-Frontier.png",
-          "script": "Kimmy-First-Order-Jet-Trooper-Bio-Frontier.zip"
+          "script": "Kimmy-First-Order-Jet-Trooper-Bio-Frontier.zip",
+          "head_url": "/Heads/Kimmy-Bio-Frontier.png"
         },
         {
           "name": "Astrocat",
           "Portrait_url": "Kimmy-Astrocat.png",
           "Splash_url": "Kimmy-Astrocat.png",
-          "script": "Kimmy-First-Order-Jet-Trooper-Astrocat.zip"
+          "script": "Kimmy-First-Order-Jet-Trooper-Astrocat.zip",
+          "head_url": "/Heads/Kimmy-Astrocat.png"
         },
         {
           "name": "Charge Leader",
           "Portrait_url": "Kimmy-Charge-Leader.png",
           "Splash_url": "Kimmy-Charge-Leader.png",
-          "script": "Kimmy-First-Order-Jet-Trooper-Charge-Leader.zip"
+          "script": "Kimmy-First-Order-Jet-Trooper-Charge-Leader.zip",
+          "head_url": "/Heads/Kimmy-Charge-Leader.png"
         },
         {
           "name": "Frost Wing",
           "Portrait_url": "Kimmy-Frost-Wing.png",
           "Splash_url": "Kimmy-Frost-Wing.png",
-          "script": "Kimmy-First-Order-Jet-Trooper-Frost-Wing.zip"
+          "script": "Kimmy-First-Order-Jet-Trooper-Frost-Wing.zip",
+          "head_url": "/Heads/Kimmy-Frost-Wing.png"
         },
         {
           "name": "Rising Nova",
           "Portrait_url": "Kimmy-Rising-Nova.png",
           "Splash_url": "Kimmy-Rising-Nova.png",
-          "script": "Kimmy-First-Order-Jet-Trooper-Rising-Nova.zip"
+          "script": "Kimmy-First-Order-Jet-Trooper-Rising-Nova.zip",
+          "head_url": "/Heads/Kimmy-Rising-Nova.png"
         },
         {
           "name": "High Seas Cadet",
           "Portrait_url": "Kimmy-High-Seas-Cadet.png",
           "Splash_url": "Kimmy-High-Seas-Cadet.png",
-          "script": "Kimmy-First-Order-Jet-Trooper-High-Seas-Cadet.zip"
+          "script": "Kimmy-First-Order-Jet-Trooper-High-Seas-Cadet.zip",
+          "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
     },
     {
       "name": "Special",
@@ -233,27 +264,32 @@
           "name": "Bio Frontier",
           "Portrait_url": "Kimmy-Bio-Frontier.png",
           "Splash_url": "Kimmy-Bio-Frontier.png",
-          "script": "Kimmy-Rising-Nova-Bio-Frontier.zip"
+          "script": "Kimmy-Rising-Nova-Bio-Frontier.zip",
+          "head_url": "/Heads/Kimmy-Bio-Frontier.png"
         },
         {
           "name": "Frost Wing",
           "Portrait_url": "Kimmy-Frost-Wing.png",
           "Splash_url": "Kimmy-Frost-Wing.png",
-          "script": "Kimmy-Rising-Nova-Frost-Wing.zip"
+          "script": "Kimmy-Rising-Nova-Frost-Wing.zip",
+          "head_url": "/Heads/Kimmy-Frost-Wing.png"
         },
         {
           "name": "First Order Jet Trooper",
           "Portrait_url": "Kimmy-First-Order-Jet-Trooper.png",
           "Splash_url": "Kimmy-First-Order-Jet-Trooper.png",
-          "script": "Kimmy-Rising-Nova-First-Order-Jet-Trooper.zip"
+          "script": "Kimmy-Rising-Nova-First-Order-Jet-Trooper.zip",
+          "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
         },
         {
           "name": "High Seas Cadet",
           "Portrait_url": "Kimmy-High-Seas-Cadet.png",
           "Splash_url": "Kimmy-High-Seas-Cadet.png",
-          "script": "Kimmy-Rising-Nova-High-Seas-Cadet.zip"
+          "script": "Kimmy-Rising-Nova-High-Seas-Cadet.zip",
+          "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-Rising-Nova.png"
     },
     {
       "name": "Elite",
@@ -269,39 +305,46 @@
           "name": "Bio Frontier",
           "Portrait_url": "Kimmy-Bio-Frontier.png",
           "Splash_url": "Kimmy-Bio-Frontier.png",
-          "script": "Kimmy-High-Seas-Cadet-Bio-Frontier.zip"
+          "script": "Kimmy-High-Seas-Cadet-Bio-Frontier.zip",
+          "head_url": "/Heads/Kimmy-Bio-Frontier.png"
         },
         {
           "name": "Astrocat",
           "Portrait_url": "Kimmy-Astrocat.png",
           "Splash_url": "Kimmy-Astrocat.png",
-          "script": "Kimmy-High-Seas-Cadet-Astrocat.zip"
+          "script": "Kimmy-High-Seas-Cadet-Astrocat.zip",
+          "head_url": "/Heads/Kimmy-Astrocat.png"
         },
         {
           "name": "Charge Leader",
           "Portrait_url": "Kimmy-Charge-Leader.png",
           "Splash_url": "Kimmy-Charge-Leader.png",
-          "script": "Kimmy-High-Seas-Cadet-Charge-Leader.zip"
+          "script": "Kimmy-High-Seas-Cadet-Charge-Leader.zip",
+          "head_url": "/Heads/Kimmy-Charge-Leader.png"
         },
         {
           "name": "Frost Wing",
           "Portrait_url": "Kimmy-Frost-Wing.png",
           "Splash_url": "Kimmy-Frost-Wing.png",
-          "script": "Kimmy-High-Seas-Cadet-Frost-Wing.zip"
+          "script": "Kimmy-High-Seas-Cadet-Frost-Wing.zip",
+          "head_url": "/Heads/Kimmy-Frost-Wing.png"
         },
         {
           "name": "First Order Jet Trooper",
           "Portrait_url": "Kimmy-First-Order-Jet-Trooper.png",
           "Splash_url": "Kimmy-First-Order-Jet-Trooper.png",
-          "script": "Kimmy-High-Seas-Cadet-First-Order-Jet-Trooper.zip"
+          "script": "Kimmy-High-Seas-Cadet-First-Order-Jet-Trooper.zip",
+          "head_url": "/Heads/Kimmy-First-Order-Jet-Trooper.png"
         },
         {
           "name": "Rising Nova",
           "Portrait_url": "Kimmy-Rising-Nova.png",
           "Splash_url": "Kimmy-Rising-Nova.png",
-          "script": "Kimmy-High-Seas-Cadet-Rising-Nova.zip"
+          "script": "Kimmy-High-Seas-Cadet-Rising-Nova.zip",
+          "head_url": "/Heads/Kimmy-Rising-Nova.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Kimmy-High-Seas-Cadet.png"
     }
   ]
 }

@@ -15,27 +15,32 @@
           "name": "Gilded King",
           "Portrait_url": "Minsitthar-Gilded-King.png",
           "Splash_url": "Minsitthar-Gilded-King.png",
-          "script": "Minsitthar-King-of-War-Gilded-King.zip"
+          "script": "Minsitthar-King-of-War-Gilded-King.zip",
+          "head_url": "/Heads/Minsitthar-Gilded-King.png"
         },
         {
           "name": "Sol Invictus",
           "Portrait_url": "Minsitthar-Sol-Invictus.png",
           "Splash_url": "Minsitthar-Sol-Invictus.png",
-          "script": "Minsitthar-King-of-War-Sol-Invictus.zip"
+          "script": "Minsitthar-King-of-War-Sol-Invictus.zip",
+          "head_url": "/Heads/Minsitthar-Sol-Invictus.png"
         },
         {
           "name": "Symbol of Valor",
           "Portrait_url": "Minsitthar-Symbol-of-Valor.png",
           "Splash_url": "Minsitthar-Symbol-of-Valor.png",
-          "script": "Minsitthar-King-of-War-Symbol-of-Valor.zip"
+          "script": "Minsitthar-King-of-War-Symbol-of-Valor.zip",
+          "head_url": "/Heads/Minsitthar-Symbol-of-Valor.png"
         },
         {
           "name": "Radiant Lion",
           "Portrait_url": "Minsitthar-Radiant-Lion.png",
           "Splash_url": "Minsitthar-Radiant-Lion.png",
-          "script": "Minsitthar-King-of-War-Radiant-Lion.zip"
+          "script": "Minsitthar-King-of-War-Radiant-Lion.zip",
+          "head_url": "/Heads/Minsitthar-Radiant-Lion.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Minsitthar-King-of-War.png"
     },
     {
       "name": "Elite",
@@ -51,33 +56,39 @@
           "name": "King of War",
           "Portrait_url": "Minsitthar-King-of-War.png",
           "Splash_url": "Minsitthar-King-of-War.png",
-          "script": "Minsitthar-Gilded-King-King-of-War.zip"
+          "script": "Minsitthar-Gilded-King-King-of-War.zip",
+          "head_url": "/Heads/Minsitthar-King-of-War.png"
         },
         {
           "name": "War Lion",
           "Portrait_url": "Minsitthar-War-Lion.png",
           "Splash_url": "Minsitthar-War-Lion.png",
-          "script": "Minsitthar-Gilded-King-War-Lion.zip"
+          "script": "Minsitthar-Gilded-King-War-Lion.zip",
+          "head_url": null
         },
         {
           "name": "Sol Invictus",
           "Portrait_url": "Minsitthar-Sol-Invictus.png",
           "Splash_url": "Minsitthar-Sol-Invictus.png",
-          "script": "Minsitthar-Gilded-King-Sol-Invictus.zip"
+          "script": "Minsitthar-Gilded-King-Sol-Invictus.zip",
+          "head_url": "/Heads/Minsitthar-Sol-Invictus.png"
         },
         {
           "name": "Symbol of Valor",
           "Portrait_url": "Minsitthar-Symbol-of-Valor.png",
           "Splash_url": "Minsitthar-Symbol-of-Valor.png",
-          "script": "Minsitthar-Gilded-King-Symbol-of-Valor.zip"
+          "script": "Minsitthar-Gilded-King-Symbol-of-Valor.zip",
+          "head_url": "/Heads/Minsitthar-Symbol-of-Valor.png"
         },
         {
           "name": "Radiant Lion",
           "Portrait_url": "Minsitthar-Radiant-Lion.png",
           "Splash_url": "Minsitthar-Radiant-Lion.png",
-          "script": "Minsitthar-Gilded-King-Radiant-Lion.zip"
+          "script": "Minsitthar-Gilded-King-Radiant-Lion.zip",
+          "head_url": "/Heads/Minsitthar-Radiant-Lion.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Minsitthar-Gilded-King.png"
     },
     {
       "name": "Starlight",
@@ -93,27 +104,32 @@
           "name": "King of War",
           "Portrait_url": "Minsitthar-King-of-War.png",
           "Splash_url": "Minsitthar-King-of-War.png",
-          "script": "Minsitthar-War-Lion-King-of-War.zip"
+          "script": "Minsitthar-War-Lion-King-of-War.zip",
+          "head_url": "/Heads/Minsitthar-King-of-War.png"
         },
         {
           "name": "Gilded King",
           "Portrait_url": "Minsitthar-Gilded-King.png",
           "Splash_url": "Minsitthar-Gilded-King.png",
-          "script": "Minsitthar-War-Lion-Gilded-King.zip"
+          "script": "Minsitthar-War-Lion-Gilded-King.zip",
+          "head_url": "/Heads/Minsitthar-Gilded-King.png"
         },
         {
           "name": "Sol Invictus",
           "Portrait_url": "Minsitthar-Sol-Invictus.png",
           "Splash_url": "Minsitthar-Sol-Invictus.png",
-          "script": "Minsitthar-War-Lion-Sol-Invictus.zip"
+          "script": "Minsitthar-War-Lion-Sol-Invictus.zip",
+          "head_url": "/Heads/Minsitthar-Sol-Invictus.png"
         },
         {
           "name": "Symbol of Valor",
           "Portrait_url": "Minsitthar-Symbol-of-Valor.png",
           "Splash_url": "Minsitthar-Symbol-of-Valor.png",
-          "script": "Minsitthar-War-Lion-Symbol-of-Valor.zip"
+          "script": "Minsitthar-War-Lion-Symbol-of-Valor.zip",
+          "head_url": "/Heads/Minsitthar-Symbol-of-Valor.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Collector",
@@ -129,33 +145,39 @@
           "name": "King of War",
           "Portrait_url": "Minsitthar-King-of-War.png",
           "Splash_url": "Minsitthar-King-of-War.png",
-          "script": "Minsitthar-Sol-Invictus-King-of-War.zip"
+          "script": "Minsitthar-Sol-Invictus-King-of-War.zip",
+          "head_url": "/Heads/Minsitthar-King-of-War.png"
         },
         {
           "name": "Gilded King",
           "Portrait_url": "Minsitthar-Gilded-King.png",
           "Splash_url": "Minsitthar-Gilded-King.png",
-          "script": "Minsitthar-Sol-Invictus-Gilded-King.zip"
+          "script": "Minsitthar-Sol-Invictus-Gilded-King.zip",
+          "head_url": "/Heads/Minsitthar-Gilded-King.png"
         },
         {
           "name": "War Lion",
           "Portrait_url": "Minsitthar-War-Lion.png",
           "Splash_url": "Minsitthar-War-Lion.png",
-          "script": "Minsitthar-Sol-Invictus-War-Lion.zip"
+          "script": "Minsitthar-Sol-Invictus-War-Lion.zip",
+          "head_url": null
         },
         {
           "name": "Symbol of Valor",
           "Portrait_url": "Minsitthar-Symbol-of-Valor.png",
           "Splash_url": "Minsitthar-Symbol-of-Valor.png",
-          "script": "Minsitthar-Sol-Invictus-Symbol-of-Valor.zip"
+          "script": "Minsitthar-Sol-Invictus-Symbol-of-Valor.zip",
+          "head_url": "/Heads/Minsitthar-Symbol-of-Valor.png"
         },
         {
           "name": "Radiant Lion",
           "Portrait_url": "Minsitthar-Radiant-Lion.png",
           "Splash_url": "Minsitthar-Radiant-Lion.png",
-          "script": "Minsitthar-Sol-Invictus-Radiant-Lion.zip"
+          "script": "Minsitthar-Sol-Invictus-Radiant-Lion.zip",
+          "head_url": "/Heads/Minsitthar-Radiant-Lion.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Minsitthar-Sol-Invictus.png"
     },
     {
       "name": "Season",
@@ -171,33 +193,39 @@
           "name": "King of War",
           "Portrait_url": "Minsitthar-King-of-War.png",
           "Splash_url": "Minsitthar-King-of-War.png",
-          "script": "Minsitthar-Symbol-of-Valor-King-of-War.zip"
+          "script": "Minsitthar-Symbol-of-Valor-King-of-War.zip",
+          "head_url": "/Heads/Minsitthar-King-of-War.png"
         },
         {
           "name": "Gilded King",
           "Portrait_url": "Minsitthar-Gilded-King.png",
           "Splash_url": "Minsitthar-Gilded-King.png",
-          "script": "Minsitthar-Symbol-of-Valor-Gilded-King.zip"
+          "script": "Minsitthar-Symbol-of-Valor-Gilded-King.zip",
+          "head_url": "/Heads/Minsitthar-Gilded-King.png"
         },
         {
           "name": "War Lion",
           "Portrait_url": "Minsitthar-War-Lion.png",
           "Splash_url": "Minsitthar-War-Lion.png",
-          "script": "Minsitthar-Symbol-of-Valor-War-Lion.zip"
+          "script": "Minsitthar-Symbol-of-Valor-War-Lion.zip",
+          "head_url": null
         },
         {
           "name": "Sol Invictus",
           "Portrait_url": "Minsitthar-Sol-Invictus.png",
           "Splash_url": "Minsitthar-Sol-Invictus.png",
-          "script": "Minsitthar-Symbol-of-Valor-Sol-Invictus.zip"
+          "script": "Minsitthar-Symbol-of-Valor-Sol-Invictus.zip",
+          "head_url": "/Heads/Minsitthar-Sol-Invictus.png"
         },
         {
           "name": "Radiant Lion",
           "Portrait_url": "Minsitthar-Radiant-Lion.png",
           "Splash_url": "Minsitthar-Radiant-Lion.png",
-          "script": "Minsitthar-Symbol-of-Valor-Radiant-Lion.zip"
+          "script": "Minsitthar-Symbol-of-Valor-Radiant-Lion.zip",
+          "head_url": "/Heads/Minsitthar-Radiant-Lion.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Minsitthar-Symbol-of-Valor.png"
     }
   ]
 }

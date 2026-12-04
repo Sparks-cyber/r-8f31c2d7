@@ -9,7 +9,8 @@
       "skin_name": "Chains of Sin",
       "splash_file": "Phoveus-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Monolith Watcher",
       "splash_file": "Phoveus-Monolith-Watcher.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Phoveus-Monolith-Watcher.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Matrix Maverick",
       "splash_file": "Phoveus-Matrix-Maverick.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Phoveus-Matrix-Maverick.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Matrix Raider",
       "splash_file": "Phoveus - Matrix Raider.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Phoveus-Matrix-Raider.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Matrix Marauder",
       "splash_file": "Phoveus-Matrix-Marauder.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Phoveus-Matrix-Marauder.png"
     }
   ],
   "hero": {

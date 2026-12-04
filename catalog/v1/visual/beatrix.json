@@ -9,7 +9,8 @@
       "skin_name": "Dawnbreak Soldier",
       "splash_file": "Beatrix-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "X Factor",
       "splash_file": "Beatrix-X-Factor.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Beatrix-X-Factor.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Blitz Attack",
       "splash_file": "Beatrix-Blitz-Attack.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Beatrix-Blitz-Attack.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Space Agent",
       "splash_file": "Beatrix-Space-Agent.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Beatrix-Space-Agent.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Light Chaser",
       "splash_file": "Beatrix-Light-Chaser.png",
       "tag_id": "m4",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Stellar Briliance",
       "splash_file": "Beatrix-Stellar-Briliance.png",
       "tag_id": "prime",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Vibrant Fiesta",
       "splash_file": "Beatrix-Vibrant-Fiesta.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Beatrix-Vibrant-Fiesta.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Sky Force Maverick",
       "splash_file": "Beatrix-Sky-Force-Maverick.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Beatrix-Sky-Force-Maverick.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Light Seeker",
       "splash_file": "Beatrix-Light-Seeker.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Beatrix-Light-Seeker.png"
     }
   ],
   "hero": {

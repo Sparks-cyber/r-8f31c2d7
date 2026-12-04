@@ -9,7 +9,8 @@
       "skin_name": "Defier of Light",
       "splash_file": "Xavier-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Verdict of Light",
       "splash_file": "Xavier-Verdict-of-Light.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Xavier-Verdict-of-Light.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Satoru Gojo",
       "splash_file": "Xavier-Satoru-Gojo.png",
       "tag_id": "jujutsu-kaisen",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Xavier-Satoru-Gojo.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Hardlight Artificer",
       "splash_file": "Xavier-Hardlight-Artificer.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Beyond the Clouds Xavier",
       "splash_file": "Xavier-Beyond-the-Clouds-Xavier.png",
       "tag_id": "beyond-the-clouds",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Sunborn Monarch",
       "splash_file": "Xavier-Sunborn-Monarch.png",
       "tag_id": "special",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Xavier-Sunborn-Monarch.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Lightwave Artificer",
       "splash_file": "Xavier-Lightwave-Artificer.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Xavier-Lightwave-Artificer.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Holotech Artificer",
       "splash_file": "Xavier - Holotech Artificer.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Xavier-Holotech-Artificer.png"
     }
   ],
   "hero": {

@@ -9,7 +9,8 @@
       "skin_name": "Warrior of Ferocity",
       "splash_file": "Aulus-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Berserker",
       "splash_file": "Aulus-Berserker.png",
       "tag_id": null,
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Aulus-Berserker.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Barren Pioneer",
       "splash_file": "Aulus-Barren-Pioneer.png",
       "tag_id": "elite",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Aulus-Barren-Pioneer.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "War Lion",
       "splash_file": "Aulus-War-Lion.png",
       "tag_id": "m4",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Aulus-War-Lion.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Ironmane Reaver",
       "splash_file": "Aulus-Ironmane-Reaver.png",
       "tag_id": "s34",
-      "tier": "Common"
+      "tier": "Common",
+      "head_url": "/Heads/Aulus-Ironmane-Reaver.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Starwake Corsair",
       "splash_file": "Aulus-Starwake-Corsair.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Aulus-Starwake-Corsair.png"
     }
   ],
   "hero": {

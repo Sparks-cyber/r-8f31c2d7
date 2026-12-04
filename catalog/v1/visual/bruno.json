@@ -9,7 +9,8 @@
       "skin_name": "The Protector",
       "splash_file": "Bruno-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Vanguard Elite",
       "splash_file": "Bruno-Vanguard-Elite.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Bruno-Vanguard-Elite.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Best DJ",
       "splash_file": "Bruno-Best-DJ.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Street Football",
       "splash_file": "Bruno-Street-Football.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Bruno-Street-Football.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "The Falcon",
       "splash_file": "Bruno-The-Falcon.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Bruno-The-Falcon.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Firebolt",
       "splash_file": "Bruno-Firebolt.png",
       "tag_id": "dawning-stars",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Bruno-Firebolt.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Street Hype",
       "splash_file": "Bruno-Street-Hype.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Bruno-Street-Hype.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Halo Striker",
       "splash_file": "Bruno-Halo-Striker.png",
       "tag_id": "neymar-jr",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Bruno-Halo-Striker.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Neymar Jr",
       "splash_file": "Bruno-Neymar-Jr.png",
       "tag_id": "neymar-jr",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Bruno-Neymar-Jr.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "The Purifier",
       "splash_file": "bruno-the-purifier.jpg",
       "tag_id": "collector",
-      "tier": "Exquisite"
+      "tier": "Exquisite",
+      "head_url": "/Heads/Bruno-The-Purifier.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Tropical DJ",
       "splash_file": "Bruno-Tropical-DJ.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Urban Hype",
       "splash_file": "Bruno - Urban Hype.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Bruno-Urban-Hype.png"
     }
   ],
   "hero": {

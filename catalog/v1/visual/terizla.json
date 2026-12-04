@@ -9,7 +9,8 @@
       "skin_name": "Executioner",
       "splash_file": "Terizla-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Abyss Guard",
       "splash_file": "Terizla-Abyss-Guard.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Terizla-Abyss-Guard.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Flare",
       "splash_file": "Terizla-Flare.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Terizla-Flare.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Hammer Giant",
       "splash_file": "Terizla-Hammer-Giant.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Rustwreck",
       "splash_file": "Terizla-Rustwreck.png",
       "tag_id": "s22",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Terizla-Rustwreck.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Flames of Judgement",
       "splash_file": "Terizla-Flames-of-Judgement.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Soulblight Tyrant",
       "splash_file": "Terizla-Soulblight-Tyrant.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Terizla-Soulblight-Tyrant.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Ember Flare",
       "splash_file": "Terizla - Ember Flare.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

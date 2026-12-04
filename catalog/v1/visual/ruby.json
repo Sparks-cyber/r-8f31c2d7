@@ -9,7 +9,8 @@
       "skin_name": "Little Red Hood",
       "splash_file": "Ruby-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Cat Girl",
       "splash_file": "Ruby-Cat-Girl.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Ruby-Cat-Girl.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Hidden Orchid Butterfly",
       "splash_file": "Ruby-Hidden-Orchid-Butterfly.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Ruby-Hidden-Orchid-Butterfly.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Edelweiss",
       "splash_file": "Ruby-Edelweiss.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Ruby-Edelweiss.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Lady Zombie",
       "splash_file": "Ruby-Lady-Zombie.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Ruby-Lady-Zombie.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Pirate Parrot",
       "splash_file": "Ruby-Pirate-Parrot.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Ruby-Pirate-Parrot.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Prismatic Plume",
       "splash_file": "Ruby-Prismatic-Plume.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Ruby-Prismatic-Plume.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Mecha Maiden",
       "splash_file": "Ruby-Mecha-Maiden.png",
       "tag_id": "the-aspirants",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Ruby-Mecha-Maiden.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Soul Reaper",
       "splash_file": "Ruby-Soul-Reaper.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Ruby-Soul-Reaper.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Crescent Dervish",
       "splash_file": "Ruby-Crescent-Dervish.png",
       "tag_id": "golden-month",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Ruby-Crescent-Dervish.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Neon Edge",
       "splash_file": "Ruby-Neon-Edge.png",
       "tag_id": "golden-month",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Ruby-Neon-Edge.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Powderblue Butterfly",
       "splash_file": "Ruby-Powderblue-Butterfly.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

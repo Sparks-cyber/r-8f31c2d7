@@ -9,7 +9,8 @@
       "skin_name": "Cyan Finch",
       "splash_file": "Ling-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Fiery Dance",
       "splash_file": "Ling-Fiery-Dance.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Ling-Fiery-Dance.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Street Punk",
       "splash_file": "Ling-Street-Punk.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Ling-Street-Punk.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Night Shade",
       "splash_file": "Ling-Night-Shade.png",
       "tag_id": "dragon-tamer",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Ling-Night-Shade.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Cosmo Guard",
       "splash_file": "Ling-Cosmo-Guard.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Ling-Cosmo-Guard.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Serene Plume",
       "splash_file": "Ling-Serene-Plume.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Ling-Serene-Plume.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "M-World Ling",
       "splash_file": "Ling-M-World-Ling.png",
       "tag_id": "m-world",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Ling-M-World-Ling.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Lord Shen",
       "splash_file": "Ling-Lord-Shen.png",
       "tag_id": "kung-fu-panda",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Ling-Lord-Shen.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Neobeast Ling",
       "splash_file": "Ling-Neobeast-Ling.png",
       "tag_id": "neobeasts",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Ling-Neobeast-Ling.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Phantom Current",
       "splash_file": "Ling-Phantom-Current.png",
       "tag_id": "lightborn",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Ling-Phantom-Current.png"
     }
   ],
   "hero": {

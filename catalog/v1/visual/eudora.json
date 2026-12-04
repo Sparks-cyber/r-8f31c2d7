@@ -9,7 +9,8 @@
       "skin_name": "Lightning Weaver",
       "splash_file": "Eudora-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Flame Red Lips",
       "splash_file": "Eudora-Flame-Red-Lips.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Christmas Carnival",
       "splash_file": "Eudora-Christmas-Carnival.png",
       "tag_id": "christmas",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Eudora-Christmas-Carnival.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Emerald Enchantress",
       "splash_file": "Eudora-Emerald-Enchantress.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Eudora-Emerald-Enchantress.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Vivo Selfie Goddess",
       "splash_file": "Eudora-Vivo-Selfie-Goddess.png",
       "tag_id": "limited",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Eudora-Vivo-Selfie-Goddess.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Countess Scarlet",
       "splash_file": "Eudora-Countess-Scarlet.png",
       "tag_id": "s16",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Eudora-Countess-Scarlet.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Cosmic Voyage",
       "splash_file": "Eudora-Cosmic-Voyage.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Atomic Pop Eudora",
       "splash_file": "Eudora-Atomic-Pop-Eudora.png",
       "tag_id": "atomic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Eudora-Atomic-Pop-Eudora.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Midnight's Allure",
       "splash_file": "Eudora-Midnight-s-Allure.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Eudora-Midnight-s-Allure.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Photogenic",
       "splash_file": "Eudora-Photogenic.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     }
   ],
   "hero": {

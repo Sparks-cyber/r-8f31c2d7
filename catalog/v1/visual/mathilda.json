@@ -9,7 +9,8 @@
       "skin_name": "Swift Plume",
       "splash_file": "Mathilda-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Unrestrained Delight",
       "splash_file": "Mathilda-Unrestrained-Delight.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Mathilda-Unrestrained-Delight.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Floral Crown",
       "splash_file": "Mathilda-Floral-Crown.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Mathilda-Floral-Crown.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Dream Groove",
       "splash_file": "Mathilda-Dream-Groove.png",
       "tag_id": "mpl",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Mathilda-Dream-Groove.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Dreambound Pixie",
       "splash_file": "Mathilda-Dreambound-Pixie.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Mathilda-Dreambound-Pixie.png"
     }
   ],
   "hero": {

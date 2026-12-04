@@ -9,7 +9,8 @@
       "skin_name": "Mighty Legend",
       "splash_file": "Gatotkaca-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Mighty Guardian",
       "splash_file": "Gatotkaca-Mighty-Guardian.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gatotkaca-Mighty-Guardian.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Arhat King",
       "splash_file": "Gatotkaca-Arhat-King.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gatotkaca-Arhat-King.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Sentinel",
       "splash_file": "Gatotkaca-Sentinel.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Gatotkaca-Sentinel.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Spark",
       "splash_file": "Gatotkaca-Spark.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Gatotkaca-Spark.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Tide Preserver",
       "splash_file": "Gatotkaca-Tide-Preserver.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Gatotkaca-Tide-Preserver.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Nutcracker Monarch",
       "splash_file": "Gatotkaca-Nutcracker-Monarch.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Gatotkaca-Nutcracker-Monarch.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Nutcracker Earl",
       "splash_file": "Gatotkaca-Nutcracker-Earl.png",
       "tag_id": "starlight-star",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Gatotkaca-Nutcracker-Earl.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Steeler",
       "splash_file": "Gatotkaca-Steeler.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Nutcracker Duke",
       "splash_file": "Gatotkaca - Nutcracker Duke.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Gatotkaca-Nutcracker-Duke.png"
     }
   ],
   "hero": {

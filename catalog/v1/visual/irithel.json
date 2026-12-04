@@ -9,7 +9,8 @@
       "skin_name": "Jungle Heart",
       "splash_file": "Irithel-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Silver Cyclone",
       "splash_file": "Irithel-Silver-Cyclone.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Irithel-Silver-Cyclone.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Hellfire",
       "splash_file": "Irithel-Hellfire.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Irithel-Hellfire.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Nightarrow",
       "splash_file": "Irithel-Nightarrow.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Irithel-Nightarrow.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Sagittarius",
       "splash_file": "Irithel-Sagittarius.png",
       "tag_id": "zodiac",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Irithel-Sagittarius.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Astral Wanderer",
       "splash_file": "Irithel-Astral-Wanderer.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Irithel-Astral-Wanderer.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Monster SP Rider",
       "splash_file": "Irithel-Monster-SP-Rider.png",
       "tag_id": "ducati",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Irithel-Monster-SP-Rider.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Checkered Knight",
       "splash_file": "Irithel-Checkered-Knight.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Irithel-Checkered-Knight.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Ice Spike",
       "splash_file": "Irithel-Ice-Spike.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Neon Knight",
       "splash_file": "Irithel - Neon Knight.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Irithel-Neon-Knight.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Rosy Knight",
       "splash_file": "Irithel - Rosy Knight.jpg",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Irithel-Rosy-Knight.png"
     }
   ],
   "hero": {

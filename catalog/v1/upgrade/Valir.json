@@ -15,63 +15,74 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Pale-Flame-Shikigami-Sumonner.zip"
+          "script": "Valir-Pale-Flame-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Pale-Flame-Dictator.zip"
+          "script": "Valir-Pale-Flame-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Pale-Flame-Draconic-Flame.zip"
+          "script": "Valir-Pale-Flame-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Pale-Flame-Demonlord.zip"
+          "script": "Valir-Pale-Flame-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Pale-Flame-Infernal-Blaze.zip"
+          "script": "Valir-Pale-Flame-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Pale-Flame-Phoenix-Ikki.zip"
+          "script": "Valir-Pale-Flame-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Pale-Flame-Leo-Ikki.zip"
+          "script": "Valir-Pale-Flame-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Pale-Flame-Arcane-Seeker.zip"
+          "script": "Valir-Pale-Flame-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Pale-Flame-Kyo-Kusanagi.zip"
+          "script": "Valir-Pale-Flame-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Pale-Flame-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Pale-Flame-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Pale-Flame.png"
     },
     {
       "name": "Special",
@@ -87,51 +98,60 @@
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Shikigami-Sumonner-Dictator.zip"
+          "script": "Valir-Shikigami-Sumonner-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Shikigami-Sumonner-Draconic-Flame.zip"
+          "script": "Valir-Shikigami-Sumonner-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Shikigami-Sumonner-Demonlord.zip"
+          "script": "Valir-Shikigami-Sumonner-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Shikigami-Sumonner-Infernal-Blaze.zip"
+          "script": "Valir-Shikigami-Sumonner-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Shikigami-Sumonner-Phoenix-Ikki.zip"
+          "script": "Valir-Shikigami-Sumonner-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Shikigami-Sumonner-Leo-Ikki.zip"
+          "script": "Valir-Shikigami-Sumonner-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Shikigami-Sumonner-Arcane-Seeker.zip"
+          "script": "Valir-Shikigami-Sumonner-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Shikigami-Sumonner-Kyo-Kusanagi.zip"
+          "script": "Valir-Shikigami-Sumonner-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Starlight",
@@ -147,57 +167,67 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Dictator-Shikigami-Sumonner.zip"
+          "script": "Valir-Dictator-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Dictator-Draconic-Flame.zip"
+          "script": "Valir-Dictator-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Dictator-Demonlord.zip"
+          "script": "Valir-Dictator-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Dictator-Infernal-Blaze.zip"
+          "script": "Valir-Dictator-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Dictator-Phoenix-Ikki.zip"
+          "script": "Valir-Dictator-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Dictator-Leo-Ikki.zip"
+          "script": "Valir-Dictator-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Dictator-Arcane-Seeker.zip"
+          "script": "Valir-Dictator-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Dictator-Kyo-Kusanagi.zip"
+          "script": "Valir-Dictator-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Dictator-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Dictator-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Dictator.png"
     },
     {
       "name": "Dragon Tamer",
@@ -213,57 +243,67 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Draconic-Flame-Shikigami-Sumonner.zip"
+          "script": "Valir-Draconic-Flame-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Draconic-Flame-Dictator.zip"
+          "script": "Valir-Draconic-Flame-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Draconic-Flame-Demonlord.zip"
+          "script": "Valir-Draconic-Flame-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Draconic-Flame-Infernal-Blaze.zip"
+          "script": "Valir-Draconic-Flame-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Draconic-Flame-Phoenix-Ikki.zip"
+          "script": "Valir-Draconic-Flame-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Draconic-Flame-Leo-Ikki.zip"
+          "script": "Valir-Draconic-Flame-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Draconic-Flame-Arcane-Seeker.zip"
+          "script": "Valir-Draconic-Flame-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Draconic-Flame-Kyo-Kusanagi.zip"
+          "script": "Valir-Draconic-Flame-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Draconic-Flame-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Draconic-Flame-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Draconic-Flame.png"
     },
     {
       "name": "Collector",
@@ -279,51 +319,60 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Demonlord-Shikigami-Sumonner.zip"
+          "script": "Valir-Demonlord-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Demonlord-Dictator.zip"
+          "script": "Valir-Demonlord-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Demonlord-Draconic-Flame.zip"
+          "script": "Valir-Demonlord-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Demonlord-Phoenix-Ikki.zip"
+          "script": "Valir-Demonlord-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Demonlord-Leo-Ikki.zip"
+          "script": "Valir-Demonlord-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Demonlord-Arcane-Seeker.zip"
+          "script": "Valir-Demonlord-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Demonlord-Kyo-Kusanagi.zip"
+          "script": "Valir-Demonlord-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Demonlord-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Demonlord-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Demonlord.png"
     },
     {
       "name": "Legend",
@@ -339,51 +388,60 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Infernal-Blaze-Shikigami-Sumonner.zip"
+          "script": "Valir-Infernal-Blaze-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Infernal-Blaze-Dictator.zip"
+          "script": "Valir-Infernal-Blaze-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Infernal-Blaze-Draconic-Flame.zip"
+          "script": "Valir-Infernal-Blaze-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Infernal-Blaze-Demonlord.zip"
+          "script": "Valir-Infernal-Blaze-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Infernal-Blaze-Leo-Ikki.zip"
+          "script": "Valir-Infernal-Blaze-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Infernal-Blaze-Arcane-Seeker.zip"
+          "script": "Valir-Infernal-Blaze-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Infernal-Blaze-Kyo-Kusanagi.zip"
+          "script": "Valir-Infernal-Blaze-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Infernal-Blaze-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Infernal-Blaze-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Infernal-Blaze.png"
     },
     {
       "name": "Saint Seiya",
@@ -399,57 +457,67 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Phoenix-Ikki-Shikigami-Sumonner.zip"
+          "script": "Valir-Phoenix-Ikki-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Phoenix-Ikki-Dictator.zip"
+          "script": "Valir-Phoenix-Ikki-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Phoenix-Ikki-Draconic-Flame.zip"
+          "script": "Valir-Phoenix-Ikki-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Phoenix-Ikki-Demonlord.zip"
+          "script": "Valir-Phoenix-Ikki-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Phoenix-Ikki-Infernal-Blaze.zip"
+          "script": "Valir-Phoenix-Ikki-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Phoenix-Ikki-Leo-Ikki.zip"
+          "script": "Valir-Phoenix-Ikki-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Phoenix-Ikki-Arcane-Seeker.zip"
+          "script": "Valir-Phoenix-Ikki-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Phoenix-Ikki-Kyo-Kusanagi.zip"
+          "script": "Valir-Phoenix-Ikki-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Phoenix-Ikki-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Phoenix-Ikki-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Phoenix-Ikki.png"
     },
     {
       "name": "Saint Seiya",
@@ -465,51 +533,60 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Leo-Ikki-Shikigami-Sumonner.zip"
+          "script": "Valir-Leo-Ikki-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Leo-Ikki-Dictator.zip"
+          "script": "Valir-Leo-Ikki-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Leo-Ikki-Draconic-Flame.zip"
+          "script": "Valir-Leo-Ikki-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Leo-Ikki-Demonlord.zip"
+          "script": "Valir-Leo-Ikki-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Leo-Ikki-Infernal-Blaze.zip"
+          "script": "Valir-Leo-Ikki-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Leo-Ikki-Phoenix-Ikki.zip"
+          "script": "Valir-Leo-Ikki-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Leo-Ikki-Arcane-Seeker.zip"
+          "script": "Valir-Leo-Ikki-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Leo-Ikki-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Leo-Ikki-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Leo-Ikki.png"
     },
     {
       "name": "Elite",
@@ -525,57 +602,67 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Arcane-Seeker-Shikigami-Sumonner.zip"
+          "script": "Valir-Arcane-Seeker-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Arcane-Seeker-Dictator.zip"
+          "script": "Valir-Arcane-Seeker-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Arcane-Seeker-Draconic-Flame.zip"
+          "script": "Valir-Arcane-Seeker-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Arcane-Seeker-Demonlord.zip"
+          "script": "Valir-Arcane-Seeker-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Arcane-Seeker-Infernal-Blaze.zip"
+          "script": "Valir-Arcane-Seeker-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Arcane-Seeker-Phoenix-Ikki.zip"
+          "script": "Valir-Arcane-Seeker-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Arcane-Seeker-Leo-Ikki.zip"
+          "script": "Valir-Arcane-Seeker-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Kyo Kusanagi",
           "Portrait_url": "Valir-Kyo-Kusanagi.png",
           "Splash_url": "Valir-Kyo-Kusanagi.png",
-          "script": "Valir-Arcane-Seeker-Kyo-Kusanagi.zip"
+          "script": "Valir-Arcane-Seeker-Kyo-Kusanagi.zip",
+          "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Arcane-Seeker-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Arcane-Seeker-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Arcane-Seeker.png"
     },
     {
       "name": "KOF",
@@ -591,57 +678,67 @@
           "name": "Shikigami Sumonner",
           "Portrait_url": "Valir-Shikigami-Sumonner.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Kyo-Kusanagi-Shikigami-Sumonner.zip"
+          "script": "Valir-Kyo-Kusanagi-Shikigami-Sumonner.zip",
+          "head_url": null
         },
         {
           "name": "Dictator",
           "Portrait_url": "Valir-Dictator.png",
           "Splash_url": "Valir-Dictator.png",
-          "script": "Valir-Kyo-Kusanagi-Dictator.zip"
+          "script": "Valir-Kyo-Kusanagi-Dictator.zip",
+          "head_url": "/Heads/Valir-Dictator.png"
         },
         {
           "name": "Draconic Flame",
           "Portrait_url": "Valir-Draconic-Flame.png",
           "Splash_url": "Valir-Draconic-Flame.png",
-          "script": "Valir-Kyo-Kusanagi-Draconic-Flame.zip"
+          "script": "Valir-Kyo-Kusanagi-Draconic-Flame.zip",
+          "head_url": "/Heads/Valir-Draconic-Flame.png"
         },
         {
           "name": "Demonlord",
           "Portrait_url": "Valir-Demonlord.png",
           "Splash_url": "Valir-Demonlord.png",
-          "script": "Valir-Kyo-Kusanagi-Demonlord.zip"
+          "script": "Valir-Kyo-Kusanagi-Demonlord.zip",
+          "head_url": "/Heads/Valir-Demonlord.png"
         },
         {
           "name": "Infernal Blaze",
           "Portrait_url": "Valir-Infernal-Blaze.png",
           "Splash_url": "Valir-Infernal-Blaze.png",
-          "script": "Valir-Kyo-Kusanagi-Infernal-Blaze.zip"
+          "script": "Valir-Kyo-Kusanagi-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         },
         {
           "name": "Phoenix Ikki",
           "Portrait_url": "Valir-Phoenix-Ikki.png",
           "Splash_url": "Valir-Phoenix-Ikki.png",
-          "script": "Valir-Kyo-Kusanagi-Phoenix-Ikki.zip"
+          "script": "Valir-Kyo-Kusanagi-Phoenix-Ikki.zip",
+          "head_url": "/Heads/Valir-Phoenix-Ikki.png"
         },
         {
           "name": "Leo Ikki",
           "Portrait_url": "Valir-Leo-Ikki.png",
           "Splash_url": "Valir-Leo-Ikki.png",
-          "script": "Valir-Kyo-Kusanagi-Leo-Ikki.zip"
+          "script": "Valir-Kyo-Kusanagi-Leo-Ikki.zip",
+          "head_url": "/Heads/Valir-Leo-Ikki.png"
         },
         {
           "name": "Arcane Seeker",
           "Portrait_url": "Valir-Arcane-Seeker.png",
           "Splash_url": "Valir-Arcane-Seeker.png",
-          "script": "Valir-Kyo-Kusanagi-Arcane-Seeker.zip"
+          "script": "Valir-Kyo-Kusanagi-Arcane-Seeker.zip",
+          "head_url": "/Heads/Valir-Arcane-Seeker.png"
         },
         {
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Kyo-Kusanagi-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Kyo-Kusanagi-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": "/Heads/Valir-Kyo-Kusanagi.png"
     },
     {
       "name": "Special",
@@ -657,9 +754,11 @@
           "name": "Shikigami Envoy Painted 01",
           "Portrait_url": "Valir-Shikigami-Envoy.png",
           "Splash_url": "Valir-Shikigami-Sumonner.png",
-          "script": "Valir-Shikigami-Envoy-Skin-11-Shikigami-Envoy-Painted-01.zip"
+          "script": "Valir-Shikigami-Envoy-Skin-11-Shikigami-Envoy-Painted-01.zip",
+          "head_url": null
         }
-      ]
+      ],
+      "head_url": null
     }
   ]
 }

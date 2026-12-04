@@ -9,7 +9,8 @@
       "skin_name": "Wings of Vengeance",
       "splash_file": "Pharsa-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Wings of Heaven",
       "splash_file": "Pharsa-Wings-of-Heaven.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Pharsa-Wings-of-Heaven.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Peafowl's Dance",
       "splash_file": "Pharsa-Peafowl-s-Dance.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Pharsa-Peafowl-s-Dance.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Indigo Aviatrix",
       "splash_file": "Pharsa-Indigo-Aviatrix.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Pharsa-Indigo-Aviatrix.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Enchanting Witch",
       "splash_file": "Pharsa-Enchanting-Witch.png",
       "tag_id": "s14",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Pharsa-Enchanting-Witch.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Empress Phoenix",
       "splash_file": "Pharsa-Empress-Phoenix.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Pharsa-Empress-Phoenix.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Samba Muse",
       "splash_file": "Pharsa-Samba-Muse.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Pharsa-Samba-Muse.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Peony Bloom",
       "splash_file": "Pharsa-Peony-Bloom.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Pharsa-Peony-Bloom.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Hierophant",
       "splash_file": "Pharsa-Hierophant.png",
       "tag_id": "msc-2022",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Pharsa-Hierophant.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Neon Shingetsu",
       "splash_file": "Pharsa-Neon-Shingetsu.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Pharsa-Neon-Shingetsu.png"
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Neobeast Pharsa",
       "splash_file": "Pharsa-Neobeast-Pharsa.png",
       "tag_id": "neobeasts",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Pharsa-Neobeast-Pharsa.png"
     },
     {
       "enabled": true,
@@ -119,7 +130,8 @@
       "skin_name": "Seasworn Oracle",
       "splash_file": "Pharsa-Seasworn-Oracle.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Pharsa-Seasworn-Oracle.png"
     }
   ],
   "hero": {

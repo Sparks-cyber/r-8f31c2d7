@@ -9,7 +9,8 @@
       "skin_name": "Demon Hunter",
       "splash_file": "Alucard-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Lone Hero",
       "splash_file": "Alucard-Lone-Hero.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Alucard-Lone-Hero.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Fiery Inferno",
       "splash_file": "Alucard-Fiery-Inferno.png",
       "tag_id": "s2",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Alucard-Fiery-Inferno.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Child of the Fall",
       "splash_file": "Alucard-Child-of-the-Fall.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Viscount",
       "splash_file": "Alucard-Viscount.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Alucard-Viscount.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Romantic Fantasy",
       "splash_file": "Alucard-Romantic-Fantasy.png",
       "tag_id": "valentine",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
     },
     {
       "enabled": true,
@@ -78,7 +84,8 @@
       "skin_name": "Obsidian Blade",
       "splash_file": "Alucard-Obsidian-Blade.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Alucard-Obsidian-Blade.png"
     },
     {
       "enabled": true,
@@ -88,7 +95,8 @@
       "skin_name": "Empire Agent",
       "splash_file": "Alucard-Empire-Agent.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Alucard-Empire-Agent.png"
     },
     {
       "enabled": true,
@@ -98,7 +106,8 @@
       "skin_name": "Lightborn - Striker",
       "splash_file": "Alucard-Lightborn-Striker.png",
       "tag_id": "lightborn",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Alucard-Lightborn-Striker.png"
     },
     {
       "enabled": true,
@@ -108,7 +117,8 @@
       "skin_name": "Obi-Wan Kenobi",
       "splash_file": "Alucard-Obi-Wan-Kenobi.png",
       "tag_id": "star-wars",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
     },
     {
       "enabled": true,
@@ -118,7 +128,8 @@
       "skin_name": "Demon's Bane",
       "splash_file": "Alucard-Demon-s-Bane.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Alucard-Demon-s-Bane.png"
     }
   ],
   "hero": {

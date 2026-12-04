@@ -9,7 +9,8 @@
       "skin_name": "The Heavenly Fist",
       "splash_file": "Paquito-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Death Blow",
       "splash_file": "Paquito-Death-Blow.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Paquito-Death-Blow.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Manny Pacquiao",
       "splash_file": "Paquito-Manny-Pacquiao.png",
       "tag_id": "manny-pacquiao",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Paquito-Manny-Pacquiao.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Underground Boxer",
       "splash_file": "Paquito-Underground-Boxer.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Paquito-Underground-Boxer.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Fulgent Punch",
       "splash_file": "Paquito-Fulgent-Punch.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Fist of Light",
       "splash_file": "Paquito-Fist-of-Light.png",
       "tag_id": "special",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Blazing Tiger",
       "splash_file": "Paquito-Blazing-Tiger.png",
       "tag_id": "collector",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Paquito-Blazing-Tiger.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Terry Bogard",
       "splash_file": "Paquito-Terry-Bogard.png",
       "tag_id": "kof",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Paquito-Terry-Bogard.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Fist of Glory",
       "splash_file": "Paquito-Fist-of-Glory.png",
       "tag_id": "fmvp",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Paquito-Fist-of-Glory.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Ryu (Outfit 2)",
       "splash_file": "Paquito-Ryu.png",
       "tag_id": "street-fighter",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -109,7 +119,8 @@
       "skin_name": "Ryu (Outfit 1)",
       "splash_file": "Paquito-Ryu-Outfit-1.png",
       "tag_id": "painted",
-      "tier": "Grand"
+      "tier": "Grand",
+      "head_url": "/Heads/Paquito-Ryu-Outfit-1.png"
     }
   ],
   "hero": {

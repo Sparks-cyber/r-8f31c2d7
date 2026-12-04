@@ -9,7 +9,8 @@
       "skin_name": "Wandering Sword",
       "splash_file": "Saber-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Golden Flash",
       "splash_file": "Saber-Golden-Flash.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Saber-Golden-Flash.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Force Warrior",
       "splash_file": "Saber-Force-Warrior.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Saber-Force-Warrior.png"
     },
     {
       "enabled": true,
@@ -49,7 +52,8 @@
       "skin_name": "Codename - Storm",
       "splash_file": "Saber-Codename-Storm.png",
       "tag_id": "legend",
-      "tier": "supreme"
+      "tier": "supreme",
+      "head_url": "/Heads/Saber-Codename-Storm.png"
     },
     {
       "enabled": true,
@@ -59,7 +63,8 @@
       "skin_name": "Fullmetal Ronin",
       "splash_file": "Saber-Fullmetal-Ronin.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Saber-Fullmetal-Ronin.png"
     },
     {
       "enabled": true,
@@ -69,7 +74,8 @@
       "skin_name": "S.A.B.E.R. Regulator",
       "splash_file": "Saber-S-A-B-E-R-Regulator.png",
       "tag_id": "saber",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Saber-S-A-B-E-R-Regulator.png"
     },
     {
       "enabled": true,
@@ -79,7 +85,8 @@
       "skin_name": "Onimaru",
       "splash_file": "Saber-Onimaru.png",
       "tag_id": "luckybox",
-      "tier": "exquisite"
+      "tier": "exquisite",
+      "head_url": "/Heads/Saber-Onimaru.png"
     },
     {
       "enabled": true,
@@ -89,7 +96,8 @@
       "skin_name": "Silver Edge",
       "splash_file": "Saber-Silver-Edge.png",
       "tag_id": "special",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Saber-Silver-Edge.png"
     },
     {
       "enabled": true,
@@ -99,7 +107,8 @@
       "skin_name": "Iron Hound",
       "splash_file": "Saber-Iron-Hound.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Saber-Iron-Hound.png"
     },
     {
       "enabled": true,
@@ -109,7 +118,8 @@
       "skin_name": "Hound of Steel",
       "splash_file": "Saber-Hound-of-Steel.png",
       "tag_id": "painted",
-      "tier": "painted"
+      "tier": "painted",
+      "head_url": "/Heads/Saber-Hound-of-Steel.png"
     }
   ],
   "hero": {

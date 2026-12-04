@@ -17,43 +17,50 @@
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Campus-Youth-Skylark.zip"
+          "script": "Fanny-Campus-Youth-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Campus-Youth-Royal-Cavalry.zip"
+          "script": "Fanny-Campus-Youth-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Campus-Youth-Lifeguard.zip"
+          "script": "Fanny-Campus-Youth-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Campus-Youth-Lightborn-Ranger.zip"
+          "script": "Fanny-Campus-Youth-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Campus-Youth-Christmas-Carnival.zip"
+          "script": "Fanny-Campus-Youth-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Campus-Youth-Heart-Afloat.zip"
+          "script": "Fanny-Campus-Youth-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Campus-Youth-Mikasa.zip"
+          "script": "Fanny-Campus-Youth-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -69,9 +76,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Campus-Youth.png"
     },
     {
       "name": "Season",
@@ -87,43 +96,50 @@
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Punk-Princess-Skylark.zip"
+          "script": "Fanny-Punk-Princess-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Punk-Princess-Lifeguard.zip"
+          "script": "Fanny-Punk-Princess-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Punk-Princess-Lightborn-Ranger.zip"
+          "script": "Fanny-Punk-Princess-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Punk-Princess-Christmas-Carnival.zip"
+          "script": "Fanny-Punk-Princess-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Punk-Princess-Blade-of-Kibou.zip"
+          "script": "Fanny-Punk-Princess-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Punk-Princess-Heart-Afloat.zip"
+          "script": "Fanny-Punk-Princess-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Punk-Princess-Mikasa.zip"
+          "script": "Fanny-Punk-Princess-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -139,9 +155,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Punk-Princess.png"
     },
     {
       "name": "Luckybox",
@@ -157,55 +175,64 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Skylark-Campus-Youth.zip"
+          "script": "Fanny-Skylark-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Skylark-Punk-Princess.zip"
+          "script": "Fanny-Skylark-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Skylark-Royal-Cavalry.zip"
+          "script": "Fanny-Skylark-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Skylark-Lifeguard.zip"
+          "script": "Fanny-Skylark-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Skylark-Lightborn-Ranger.zip"
+          "script": "Fanny-Skylark-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Skylark-Christmas-Carnival.zip"
+          "script": "Fanny-Skylark-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Skylark-Imperial-Warrior.zip"
+          "script": "Fanny-Skylark-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Skylark-Blade-of-Kibou.zip"
+          "script": "Fanny-Skylark-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Skylark-Heart-Afloat.zip"
+          "script": "Fanny-Skylark-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -221,9 +248,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Skylark.png"
     },
     {
       "name": "Starlight",
@@ -239,61 +268,71 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Royal-Cavalry-Campus-Youth.zip"
+          "script": "Fanny-Royal-Cavalry-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Royal-Cavalry-Punk-Princess.zip"
+          "script": "Fanny-Royal-Cavalry-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Royal-Cavalry-Skylark.zip"
+          "script": "Fanny-Royal-Cavalry-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Royal-Cavalry-Lifeguard.zip"
+          "script": "Fanny-Royal-Cavalry-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Royal-Cavalry-Lightborn-Ranger.zip"
+          "script": "Fanny-Royal-Cavalry-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Royal-Cavalry-Christmas-Carnival.zip"
+          "script": "Fanny-Royal-Cavalry-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Royal-Cavalry-Imperial-Warrior.zip"
+          "script": "Fanny-Royal-Cavalry-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Royal-Cavalry-Blade-of-Kibou.zip"
+          "script": "Fanny-Royal-Cavalry-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Royal-Cavalry-Heart-Afloat.zip"
+          "script": "Fanny-Royal-Cavalry-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Royal-Cavalry-Mikasa.zip"
+          "script": "Fanny-Royal-Cavalry-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -309,9 +348,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Royal-Cavalry.png"
     },
     {
       "name": "Summer",
@@ -327,55 +368,64 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Lifeguard-Campus-Youth.zip"
+          "script": "Fanny-Lifeguard-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Lifeguard-Punk-Princess.zip"
+          "script": "Fanny-Lifeguard-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Lifeguard-Royal-Cavalry.zip"
+          "script": "Fanny-Lifeguard-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Lifeguard-Lightborn-Ranger.zip"
+          "script": "Fanny-Lifeguard-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Lifeguard-Christmas-Carnival.zip"
+          "script": "Fanny-Lifeguard-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Lifeguard-Imperial-Warrior.zip"
+          "script": "Fanny-Lifeguard-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Lifeguard-Blade-of-Kibou.zip"
+          "script": "Fanny-Lifeguard-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Lifeguard-Heart-Afloat.zip"
+          "script": "Fanny-Lifeguard-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Lifeguard-Mikasa.zip"
+          "script": "Fanny-Lifeguard-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -391,9 +441,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": null
     },
     {
       "name": "Lightborn",
@@ -409,55 +461,64 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Lightborn-Ranger-Campus-Youth.zip"
+          "script": "Fanny-Lightborn-Ranger-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Lightborn-Ranger-Punk-Princess.zip"
+          "script": "Fanny-Lightborn-Ranger-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Lightborn-Ranger-Skylark.zip"
+          "script": "Fanny-Lightborn-Ranger-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Lightborn-Ranger-Royal-Cavalry.zip"
+          "script": "Fanny-Lightborn-Ranger-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Lightborn-Ranger-Lifeguard.zip"
+          "script": "Fanny-Lightborn-Ranger-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Lightborn-Ranger-Christmas-Carnival.zip"
+          "script": "Fanny-Lightborn-Ranger-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Lightborn-Ranger-Imperial-Warrior.zip"
+          "script": "Fanny-Lightborn-Ranger-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Lightborn-Ranger-Heart-Afloat.zip"
+          "script": "Fanny-Lightborn-Ranger-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Lightborn-Ranger-Mikasa.zip"
+          "script": "Fanny-Lightborn-Ranger-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -473,9 +534,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
     },
     {
       "name": "Christmas",
@@ -491,61 +554,71 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Christmas-Carnival-Campus-Youth.zip"
+          "script": "Fanny-Christmas-Carnival-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Christmas-Carnival-Punk-Princess.zip"
+          "script": "Fanny-Christmas-Carnival-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Christmas-Carnival-Skylark.zip"
+          "script": "Fanny-Christmas-Carnival-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Christmas-Carnival-Royal-Cavalry.zip"
+          "script": "Fanny-Christmas-Carnival-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Christmas-Carnival-Lifeguard.zip"
+          "script": "Fanny-Christmas-Carnival-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Christmas-Carnival-Lightborn-Ranger.zip"
+          "script": "Fanny-Christmas-Carnival-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Christmas-Carnival-Imperial-Warrior.zip"
+          "script": "Fanny-Christmas-Carnival-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Christmas-Carnival-Blade-of-Kibou.zip"
+          "script": "Fanny-Christmas-Carnival-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Christmas-Carnival-Heart-Afloat.zip"
+          "script": "Fanny-Christmas-Carnival-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Christmas-Carnival-Mikasa.zip"
+          "script": "Fanny-Christmas-Carnival-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -561,9 +634,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Christmas-Carnival.png"
     },
     {
       "name": "Basic",
@@ -577,37 +652,43 @@
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Imperial-Warrior-Skylark.zip"
+          "script": "Fanny-Imperial-Warrior-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Imperial-Warrior-Lifeguard.zip"
+          "script": "Fanny-Imperial-Warrior-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Imperial-Warrior-Lightborn-Ranger.zip"
+          "script": "Fanny-Imperial-Warrior-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Imperial-Warrior-Christmas-Carnival.zip"
+          "script": "Fanny-Imperial-Warrior-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Imperial-Warrior-Heart-Afloat.zip"
+          "script": "Fanny-Imperial-Warrior-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Imperial-Warrior-Mikasa.zip"
+          "script": "Fanny-Imperial-Warrior-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -623,9 +704,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Imperial-Warrior.png"
     },
     {
       "name": "The Aspirants",
@@ -641,61 +724,71 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Blade-of-Kibou-Campus-Youth.zip"
+          "script": "Fanny-Blade-of-Kibou-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Blade-of-Kibou-Punk-Princess.zip"
+          "script": "Fanny-Blade-of-Kibou-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Blade-of-Kibou-Skylark.zip"
+          "script": "Fanny-Blade-of-Kibou-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Blade-of-Kibou-Royal-Cavalry.zip"
+          "script": "Fanny-Blade-of-Kibou-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Blade-of-Kibou-Lifeguard.zip"
+          "script": "Fanny-Blade-of-Kibou-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Blade-of-Kibou-Lightborn-Ranger.zip"
+          "script": "Fanny-Blade-of-Kibou-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Blade-of-Kibou-Christmas-Carnival.zip"
+          "script": "Fanny-Blade-of-Kibou-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Blade-of-Kibou-Imperial-Warrior.zip"
+          "script": "Fanny-Blade-of-Kibou-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Blade-of-Kibou-Heart-Afloat.zip"
+          "script": "Fanny-Blade-of-Kibou-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Blade-of-Kibou-Mikasa.zip"
+          "script": "Fanny-Blade-of-Kibou-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -711,9 +804,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
     },
     {
       "name": "Valentine",
@@ -729,55 +824,64 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Heart-Afloat-Campus-Youth.zip"
+          "script": "Fanny-Heart-Afloat-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Heart-Afloat-Punk-Princess.zip"
+          "script": "Fanny-Heart-Afloat-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Heart-Afloat-Royal-Cavalry.zip"
+          "script": "Fanny-Heart-Afloat-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Heart-Afloat-Lifeguard.zip"
+          "script": "Fanny-Heart-Afloat-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Heart-Afloat-Lightborn-Ranger.zip"
+          "script": "Fanny-Heart-Afloat-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Heart-Afloat-Christmas-Carnival.zip"
+          "script": "Fanny-Heart-Afloat-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Heart-Afloat-Imperial-Warrior.zip"
+          "script": "Fanny-Heart-Afloat-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Heart-Afloat-Blade-of-Kibou.zip"
+          "script": "Fanny-Heart-Afloat-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Heart-Afloat-Mikasa.zip"
+          "script": "Fanny-Heart-Afloat-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -793,9 +897,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Heart-Afloat.png"
     },
     {
       "name": "Attack on Titan",
@@ -811,61 +917,71 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Mikasa-Campus-Youth.zip"
+          "script": "Fanny-Mikasa-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Mikasa-Punk-Princess.zip"
+          "script": "Fanny-Mikasa-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Mikasa-Skylark.zip"
+          "script": "Fanny-Mikasa-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Mikasa-Royal-Cavalry.zip"
+          "script": "Fanny-Mikasa-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Mikasa-Lifeguard.zip"
+          "script": "Fanny-Mikasa-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Lightborn - Ranger",
           "Portrait_url": "Fanny-Lightborn-Ranger.png",
           "Splash_url": "Fanny-Lightborn-Ranger.png",
-          "script": "Fanny-Mikasa-Lightborn-Ranger.zip"
+          "script": "Fanny-Mikasa-Lightborn-Ranger.zip",
+          "head_url": "/Heads/Fanny-Lightborn-Ranger.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Mikasa-Christmas-Carnival.zip"
+          "script": "Fanny-Mikasa-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Mikasa-Imperial-Warrior.zip"
+          "script": "Fanny-Mikasa-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Mikasa-Blade-of-Kibou.zip"
+          "script": "Fanny-Mikasa-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Mikasa-Heart-Afloat.zip"
+          "script": "Fanny-Mikasa-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Galactic Starhawk",
@@ -881,9 +997,11 @@
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
-          }
+          },
+          "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Mikasa.png"
     },
     {
       "name": "Legend",
@@ -899,63 +1017,74 @@
           "name": "Campus Youth",
           "Portrait_url": "Fanny-Campus-Youth.png",
           "Splash_url": "Fanny-Campus-Youth.png",
-          "script": "Fanny-Galactic-Starhawk-Campus-Youth.zip"
+          "script": "Fanny-Galactic-Starhawk-Campus-Youth.zip",
+          "head_url": "/Heads/Fanny-Campus-Youth.png"
         },
         {
           "name": "Punk Princess",
           "Portrait_url": "Fanny-Punk-Princess.png",
           "Splash_url": "Fanny-Punk-Princess.png",
-          "script": "Fanny-Galactic-Starhawk-Punk-Princess.zip"
+          "script": "Fanny-Galactic-Starhawk-Punk-Princess.zip",
+          "head_url": "/Heads/Fanny-Punk-Princess.png"
         },
         {
           "name": "Skylark",
           "Portrait_url": "Fanny-Skylark.png",
           "Splash_url": "Fanny-Skylark.png",
-          "script": "Fanny-Galactic-Starhawk-Skylark.zip"
+          "script": "Fanny-Galactic-Starhawk-Skylark.zip",
+          "head_url": "/Heads/Fanny-Skylark.png"
         },
         {
           "name": "Royal Cavalry",
           "Portrait_url": "Fanny-Royal-Cavalry.png",
           "Splash_url": "Fanny-Royal-Cavalry.png",
-          "script": "Fanny-Galactic-Starhawk-Royal-Cavalry.zip"
+          "script": "Fanny-Galactic-Starhawk-Royal-Cavalry.zip",
+          "head_url": "/Heads/Fanny-Royal-Cavalry.png"
         },
         {
           "name": "Lifeguard",
           "Portrait_url": "Fanny-Lifeguard.png",
           "Splash_url": "Fanny-Lifeguard.png",
-          "script": "Fanny-Galactic-Starhawk-Lifeguard.zip"
+          "script": "Fanny-Galactic-Starhawk-Lifeguard.zip",
+          "head_url": null
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Fanny-Christmas-Carnival.png",
           "Splash_url": "Fanny-Christmas-Carnival.png",
-          "script": "Fanny-Galactic-Starhawk-Christmas-Carnival.zip"
+          "script": "Fanny-Galactic-Starhawk-Christmas-Carnival.zip",
+          "head_url": "/Heads/Fanny-Christmas-Carnival.png"
         },
         {
           "name": "Imperial Warrior",
           "Portrait_url": "Fanny-Imperial-Warrior.png",
           "Splash_url": "Fanny-Imperial-Warrior.png",
-          "script": "Fanny-Galactic-Starhawk-Imperial-Warrior.zip"
+          "script": "Fanny-Galactic-Starhawk-Imperial-Warrior.zip",
+          "head_url": "/Heads/Fanny-Imperial-Warrior.png"
         },
         {
           "name": "Blade of Kibou",
           "Portrait_url": "Fanny-Blade-of-Kibou.png",
           "Splash_url": "Fanny-Blade-of-Kibou.png",
-          "script": "Fanny-Galactic-Starhawk-Blade-of-Kibou.zip"
+          "script": "Fanny-Galactic-Starhawk-Blade-of-Kibou.zip",
+          "head_url": "/Heads/Fanny-Blade-of-Kibou.png"
         },
         {
           "name": "Heart Afloat",
           "Portrait_url": "Fanny-Heart-Afloat.png",
           "Splash_url": "Fanny-Heart-Afloat.png",
-          "script": "Fanny-Galactic-Starhawk-Heart-Afloat.zip"
+          "script": "Fanny-Galactic-Starhawk-Heart-Afloat.zip",
+          "head_url": "/Heads/Fanny-Heart-Afloat.png"
         },
         {
           "name": "Mikasa",
           "Portrait_url": "Fanny-Mikasa.png",
           "Splash_url": "Fanny-Mikasa.png",
-          "script": "Fanny-Galactic-Starhawk-Mikasa.zip"
+          "script": "Fanny-Galactic-Starhawk-Mikasa.zip",
+          "head_url": "/Heads/Fanny-Mikasa.png"
         }
-      ]
+      ],
+      "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
     }
   ]
 }

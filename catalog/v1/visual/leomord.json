@@ -9,7 +9,8 @@
       "skin_name": "Sworn Sword",
       "splash_file": "Leomord-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Hell Knight",
       "splash_file": "Leomord-Hell-Knight.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Leomord-Hell-Knight.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Frostborn Paladin",
       "splash_file": "Leomord-Frostborn-Paladin.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Leomord-Frostborn-Paladin.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Triumph - Eagle",
       "splash_file": "Leomord-Triumph-Eagle.png",
       "tag_id": "msc-2019",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Leomord-Triumph-Eagle.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Inferno Soul",
       "splash_file": "Leomord-Inferno-Soul.png",
       "tag_id": "luckybox",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Leomord-Inferno-Soul.png"
     },
     {
       "enabled": true,
@@ -59,7 +64,8 @@
       "skin_name": "Jack-o'-lantern",
       "splash_file": "Leomord-Jack-o-lantern.png",
       "tag_id": "halloween",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Leomord-Jack-o-lantern.png"
     },
     {
       "enabled": true,
@@ -69,7 +75,8 @@
       "skin_name": "Shadow Knight",
       "splash_file": "Leomord-Shadow-Knight.png",
       "tag_id": "abyss",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Leomord-Shadow-Knight.png"
     },
     {
       "enabled": true,
@@ -79,7 +86,8 @@
       "skin_name": "Diavel V4 Rider",
       "splash_file": "Leomord-Diavel-V4-Rider.png",
       "tag_id": "ducati",
-      "tier": "grand"
+      "tier": "grand",
+      "head_url": "/Heads/Leomord-Diavel-V4-Rider.png"
     },
     {
       "enabled": true,
@@ -89,7 +97,8 @@
       "skin_name": "Nightmare Count",
       "splash_file": "Leomord-Nightmare-Count.png",
       "tag_id": "epic",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Leomord-Nightmare-Count.png"
     },
     {
       "enabled": true,
@@ -99,7 +108,8 @@
       "skin_name": "Auspicious Blaze",
       "splash_file": "Leomord-Auspicious-Blaze.png",
       "tag_id": "elite",
-      "tier": "deluxe"
+      "tier": "deluxe",
+      "head_url": "/Heads/Leomord-Auspicious-Blaze.png"
     }
   ],
   "hero": {

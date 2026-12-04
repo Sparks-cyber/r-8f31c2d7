@@ -9,7 +9,8 @@
       "skin_name": "Astrowarden",
       "splash_file": "Yve-Default.png",
       "tag_id": null,
-      "tier": "Default"
+      "tier": "Default",
+      "head_url": null
     },
     {
       "enabled": true,
@@ -19,7 +20,8 @@
       "skin_name": "Forest Hymn",
       "splash_file": "Yve-Forest-Hymn.png",
       "tag_id": null,
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yve-Forest-Hymn.png"
     },
     {
       "enabled": true,
@@ -29,7 +31,8 @@
       "skin_name": "Ruin Protectress",
       "splash_file": "Yve-Ruin-Protectress.png",
       "tag_id": "elite",
-      "tier": "common"
+      "tier": "common",
+      "head_url": "/Heads/Yve-Ruin-Protectress.png"
     },
     {
       "enabled": true,
@@ -39,7 +42,8 @@
       "skin_name": "Flame Lotus",
       "splash_file": "Yve-Flame-Lotus.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional"
+      "tier": "exceptional",
+      "head_url": "/Heads/Yve-Flame-Lotus.png"
     },
     {
       "enabled": true,
@@ -49,7 +53,8 @@
       "skin_name": "Radiant Lotus",
       "splash_file": "Yve-Radiant-Lotus.png",
       "tag_id": "painted",
-      "tier": "Exceptional"
+      "tier": "Exceptional",
+      "head_url": "/Heads/Yve-Radiant-Lotus.png"
     }
   ],
   "hero": {
