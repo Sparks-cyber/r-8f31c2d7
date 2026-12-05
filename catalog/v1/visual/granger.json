@@ -136,7 +136,7 @@
     {
       "enabled": true,
       "id": "granger-cosmic-finality",
-      "archive_revision": "granger-cosmic-finality-2026.11.20-clean-v3",
+      "archive_revision": "granger-cosmic-finality-2026.11.14-v2",
       "advanced_compatibility": {
         "type": "second_form",
         "embedded": true,
@@ -176,5 +176,5 @@
   },
   "release_tag": "visual-granger",
   "schema_version": 1,
-  "updated_at": "2026-11-20T19:59:33Z"
+  "updated_at": "2026-11-08"
 }
