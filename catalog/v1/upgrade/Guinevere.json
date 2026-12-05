@@ -1053,6 +1053,26 @@
         }
       ],
       "head_url": "/Heads/Guinevere-Chun-Li-Outfit-2.png"
+    },
+    {
+      "name": "The Aspirants",
+      "Default_name": "Daybreak Halo",
+      "Splash_url": "Guinevere-Daybreak-Halo.png",
+      "script": "Guinevere-Daybreak-Halo-Backup.zip",
+      "Portrait_url": "Guinevere-Daybreak-Halo.png",
+      "head_url": "/Heads/Guinevere-Daybreak-Halo.png",
+      "Tags": [
+        "The Aspirants.png"
+      ],
+      "targets": [
+        {
+          "name": "Psion of Tomorrow",
+          "Portrait_url": "Guinevere-Psion-of-Tomorrow.png",
+          "Splash_url": "Guinevere-Psion-of-Tomorrow.png",
+          "script": "Guinevere-Daybreak-Halo-Psion-of-Tomorrow.zip",
+          "head_url": "/Heads/Guinevere-Psion-of-Tomorrow.png"
+        }
+      ]
     }
   ]
 }
