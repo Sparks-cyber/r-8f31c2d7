@@ -60,7 +60,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Masterchef-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "043facc71a1c93072e83d4b34b0bafe58aced5f6efa47ac8625b753f7752017f"
         },
         {
           "name": "Quantum Vanguard",
@@ -160,7 +161,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Apocalypse-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "0da5f4a11c53b4b83ec0e85592e61cc2c8c054a042ec5da679205d8700561e1d"
         },
         {
           "name": "Luminous Nightmare Painted 01",
@@ -253,7 +255,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Locomotive-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "b26be2d9f098a83bc0f104096a43dad583c3dcd83bbf725439225157ccb2902c"
         },
         {
           "name": "Quantum Vanguard",
@@ -346,7 +349,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Wheatfield-Nightmare-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "450c5c5111626e24ecc585687b094f44b3744a577fbbbc8a5279127296ba89d6"
         },
         {
           "name": "Quantum Vanguard",
@@ -439,7 +443,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Valhalla-Ruler-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "7c036d9e9e0115911120c526ce4e24f03e0ec796c99d389b311f3f61da477bd6"
         },
         {
           "name": "Quantum Vanguard",
@@ -539,7 +544,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Blazing-Axe-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "4026cd5164d26a20da85ca28826db4100a218dc0a3cd2f1f1196c704813744a0"
         },
         {
           "name": "Quantum Vanguard",
@@ -637,7 +643,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Bone-Crusher-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "b348f35ed74eab7d5fc0c4894607e730e092b5b9952269f2b9230cf734c762a4"
         },
         {
           "name": "Quantum Vanguard",
@@ -820,7 +827,8 @@
           "Portrait_url": "Franco-King-of-Hell.png",
           "Splash_url": "Franco-King-of-Hell.png",
           "script": "Franco-Quantum-Vanguard-King-of-Hell.zip",
-          "head_url": "/Heads/Franco-King-of-Hell.png"
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "b3c0ddfdcacf40e345c721fbad6f70f8c30ba2552cf5852b142b5618ca9fc3a1"
         },
         {
           "name": "Luminous Nightmare Painted 01",
@@ -908,9 +916,37 @@
           "script": "Franco-Captain-of-the-Lost-Carnival-of-Dread-Colour02.zip",
           "archive_revision": "56d5fc49a5529831447aca53efd06fecd5febc34e7910b7d700a56ec3726844b",
           "head_url": "/Heroes/Head/Franco.png"
+        },
+        {
+          "name": "King of Hell",
+          "Portrait_url": "Franco-King-of-Hell.png",
+          "Splash_url": "Franco-King-of-Hell.png",
+          "script": "Franco-Captain-of-the-Lost-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "40dad0dd7445717f0ac6af0798716bfa2dfa48380417a3e68d890fe279e60022"
         }
       ],
       "head_url": "/Heads/Franco-Captain-of-the-Lost.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Carnival of Dread",
+      "Portrait_url": "Franco-Carnival-of-Dread.png",
+      "Splash_url": "Franco-Carnival-of-Dread.png",
+      "head_url": "/Heads/Franco-Carnival-of-Dread.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "King of Hell",
+          "Portrait_url": "Franco-King-of-Hell.png",
+          "Splash_url": "Franco-King-of-Hell.png",
+          "script": "Franco-Carnival-of-Dread-King-of-Hell.zip",
+          "head_url": "/Heads/Franco-King-of-Hell.png",
+          "archive_revision": "2b85ec6b4f6ea25e42e181088134f68a7f53ea2b3ca79e3c0b8d7666ff9e2718"
+        }
+      ]
     }
   ]
 }
