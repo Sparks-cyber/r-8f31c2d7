@@ -679,33 +679,6 @@
       "head_url": "/Heads/Lunox-Nature-s-Harmony.png"
     },
     {
-      "name": "Elite",
-      "Default_name": "Nature Harmony Skin 10",
-      "Splash_url": "Lunox-Nature-Harmony.png",
-      "script": "Lunox-Nature-Harmony-Skin-10-Backup.zip",
-      "Portrait_url": "Lunox-Nature-Harmony.png",
-      "Tags": [
-        "Elite.png"
-      ],
-      "targets": [
-        {
-          "name": "Nature Harmony Painted 01",
-          "Portrait_url": "Lunox-Nature-Harmony.png",
-          "Splash_url": "Lunox-Cosmic-Harmony.png",
-          "script": "Lunox-Nature-Harmony-Skin-10-Nature-Harmony-Painted-01.zip",
-          "head_url": "/Heroes/Head/Lunox.png"
-        },
-        {
-          "name": "Divine Goddess",
-          "Portrait_url": "Lunox-Divine-Goddess.png",
-          "Splash_url": "Lunox-Divine-Goddess.png",
-          "script": "Lunox-Nature-Harmony-Skin-10-Divine-Goddess.zip",
-          "head_url": "/Heads/Lunox-Divine-Goddess.png"
-        }
-      ],
-      "head_url": "/Heroes/Head/Lunox.png"
-    },
-    {
       "name": "Special",
       "Default_name": "Quantum Polarity",
       "Splash_url": "Lunox-Quantum-Polarity.png",
