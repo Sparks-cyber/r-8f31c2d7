@@ -370,6 +370,13 @@
           "Splash_url": "Valir-Shikigami-Sumonner.png",
           "script": "Valir-Demonlord-Shikigami-Envoy-Painted-01.zip",
           "head_url": "/Heroes/Head/Valir.png"
+        },
+        {
+          "name": "Infernal Blaze",
+          "Portrait_url": "Valir-Infernal-Blaze.png",
+          "Splash_url": "Valir-Infernal-Blaze.png",
+          "script": "Valir-Demonlord-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
         }
       ],
       "head_url": "/Heads/Valir-Demonlord.png"
@@ -759,6 +766,42 @@
         }
       ],
       "head_url": "/Heroes/Head/Valir.png"
+    },
+    {
+      "name": "Basic",
+      "Default_name": "Shikigami Summoner",
+      "Splash_url": "Valir-Shikigami-Summoner.png",
+      "script": "Valir-Shikigami-Summoner-Backup.zip",
+      "Portrait_url": "Valir-Shikigami-Summoner.png",
+      "head_url": "/Heads/Valir-Shikigami-Summoner.png",
+      "Tags": null,
+      "targets": [
+        {
+          "name": "Infernal Blaze",
+          "Portrait_url": "Valir-Infernal-Blaze.png",
+          "Splash_url": "Valir-Infernal-Blaze.png",
+          "script": "Valir-Shikigami-Summoner-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
+        }
+      ]
+    },
+    {
+      "name": "Basic",
+      "Default_name": "Ember Gaze",
+      "Splash_url": "Valir-Ember-Gaze.png",
+      "script": "Valir-Ember-Gaze-Backup.zip",
+      "Portrait_url": "Valir-Ember-Gaze.png",
+      "head_url": "/Heroes/Head/Valir.png",
+      "Tags": null,
+      "targets": [
+        {
+          "name": "Infernal Blaze",
+          "Portrait_url": "Valir-Infernal-Blaze.png",
+          "Splash_url": "Valir-Infernal-Blaze.png",
+          "script": "Valir-Ember-Gaze-Infernal-Blaze.zip",
+          "head_url": "/Heads/Valir-Infernal-Blaze.png"
+        }
+      ]
     }
   ]
 }
