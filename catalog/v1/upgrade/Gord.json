@@ -489,6 +489,26 @@
         }
       ],
       "head_url": "/Heroes/Head/Gord.png"
+    },
+    {
+      "name": "Special",
+      "Default_name": "Techno Hazard",
+      "Splash_url": "Gord-Techno-Hazard.png",
+      "script": "Gord-Techno-Hazard-Backup.zip",
+      "Portrait_url": "Gord-Techno-Hazard.png",
+      "head_url": "/Heads/Gord-Techno-Hazard.png",
+      "Tags": [
+        "Special.png"
+      ],
+      "targets": [
+        {
+          "name": "Conqueror",
+          "Portrait_url": "Gord-Conqueror.png",
+          "Splash_url": "Gord-Conqueror.png",
+          "script": "Gord-Techno-Hazard-Conqueror.zip",
+          "head_url": "/Heads/Gord-Conqueror.png"
+        }
+      ]
     }
   ]
 }
