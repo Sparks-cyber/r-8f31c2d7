@@ -510,6 +510,13 @@
           "Splash_url": "Gusion - Emerald Spider.jpg",
           "script": "Gusion-V-E-N-O-M-Emperor-Scorpion-Emerald-Spider.zip",
           "head_url": "/Heads/Gusion-Emerald-Spider.png"
+        },
+        {
+          "name": "Cosmic Gleam",
+          "Portrait_url": "Gusion-Cosmic-Gleam.png",
+          "Splash_url": "Gusion-Cosmic-Gleam.png",
+          "script": "Gusion-V-E-N-O-M-Emperor-Scorpion-Cosmic-Gleam.zip",
+          "head_url": "/Heads/Gusion-Cosmic-Gleam.png"
         }
       ],
       "head_url": "/Heads/Gusion-V-E-N-O-M-Emperor-Scorpion.png"
@@ -794,6 +801,13 @@
           "Splash_url": "Gusion - Emerald Spider.jpg",
           "script": "Gusion-Night-Owl-Emerald-Spider.zip",
           "head_url": "/Heads/Gusion-Emerald-Spider.png"
+        },
+        {
+          "name": "Cosmic Gleam",
+          "Portrait_url": "Gusion-Cosmic-Gleam.png",
+          "Splash_url": "Gusion-Cosmic-Gleam.png",
+          "script": "Gusion-Night-Owl-Cosmic-Gleam.zip",
+          "head_url": "/Heads/Gusion-Cosmic-Gleam.png"
         }
       ],
       "head_url": "/Heads/Gusion-Night-Owl.png"
@@ -988,6 +1002,13 @@
           "Splash_url": "Gusion - Emerald Spider.jpg",
           "script": "Gusion-Dimension-Walker-Emerald-Spider.zip",
           "head_url": "/Heads/Gusion-Emerald-Spider.png"
+        },
+        {
+          "name": "Cosmic Gleam",
+          "Portrait_url": "Gusion-Cosmic-Gleam.png",
+          "Splash_url": "Gusion-Cosmic-Gleam.png",
+          "script": "Gusion-Dimension-Walker-Cosmic-Gleam.zip",
+          "head_url": "/Heads/Gusion-Cosmic-Gleam.png"
         }
       ],
       "head_url": "/Heads/Gusion-Dimension-Walker.png"
@@ -1122,6 +1143,26 @@
         }
       ],
       "head_url": "/Heroes/Head/Gusion.png"
+    },
+    {
+      "name": "Naruto",
+      "Default_name": "Minato Namikaze",
+      "Splash_url": "Gusion-Minato-Namikaze.png",
+      "script": "Gusion-Minato-Namikaze-Backup.zip",
+      "Portrait_url": "Gusion-Minato-Namikaze.png",
+      "head_url": "/Heads/Gusion-Minato-Namikaze.png",
+      "Tags": [
+        "Naruto Shippuden.png"
+      ],
+      "targets": [
+        {
+          "name": "Cosmic Gleam",
+          "Portrait_url": "Gusion-Cosmic-Gleam.png",
+          "Splash_url": "Gusion-Cosmic-Gleam.png",
+          "script": "Gusion-Minato-Namikaze-Cosmic-Gleam.zip",
+          "head_url": "/Heads/Gusion-Cosmic-Gleam.png"
+        }
+      ]
     }
   ]
 }
