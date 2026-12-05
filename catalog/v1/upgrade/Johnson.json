@@ -523,6 +523,24 @@
         }
       ],
       "head_url": "/Heroes/Head/Johnson.png"
+    },
+    {
+      "name": "Basic",
+      "Default_name": "Midnight Pursuit",
+      "Splash_url": "Johnson-Midnight-Pursuit.png",
+      "script": "Johnson-Midnight-Pursuit-Backup.zip",
+      "Portrait_url": "Johnson-Midnight-Pursuit.png",
+      "head_url": "/Heroes/Head/Johnson.png",
+      "Tags": null,
+      "targets": [
+        {
+          "name": "Sovereign of Realms",
+          "Portrait_url": "Johnson-Sovereign-of-Realms.png",
+          "Splash_url": "Johnson-Sovereign-of-Realms.png",
+          "script": "Johnson-Midnight-Pursuit-Sovereign-of-Realms.zip",
+          "head_url": "/Heads/Johnson-Sovereign-of-Realms.png"
+        }
+      ]
     }
   ]
 }
