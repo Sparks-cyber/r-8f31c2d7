@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.07.visual-fix-v1",
+  "catalog_version": "2026.12.08.200849",
   "data": [
     {
       "enabled": true,
@@ -47,14 +47,14 @@
     },
     {
       "enabled": true,
-      "id": "lesley-stellaris-ghost",
-      "portrait_file": "Lesley-Stellaris-Ghost.png",
-      "script_file": "Lesley-Stellaris-Ghost.zip",
-      "skin_name": "Stellaris Ghost",
-      "splash_file": "Lesley-Stellaris-Ghost.png",
-      "tag_id": "luckybox",
-      "tier": "exquisite",
-      "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
+      "id": "lesley-cheersniper",
+      "portrait_file": "Lesley-Cheersniper.png",
+      "script_file": "Lesley-Cheersniper.zip",
+      "skin_name": "Cheersniper",
+      "splash_file": "Lesley-Cheersniper.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "head_url": "/Heroes/Head/Lesley.png"
     },
     {
       "enabled": true,
@@ -69,23 +69,13 @@
     },
     {
       "enabled": true,
-      "id": "lesley-angelic-agent",
-      "archive_revision": "lesley-angelic-agent-2026.11.13-v2",
-      "advanced_compatibility": {
-        "type": "second_form",
-        "embedded": true,
-        "route_file": "advanced_route.nxr",
-        "route_format": "nix-advanced-route-v2",
-        "minimum_engine": 2,
-        "premium_required": true,
-        "restoration_protection_required": true
-      },
-      "portrait_file": "Lesley-Angelic-Agent.png",
-      "script_file": "Lesley-Angelic-Agent.zip",
-      "skin_name": "Angelic Agent",
-      "splash_file": "Lesley-Angelic-Agent.png",
-      "tag_id": "legend",
-      "tier": "supreme",
+      "id": "lesley-romantic-love-painted-01",
+      "portrait_file": "Lesley-Romantic-Love.png",
+      "script_file": "Lesley-Romantic-Love.zip",
+      "skin_name": "Romantic Love",
+      "splash_file": "Lesley-Romantic-Love.png",
+      "tag_id": "painted",
+      "tier": "painted",
       "head_url": "/Heroes/Head/Lesley.png"
     },
     {
@@ -98,6 +88,50 @@
       "tag_id": "starlight-star",
       "tier": "exceptional",
       "head_url": "/Heads/Lesley-Lethal-Lady.png"
+    },
+    {
+      "enabled": true,
+      "id": "lesley-meowkin-hunter",
+      "portrait_file": "Lesley-Meowkin-Hunter.png",
+      "script_file": "Lesley-Meowkin-Hunter.zip",
+      "skin_name": "Meowkin Hunter",
+      "splash_file": "Lesley-Meowkin-Hunter.png",
+      "tag_id": "mystic-meow",
+      "tier": "deluxe",
+      "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
+    },
+    {
+      "enabled": true,
+      "id": "lesley-duchess-of-tides",
+      "portrait_file": "Lesley-Duchess-of-Tides.png",
+      "script_file": "Lesley-Duchess-of-Tides.zip",
+      "skin_name": "Duchess of Tides",
+      "splash_file": "Lesley-Duchess-of-Tides.png",
+      "tag_id": "covenant",
+      "tier": "deluxe",
+      "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
+    },
+    {
+      "enabled": true,
+      "id": "lesley-duchess-of-depths-painted-01",
+      "portrait_file": "Lesley-Duchess-of-Depths.png",
+      "script_file": "Lesley-Duchess-of-Depths.zip",
+      "skin_name": "Duchess of Depths",
+      "splash_file": "Lesley-Duchess-of-Depths.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "head_url": "/Heads/Lesley-Duchess-of-Depths.png"
+    },
+    {
+      "enabled": true,
+      "id": "lesley-stellaris-ghost",
+      "portrait_file": "Lesley-Stellaris-Ghost.png",
+      "script_file": "Lesley-Stellaris-Ghost.zip",
+      "skin_name": "Stellaris Ghost",
+      "splash_file": "Lesley-Stellaris-Ghost.png",
+      "tag_id": "luckybox",
+      "tier": "exquisite",
+      "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
     },
     {
       "enabled": true,
@@ -134,58 +168,24 @@
     },
     {
       "enabled": true,
-      "id": "lesley-meowkin-hunter",
-      "portrait_file": "Lesley-Meowkin-Hunter.png",
-      "script_file": "Lesley-Meowkin-Hunter.zip",
-      "skin_name": "Meowkin Hunter",
-      "splash_file": "Lesley-Meowkin-Hunter.png",
-      "tag_id": "mystic-meow",
-      "tier": "deluxe",
-      "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
-    },
-    {
-      "enabled": true,
-      "id": "lesley-duchess-of-tides",
-      "portrait_file": "Lesley-Duchess-of-Tides.png",
-      "script_file": "Lesley-Duchess-of-Tides.zip",
-      "skin_name": "Duchess of Tides",
-      "splash_file": "Lesley-Duchess-of-Tides.png",
-      "tag_id": "covenant",
-      "tier": "deluxe",
-      "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
-    },
-    {
-      "enabled": true,
-      "id": "lesley-cheersniper",
-      "portrait_file": "Lesley-Cheersniper.png",
-      "script_file": "Lesley-Cheersniper.zip",
-      "skin_name": "Cheersniper",
-      "splash_file": "Lesley-Cheersniper.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Lesley.png"
-    },
-    {
-      "enabled": true,
-      "id": "lesley-romantic-love-painted-01",
-      "portrait_file": "Lesley-Romantic-Love.png",
-      "script_file": "Lesley-Romantic-Love.zip",
-      "skin_name": "Romantic Love",
-      "splash_file": "Lesley-Romantic-Love.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Lesley.png"
-    },
-    {
-      "enabled": true,
-      "id": "lesley-duchess-of-depths-painted-01",
-      "portrait_file": "Lesley-Duchess-of-Depths.png",
-      "script_file": "Lesley-Duchess-of-Depths.zip",
-      "skin_name": "Duchess of Depths",
-      "splash_file": "Lesley-Duchess-of-Depths.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heads/Lesley-Duchess-of-Depths.png"
+      "id": "lesley-angelic-agent",
+      "archive_revision": "lesley-angelic-agent-2026.11.13-v2",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      },
+      "portrait_file": "Lesley-Angelic-Agent.png",
+      "script_file": "Lesley-Angelic-Agent.zip",
+      "skin_name": "Angelic Agent",
+      "splash_file": "Lesley-Angelic-Agent.png",
+      "tag_id": "legend",
+      "tier": "Supreme",
+      "head_url": "/Heads/Lesley-Angelic-Agent.png"
     }
   ],
   "hero": {
@@ -199,5 +199,5 @@
   },
   "release_tag": "visual-lesley",
   "schema_version": 1,
-  "updated_at": "2026-11-08"
+  "updated_at": "2026-12-08T20:08:49Z"
 }
