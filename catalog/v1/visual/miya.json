@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.03.172203",
+  "catalog_version": "2026.12.08.115822",
   "data": [
     {
       "enabled": true,
@@ -20,30 +20,19 @@
       "skin_name": "Burning Bow",
       "splash_file": "Miya-Burning-Bow.png",
       "tag_id": "elite",
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Miya-Burning-Bow.png"
     },
     {
       "enabled": true,
-      "id": "miya-christmas-carnival",
-      "portrait_file": "Miya-Christmas-Carnival.png",
-      "script_file": "Miya-Christmas-Carnival.zip",
-      "skin_name": "Christmas Carnival",
-      "splash_file": "Miya-Christmas-Carnival.png",
-      "tag_id": "luckybox",
-      "tier": "exquisite",
+      "id": "miya-tranquil-bow-painted-01",
+      "portrait_file": "Miya-Tranquil-Bow.png",
+      "script_file": "Miya-Tranquil-Bow.zip",
+      "skin_name": "Tranquil Bow",
+      "splash_file": "Miya-Tranquil-Bow.png",
+      "tag_id": "painted",
+      "tier": "Painted",
       "head_url": "/Heroes/Head/Miya.png"
-    },
-    {
-      "enabled": true,
-      "id": "miya-captain-thorns",
-      "portrait_file": "Miya-Captain-Thorns.png",
-      "script_file": "Miya-Captain-Thorns.zip",
-      "skin_name": "Captain Thorns",
-      "splash_file": "Miya-Captain-Thorns.png",
-      "tag_id": "starlight-star",
-      "tier": "exceptional",
-      "head_url": "/Heads/Miya-Captain-Thorns.png"
     },
     {
       "enabled": true,
@@ -53,19 +42,30 @@
       "skin_name": "Honor",
       "splash_file": "Miya-Honor.png",
       "tag_id": "limited",
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Miya-Honor.png"
     },
     {
       "enabled": true,
-      "id": "miya-modena-butterfly",
-      "portrait_file": "Miya-Modena-Butterfly.png",
-      "script_file": "Miya-Modena-Butterfly.zip",
-      "skin_name": "Modena Butterfly",
-      "splash_file": "Miya-Modena-Butterfly.png",
-      "tag_id": "legend",
-      "tier": "supreme",
-      "head_url": "/Heads/Miya-Modena-Butterfly.png"
+      "id": "miya-jungle-ranger",
+      "portrait_file": "Miya-Jungle-Ranger.png",
+      "script_file": "Miya-Jungle-Ranger.zip",
+      "skin_name": "Jungle Ranger",
+      "splash_file": "Miya-Jungle-Ranger.png",
+      "tag_id": "special",
+      "tier": "Common",
+      "head_url": "/Heads/Miya-Jungle-Ranger.png"
+    },
+    {
+      "enabled": true,
+      "id": "miya-captain-thorns",
+      "portrait_file": "Miya-Captain-Thorns.png",
+      "script_file": "Miya-Captain-Thorns.zip",
+      "skin_name": "Captain Thorns",
+      "splash_file": "Miya-Captain-Thorns.png",
+      "tag_id": "starlight-star",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Miya-Captain-Thorns.png"
     },
     {
       "enabled": true,
@@ -75,7 +75,7 @@
       "skin_name": "Sweet Fantasy",
       "splash_file": "Miya-Sweet-Fantasy.png",
       "tag_id": "valentine",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Miya-Sweet-Fantasy.png"
     },
     {
@@ -86,19 +86,8 @@
       "skin_name": "Suzuhime",
       "splash_file": "Miya-Suzuhime.png",
       "tag_id": "special",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Miya-Suzuhime.png"
-    },
-    {
-      "enabled": true,
-      "id": "miya-jungle-ranger",
-      "portrait_file": "Miya-Jungle-Ranger.png",
-      "script_file": "Miya-Jungle-Ranger.zip",
-      "skin_name": "Jungle Ranger",
-      "splash_file": "Miya-Jungle-Ranger.png",
-      "tag_id": "special",
-      "tier": "common",
-      "head_url": "/Heads/Miya-Jungle-Ranger.png"
     },
     {
       "enabled": true,
@@ -108,30 +97,8 @@
       "skin_name": "Moon Priestess",
       "splash_file": "Miya-Moon-Priestess.png",
       "tag_id": "5th-anniversary",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Miya-Moon-Priestess.png"
-    },
-    {
-      "enabled": true,
-      "id": "miya-doom-catalyst",
-      "portrait_file": "Miya-Doom-Catalyst.png",
-      "script_file": "Miya-Doom-Catalyst.zip",
-      "skin_name": "Doom Catalyst",
-      "splash_file": "Miya-Doom-Catalyst.png",
-      "tag_id": "collector",
-      "tier": "exquisite",
-      "head_url": "/Heads/Miya-Doom-Catalyst.png"
-    },
-    {
-      "enabled": true,
-      "id": "miya-atomic-pop-miya",
-      "portrait_file": "Miya-Atomic-Pop-Miya.png",
-      "script_file": "Miya-Atomic-Pop-Miya.zip",
-      "skin_name": "Atomic Pop Miya",
-      "splash_file": "Miya-Atomic-Pop-Miya.png",
-      "tag_id": "atomic",
-      "tier": "deluxe",
-      "head_url": "/Heads/Miya-Atomic-Pop-Miya.png"
     },
     {
       "enabled": true,
@@ -141,8 +108,63 @@
       "skin_name": "Nightowl Huntress",
       "splash_file": "Miya-Nightowl-Huntress.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Miya-Nightowl-Huntress.png"
+    },
+    {
+      "enabled": true,
+      "id": "miya-nightowl-warden-painted-01",
+      "portrait_file": "Miya-Nightowl-Warden.png",
+      "script_file": "Miya-Nightowl-Warden.zip",
+      "skin_name": "Nightowl Warden",
+      "splash_file": "Miya - Nightowl Warden.jpg",
+      "tag_id": "painted",
+      "tier": "Painted",
+      "head_url": "/Heads/Miya-Nightowl-Warden.png"
+    },
+    {
+      "enabled": true,
+      "id": "miya-nightowl-sentinel-painted-02",
+      "portrait_file": "Miya-Nightowl-Sentinel.png",
+      "script_file": "Miya-Nightowl-Sentinel.zip",
+      "skin_name": "Nightowl Sentinel",
+      "splash_file": "Miya - Nightowl Sentinel.jpg",
+      "tag_id": "painted",
+      "tier": "Painted",
+      "head_url": "/Heads/Miya-Nightowl-Sentinel.png"
+    },
+    {
+      "enabled": true,
+      "id": "miya-atomic-pop-miya",
+      "portrait_file": "Miya-Atomic-Pop-Miya.png",
+      "script_file": "Miya-Atomic-Pop-Miya.zip",
+      "skin_name": "Atomic Pop Miya",
+      "splash_file": "Miya-Atomic-Pop-Miya.png",
+      "tag_id": "atomic",
+      "tier": "Deluxe",
+      "head_url": "/Heroes/Head/Miya.png"
+    },
+    {
+      "enabled": true,
+      "id": "miya-christmas-carnival",
+      "portrait_file": "Miya-Christmas-Carnival.png",
+      "script_file": "Miya-Christmas-Carnival.zip",
+      "skin_name": "Christmas Carnival",
+      "splash_file": "Miya-Christmas-Carnival.png",
+      "tag_id": "luckybox",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Miya-Christmas-Carnival.png"
+    },
+    {
+      "enabled": true,
+      "id": "miya-doom-catalyst",
+      "portrait_file": "Miya-Doom-Catalyst.png",
+      "script_file": "Miya-Doom-Catalyst.zip",
+      "skin_name": "Doom Catalyst",
+      "splash_file": "Miya-Doom-Catalyst.png",
+      "tag_id": "collector",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Miya-Doom-Catalyst.png"
     },
     {
       "enabled": true,
@@ -157,36 +179,14 @@
     },
     {
       "enabled": true,
-      "id": "miya-tranquil-bow-painted-01",
-      "portrait_file": "Miya-Tranquil-Bow.png",
-      "script_file": "Miya-Tranquil-Bow.zip",
-      "skin_name": "Tranquil Bow",
-      "splash_file": "Miya-Tranquil-Bow.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Miya.png"
-    },
-    {
-      "enabled": true,
-      "id": "miya-nightowl-warden-painted-01",
-      "portrait_file": "Miya-Nightowl-Warden.png",
-      "script_file": "Miya-Nightowl-Warden.zip",
-      "skin_name": "Nightowl Warden",
-      "splash_file": "Miya - Nightowl Warden.jpg",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heads/Miya-Nightowl-Warden.png"
-    },
-    {
-      "enabled": true,
-      "id": "miya-nightowl-sentinel-painted-02",
-      "portrait_file": "Miya-Nightowl-Sentinel.png",
-      "script_file": "Miya-Nightowl-Sentinel.zip",
-      "skin_name": "Nightowl Sentinel",
-      "splash_file": "Miya - Nightowl Sentinel.jpg",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heads/Miya-Nightowl-Sentinel.png"
+      "id": "miya-modena-butterfly",
+      "portrait_file": "Miya-Modena-Butterfly.png",
+      "script_file": "Miya-Modena-Butterfly.zip",
+      "skin_name": "Modena Butterfly",
+      "splash_file": "Miya-Modena-Butterfly.png",
+      "tag_id": "legend",
+      "tier": "Supreme",
+      "head_url": "/Heads/Miya-Modena-Butterfly.png"
     }
   ],
   "hero": {
@@ -199,5 +199,5 @@
   },
   "release_tag": "visual-miya",
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:22:03.996767Z"
+  "updated_at": "2026-12-08T11:58:22Z"
 }
