@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.03.172203",
+  "catalog_version": "2026.12.08.103909",
   "data": [
     {
       "enabled": true,
@@ -99,6 +99,17 @@
       "tag_id": "painted",
       "tier": "painted",
       "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
+    },
+    {
+      "tag_id": "avatar",
+      "script_file": "Kadita-Katara.zip",
+      "tier": "Deluxe",
+      "id": "kadita-katara",
+      "skin_name": "Katara",
+      "enabled": true,
+      "splash_file": "Kadita-Katara.png",
+      "portrait_file": "Kadita-Katara.png",
+      "head_url": "/Heroes/Head/Kadita.png"
     }
   ],
   "hero": {
@@ -112,5 +123,5 @@
   },
   "release_tag": "visual-kadita",
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:22:03.996767Z"
+  "updated_at": "2026-12-08T10:39:09Z"
 }
