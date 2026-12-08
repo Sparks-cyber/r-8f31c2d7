@@ -78,6 +78,13 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-Onimusha-Commander-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Onimusha-Commander-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Onimusha-Commander.png"
@@ -155,6 +162,13 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-Fierce-Dragon-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Fierce-Dragon-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Fierce-Dragon.png"
@@ -234,6 +248,13 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-Sea-Gladiator-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Sea-Gladiator-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Sea-Gladiator.png"
@@ -313,6 +334,13 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-Crimson-Warrior-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Crimson-Warrior-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Crimson-Warrior.png"
@@ -392,6 +420,13 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-General-Void-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-General-Void-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-General-Void.png"
@@ -464,6 +499,13 @@
             "restoration_protection_required": true
           },
           "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Star-Enforcer-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Star-Enforcer.png"
@@ -543,6 +585,13 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-Mecha-King-Perseus-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Mecha-King-Perseus-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
@@ -612,9 +661,36 @@
           "Splash_url": "Alpha-Galactic-Enforcer.png",
           "script": "Alpha-Revenant-of-Roses-Galactic-Enforcer-Painted-01.zip",
           "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Revenant-of-Roses-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+    },
+    {
+      "name": "Epic",
+      "Default_name": "Edict of the Sands",
+      "Splash_url": "Alpha-Edict-of-the-Sands.png",
+      "script": "Alpha-Edict-of-the-Sands-Backup.zip",
+      "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+      "head_url": "/Heroes/Head/Alpha.png",
+      "Tags": [
+        "Epic.png"
+      ],
+      "targets": [
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Edict-of-the-Sands-Nazar-Sentinel.zip",
+          "head_url": "/Heroes/Head/Alpha.png"
+        }
+      ]
     }
   ]
 }
