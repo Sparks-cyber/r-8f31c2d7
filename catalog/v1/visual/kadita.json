@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.08.105434",
+  "catalog_version": "2026.12.08.111437",
   "data": [
     {
       "enabled": true,
@@ -24,6 +24,17 @@
       "head_url": "/Heads/Kadita-Atlantean-Princess.png"
     },
     {
+      "skin_name": "Anthem of Tides",
+      "tier": "Common",
+      "portrait_file": "Kadita-Anthem-of-Tides.png",
+      "tag_id": "elite",
+      "enabled": true,
+      "splash_file": "Kadita-Anthem-of-Tides.png",
+      "id": "kadita-anthem-of-tides",
+      "script_file": "Kadita-Anthem-of-Tides.zip",
+      "head_url": "/Heads/Kadita-Anthem-of-Tides.png"
+    },
+    {
       "enabled": true,
       "id": "kadita-white-robin",
       "portrait_file": "Kadita-White-Robin.png",
@@ -33,39 +44,6 @@
       "tag_id": "special",
       "tier": "Exceptional",
       "head_url": "/Heads/Kadita-White-Robin.png"
-    },
-    {
-      "enabled": true,
-      "id": "kadita-hydromancer",
-      "portrait_file": "Kadita-Hydromancer.png",
-      "script_file": "Kadita-Hydromancer.zip",
-      "skin_name": "Hydromancer",
-      "splash_file": "Kadita-Hydromancer.png",
-      "tag_id": "mpl",
-      "tier": "Exceptional",
-      "head_url": "/Heads/Kadita-Hydromancer.png"
-    },
-    {
-      "enabled": true,
-      "id": "kadita-heart-of-the-sea",
-      "portrait_file": "Kadita-Heart-of-the-Sea.png",
-      "script_file": "Kadita-Heart-of-the-Sea.zip",
-      "skin_name": "Heart of the Sea",
-      "splash_file": "Kadita-Heart-of-the-Sea.png",
-      "tag_id": "create",
-      "tier": "deluxe",
-      "head_url": "/Heads/Kadita-Heart-of-the-Sea.png"
-    },
-    {
-      "enabled": true,
-      "id": "kadita-maiden-of-the-tide",
-      "portrait_file": "Kadita-Maiden-of-the-Tide.png",
-      "script_file": "Kadita-Maiden-of-the-Tide.zip",
-      "skin_name": "Maiden of the Tide",
-      "splash_file": "Kadita-Maiden-of-the-Tide.png",
-      "tag_id": "starlight-star",
-      "tier": "Exceptional",
-      "head_url": "/Heads/Kadita-Maiden-of-the-Tide.png"
     },
     {
       "enabled": true,
@@ -101,6 +79,28 @@
       "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
     },
     {
+      "enabled": true,
+      "id": "kadita-hydromancer",
+      "portrait_file": "Kadita-Hydromancer.png",
+      "script_file": "Kadita-Hydromancer.zip",
+      "skin_name": "Hydromancer",
+      "splash_file": "Kadita-Hydromancer.png",
+      "tag_id": "mpl",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Kadita-Hydromancer.png"
+    },
+    {
+      "enabled": true,
+      "id": "kadita-maiden-of-the-tide",
+      "portrait_file": "Kadita-Maiden-of-the-Tide.png",
+      "script_file": "Kadita-Maiden-of-the-Tide.zip",
+      "skin_name": "Maiden of the Tide",
+      "splash_file": "Kadita-Maiden-of-the-Tide.png",
+      "tag_id": "starlight-star",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Kadita-Maiden-of-the-Tide.png"
+    },
+    {
       "tag_id": "avatar",
       "script_file": "Kadita-Katara.zip",
       "tier": "Deluxe",
@@ -112,15 +112,15 @@
       "head_url": "/Heads/Kadita-Katara.png"
     },
     {
-      "skin_name": "Anthem of Tides",
-      "tier": "Common",
-      "portrait_file": "Kadita-Anthem-of-Tides.png",
-      "tag_id": "elite",
       "enabled": true,
-      "splash_file": "Kadita-Anthem-of-Tides.png",
-      "id": "kadita-anthem-of-tides",
-      "script_file": "Kadita-Anthem-of-Tides.zip",
-      "head_url": "/Heroes/Head/Kadita.png"
+      "id": "kadita-heart-of-the-sea",
+      "portrait_file": "Kadita-Heart-of-the-Sea.png",
+      "script_file": "Kadita-Heart-of-the-Sea.zip",
+      "skin_name": "Heart of the Sea",
+      "splash_file": "Kadita-Heart-of-the-Sea.png",
+      "tag_id": "create",
+      "tier": "deluxe",
+      "head_url": "/Heads/Kadita-Heart-of-the-Sea.png"
     }
   ],
   "hero": {
@@ -134,5 +134,5 @@
   },
   "release_tag": "visual-kadita",
   "schema_version": 1,
-  "updated_at": "2026-12-08T10:54:34Z"
+  "updated_at": "2026-12-08T11:14:37Z"
 }
