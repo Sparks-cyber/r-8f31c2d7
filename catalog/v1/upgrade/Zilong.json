@@ -14,11 +14,18 @@
       ],
       "targets": [
         {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Elite-Warrior-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Elite-Warrior-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Elite-Warrior-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
         },
         {
           "name": "Eastern Warrior",
@@ -28,32 +35,11 @@
           "head_url": "/Heads/Zilong-Eastern-Warrior.png"
         },
         {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Elite-Warrior-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Elite-Warrior-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
           "name": "Christmas Carnival",
           "Portrait_url": "Zilong-Christmas-Carnival.png",
           "Splash_url": "Zilong-Christmas-Carnival.png",
           "script": "Zilong-Elite-Warrior-Christmas-Carnival.zip",
           "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Elite-Warrior-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
         },
         {
           "name": "Summer Waves",
@@ -68,6 +54,13 @@
           "Splash_url": "Zilong-Storm-Rider.png",
           "script": "Zilong-Elite-Warrior-Storm-Rider.zip",
           "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Elite-Warrior-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
         },
         {
           "name": "Dragon of Prosperity",
@@ -89,9 +82,689 @@
           "Splash_url": "Zilong-Aang.png",
           "script": "Zilong-Elite-Warrior-Aang.zip",
           "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Elite-Warrior-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Elite-Warrior-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
         }
       ],
       "head_url": "/Heads/Zilong-Elite-Warrior.png"
+    },
+    {
+      "name": "Elite",
+      "Default_name": "Blazing Lancer",
+      "Splash_url": "Zilong-Blazing-Lancer.png",
+      "script": "Zilong-Blazing-Lancer-Backup.zip",
+      "Portrait_url": "Zilong-Blazing-Lancer.png",
+      "Tags": [
+        "Elite.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Blazing-Lancer-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Blazing-Lancer-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Blazing-Lancer-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Blazing-Lancer-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Blazing-Lancer-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Blazing-Lancer-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Blazing-Lancer-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Blazing-Lancer-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Blazing-Lancer-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Blazing-Lancer-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Blazing-Lancer-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Blazing-Lancer-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Blazing-Lancer-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Blazing-Lancer-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+    },
+    {
+      "name": "Special",
+      "Default_name": "Loyal Spear",
+      "Splash_url": "Zilong-Loyal-Spear.png",
+      "script": "Zilong-Loyal-Spear-Backup.zip",
+      "Portrait_url": "Zilong-Loyal-Spear.png",
+      "Tags": [
+        "Special.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Loyal-Spear-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Loyal-Spear-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Loyal-Spear-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Loyal-Spear-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Loyal-Spear-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Loyal-Spear-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Loyal-Spear-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Loyal-Spear-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Loyal-Spear-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Loyal-Spear-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Loyal-Spear-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Loyal-Spear-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Loyal-Spear-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Loyal-Spear-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Loyal-Spear.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Eastern Warrior",
+      "Splash_url": "Zilong-Eastern-Warrior.png",
+      "script": "Zilong-Eastern-Warrior-Backup.zip",
+      "Portrait_url": "Zilong-Eastern-Warrior.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Eastern-Warrior-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Eastern-Warrior-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Eastern-Warrior-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Eastern-Warrior-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Eastern-Warrior-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Eastern-Warrior-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Eastern-Warrior-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Eastern-Warrior-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Eastern-Warrior-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Eastern-Warrior-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Eastern-Warrior-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Eastern-Warrior-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Eastern-Warrior-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Eastern-Warrior-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+    },
+    {
+      "name": "Christmas",
+      "Default_name": "Christmas Carnival",
+      "Splash_url": "Zilong-Christmas-Carnival.png",
+      "script": "Zilong-Christmas-Carnival-Backup.zip",
+      "Portrait_url": "Zilong-Christmas-Carnival.png",
+      "Tags": [
+        "Christmas.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Christmas-Carnival-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Christmas-Carnival-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Christmas-Carnival-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Christmas-Carnival-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Christmas-Carnival-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Christmas-Carnival-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Christmas-Carnival-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Christmas-Carnival-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Christmas-Carnival-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Christmas-Carnival-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Christmas-Carnival-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Christmas-Carnival-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Christmas-Carnival-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Christmas-Carnival-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+    },
+    {
+      "name": "Summer",
+      "Default_name": "Summer Waves",
+      "Splash_url": "Zilong-Summer-Waves.png",
+      "script": "Zilong-Summer-Waves-Backup.zip",
+      "Portrait_url": "Zilong-Summer-Waves.png",
+      "Tags": [
+        "Summer.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Summer-Waves-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Summer-Waves-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Summer-Waves-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Summer-Waves-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Summer-Waves-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Summer-Waves-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Summer-Waves-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Summer-Waves-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Summer-Waves-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Summer-Waves-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Summer-Waves-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Summer-Waves-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Summer-Waves-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Summer-Waves-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Summer-Waves.png"
+    },
+    {
+      "name": "515",
+      "Default_name": "Storm Rider",
+      "Splash_url": "Zilong-Storm-Rider.png",
+      "script": "Zilong-Storm-Rider-Backup.zip",
+      "Portrait_url": "Zilong-Storm-Rider.png",
+      "Tags": [
+        "515.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Storm-Rider-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Storm-Rider-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Storm-Rider-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Storm-Rider-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Storm-Rider-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Storm-Rider-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Storm-Rider-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Storm-Rider-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Storm-Rider-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Storm-Rider-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Storm-Rider-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Storm-Rider-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Storm-Rider-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Storm-Rider-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Storm-Rider.png"
     },
     {
       "name": "Epic",
@@ -111,11 +784,18 @@
           "head_url": "/Heads/Zilong-Elite-Warrior.png"
         },
         {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Glorious-General-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Glorious-General-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Glorious-General-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
         },
         {
           "name": "Blazing Lancer",
@@ -125,11 +805,18 @@
           "head_url": "/Heads/Zilong-Blazing-Lancer.png"
         },
         {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Glorious-General-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Glorious-General-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Glorious-General-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
         },
         {
           "name": "Christmas Carnival",
@@ -137,13 +824,6 @@
           "Splash_url": "Zilong-Christmas-Carnival.png",
           "script": "Zilong-Glorious-General-Christmas-Carnival.zip",
           "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Glorious-General-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
         },
         {
           "name": "Summer Waves",
@@ -179,745 +859,32 @@
           "Splash_url": "Zilong-Aang.png",
           "script": "Zilong-Glorious-General-Aang.zip",
           "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Glorious-General-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Glorious-General-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
         }
       ],
       "head_url": "/Heads/Zilong-Glorious-General.png"
     },
     {
-      "name": "Starlight",
-      "Default_name": "Eastern Warrior",
-      "Splash_url": "Zilong-Eastern-Warrior.png",
-      "script": "Zilong-Eastern-Warrior-Backup.zip",
-      "Portrait_url": "Zilong-Eastern-Warrior.png",
-      "Tags": [
-        "Starlight Star.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Eastern-Warrior-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Eastern-Warrior-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Eastern-Warrior-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Eastern-Warrior-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Eastern-Warrior-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Eastern-Warrior-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Eastern-Warrior-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Eastern-Warrior-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Eastern-Warrior-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Eastern-Warrior-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Eastern-Warrior-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-    },
-    {
-      "name": "Elite",
-      "Default_name": "Blazing Lancer",
-      "Splash_url": "Zilong-Blazing-Lancer.png",
-      "script": "Zilong-Blazing-Lancer-Backup.zip",
-      "Portrait_url": "Zilong-Blazing-Lancer.png",
-      "Tags": [
-        "Elite.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Blazing-Lancer-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Blazing-Lancer-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Blazing-Lancer-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Blazing-Lancer-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Blazing-Lancer-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Blazing-Lancer-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Blazing-Lancer-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Blazing-Lancer-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Blazing-Lancer-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Blazing-Lancer-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Blazing-Lancer-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-    },
-    {
-      "name": "Special",
-      "Default_name": "Changbanpo Commander",
-      "Splash_url": "Zilong-Changbanpo-Commander.png",
-      "script": "Zilong-Changbanpo-Commander-Backup.zip",
-      "Portrait_url": "Zilong-Changbanpo-Commander.png",
-      "Tags": [
-        "Special.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Changbanpo-Commander-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Changbanpo-Commander-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Changbanpo-Commander-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Changbanpo-Commander-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Changbanpo-Commander-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Changbanpo-Commander-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Changbanpo-Commander-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Changbanpo-Commander-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Changbanpo-Commander-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Changbanpo-Commander-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Changbanpo-Commander-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-    },
-    {
-      "name": "Epic",
-      "Default_name": "Christmas Carnival",
-      "Splash_url": "Zilong-Christmas-Carnival.png",
-      "script": "Zilong-Christmas-Carnival-Backup.zip",
-      "Portrait_url": "Zilong-Christmas-Carnival.png",
-      "Tags": [
-        "Epic.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Christmas-Carnival-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Christmas-Carnival-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Christmas-Carnival-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Christmas-Carnival-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Christmas-Carnival-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Christmas-Carnival-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Christmas-Carnival-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Christmas-Carnival-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Christmas-Carnival-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Christmas-Carnival-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Christmas-Carnival-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-    },
-    {
-      "name": "Special",
-      "Default_name": "Loyal Spear",
-      "Splash_url": "Zilong-Loyal-Spear.png",
-      "script": "Zilong-Loyal-Spear-Backup.zip",
-      "Portrait_url": "Zilong-Loyal-Spear.png",
-      "Tags": [
-        "Special.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Loyal-Spear-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Loyal-Spear-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Loyal-Spear-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Loyal-Spear-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Loyal-Spear-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Loyal-Spear-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Loyal-Spear-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Loyal-Spear-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Loyal-Spear-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Loyal-Spear-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Loyal-Spear-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Loyal-Spear.png"
-    },
-    {
-      "name": "Epic",
-      "Default_name": "Summer Waves",
-      "Splash_url": "Zilong-Summer-Waves.png",
-      "script": "Zilong-Summer-Waves-Backup.zip",
-      "Portrait_url": "Zilong-Summer-Waves.png",
-      "Tags": [
-        "Epic.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Summer-Waves-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Summer-Waves-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Summer-Waves-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Summer-Waves-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Summer-Waves-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Summer-Waves-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Summer-Waves-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Summer-Waves-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Summer-Waves-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Summer-Waves-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Summer-Waves-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Summer-Waves.png"
-    },
-    {
-      "name": "Special",
-      "Default_name": "Empyrean Paladin",
-      "Splash_url": "Zilong-Empyrean-Paladin.png",
-      "script": "Zilong-Empyrean-Paladin-Backup.zip",
-      "Portrait_url": "Zilong-Empyrean-Paladin.png",
-      "Tags": [
-        "Special.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Empyrean-Paladin-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Empyrean-Paladin-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Empyrean-Paladin-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Empyrean-Paladin-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Empyrean-Paladin-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Empyrean-Paladin-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Empyrean-Paladin-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Empyrean-Paladin-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Storm Rider",
-          "Portrait_url": "Zilong-Storm-Rider.png",
-          "Splash_url": "Zilong-Storm-Rider.png",
-          "script": "Zilong-Empyrean-Paladin-Storm-Rider.zip",
-          "head_url": "/Heads/Zilong-Storm-Rider.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Empyrean-Paladin-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Empyrean-Paladin-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Empyrean-Paladin-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
-    },
-    {
-      "name": "Epic",
-      "Default_name": "Storm Rider",
-      "Splash_url": "Zilong-Storm-Rider.png",
-      "script": "Zilong-Storm-Rider-Backup.zip",
-      "Portrait_url": "Zilong-Storm-Rider.png",
-      "Tags": [
-        "Epic.png"
-      ],
-      "targets": [
-        {
-          "name": "Elite Warrior",
-          "Portrait_url": "Zilong-Elite-Warrior.png",
-          "Splash_url": "Zilong-Elite-Warrior.png",
-          "script": "Zilong-Storm-Rider-Elite-Warrior.zip",
-          "head_url": "/Heads/Zilong-Elite-Warrior.png"
-        },
-        {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Storm-Rider-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
-        },
-        {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Storm-Rider-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
-        },
-        {
-          "name": "Blazing Lancer",
-          "Portrait_url": "Zilong-Blazing-Lancer.png",
-          "Splash_url": "Zilong-Blazing-Lancer.png",
-          "script": "Zilong-Storm-Rider-Blazing-Lancer.zip",
-          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
-        },
-        {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Storm-Rider-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Zilong-Christmas-Carnival.png",
-          "Splash_url": "Zilong-Christmas-Carnival.png",
-          "script": "Zilong-Storm-Rider-Christmas-Carnival.zip",
-          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Storm-Rider-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
-        },
-        {
-          "name": "Summer Waves",
-          "Portrait_url": "Zilong-Summer-Waves.png",
-          "Splash_url": "Zilong-Summer-Waves.png",
-          "script": "Zilong-Storm-Rider-Summer-Waves.zip",
-          "head_url": "/Heads/Zilong-Summer-Waves.png"
-        },
-        {
-          "name": "Dragon of Prosperity",
-          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
-          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
-          "script": "Zilong-Storm-Rider-Dragon-of-Prosperity.zip",
-          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
-        },
-        {
-          "name": "Ascendant of Flame",
-          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
-          "Splash_url": "Zilong-Ascendant-of-Flame.png",
-          "script": "Zilong-Storm-Rider-Ascendant-of-Flame.zip",
-          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
-        },
-        {
-          "name": "Aang",
-          "Portrait_url": "Zilong-Aang.png",
-          "Splash_url": "Zilong-Aang.png",
-          "script": "Zilong-Storm-Rider-Aang.zip",
-          "head_url": "/Heads/Zilong-Aang.png"
-        }
-      ],
-      "head_url": "/Heads/Zilong-Storm-Rider.png"
-    },
-    {
-      "name": "Elite",
+      "name": "Lunar Festival",
       "Default_name": "Dragon of Prosperity",
       "Splash_url": "Zilong-Dragon-of-Prosperity.png",
       "script": "Zilong-Dragon-of-Prosperity-Backup.zip",
       "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
       "Tags": [
-        "Elite.png"
+        "Lunar Fest.png"
       ],
       "targets": [
         {
@@ -928,18 +895,18 @@
           "head_url": "/Heads/Zilong-Elite-Warrior.png"
         },
         {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Dragon-of-Prosperity-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Dragon-of-Prosperity-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
         },
         {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Dragon-of-Prosperity-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Dragon-of-Prosperity-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
         },
         {
           "name": "Blazing Lancer",
@@ -949,11 +916,18 @@
           "head_url": "/Heads/Zilong-Blazing-Lancer.png"
         },
         {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Dragon-of-Prosperity-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Dragon-of-Prosperity-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Dragon-of-Prosperity-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
         },
         {
           "name": "Christmas Carnival",
@@ -961,13 +935,6 @@
           "Splash_url": "Zilong-Christmas-Carnival.png",
           "script": "Zilong-Dragon-of-Prosperity-Christmas-Carnival.zip",
           "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Dragon-of-Prosperity-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
         },
         {
           "name": "Summer Waves",
@@ -984,6 +951,13 @@
           "head_url": "/Heads/Zilong-Storm-Rider.png"
         },
         {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Dragon-of-Prosperity-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
           "name": "Ascendant of Flame",
           "Portrait_url": "Zilong-Ascendant-of-Flame.png",
           "Splash_url": "Zilong-Ascendant-of-Flame.png",
@@ -996,6 +970,20 @@
           "Splash_url": "Zilong-Aang.png",
           "script": "Zilong-Dragon-of-Prosperity-Aang.zip",
           "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Dragon-of-Prosperity-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Dragon-of-Prosperity-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
         }
       ],
       "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
@@ -1018,18 +1006,18 @@
           "head_url": "/Heads/Zilong-Elite-Warrior.png"
         },
         {
-          "name": "Glorious General",
-          "Portrait_url": "Zilong-Glorious-General.png",
-          "Splash_url": "Zilong-Glorious-General.png",
-          "script": "Zilong-Ascendant-of-Flame-Glorious-General.zip",
-          "head_url": "/Heads/Zilong-Glorious-General.png"
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Ascendant-of-Flame-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
         },
         {
-          "name": "Eastern Warrior",
-          "Portrait_url": "Zilong-Eastern-Warrior.png",
-          "Splash_url": "Zilong-Eastern-Warrior.png",
-          "script": "Zilong-Ascendant-of-Flame-Eastern-Warrior.zip",
-          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Ascendant-of-Flame-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
         },
         {
           "name": "Blazing Lancer",
@@ -1039,11 +1027,18 @@
           "head_url": "/Heads/Zilong-Blazing-Lancer.png"
         },
         {
-          "name": "Changbanpo Commander",
-          "Portrait_url": "Zilong-Changbanpo-Commander.png",
-          "Splash_url": "Zilong-Changbanpo-Commander.png",
-          "script": "Zilong-Ascendant-of-Flame-Changbanpo-Commander.zip",
-          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Ascendant-of-Flame-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Ascendant-of-Flame-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
         },
         {
           "name": "Christmas Carnival",
@@ -1051,13 +1046,6 @@
           "Splash_url": "Zilong-Christmas-Carnival.png",
           "script": "Zilong-Ascendant-of-Flame-Christmas-Carnival.zip",
           "head_url": "/Heads/Zilong-Christmas-Carnival.png"
-        },
-        {
-          "name": "Loyal Spear",
-          "Portrait_url": "Zilong-Loyal-Spear.png",
-          "Splash_url": "Zilong-Loyal-Spear.png",
-          "script": "Zilong-Ascendant-of-Flame-Loyal-Spear.zip",
-          "head_url": "/Heads/Zilong-Loyal-Spear.png"
         },
         {
           "name": "Summer Waves",
@@ -1074,6 +1062,13 @@
           "head_url": "/Heads/Zilong-Storm-Rider.png"
         },
         {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Ascendant-of-Flame-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
           "name": "Dragon of Prosperity",
           "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
           "Splash_url": "Zilong-Dragon-of-Prosperity.png",
@@ -1086,9 +1081,356 @@
           "Splash_url": "Zilong-Aang.png",
           "script": "Zilong-Ascendant-of-Flame-Aang.zip",
           "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Ascendant-of-Flame-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Ascendant-of-Flame-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
         }
       ],
       "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+    },
+    {
+      "name": "Avatar",
+      "Default_name": "Aang",
+      "Splash_url": "Zilong-Aang.png",
+      "script": "Zilong-Aang-Backup.zip",
+      "Portrait_url": "Zilong-Aang.png",
+      "head_url": "/Heads/Zilong-Aang.png",
+      "Tags": [
+        "Avatar.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Aang-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Aang-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Aang-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Aang-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Aang-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Aang-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Aang-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Aang-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Aang-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Aang-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Aang-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Aang-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Aang-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Aang-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ]
+    },
+    {
+      "name": "Luckybox",
+      "Default_name": "Changbanpo Commander",
+      "Splash_url": "Zilong-Changbanpo-Commander.png",
+      "script": "Zilong-Changbanpo-Commander-Backup.zip",
+      "Portrait_url": "Zilong-Changbanpo-Commander.png",
+      "Tags": [
+        "Luckybox.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Changbanpo-Commander-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Changbanpo-Commander-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Changbanpo-Commander-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Changbanpo-Commander-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Changbanpo-Commander-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Changbanpo-Commander-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Changbanpo-Commander-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Changbanpo-Commander-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Changbanpo-Commander-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Changbanpo-Commander-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Changbanpo-Commander-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Changbanpo-Commander-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Changbanpo-Commander-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Empyrean Paladin",
+          "Portrait_url": "Zilong-Empyrean-Paladin.png",
+          "Splash_url": "Zilong-Empyrean-Paladin.png",
+          "script": "Zilong-Changbanpo-Commander-Empyrean-Paladin.zip",
+          "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+    },
+    {
+      "name": "Collector",
+      "Default_name": "Empyrean Paladin",
+      "Splash_url": "Zilong-Empyrean-Paladin.png",
+      "script": "Zilong-Empyrean-Paladin-Backup.zip",
+      "Portrait_url": "Zilong-Empyrean-Paladin.png",
+      "Tags": [
+        "Collector.png"
+      ],
+      "targets": [
+        {
+          "name": "Elite Warrior",
+          "Portrait_url": "Zilong-Elite-Warrior.png",
+          "Splash_url": "Zilong-Elite-Warrior.png",
+          "script": "Zilong-Empyrean-Paladin-Elite-Warrior.zip",
+          "head_url": "/Heads/Zilong-Elite-Warrior.png"
+        },
+        {
+          "name": "Argenta Warrior",
+          "Portrait_url": "Zilong-Argenta-Warrior.png",
+          "Splash_url": "Zilong-Argenta-Warrior.png",
+          "script": "Zilong-Empyrean-Paladin-Argenta-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Dragon Warrior",
+          "Portrait_url": "Zilong-Dragon-Warrior.png",
+          "Splash_url": "Zilong-Dragon-Warrior.png",
+          "script": "Zilong-Empyrean-Paladin-Dragon-Warrior.zip",
+          "head_url": "/Heroes/Head/Zilong.png"
+        },
+        {
+          "name": "Blazing Lancer",
+          "Portrait_url": "Zilong-Blazing-Lancer.png",
+          "Splash_url": "Zilong-Blazing-Lancer.png",
+          "script": "Zilong-Empyrean-Paladin-Blazing-Lancer.zip",
+          "head_url": "/Heads/Zilong-Blazing-Lancer.png"
+        },
+        {
+          "name": "Loyal Spear",
+          "Portrait_url": "Zilong-Loyal-Spear.png",
+          "Splash_url": "Zilong-Loyal-Spear.png",
+          "script": "Zilong-Empyrean-Paladin-Loyal-Spear.zip",
+          "head_url": "/Heads/Zilong-Loyal-Spear.png"
+        },
+        {
+          "name": "Eastern Warrior",
+          "Portrait_url": "Zilong-Eastern-Warrior.png",
+          "Splash_url": "Zilong-Eastern-Warrior.png",
+          "script": "Zilong-Empyrean-Paladin-Eastern-Warrior.zip",
+          "head_url": "/Heads/Zilong-Eastern-Warrior.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Zilong-Christmas-Carnival.png",
+          "Splash_url": "Zilong-Christmas-Carnival.png",
+          "script": "Zilong-Empyrean-Paladin-Christmas-Carnival.zip",
+          "head_url": "/Heads/Zilong-Christmas-Carnival.png"
+        },
+        {
+          "name": "Summer Waves",
+          "Portrait_url": "Zilong-Summer-Waves.png",
+          "Splash_url": "Zilong-Summer-Waves.png",
+          "script": "Zilong-Empyrean-Paladin-Summer-Waves.zip",
+          "head_url": "/Heads/Zilong-Summer-Waves.png"
+        },
+        {
+          "name": "Storm Rider",
+          "Portrait_url": "Zilong-Storm-Rider.png",
+          "Splash_url": "Zilong-Storm-Rider.png",
+          "script": "Zilong-Empyrean-Paladin-Storm-Rider.zip",
+          "head_url": "/Heads/Zilong-Storm-Rider.png"
+        },
+        {
+          "name": "Glorious General",
+          "Portrait_url": "Zilong-Glorious-General.png",
+          "Splash_url": "Zilong-Glorious-General.png",
+          "script": "Zilong-Empyrean-Paladin-Glorious-General.zip",
+          "head_url": "/Heads/Zilong-Glorious-General.png"
+        },
+        {
+          "name": "Dragon of Prosperity",
+          "Portrait_url": "Zilong-Dragon-of-Prosperity.png",
+          "Splash_url": "Zilong-Dragon-of-Prosperity.png",
+          "script": "Zilong-Empyrean-Paladin-Dragon-of-Prosperity.zip",
+          "head_url": "/Heads/Zilong-Dragon-of-Prosperity.png"
+        },
+        {
+          "name": "Ascendant of Flame",
+          "Portrait_url": "Zilong-Ascendant-of-Flame.png",
+          "Splash_url": "Zilong-Ascendant-of-Flame.png",
+          "script": "Zilong-Empyrean-Paladin-Ascendant-of-Flame.zip",
+          "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
+        },
+        {
+          "name": "Aang",
+          "Portrait_url": "Zilong-Aang.png",
+          "Splash_url": "Zilong-Aang.png",
+          "script": "Zilong-Empyrean-Paladin-Aang.zip",
+          "head_url": "/Heads/Zilong-Aang.png"
+        },
+        {
+          "name": "Changbanpo Commander",
+          "Portrait_url": "Zilong-Changbanpo-Commander.png",
+          "Splash_url": "Zilong-Changbanpo-Commander.png",
+          "script": "Zilong-Empyrean-Paladin-Changbanpo-Commander.zip",
+          "head_url": "/Heads/Zilong-Changbanpo-Commander.png"
+        }
+      ],
+      "head_url": "/Heads/Zilong-Empyrean-Paladin.png"
     }
   ]
 }
