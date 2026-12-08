@@ -19,11 +19,11 @@
           "head_url": "/Heads/Alucard-Fiery-Inferno.png"
         },
         {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Lone-Hero-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Lone-Hero-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
         },
         {
           "name": "Viscount",
@@ -40,11 +40,11 @@
           "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
         },
         {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Lone-Hero-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Lone-Hero-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
         },
         {
           "name": "Lightborn - Striker",
@@ -54,6 +54,13 @@
           "head_url": "/Heads/Alucard-Lightborn-Striker.png"
         },
         {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Lone-Hero-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
           "name": "Obi-Wan Kenobi",
           "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
           "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
@@ -61,11 +68,11 @@
           "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
         },
         {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Lone-Hero-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Lone-Hero-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         }
       ],
       "head_url": "/Heads/Alucard-Lone-Hero.png"
@@ -81,11 +88,18 @@
       ],
       "targets": [
         {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Fiery-Inferno-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Fiery-Inferno-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Fiery-Inferno-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
         },
         {
           "name": "Viscount",
@@ -102,11 +116,11 @@
           "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
         },
         {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Fiery-Inferno-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Fiery-Inferno-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
         },
         {
           "name": "Lightborn - Striker",
@@ -116,6 +130,13 @@
           "head_url": "/Heads/Alucard-Lightborn-Striker.png"
         },
         {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Fiery-Inferno-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
           "name": "Obi-Wan Kenobi",
           "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
           "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
@@ -123,262 +144,14 @@
           "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
         },
         {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Fiery-Inferno-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Fiery-Inferno-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         }
       ],
       "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-    },
-    {
-      "name": "Luckybox",
-      "Default_name": "Child of the Fall",
-      "Splash_url": "Alucard-Child-of-the-Fall.png",
-      "script": "Alucard-Child-of-the-Fall-Backup.zip",
-      "Portrait_url": "Alucard-Child-of-the-Fall.png",
-      "Tags": [
-        "Luckybox.png"
-      ],
-      "targets": [
-        {
-          "name": "Fiery Inferno",
-          "Portrait_url": "Alucard-Fiery-Inferno.png",
-          "Splash_url": "Alucard-Fiery-Inferno.png",
-          "script": "Alucard-Child-of-the-Fall-Fiery-Inferno.zip",
-          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-        },
-        {
-          "name": "Viscount",
-          "Portrait_url": "Alucard-Viscount.png",
-          "Splash_url": "Alucard-Viscount.png",
-          "script": "Alucard-Child-of-the-Fall-Viscount.zip",
-          "head_url": "/Heads/Alucard-Viscount.png"
-        },
-        {
-          "name": "Romantic Fantasy",
-          "Portrait_url": "Alucard-Romantic-Fantasy.png",
-          "Splash_url": "Alucard-Romantic-Fantasy.png",
-          "script": "Alucard-Child-of-the-Fall-Romantic-Fantasy.zip",
-          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
-        },
-        {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Child-of-the-Fall-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
-        },
-        {
-          "name": "Lightborn - Striker",
-          "Portrait_url": "Alucard-Lightborn-Striker.png",
-          "Splash_url": "Alucard-Lightborn-Striker.png",
-          "script": "Alucard-Child-of-the-Fall-Lightborn-Striker.zip",
-          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
-        },
-        {
-          "name": "Obi-Wan Kenobi",
-          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
-          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
-          "script": "Alucard-Child-of-the-Fall-Obi-Wan-Kenobi.zip",
-          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
-        },
-        {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Child-of-the-Fall-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
-        }
-      ],
-      "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
-    },
-    {
-      "name": "Starlight",
-      "Default_name": "Viscount",
-      "Splash_url": "Alucard-Viscount.png",
-      "script": "Alucard-Viscount-Backup.zip",
-      "Portrait_url": "Alucard-Viscount.png",
-      "Tags": [
-        "Starlight Star.png"
-      ],
-      "targets": [
-        {
-          "name": "Fiery Inferno",
-          "Portrait_url": "Alucard-Fiery-Inferno.png",
-          "Splash_url": "Alucard-Fiery-Inferno.png",
-          "script": "Alucard-Viscount-Fiery-Inferno.zip",
-          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-        },
-        {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Viscount-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
-        },
-        {
-          "name": "Romantic Fantasy",
-          "Portrait_url": "Alucard-Romantic-Fantasy.png",
-          "Splash_url": "Alucard-Romantic-Fantasy.png",
-          "script": "Alucard-Viscount-Romantic-Fantasy.zip",
-          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
-        },
-        {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Viscount-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
-        },
-        {
-          "name": "Lightborn - Striker",
-          "Portrait_url": "Alucard-Lightborn-Striker.png",
-          "Splash_url": "Alucard-Lightborn-Striker.png",
-          "script": "Alucard-Viscount-Lightborn-Striker.zip",
-          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
-        },
-        {
-          "name": "Obi-Wan Kenobi",
-          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
-          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
-          "script": "Alucard-Viscount-Obi-Wan-Kenobi.zip",
-          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
-        },
-        {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Viscount-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
-        }
-      ],
-      "head_url": "/Heads/Alucard-Viscount.png"
-    },
-    {
-      "name": "Valentine",
-      "Default_name": "Romantic Fantasy",
-      "Splash_url": "Alucard-Romantic-Fantasy.png",
-      "script": "Alucard-Romantic-Fantasy-Backup.zip",
-      "Portrait_url": "Alucard-Romantic-Fantasy.png",
-      "Tags": [
-        "Valentine.png"
-      ],
-      "targets": [
-        {
-          "name": "Fiery Inferno",
-          "Portrait_url": "Alucard-Fiery-Inferno.png",
-          "Splash_url": "Alucard-Fiery-Inferno.png",
-          "script": "Alucard-Romantic-Fantasy-Fiery-Inferno.zip",
-          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-        },
-        {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Romantic-Fantasy-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
-        },
-        {
-          "name": "Viscount",
-          "Portrait_url": "Alucard-Viscount.png",
-          "Splash_url": "Alucard-Viscount.png",
-          "script": "Alucard-Romantic-Fantasy-Viscount.zip",
-          "head_url": "/Heads/Alucard-Viscount.png"
-        },
-        {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Romantic-Fantasy-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
-        },
-        {
-          "name": "Lightborn - Striker",
-          "Portrait_url": "Alucard-Lightborn-Striker.png",
-          "Splash_url": "Alucard-Lightborn-Striker.png",
-          "script": "Alucard-Romantic-Fantasy-Lightborn-Striker.zip",
-          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
-        },
-        {
-          "name": "Obi-Wan Kenobi",
-          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
-          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
-          "script": "Alucard-Romantic-Fantasy-Obi-Wan-Kenobi.zip",
-          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
-        },
-        {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Romantic-Fantasy-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
-        }
-      ],
-      "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
-    },
-    {
-      "name": "Legend",
-      "Default_name": "Obsidian Blade",
-      "Splash_url": "Alucard-Obsidian-Blade.png",
-      "script": "Alucard-Obsidian-Blade-Backup.zip",
-      "Portrait_url": "Alucard-Obsidian-Blade.png",
-      "Tags": [
-        "Legend.png"
-      ],
-      "targets": [
-        {
-          "name": "Fiery Inferno",
-          "Portrait_url": "Alucard-Fiery-Inferno.png",
-          "Splash_url": "Alucard-Fiery-Inferno.png",
-          "script": "Alucard-Obsidian-Blade-Fiery-Inferno.zip",
-          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-        },
-        {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Obsidian-Blade-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
-        },
-        {
-          "name": "Viscount",
-          "Portrait_url": "Alucard-Viscount.png",
-          "Splash_url": "Alucard-Viscount.png",
-          "script": "Alucard-Obsidian-Blade-Viscount.zip",
-          "head_url": "/Heads/Alucard-Viscount.png"
-        },
-        {
-          "name": "Romantic Fantasy",
-          "Portrait_url": "Alucard-Romantic-Fantasy.png",
-          "Splash_url": "Alucard-Romantic-Fantasy.png",
-          "script": "Alucard-Obsidian-Blade-Romantic-Fantasy.zip",
-          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
-        },
-        {
-          "name": "Lightborn - Striker",
-          "Portrait_url": "Alucard-Lightborn-Striker.png",
-          "Splash_url": "Alucard-Lightborn-Striker.png",
-          "script": "Alucard-Obsidian-Blade-Lightborn-Striker.zip",
-          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
-        },
-        {
-          "name": "Obi-Wan Kenobi",
-          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
-          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
-          "script": "Alucard-Obsidian-Blade-Obi-Wan-Kenobi.zip",
-          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
-        },
-        {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Obsidian-Blade-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
-        }
-      ],
-      "head_url": "/Heads/Alucard-Obsidian-Blade.png"
     },
     {
       "name": "Basic",
@@ -389,18 +162,18 @@
       "Tags": null,
       "targets": [
         {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Empire-Agent-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
           "name": "Fiery Inferno",
           "Portrait_url": "Alucard-Fiery-Inferno.png",
           "Splash_url": "Alucard-Fiery-Inferno.png",
           "script": "Alucard-Empire-Agent-Fiery-Inferno.zip",
           "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-        },
-        {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Empire-Agent-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
         },
         {
           "name": "Viscount",
@@ -417,11 +190,11 @@
           "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
         },
         {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Empire-Agent-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Empire-Agent-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
         },
         {
           "name": "Lightborn - Striker",
@@ -431,6 +204,13 @@
           "head_url": "/Heads/Alucard-Lightborn-Striker.png"
         },
         {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Empire-Agent-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
           "name": "Obi-Wan Kenobi",
           "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
           "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
@@ -438,138 +218,166 @@
           "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
         },
         {
-          "name": "Demon's Bane",
-          "Portrait_url": "Alucard-Demon-s-Bane.png",
-          "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Empire-Agent-Demon-s-Bane.zip",
-          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Empire-Agent-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         }
       ],
       "head_url": "/Heads/Alucard-Empire-Agent.png"
     },
     {
-      "name": "Lightborn",
-      "Default_name": "Lightborn - Striker",
-      "Splash_url": "Alucard-Lightborn-Striker.png",
-      "script": "Alucard-Lightborn-Striker-Backup.zip",
-      "Portrait_url": "Alucard-Lightborn-Striker.png",
+      "name": "Starlight",
+      "Default_name": "Viscount",
+      "Splash_url": "Alucard-Viscount.png",
+      "script": "Alucard-Viscount-Backup.zip",
+      "Portrait_url": "Alucard-Viscount.png",
       "Tags": [
-        "Lightborn.png"
+        "Starlight Star.png"
       ],
       "targets": [
+        {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Viscount-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
         {
           "name": "Fiery Inferno",
           "Portrait_url": "Alucard-Fiery-Inferno.png",
           "Splash_url": "Alucard-Fiery-Inferno.png",
-          "script": "Alucard-Lightborn-Striker-Fiery-Inferno.zip",
+          "script": "Alucard-Viscount-Fiery-Inferno.zip",
           "head_url": "/Heads/Alucard-Fiery-Inferno.png"
         },
         {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Lightborn-Striker-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
-        },
-        {
-          "name": "Viscount",
-          "Portrait_url": "Alucard-Viscount.png",
-          "Splash_url": "Alucard-Viscount.png",
-          "script": "Alucard-Lightborn-Striker-Viscount.zip",
-          "head_url": "/Heads/Alucard-Viscount.png"
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Viscount-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
         },
         {
           "name": "Romantic Fantasy",
           "Portrait_url": "Alucard-Romantic-Fantasy.png",
           "Splash_url": "Alucard-Romantic-Fantasy.png",
-          "script": "Alucard-Lightborn-Striker-Romantic-Fantasy.zip",
+          "script": "Alucard-Viscount-Romantic-Fantasy.zip",
           "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
-        },
-        {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Lightborn-Striker-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
-        },
-        {
-          "name": "Obi-Wan Kenobi",
-          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
-          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
-          "script": "Alucard-Lightborn-Striker-Obi-Wan-Kenobi.zip",
-          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
         },
         {
           "name": "Demon's Bane",
           "Portrait_url": "Alucard-Demon-s-Bane.png",
           "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Lightborn-Striker-Demon-s-Bane.zip",
+          "script": "Alucard-Viscount-Demon-s-Bane.zip",
           "head_url": "/Heads/Alucard-Demon-s-Bane.png"
-        }
-      ],
-      "head_url": "/Heads/Alucard-Lightborn-Striker.png"
-    },
-    {
-      "name": "Star Wars",
-      "Default_name": "Obi-Wan Kenobi",
-      "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
-      "script": "Alucard-Obi-Wan-Kenobi-Backup.zip",
-      "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
-      "Tags": [
-        "Star Wars.png"
-      ],
-      "targets": [
-        {
-          "name": "Fiery Inferno",
-          "Portrait_url": "Alucard-Fiery-Inferno.png",
-          "Splash_url": "Alucard-Fiery-Inferno.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Fiery-Inferno.zip",
-          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
-        },
-        {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
-        },
-        {
-          "name": "Viscount",
-          "Portrait_url": "Alucard-Viscount.png",
-          "Splash_url": "Alucard-Viscount.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Viscount.zip",
-          "head_url": "/Heads/Alucard-Viscount.png"
-        },
-        {
-          "name": "Romantic Fantasy",
-          "Portrait_url": "Alucard-Romantic-Fantasy.png",
-          "Splash_url": "Alucard-Romantic-Fantasy.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Romantic-Fantasy.zip",
-          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
-        },
-        {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         },
         {
           "name": "Lightborn - Striker",
           "Portrait_url": "Alucard-Lightborn-Striker.png",
           "Splash_url": "Alucard-Lightborn-Striker.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Lightborn-Striker.zip",
+          "script": "Alucard-Viscount-Lightborn-Striker.zip",
           "head_url": "/Heads/Alucard-Lightborn-Striker.png"
+        },
+        {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Viscount-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
+          "name": "Obi-Wan Kenobi",
+          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
+          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
+          "script": "Alucard-Viscount-Obi-Wan-Kenobi.zip",
+          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+        },
+        {
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Viscount-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+        }
+      ],
+      "head_url": "/Heads/Alucard-Viscount.png"
+    },
+    {
+      "name": "Valentine",
+      "Default_name": "Romantic Fantasy",
+      "Splash_url": "Alucard-Romantic-Fantasy.png",
+      "script": "Alucard-Romantic-Fantasy-Backup.zip",
+      "Portrait_url": "Alucard-Romantic-Fantasy.png",
+      "Tags": [
+        "Valentine.png"
+      ],
+      "targets": [
+        {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Romantic-Fantasy-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
+          "name": "Fiery Inferno",
+          "Portrait_url": "Alucard-Fiery-Inferno.png",
+          "Splash_url": "Alucard-Fiery-Inferno.png",
+          "script": "Alucard-Romantic-Fantasy-Fiery-Inferno.zip",
+          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
+        },
+        {
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Romantic-Fantasy-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
+        },
+        {
+          "name": "Viscount",
+          "Portrait_url": "Alucard-Viscount.png",
+          "Splash_url": "Alucard-Viscount.png",
+          "script": "Alucard-Romantic-Fantasy-Viscount.zip",
+          "head_url": "/Heads/Alucard-Viscount.png"
         },
         {
           "name": "Demon's Bane",
           "Portrait_url": "Alucard-Demon-s-Bane.png",
           "Splash_url": "Alucard-Demon-s-Bane.png",
-          "script": "Alucard-Obi-Wan-Kenobi-Demon-s-Bane.zip",
+          "script": "Alucard-Romantic-Fantasy-Demon-s-Bane.zip",
           "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+        },
+        {
+          "name": "Lightborn - Striker",
+          "Portrait_url": "Alucard-Lightborn-Striker.png",
+          "Splash_url": "Alucard-Lightborn-Striker.png",
+          "script": "Alucard-Romantic-Fantasy-Lightborn-Striker.zip",
+          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
+        },
+        {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Romantic-Fantasy-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
+          "name": "Obi-Wan Kenobi",
+          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
+          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
+          "script": "Alucard-Romantic-Fantasy-Obi-Wan-Kenobi.zip",
+          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+        },
+        {
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Romantic-Fantasy-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         }
       ],
-      "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+      "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
     },
     {
       "name": "Special",
@@ -582,6 +390,13 @@
       ],
       "targets": [
         {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Demon-s-Bane-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
           "name": "Fiery Inferno",
           "Portrait_url": "Alucard-Fiery-Inferno.png",
           "Splash_url": "Alucard-Fiery-Inferno.png",
@@ -589,11 +404,11 @@
           "head_url": "/Heads/Alucard-Fiery-Inferno.png"
         },
         {
-          "name": "Child of the Fall",
-          "Portrait_url": "Alucard-Child-of-the-Fall.png",
-          "Splash_url": "Alucard-Child-of-the-Fall.png",
-          "script": "Alucard-Demon-s-Bane-Child-of-the-Fall.zip",
-          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Demon-s-Bane-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
         },
         {
           "name": "Viscount",
@@ -610,13 +425,6 @@
           "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
         },
         {
-          "name": "Obsidian Blade",
-          "Portrait_url": "Alucard-Obsidian-Blade.png",
-          "Splash_url": "Alucard-Obsidian-Blade.png",
-          "script": "Alucard-Demon-s-Bane-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
-        },
-        {
           "name": "Lightborn - Striker",
           "Portrait_url": "Alucard-Lightborn-Striker.png",
           "Splash_url": "Alucard-Lightborn-Striker.png",
@@ -624,14 +432,332 @@
           "head_url": "/Heads/Alucard-Lightborn-Striker.png"
         },
         {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Demon-s-Bane-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
           "name": "Obi-Wan Kenobi",
           "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
           "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
           "script": "Alucard-Demon-s-Bane-Obi-Wan-Kenobi.zip",
           "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+        },
+        {
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Demon-s-Bane-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         }
       ],
       "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+    },
+    {
+      "name": "Lightborn",
+      "Default_name": "Lightborn - Striker",
+      "Splash_url": "Alucard-Lightborn-Striker.png",
+      "script": "Alucard-Lightborn-Striker-Backup.zip",
+      "Portrait_url": "Alucard-Lightborn-Striker.png",
+      "Tags": [
+        "Lightborn.png"
+      ],
+      "targets": [
+        {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Lightborn-Striker-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
+          "name": "Fiery Inferno",
+          "Portrait_url": "Alucard-Fiery-Inferno.png",
+          "Splash_url": "Alucard-Fiery-Inferno.png",
+          "script": "Alucard-Lightborn-Striker-Fiery-Inferno.zip",
+          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
+        },
+        {
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Lightborn-Striker-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
+        },
+        {
+          "name": "Viscount",
+          "Portrait_url": "Alucard-Viscount.png",
+          "Splash_url": "Alucard-Viscount.png",
+          "script": "Alucard-Lightborn-Striker-Viscount.zip",
+          "head_url": "/Heads/Alucard-Viscount.png"
+        },
+        {
+          "name": "Romantic Fantasy",
+          "Portrait_url": "Alucard-Romantic-Fantasy.png",
+          "Splash_url": "Alucard-Romantic-Fantasy.png",
+          "script": "Alucard-Lightborn-Striker-Romantic-Fantasy.zip",
+          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
+        },
+        {
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Lightborn-Striker-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+        },
+        {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Lightborn-Striker-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
+          "name": "Obi-Wan Kenobi",
+          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
+          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
+          "script": "Alucard-Lightborn-Striker-Obi-Wan-Kenobi.zip",
+          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+        },
+        {
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Lightborn-Striker-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+        }
+      ],
+      "head_url": "/Heads/Alucard-Lightborn-Striker.png"
+    },
+    {
+      "name": "Luckybox",
+      "Default_name": "Child of the Fall",
+      "Splash_url": "Alucard-Child-of-the-Fall.png",
+      "script": "Alucard-Child-of-the-Fall-Backup.zip",
+      "Portrait_url": "Alucard-Child-of-the-Fall.png",
+      "Tags": [
+        "Luckybox.png"
+      ],
+      "targets": [
+        {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Child-of-the-Fall-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
+          "name": "Fiery Inferno",
+          "Portrait_url": "Alucard-Fiery-Inferno.png",
+          "Splash_url": "Alucard-Fiery-Inferno.png",
+          "script": "Alucard-Child-of-the-Fall-Fiery-Inferno.zip",
+          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
+        },
+        {
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Child-of-the-Fall-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
+        },
+        {
+          "name": "Viscount",
+          "Portrait_url": "Alucard-Viscount.png",
+          "Splash_url": "Alucard-Viscount.png",
+          "script": "Alucard-Child-of-the-Fall-Viscount.zip",
+          "head_url": "/Heads/Alucard-Viscount.png"
+        },
+        {
+          "name": "Romantic Fantasy",
+          "Portrait_url": "Alucard-Romantic-Fantasy.png",
+          "Splash_url": "Alucard-Romantic-Fantasy.png",
+          "script": "Alucard-Child-of-the-Fall-Romantic-Fantasy.zip",
+          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
+        },
+        {
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Child-of-the-Fall-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+        },
+        {
+          "name": "Lightborn - Striker",
+          "Portrait_url": "Alucard-Lightborn-Striker.png",
+          "Splash_url": "Alucard-Lightborn-Striker.png",
+          "script": "Alucard-Child-of-the-Fall-Lightborn-Striker.zip",
+          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
+        },
+        {
+          "name": "Obi-Wan Kenobi",
+          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
+          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
+          "script": "Alucard-Child-of-the-Fall-Obi-Wan-Kenobi.zip",
+          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+        },
+        {
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Child-of-the-Fall-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+        }
+      ],
+      "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+    },
+    {
+      "name": "Star Wars",
+      "Default_name": "Obi-Wan Kenobi",
+      "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
+      "script": "Alucard-Obi-Wan-Kenobi-Backup.zip",
+      "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
+      "Tags": [
+        "Star Wars.png"
+      ],
+      "targets": [
+        {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
+          "name": "Fiery Inferno",
+          "Portrait_url": "Alucard-Fiery-Inferno.png",
+          "Splash_url": "Alucard-Fiery-Inferno.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Fiery-Inferno.zip",
+          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
+        },
+        {
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
+        },
+        {
+          "name": "Viscount",
+          "Portrait_url": "Alucard-Viscount.png",
+          "Splash_url": "Alucard-Viscount.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Viscount.zip",
+          "head_url": "/Heads/Alucard-Viscount.png"
+        },
+        {
+          "name": "Romantic Fantasy",
+          "Portrait_url": "Alucard-Romantic-Fantasy.png",
+          "Splash_url": "Alucard-Romantic-Fantasy.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Romantic-Fantasy.zip",
+          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
+        },
+        {
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+        },
+        {
+          "name": "Lightborn - Striker",
+          "Portrait_url": "Alucard-Lightborn-Striker.png",
+          "Splash_url": "Alucard-Lightborn-Striker.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Lightborn-Striker.zip",
+          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
+        },
+        {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
+          "name": "Obsidian Blade",
+          "Portrait_url": "Alucard-Obsidian-Blade.png",
+          "Splash_url": "Alucard-Obsidian-Blade.png",
+          "script": "Alucard-Obi-Wan-Kenobi-Obsidian-Blade.zip",
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+        }
+      ],
+      "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+    },
+    {
+      "name": "Legend",
+      "Default_name": "Obsidian Blade",
+      "Splash_url": "Alucard-Obsidian-Blade.png",
+      "script": "Alucard-Obsidian-Blade-Backup.zip",
+      "Portrait_url": "Alucard-Obsidian-Blade.png",
+      "Tags": [
+        "Legend.png"
+      ],
+      "targets": [
+        {
+          "name": "Lone Hero",
+          "Portrait_url": "Alucard-Lone-Hero.png",
+          "Splash_url": "Alucard-Lone-Hero.png",
+          "script": "Alucard-Obsidian-Blade-Lone-Hero.zip",
+          "head_url": "/Heads/Alucard-Lone-Hero.png"
+        },
+        {
+          "name": "Fiery Inferno",
+          "Portrait_url": "Alucard-Fiery-Inferno.png",
+          "Splash_url": "Alucard-Fiery-Inferno.png",
+          "script": "Alucard-Obsidian-Blade-Fiery-Inferno.zip",
+          "head_url": "/Heads/Alucard-Fiery-Inferno.png"
+        },
+        {
+          "name": "Empire Agent",
+          "Portrait_url": "Alucard-Empire-Agent.png",
+          "Splash_url": "Alucard-Empire-Agent.png",
+          "script": "Alucard-Obsidian-Blade-Empire-Agent.zip",
+          "head_url": "/Heads/Alucard-Empire-Agent.png"
+        },
+        {
+          "name": "Viscount",
+          "Portrait_url": "Alucard-Viscount.png",
+          "Splash_url": "Alucard-Viscount.png",
+          "script": "Alucard-Obsidian-Blade-Viscount.zip",
+          "head_url": "/Heads/Alucard-Viscount.png"
+        },
+        {
+          "name": "Romantic Fantasy",
+          "Portrait_url": "Alucard-Romantic-Fantasy.png",
+          "Splash_url": "Alucard-Romantic-Fantasy.png",
+          "script": "Alucard-Obsidian-Blade-Romantic-Fantasy.zip",
+          "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
+        },
+        {
+          "name": "Demon's Bane",
+          "Portrait_url": "Alucard-Demon-s-Bane.png",
+          "Splash_url": "Alucard-Demon-s-Bane.png",
+          "script": "Alucard-Obsidian-Blade-Demon-s-Bane.zip",
+          "head_url": "/Heads/Alucard-Demon-s-Bane.png"
+        },
+        {
+          "name": "Lightborn - Striker",
+          "Portrait_url": "Alucard-Lightborn-Striker.png",
+          "Splash_url": "Alucard-Lightborn-Striker.png",
+          "script": "Alucard-Obsidian-Blade-Lightborn-Striker.zip",
+          "head_url": "/Heads/Alucard-Lightborn-Striker.png"
+        },
+        {
+          "name": "Child of the Fall",
+          "Portrait_url": "Alucard-Child-of-the-Fall.png",
+          "Splash_url": "Alucard-Child-of-the-Fall.png",
+          "script": "Alucard-Obsidian-Blade-Child-of-the-Fall.zip",
+          "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
+        },
+        {
+          "name": "Obi-Wan Kenobi",
+          "Portrait_url": "Alucard-Obi-wan-Kenobi.png",
+          "Splash_url": "Alucard-Obi-Wan-Kenobi.png",
+          "script": "Alucard-Obsidian-Blade-Obi-Wan-Kenobi.zip",
+          "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
+        }
+      ],
+      "head_url": "/Heads/Alucard-Obsidian-Blade.png"
     }
   ]
 }
