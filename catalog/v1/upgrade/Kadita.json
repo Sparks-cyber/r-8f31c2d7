@@ -52,6 +52,13 @@
           "Splash_url": "Kadita-Muse-of-the-Tide.png",
           "script": "Kadita-Atlantean-Princess-Muse-of-the-Tide.zip",
           "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
+        },
+        {
+          "name": "Katara",
+          "Portrait_url": "Kadita-Katara.png",
+          "Splash_url": "Kadita-Katara.png",
+          "script": "Kadita-Atlantean-Princess-Katara.zip",
+          "head_url": "/Heroes/Head/Kadita.png"
         }
       ],
       "head_url": "/Heads/Kadita-Atlantean-Princess.png"
@@ -107,6 +114,13 @@
           "Splash_url": "Kadita-Muse-of-the-Tide.png",
           "script": "Kadita-White-Robin-Muse-of-the-Tide.zip",
           "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
+        },
+        {
+          "name": "Katara",
+          "Portrait_url": "Kadita-Katara.png",
+          "Splash_url": "Kadita-Katara.png",
+          "script": "Kadita-White-Robin-Katara.zip",
+          "head_url": "/Heroes/Head/Kadita.png"
         }
       ],
       "head_url": "/Heads/Kadita-White-Robin.png"
@@ -162,6 +176,13 @@
           "Splash_url": "Kadita-Muse-of-the-Tide.png",
           "script": "Kadita-Hydromancer-Muse-of-the-Tide.zip",
           "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
+        },
+        {
+          "name": "Katara",
+          "Portrait_url": "Kadita-Katara.png",
+          "Splash_url": "Kadita-Katara.png",
+          "script": "Kadita-Hydromancer-Katara.zip",
+          "head_url": "/Heroes/Head/Kadita.png"
         }
       ],
       "head_url": "/Heads/Kadita-Hydromancer.png"
@@ -258,9 +279,36 @@
           "Splash_url": "Kadita-Heart-of-the-Sea.png",
           "script": "Kadita-Maiden-of-the-Tide-Heart-of-the-Sea.zip",
           "head_url": "/Heads/Kadita-Heart-of-the-Sea.png"
+        },
+        {
+          "name": "Katara",
+          "Portrait_url": "Kadita-Katara.png",
+          "Splash_url": "Kadita-Katara.png",
+          "script": "Kadita-Maiden-of-the-Tide-Katara.zip",
+          "head_url": "/Heroes/Head/Kadita.png"
         }
       ],
       "head_url": "/Heads/Kadita-Maiden-of-the-Tide.png"
+    },
+    {
+      "name": "Elite",
+      "Default_name": "Anthem of Tides",
+      "Splash_url": "Kadita-Anthem-of-Tides.png",
+      "script": "Kadita-Anthem-of-Tides-Backup.zip",
+      "Portrait_url": "Kadita-Anthem-of-Tides.png",
+      "head_url": "/Heroes/Head/Kadita.png",
+      "Tags": [
+        "Elite.png"
+      ],
+      "targets": [
+        {
+          "name": "Katara",
+          "Portrait_url": "Kadita-Katara.png",
+          "Splash_url": "Kadita-Katara.png",
+          "script": "Kadita-Anthem-of-Tides-Katara.zip",
+          "head_url": "/Heroes/Head/Kadita.png"
+        }
+      ]
     }
   ]
 }
