@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.07.visual-fix-v1",
+  "catalog_version": "2026.12.08.091004",
   "data": [
     {
       "enabled": true,
@@ -119,6 +119,17 @@
       "tag_id": "painted",
       "tier": "painted",
       "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+    },
+    {
+      "tier": "Exceptional",
+      "splash_file": "Alpha-Nazar-Sentinel.png",
+      "tag_id": "special",
+      "portrait_file": "Alpha-Nazar-Sentinel.png",
+      "script_file": "Alpha-Nazar-Sentinel.zip",
+      "skin_name": "Nazar Sentinel",
+      "enabled": true,
+      "id": "alpha-nazar-sentinel",
+      "head_url": "/Heroes/Head/Alpha.png"
     }
   ],
   "hero": {
@@ -131,5 +142,5 @@
   },
   "release_tag": "visual-alpha",
   "schema_version": 1,
-  "updated_at": "2026-11-08"
+  "updated_at": "2026-12-08T09:10:04Z"
 }
