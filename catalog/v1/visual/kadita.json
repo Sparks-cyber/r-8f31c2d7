@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.08.103909",
+  "catalog_version": "2026.12.08.105434",
   "data": [
     {
       "enabled": true,
@@ -20,7 +20,7 @@
       "skin_name": "Atlantean Princess",
       "splash_file": "Kadita-Atlantean-Princess.png",
       "tag_id": null,
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Kadita-Atlantean-Princess.png"
     },
     {
@@ -31,7 +31,7 @@
       "skin_name": "White Robin",
       "splash_file": "Kadita-White-Robin.png",
       "tag_id": "special",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Kadita-White-Robin.png"
     },
     {
@@ -42,7 +42,7 @@
       "skin_name": "Hydromancer",
       "splash_file": "Kadita-Hydromancer.png",
       "tag_id": "mpl",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Kadita-Hydromancer.png"
     },
     {
@@ -64,7 +64,7 @@
       "skin_name": "Maiden of the Tide",
       "splash_file": "Kadita-Maiden-of-the-Tide.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Kadita-Maiden-of-the-Tide.png"
     },
     {
@@ -75,7 +75,7 @@
       "skin_name": "Violet Orchid",
       "splash_file": "Kadita - Violet Orchid.jpg",
       "tag_id": "painted",
-      "tier": "painted",
+      "tier": "Painted",
       "head_url": "/Heroes/Head/Kadita.png"
     },
     {
@@ -86,7 +86,7 @@
       "skin_name": "Lady of the Tide",
       "splash_file": "Kadita - Lady of the Tide.jpg",
       "tag_id": "painted",
-      "tier": "painted",
+      "tier": "Painted",
       "head_url": "/Heads/Kadita-Lady-of-the-Tide.png"
     },
     {
@@ -97,7 +97,7 @@
       "skin_name": "Muse of the Tide",
       "splash_file": "Kadita-Muse-of-the-Tide.png",
       "tag_id": "painted",
-      "tier": "painted",
+      "tier": "Painted",
       "head_url": "/Heads/Kadita-Muse-of-the-Tide.png"
     },
     {
@@ -110,6 +110,17 @@
       "splash_file": "Kadita-Katara.png",
       "portrait_file": "Kadita-Katara.png",
       "head_url": "/Heads/Kadita-Katara.png"
+    },
+    {
+      "skin_name": "Anthem of Tides",
+      "tier": "Common",
+      "portrait_file": "Kadita-Anthem-of-Tides.png",
+      "tag_id": "elite",
+      "enabled": true,
+      "splash_file": "Kadita-Anthem-of-Tides.png",
+      "id": "kadita-anthem-of-tides",
+      "script_file": "Kadita-Anthem-of-Tides.zip",
+      "head_url": "/Heroes/Head/Kadita.png"
     }
   ],
   "hero": {
@@ -123,5 +134,5 @@
   },
   "release_tag": "visual-kadita",
   "schema_version": 1,
-  "updated_at": "2026-12-08T10:39:09Z"
+  "updated_at": "2026-12-08T10:54:34Z"
 }
