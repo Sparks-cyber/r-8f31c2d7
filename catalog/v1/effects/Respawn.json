@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.08.08.2",
+  "catalog_version": "2026.12.12.1",
   "category": {
     "id": "respawn",
     "title": "Respawn",
     "kind": "respawn"
   },
-  "updated_at": "2026-08-08T00:00:00Z",
+  "updated_at": "2026-12-12T08:43:44Z",
   "data": [
     {
       "id": "classic",
@@ -665,5 +665,425 @@
         }
       ]
     }
-  ]
+  ],
+  "slots": [
+    {
+      "id": 99701,
+      "name": "Classic",
+      "package_base": "Classic"
+    },
+    {
+      "id": 99705,
+      "name": "Worldie"
+    },
+    {
+      "id": 99706,
+      "name": "Emerald Road"
+    },
+    {
+      "id": 99712,
+      "name": "StarLight"
+    },
+    {
+      "id": 99713,
+      "name": "Light & Dark"
+    },
+    {
+      "id": 99715,
+      "name": "Halloween"
+    },
+    {
+      "id": 99717,
+      "name": "Christmas"
+    },
+    {
+      "id": 99719,
+      "name": "Spring Festival"
+    },
+    {
+      "id": 99721,
+      "name": "MSC Tournament"
+    },
+    {
+      "id": 99724,
+      "name": "MCL Tournament"
+    },
+    {
+      "id": 99728,
+      "name": "Sky Guardian"
+    },
+    {
+      "id": 99730,
+      "name": "Cool Summer"
+    },
+    {
+      "id": 99735,
+      "name": "Divine Wings"
+    },
+    {
+      "id": 99738,
+      "name": "2019 M1 Glory"
+    },
+    {
+      "id": 99747,
+      "name": "Gacha Party"
+    },
+    {
+      "id": 99748,
+      "name": "Super Descent"
+    },
+    {
+      "id": 99753,
+      "name": "M1 Champion Spawn Effect"
+    },
+    {
+      "id": 99757,
+      "name": "Summer Gala"
+    },
+    {
+      "id": 99760,
+      "name": "Shy Snowman"
+    },
+    {
+      "id": 99761,
+      "name": "The Arrival of The Sword"
+    },
+    {
+      "id": 99765,
+      "name": "Champion’s Arrival"
+    },
+    {
+      "id": 99771,
+      "name": "M2 Glory Spawn Effect"
+    },
+    {
+      "id": 99773,
+      "name": "Thunder Arrives"
+    },
+    {
+      "id": 99777,
+      "name": "2021 Carnival"
+    },
+    {
+      "id": 99778,
+      "name": "Arrival of the Storm"
+    },
+    {
+      "id": 99781,
+      "name": "515 eParty"
+    },
+    {
+      "id": 99783,
+      "name": "MLBB X Star Wars Spawn Effect"
+    },
+    {
+      "id": 99786,
+      "name": "Arrival of the Future"
+    },
+    {
+      "id": 99792,
+      "name": "M2 Champion Spawn Effect"
+    },
+    {
+      "id": 99797,
+      "name": "Combat ready"
+    },
+    {
+      "id": 99805,
+      "name": "Candy! Candy!"
+    },
+    {
+      "id": 99806,
+      "name": "Darkest Arrival"
+    },
+    {
+      "id": 99809,
+      "name": "Boommander! Boom!"
+    },
+    {
+      "id": 99810,
+      "name": "Heart of Anima"
+    },
+    {
+      "id": 99812,
+      "name": "M3 Glorious Arrival"
+    },
+    {
+      "id": 99820,
+      "name": "Enticing Arrival"
+    },
+    {
+      "id": 99824,
+      "name": "Rebirth of Hope"
+    },
+    {
+      "id": 99828,
+      "name": "Arrival: Hello Kitty!"
+    },
+    {
+      "id": 99831,
+      "name": "515! Fight!"
+    },
+    {
+      "id": 99834,
+      "name": "Foreboding Arrival"
+    },
+    {
+      "id": 99838,
+      "name": "Dragon Warrior Arrives!"
+    },
+    {
+      "id": 99841,
+      "name": "M3 Champion Spawn Effect"
+    },
+    {
+      "id": 99846,
+      "name": "The Arrival of The Exorcists"
+    },
+    {
+      "id": 99849,
+      "name": "MLBB X Saint Seiya Spawn Effect"
+    },
+    {
+      "id": 99858,
+      "name": "Star Arrival"
+    },
+    {
+      "id": 99860,
+      "name": "Fortification Arrival"
+    },
+    {
+      "id": 99864,
+      "name": "M4 Glory Spawn Effect"
+    },
+    {
+      "id": 99871,
+      "name": "StarLight Spawn Effect"
+    },
+    {
+      "id": 99874,
+      "name": "Shadow Knight Spawn Effect"
+    },
+    {
+      "id": 301001,
+      "name": "Coming Soon"
+    },
+    {
+      "id": 301011,
+      "name": "Jujutsu Kaisen Spawn Effect"
+    },
+    {
+      "id": 301014,
+      "name": "Atomic Pop Spawn Effect"
+    },
+    {
+      "id": 301022,
+      "name": "The Exorcists Squad Spawn Effect"
+    },
+    {
+      "id": 301026,
+      "name": "Sky Guardian 2023 Spawn Effect"
+    },
+    {
+      "id": 301033,
+      "name": "Ducati Spawn Effect"
+    },
+    {
+      "id": 301037,
+      "name": "Beyond the Clouds Spawn Effect"
+    },
+    {
+      "id": 301057,
+      "name": "Neobeasts Spawn Effect"
+    },
+    {
+      "id": 301060,
+      "name": "M4 Champion Spawn Effect"
+    },
+    {
+      "id": 301067,
+      "name": "Mistbenders Spawn Effect"
+    },
+    {
+      "id": 301073,
+      "name": "Cyber Dragon Spawn Effect"
+    },
+    {
+      "id": 301086,
+      "name": "Shadow Wisdom Spawn Effect"
+    },
+    {
+      "id": 301094,
+      "name": "Attack on Titan Spawn Effect"
+    },
+    {
+      "id": 301098,
+      "name": "SPARKLE Spawn Effect"
+    },
+    {
+      "id": 301107,
+      "name": "Kusanagi's Flame"
+    },
+    {
+      "id": 301110,
+      "name": "Reward Hub Spawn Effect"
+    },
+    {
+      "id": 301114,
+      "name": "Champion’s Arrival"
+    },
+    {
+      "id": 301117,
+      "name": "Soul Vessels Spawn Effect"
+    },
+    {
+      "id": 301120,
+      "name": "MRO Spawn Effect: Champion's Arrival"
+    },
+    {
+      "id": 301123,
+      "name": "MRO Spawn Effect: Champion's Glow"
+    },
+    {
+      "id": 301139,
+      "name": "Kishin Densetsu Spawn Effect"
+    },
+    {
+      "id": 301142,
+      "name": "APBren Spawn Effect"
+    },
+    {
+      "id": 301161,
+      "name": "HUNTER×HUNTER Spawn Effect"
+    },
+    {
+      "id": 301165,
+      "name": "Cosmic Blaze Spawn Effect"
+    },
+    {
+      "id": 301170,
+      "name": "8th Anniversary Spawn Effect"
+    },
+    {
+      "id": 301181,
+      "name": "Bloom of Abundance Spawn Effect"
+    },
+    {
+      "id": 301186,
+      "name": "Neon Edge Spawn Effect"
+    },
+    {
+      "id": 301189,
+      "name": "MLBB × NARUTO Spawn Effect"
+    },
+    {
+      "id": 301195,
+      "name": "Neobeasts Phase II Spawn Effect"
+    },
+    {
+      "id": 301198,
+      "name": "Climb Time Spawn Effect"
+    },
+    {
+      "id": 301203,
+      "name": "Aspirants Conquest Spawn Effect"
+    },
+    {
+      "id": 301207,
+      "name": "Deepsea Odyssey Spawn Effect"
+    },
+    {
+      "id": 301212,
+      "name": "Power Crystal Spawn Effect"
+    },
+    {
+      "id": 301214,
+      "name": "Metro Zero Spawn Effect"
+    },
+    {
+      "id": 301218,
+      "name": "ONIC PH Spawn Effect"
+    },
+    {
+      "id": 301226,
+      "name": "9th Anniversary Spawn Effect"
+    },
+    {
+      "id": 301238,
+      "name": "MLBB × SpongeBob SquarePants Spawn Effect"
+    },
+    {
+      "id": 301249,
+      "name": "Soul Vessels Phase II Spawn Effect"
+    },
+    {
+      "id": 301252,
+      "name": "Eternal Seasons: Spring & Fall Spawn Effect"
+    },
+    {
+      "id": 301255,
+      "name": "Crab Bless Spawn Effect"
+    },
+    {
+      "id": 301257,
+      "name": "Gallop to Victory Spawn Effect"
+    },
+    {
+      "id": 301258,
+      "name": "Satria, Bangkit!"
+    },
+    {
+      "id": 301259,
+      "name": "M7 Glory Spawn Effect"
+    },
+    {
+      "id": 301260,
+      "name": "Golden Month 2026 Spawn Effect"
+    },
+    {
+      "id": 301283,
+      "name": "Tidal Treasure Hunt Spawn Effect"
+    },
+    {
+      "id": 301285,
+      "name": "The Exorcists: Azure Demon Spawn Effect"
+    },
+    {
+      "id": 301290,
+      "name": "Ring Entry Spawn Effect"
+    },
+    {
+      "id": 301300,
+      "name": "\"Rank Party! Go!\" Spawn Effect"
+    },
+    {
+      "id": 301302,
+      "name": "10th Anniversary Spawn Effect"
+    },
+    {
+      "id": 301312,
+      "name": "Aspirants Unite Spawn Effect"
+    },
+    {
+      "id": 301316,
+      "name": "Aurora Gaming PH Spawn Effect"
+    },
+    {
+      "id": 301322,
+      "name": "MLBB × Avatar: The Last Airbender Spawn Effect"
+    },
+    {
+      "id": 301330,
+      "name": "M8 Glory Spawn Effect"
+    },
+    {
+      "id": 301337,
+      "name": "Golden Month 2027 Spawn Effect"
+    },
+    {
+      "id": 302010,
+      "name": "Test Server: Spawn"
+    }
+  ],
+  "archive_revision": "2026.08.08.2"
 }
