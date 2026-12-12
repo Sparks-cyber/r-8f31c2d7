@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.12.070229",
+  "catalog_version": "2026.12.12.070423",
   "category": {
     "id": "battle-emotes",
     "title": "Battle Emotes",
     "kind": "emote"
   },
-  "updated_at": "2026-12-12T07:02:29+00:00",
-  "reusable_catalog": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/3aa908a70e5a15184b5428c803f5483ed48923ce/Effects/Emote/catalog.json",
+  "updated_at": "2026-12-12T07:04:23+00:00",
+  "reusable_catalog": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/d13b1d7b8468e273240d47782767776920102121/Effects/Emote/catalog.json",
   "data": [
     {
       "id": 40200,
@@ -100,6 +100,12 @@
       "backup": "/Effects/Emote/Full/40212%20-%20Love%20Ya%21%20Backup.zip",
       "image": "/Effects/Emotes/Love%20Ya%20(2).png",
       "script": "/Effects/Emote/Love%20Ya!%20(2).zip"
+    },
+    {
+      "id": 40218,
+      "name": "Am I Scary?",
+      "backup": "/Effects/Emote/Full/40218%20-%20Am%20I%20Scary_%20Backup.zip",
+      "image": "/Effects/Emotes/Am%20I%20Scary.png"
     },
     {
       "id": 40222,
