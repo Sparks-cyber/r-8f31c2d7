@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.09.13.094048",
+  "catalog_version": "2026.12.12.073606",
   "category": {
     "id": "recalls",
     "title": "Recalls",
     "kind": "recall"
   },
-  "updated_at": "2026-09-13T09:40:48+00:00",
+  "updated_at": "2026-12-12T07:36:06+00:00",
   "data": [
     {
       "id": "515-shuttle",
@@ -8056,5 +8056,6 @@
         }
       ]
     }
-  ]
+  ],
+  "reusable_catalog": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/979a794f74600e50e55874e3d001db712046e995/Effects/Recall/catalog.json"
 }
