@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.08.08.3",
-  "updated_at": "2026-08-08T00:00:00Z",
+  "catalog_version": "2026.12.12.1",
+  "updated_at": "2026-12-12T13:01:32Z",
   "category": {
     "id": "elimination",
     "title": "Elimination",
@@ -522,5 +522,333 @@
         ]
       }
     }
-  ]
+  ],
+  "slots": [
+    {
+      "id": 99733,
+      "name": "Classic",
+      "package_base": "Classic"
+    },
+    {
+      "id": 99734,
+      "name": "K.O."
+    },
+    {
+      "id": 99744,
+      "name": "Roaming Ghost"
+    },
+    {
+      "id": 99750,
+      "name": "Super Kill"
+    },
+    {
+      "id": 99752,
+      "name": "Time to Celebrate"
+    },
+    {
+      "id": 99755,
+      "name": "M1 Champion Elimination Effect"
+    },
+    {
+      "id": 99758,
+      "name": "Calamity's End"
+    },
+    {
+      "id": 99759,
+      "name": "R.I.P."
+    },
+    {
+      "id": 99763,
+      "name": "The Elimination of The Sword"
+    },
+    {
+      "id": 99767,
+      "name": "Champion's Domination"
+    },
+    {
+      "id": 99769,
+      "name": "STAR"
+    },
+    {
+      "id": 99775,
+      "name": "Thunder Strikes"
+    },
+    {
+      "id": 99780,
+      "name": "Elimination of the Storm"
+    },
+    {
+      "id": 99782,
+      "name": "Joyous Party"
+    },
+    {
+      "id": 99785,
+      "name": "MLBB X Star Wars Elimination Effect"
+    },
+    {
+      "id": 99788,
+      "name": "Elimination of the Future"
+    },
+    {
+      "id": 99790,
+      "name": "StarLight"
+    },
+    {
+      "id": 99794,
+      "name": "M2 Champion Elimination Effect"
+    },
+    {
+      "id": 99799,
+      "name": "Knockout"
+    },
+    {
+      "id": 99808,
+      "name": "Darkest Takedown"
+    },
+    {
+      "id": 99815,
+      "name": "M3 Glorious Takedown"
+    },
+    {
+      "id": 99822,
+      "name": "Enticing Takedown"
+    },
+    {
+      "id": 99826,
+      "name": "Strike of Hope"
+    },
+    {
+      "id": 99829,
+      "name": "Knockout: Uh, Next Time"
+    },
+    {
+      "id": 99833,
+      "name": "515! Knockout!"
+    },
+    {
+      "id": 99836,
+      "name": "Foreboding Takedown"
+    },
+    {
+      "id": 99840,
+      "name": "Dragon Warrior Strikes!"
+    },
+    {
+      "id": 99843,
+      "name": "M3 Champion Elimination Effect"
+    },
+    {
+      "id": 99848,
+      "name": "Exorcism Talisman"
+    },
+    {
+      "id": 99851,
+      "name": "MLBB X Saint Seiya Elimination Effect"
+    },
+    {
+      "id": 99862,
+      "name": "Fortification Elimination"
+    },
+    {
+      "id": 99866,
+      "name": "M4 Glory Elimination Effect"
+    },
+    {
+      "id": 99873,
+      "name": "StarLight Elimination Effect"
+    },
+    {
+      "id": 99876,
+      "name": "Shadow Knight Elimination Effect"
+    },
+    {
+      "id": 301003,
+      "name": "Coming Soon"
+    },
+    {
+      "id": 301013,
+      "name": "Jujutsu Kaisen Elimination Effect"
+    },
+    {
+      "id": 301016,
+      "name": "Atomic Pop Elimination Effect"
+    },
+    {
+      "id": 301024,
+      "name": "The Exorcists Squad Elimination Effect"
+    },
+    {
+      "id": 301035,
+      "name": "Ducati Elimination Effect"
+    },
+    {
+      "id": 301039,
+      "name": "Beyond the Clouds Elimination Effect"
+    },
+    {
+      "id": 301059,
+      "name": "Neobeasts Elimination Effect"
+    },
+    {
+      "id": 301062,
+      "name": "M4 Champion Elimination Effect"
+    },
+    {
+      "id": 301069,
+      "name": "Mistbenders Elimination Effect"
+    },
+    {
+      "id": 301075,
+      "name": "Cyber Dragon Elimination Effect"
+    },
+    {
+      "id": 301088,
+      "name": "Shadow Wisdom Elimination Effect"
+    },
+    {
+      "id": 301096,
+      "name": "Attack on Titan Elimination Effect"
+    },
+    {
+      "id": 301100,
+      "name": "Apple of Doom Elimination Effect"
+    },
+    {
+      "id": 301109,
+      "name": "K.O."
+    },
+    {
+      "id": 301119,
+      "name": "Soul Vessels Elimination Effect"
+    },
+    {
+      "id": 301122,
+      "name": "MRO Elimination Effect: Champion's Strike"
+    },
+    {
+      "id": 301136,
+      "name": "Youth Fair Elimination Effect"
+    },
+    {
+      "id": 301141,
+      "name": "Kishin Densetsu Elimination Effect"
+    },
+    {
+      "id": 301144,
+      "name": "APBren Elimination Effect"
+    },
+    {
+      "id": 301163,
+      "name": "HUNTER×HUNTER Elimination Effect"
+    },
+    {
+      "id": 301167,
+      "name": "Cosmic Blaze Elimination Effect"
+    },
+    {
+      "id": 301171,
+      "name": "8th Anniversary Elimination Effect"
+    },
+    {
+      "id": 301174,
+      "name": "Reserved String"
+    },
+    {
+      "id": 301184,
+      "name": "Curse of Cinder Elimination Effect"
+    },
+    {
+      "id": 301191,
+      "name": "MLBB × NARUTO Elimination Effect"
+    },
+    {
+      "id": 301197,
+      "name": "Neobeasts Phase II Elimination Effect"
+    },
+    {
+      "id": 301205,
+      "name": "Aspirants Conquest Elimination Effect"
+    },
+    {
+      "id": 301208,
+      "name": "ALLSTAR Elimination Effect"
+    },
+    {
+      "id": 301216,
+      "name": "Metro Zero Elimination Effect"
+    },
+    {
+      "id": 301220,
+      "name": "ONIC PH Elimination Effect"
+    },
+    {
+      "id": 301227,
+      "name": "9th Anniversary Elimination Effect"
+    },
+    {
+      "id": 301239,
+      "name": "MLBB × SpongeBob SquarePants Elimination Effect"
+    },
+    {
+      "id": 301250,
+      "name": "Soul Vessels Phase II Elimination Effect"
+    },
+    {
+      "id": 301253,
+      "name": "Eternal Seasons: Spring & Fall Elimination Effect"
+    },
+    {
+      "id": 301256,
+      "name": "Crab Bless Elimination Effect"
+    },
+    {
+      "id": 301261,
+      "name": "OPPO Hyper Legend Elimination Effect"
+    },
+    {
+      "id": 301262,
+      "name": "Collector Exclusive Elimination Effect"
+    },
+    {
+      "id": 301263,
+      "name": "Thunder Ascendant Elimination Effect"
+    },
+    {
+      "id": 301286,
+      "name": "The Exorcists: Spirit Expulsion Elimination Effect"
+    },
+    {
+      "id": 301291,
+      "name": "Decisive K.O. Elimination Effect"
+    },
+    {
+      "id": 301303,
+      "name": "10th Anniversary Elimination Effect"
+    },
+    {
+      "id": 301313,
+      "name": "Aspirants Unite Elimination Effect"
+    },
+    {
+      "id": 301317,
+      "name": "Aurora Gaming PH Elimination Effect"
+    },
+    {
+      "id": 301326,
+      "name": "Blaze of Dawn Elimination Effect"
+    },
+    {
+      "id": 301328,
+      "name": "MLBB × Avatar: The Last Airbender Elimination Effect"
+    },
+    {
+      "id": 301335,
+      "name": "Realme Own Your Game Elimination Effect"
+    },
+    {
+      "id": 302210,
+      "name": "Test Server: Kill"
+    }
+  ],
+  "archive_revision": "2026.08.08.3"
 }
