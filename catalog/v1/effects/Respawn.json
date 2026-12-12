@@ -670,419 +670,1459 @@
     {
       "id": 99701,
       "name": "Classic",
-      "package_base": "Classic"
+      "package_base": "Classic",
+      "respawn_backup": {
+        "record": "uwVpAAEAAAACAAAAAQAAABtBdGxhc19QZXJmb3JtYW5jZTEyX2FkZC8xNXMSeWluZ3hpb25nX2NodXNoZW5nAABwQgIAAHBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "71432b2d05c848794f521d376be9a9fde4fdff8db58b42fdef7fcac6bfecc0b5",
+        "resources": {
+          "Art/android/ArtResource.unity3d": "bdec2f9a909b98a146e34a50cbcb9fb80c81ba74d5f3777d7fb5fcf4c5c125b1",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99705,
-      "name": "Worldie"
+      "name": "Worldie",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzAzcxJjaHVzaGVuZ196dXFpdV9hZGQAAIxCAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "8c2f39c9185ec150d5c7ae3e72d96e654afb03853bde57a4421ded5536e20dc7",
+        "resources": {
+          "Art/android/c/chusheng_zuqiu_add.unity3d": "814aa339c3b6c867a3d98a803a16c31b5c531728e81b3aa8612df632000aacf8",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99706,
-      "name": "Emerald Road"
+      "name": "Emerald Road",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzA0cxRjaHVzaGVuZ19xaXNoaWx1X2FkZAAAjEICAAA0QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "de9a6e04e76e90570072e620de2820fd45d5940fdc9ff86f9ce97fb15a8c66a4",
+        "resources": {
+          "Art/android/c/chusheng_qishilu_add.unity3d": "8f224b5664100aff5040c233f7927334165b1fb726a919237020ec7d35815e11",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99712,
-      "name": "StarLight"
+      "name": "StarLight",
+      "respawn_backup": {
+        "record": "uQ9pAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzEwcxFjaHVzaGVuZ19zdGFyX2FkZAIAAAAAAIxCAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "396075deb23e7323809690d2e89566c267e48938bd0b829779413a6e6ecb7136",
+        "resources": {
+          "Art/android/c/chusheng_star_add.unity3d": "5f3630e00743105633e5301a174404f553e8242806a3fb17ce107ab0b74ed5ac",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99713,
-      "name": "Light & Dark"
+      "name": "Light & Dark",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzExcxZjaHVzaGVuZ19saWdodGRhcmtfYWRkAACqQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybs3MTD8=",
+        "sha256": "1bfe72522d403036d4828f7cfdc0a2ddec55e448262b072ec8f7d2a7602b6210",
+        "resources": {
+          "Art/android/c/chusheng_lightdark_add.unity3d": "92e70c0b6248d0d906c33e3ec66250bcda597dafc8853d52f4578d293fb61e82",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99715,
-      "name": "Halloween"
+      "name": "Halloween",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzEzcxZjaHVzaGVuZ19oYWxsb3dlZW5fYWRkAACMQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybgAAAD8=",
+        "sha256": "744b6879b882056fd31ba7784d3d1b537c56f3806be2ce173eee8d9a7c9d1450",
+        "resources": {
+          "Art/android/c/chusheng_halloween_add.unity3d": "ba756956e4351bb260ab80473521fcb908b73966aadf9b596fc34e4d6db78488",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99717,
-      "name": "Christmas"
+      "name": "Christmas",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzE1cxZjaHVzaGVuZ19jaHJpc3RtYXNfYWRkAACMQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybpqZGT4=",
+        "sha256": "fdab91fb387f7197765119f6cd319aa7e0fb4d6226d908a82d0d46fcab266e7b",
+        "resources": {
+          "Art/android/c/chusheng_christmas_add.unity3d": "f7784a013d3cbfd5dad09688a3c109e79f4e9426198c972e670fd71b1b05e0b9",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99719,
-      "name": "Spring Festival"
+      "name": "Spring Festival",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzE3cxRjaHVzaGVuZ19jaHVuamllX2FkZAAAcEICAAAgQuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4AAAA/",
+        "sha256": "932f0635ece1a1c5d69f712d162b07b436ec9555a0fa5329fede3188739dcf74",
+        "resources": {
+          "Art/android/c/chusheng_chunjie_add.unity3d": "4e97b64de59d0aa976ecea50f91e1197f0b6512f4da666c4f5891112f5769910",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99721,
-      "name": "MSC Tournament"
+      "name": "MSC Tournament",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzE5cxBjaHVzaGVuZ19tc2NfYWRkAABwQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "b56b051b3c2ea1d09c32367c74a8b9a5dc550b604b5c0a4a8950abce5eed53b6",
+        "resources": {
+          "Art/android/c/chusheng_msc_add.unity3d": "e9492690c7c0ef952345e1b7c37b7b0d12c469f129e02e9bf7d87bef17790da8",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99724,
-      "name": "MCL Tournament"
+      "name": "MCL Tournament",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzIycwxib3JuX21jbF9hZGQAAHBCAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "41deaf669bbd0b70e6e0a938b80a5401efbd243f1d9f128e140d8f81f2c2df14",
+        "resources": {
+          "Art/android/b/born_mcl_add.unity3d": "d22f9fc24d1a8c7336096094ace10f69dba7f3208d8d60e735a79e8801e29b27",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99728,
-      "name": "Sky Guardian"
+      "name": "Sky Guardian",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzI2cxBjaHVzaGVuZ19kYVJfYWRkAACMQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybmZmZj8=",
+        "sha256": "df5b202922c094ea0bd4eb1ea852bf797ffeab2008c6437bf101c96e4b9f294a",
+        "resources": {
+          "Art/android/c/chusheng_daR_add.unity3d": "756c844d4725de03019b7839db2d8fa0fae58ee37792b86a4dabdef0d8e41bbb",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99730,
-      "name": "Cool Summer"
+      "name": "Cool Summer",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzI4cxNjaHVzaGVuZ19zdW1tZXJfYWRkAACMQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "13b41215ec2d49c1bec31cc885969d2e0ed99fa8099e1f7cc54a90f4ba50bdd8",
+        "resources": {
+          "Art/android/c/chusheng_summer_add.unity3d": "818b074d6a49f1642d0910f5d40c111a09075cd59cf696a6576b0a9d272a0bd9",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99735,
-      "name": "Divine Wings"
+      "name": "Divine Wings",
+      "respawn_backup": {
+        "record": "ucdrAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzMzcxJjaHVzaGVuZ19hbmdlbF9hZGQBAAAAAQEGAAAAAHBCFFwAAAIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybjMzsz4=",
+        "sha256": "65b29977e313fe5c29d793bf708bcb3cb03cb7e2b453378c0fda07687d4f55ee",
+        "resources": {
+          "Art/android/c/chusheng_angel_add.unity3d": "772e8b553bd83204ac0db2bb08e1f5d3824398d1616c135ea8d57e7965c7e4e1",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99738,
-      "name": "2019 M1 Glory"
+      "name": "2019 M1 Glory",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzM2cw9jaHVzaGVuZ19tMV9hZGQAAIxCAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzczMPg==",
+        "sha256": "7e50d84103daa18372fa0281c55eb01bf77e9baf8c2b89333f257c020d461ba3",
+        "resources": {
+          "Art/android/c/chusheng_m1_add.unity3d": "1236c7d829dacb6b3d458c659b7e80366fb83ccc7c361fc3e2f4a2356265633e",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99747,
-      "name": "Gacha Party"
+      "name": "Gacha Party",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzQ1cxZjaHVzaGVuZ19rdWFuZ2h1YW5fYWRkAABwQgIAAAxC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "6f61fc75a7283c997a4acdd8ad33bfd3b8bf4de2e87a49ab5a6226c5ad4d707e",
+        "resources": {
+          "Art/android/c/chusheng_kuanghuan_add.unity3d": "906ef4c334b21b4236a7a6991367c52f1da0bb6a7c30515b8627c785f4807c7e",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99748,
-      "name": "Super Descent"
+      "name": "Super Descent",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzQ2cxJjaHVzaGVuZ19zdXBlcl9hZGQAALRCAgAANELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzcxMPw==",
+        "sha256": "0510733826f51d39ee77021a93ebee72879689f4e0d20fb3b484e62e2d100d47",
+        "resources": {
+          "Art/android/c/chusheng_super_add.unity3d": "09eb362f859eb5b2d44a83c5e2c0166f844ad9e32b297c4767d80d7d999ff495",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99753,
-      "name": "M1 Champion Spawn Effect"
+      "name": "M1 Champion Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdrAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzUxcxFjaHVzaGVuZ19ldm9zX2FkZAEAAAAByAYAAAAAtEI5TQAAAgAAQEIK16M+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "1b0618b13cb22574e42f7152637c03bfa50eb6f665f256800d66a363cca82e65",
+        "resources": {
+          "Art/android/c/chusheng_evos_add.unity3d": "ce3f03920d9b6c30cf14a4fef0ad9fd046fbae760316f15e3be3a131b88f1018",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99757,
-      "name": "Summer Gala"
+      "name": "Summer Gala",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzU1cxRjaHVzaGVuZ194aWFyaWppX2FkZAAAtEICAAAgQuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm7NzMw+",
+        "sha256": "d0704ffce89dc81a5c9c804d5ad5d6176707bf22e6de3bfb61d9236817557b31",
+        "resources": {
+          "Art/android/c/chusheng_xiariji_add.unity3d": "5bcce0cf5f152853cd624367a6d60f88354d36e176337aac64b55b194cbfe08d",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99760,
-      "name": "Shy Snowman"
+      "name": "Shy Snowman",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzU4cxVjaHVzaGVuZ19zaGVuZ2Rhbl9hZGQAALRCAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzcxMPg==",
+        "sha256": "cbd4ffd9e2dd16d2a14c9509eca476428451a2e3af7ac7e07a986baf90942499",
+        "resources": {
+          "Art/android/c/chusheng_shengdan_add.unity3d": "838c4232046ff7084d951a72302d773ea80b8aa7a779cde613fb31566e3c40a6",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99761,
-      "name": "The Arrival of The Sword"
+      "name": "The Arrival of The Sword",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzU5cxdjaHVzaGVuZ19sYW5zaWx1b3RlX2FkZAAAtEICAAAgQuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm7NzMw+",
+        "sha256": "7dba4c73363782dcbf51603247403b5c0a9f102f8450136990b523d9c8d7b80b",
+        "resources": {
+          "Art/android/c/chusheng_lansiluote_add.unity3d": "442c9a9de3b2a044c8b2bf8c4e435e04d8dfefb800222e50b006844b1dc7d1b0",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99765,
-      "name": "Champion’s Arrival"
+      "name": "Champion’s Arrival",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzYzcxBjaHVzaGVuZ19tY2xfYWRkAACgQgIAABhCexSuPgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "faab9a9b978f54be843c93f91190cf2bedac23242e8e30d70bd5ce3d24e67220",
+        "resources": {
+          "Art/android/c/chusheng_mcl_add.unity3d": "259fd026bfa7298110417e74ad14c77e42ad8959887059b1e5ef9d51ac7bcc07",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99771,
-      "name": "M2 Glory Spawn Effect"
+      "name": "M2 Glory Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzY5cw9jaHVzaGVuZ19NMl9hZGQAAIxCAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "9073a545263acbf3f85085ebe6d5fe57a693c5051f938b0ec516f3fd2f176864",
+        "resources": {
+          "Art/android/c/chusheng_M2_add.unity3d": "740714e021a3e8b46ff0651b932ad0948cd7675a588bf4bc3b1029fadc3232f4",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99773,
-      "name": "Thunder Arrives"
+      "name": "Thunder Arrives",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzcxcxtjaHVzaGVuZ196aG91X3N1cGVyaGVyb19hZGQAALRCAgAAUEKamZk+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuKVyPPg==",
+        "sha256": "366026c7695ad50607fe7caf7708c2538e6984efac7f18d54fae989a0520ad12",
+        "resources": {
+          "Art/android/c/chusheng_zhou_superhero_add.unity3d": "7b89adfc3812846736b71f1f0e03f0adef225669e97bb2358fd07732d324a5c0",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99777,
-      "name": "2021 Carnival"
+      "name": "2021 Carnival",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzc0cxdjaHVzaGVuZ18yMDIxX2dhY2hhX2FkZAAAtEICAAAgQuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "4ffbafba62335d6ccc15fa3f6f44504bcf2bf43b400bc523a847131c22ac59e1",
+        "resources": {
+          "Art/android/c/chusheng_2021_gacha_add.unity3d": "f9fea63a28184839c54f3b326a292c9b9cadcf65dd1618d70d4a3fb44a510ca2",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99778,
-      "name": "Arrival of the Storm"
+      "name": "Arrival of the Storm",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzAycxxjaHVzaGVuZ193ZWllcl9zdXBlcmhlcm9fYWRkAAC0QgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybjMzMz8=",
+        "sha256": "2b7fddae862dbbb689ae131e75de37aa5c1ff229b19c4859fc6f7fc0d13b8f31",
+        "resources": {
+          "Art/android/c/chusheng_weier_superhero_add.unity3d": "b33307c4af74dd6b043131161855d0708f5617d470a6fbbb3ffdb9474df1c911",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99781,
-      "name": "515 eParty"
+      "name": "515 eParty",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzA1cxVjaHVzaGVuZ181MTVfMjAyMV9hZGQAAIxCAgAADELNzMw+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "cf0c3c562af86522a400c121fd64db19097f4a0ed35b0c3191fa13dbd7da5172",
+        "resources": {
+          "Art/android/c/chusheng_515_2021_add.unity3d": "1f7763f587badb5856aab525e54314f17d738a836bc212995e1a4a5d8a52a250",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99783,
-      "name": "MLBB X Star Wars Spawn Effect"
+      "name": "MLBB X Star Wars Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzMycxRjaHVzaGVuZ19zdGFyd2FyX2FkZAAAtEICAAAgQuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm57FC4/",
+        "sha256": "2053cf163bc6f373eca1f41d614856e633c64652338502f572024acb76ab16c0",
+        "resources": {
+          "Art/android/c/chusheng_starwar_add.unity3d": "720ec507e0f24fd76d40cdb2ea73997ea856bc516523f816f2c81a81a5b0e99e",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99786,
-      "name": "Arrival of the Future"
+      "name": "Arrival of the Future",
+      "respawn_backup": {
+        "record": "uQdpAQIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzEwcyBjaHVzaGVuZ19Fc21lcmFsZGFfc3VwZXJoZXJvX2FkZAAAtEICAAAwQuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZmY/",
+        "sha256": "4a25719c19e40b47a4c36b9b25c16e97c935d737203ab1e83a3c4966979cdabb",
+        "resources": {
+          "Art/android/c/chusheng_Esmeralda_superhero_add.unity3d": "7020a55660c3fec3ce5b1711ae7689a995042764dd7987fd97a11e883a6ceb3a",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99792,
-      "name": "M2 Champion Spawn Effect"
+      "name": "M2 Champion Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdrAAIAAAACAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzc1cxFjaHVzaGVuZ19icmVuX2FkZAEAAAABxwUAAAAAtEJKXQAAAgAAQEIK16M+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "41428b79bbf157c5b11bae199ced7c1bc76f64fefa79f989d018845261f1acbc",
+        "resources": {
+          "Art/android/c/chusheng_bren_add.unity3d": "c2bcefbc6c9cc5de2a0821715e8bf2ddc11aa06f52a0a8d68bd7bc6e1d664fbf",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99797,
-      "name": "Combat ready"
+      "name": "Combat ready",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzgwcxFjaHVzaGVuZ19ieGpnX2FkZAAAtEICAAAQQlyPwj4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "5d863cadf37d7dca2ea94deee9876d9964670db7729005fbc1221f4f896f09a7",
+        "resources": {
+          "Art/android/c/chusheng_bxjg_add.unity3d": "9b4d9b979021f0b67da79037b3150749c418dbab12f7c8130ed2b4f9150206b9",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99805,
-      "name": "Candy! Candy!"
+      "name": "Candy! Candy!",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzg0cxh3YW5zaGVuZ2ppZV9jaHVzaGVuZ19hZGQCAAAgQpqZmT4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "eff6f14d4309e864baebe16f5b9632ef3d92ab78bdabb6bf984bf473f82fdeb9",
+        "resources": {
+          "Art/android/w/wanshengjie_chusheng_add.unity3d": "098af4b9ad3075922dde9ff027b8407559d1d6855629981ceb5c63681933bd9c",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99806,
-      "name": "Darkest Arrival"
+      "name": "Darkest Arrival",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzg1cxxjaHVzaGVuZ193YXJyaW9yX3ZpbGxhaW5fYWRkAgAAIEKamZk+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzcxMPw==",
+        "sha256": "cdb081749e26ac15eec2311abdda4ef434e99c6f837d5b3a107321d59e281f6f",
+        "resources": {
+          "Art/android/c/chusheng_warrior_villain_add.unity3d": "2bf305a1895b919c79d92eb38137e7e48a6b9d7d6858c8fcdb0741aa365af562",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99809,
-      "name": "Boommander! Boom!"
+      "name": "Boommander! Boom!",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzg4cxNjaHVzaGVuZ19wYW9wYW9fYWRkAgAAQEIK16M+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "900aa54b5f1452e9824e8b5a39809bae81c2edba60491fc3da85bdaac76f3a11",
+        "resources": {
+          "Art/android/c/chusheng_paopao_add.unity3d": "f603e48c6e70d2ad4fa89b9fcc00ffa83f615e764b0af37fabea337f7fabf79e",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99810,
-      "name": "Heart of Anima"
+      "name": "Heart of Anima",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzg5cxdjaHVzaGVuZ19saW5naHVuc2hpX2FkZAIAAEBCCtejPgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybs3MTD8=",
+        "sha256": "dfed051845742ccbdab930d87559abd15d65afdef62918fde4d2e21c324654dd",
+        "resources": {
+          "Art/android/c/chusheng_linghunshi_add.unity3d": "e086bb750e2a84c7ee29c0be068d99270424e803a20363bf762d4b0c5ee08469",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99812,
-      "name": "M3 Glorious Arrival"
+      "name": "M3 Glorious Arrival",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzIxcw9jaHVzaGVuZ19NM19hZGQCAABoQnsUrj4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZmY/",
+        "sha256": "7e0c3de94370353e08d21eb232bbd8511c9637e034c560ea1630110a300eeacc",
+        "resources": {
+          "Art/android/c/chusheng_M3_add.unity3d": "21fd6d492059edfcd777da508fbab68ca5ae08837c841d02f7ed9c0c3044e88c",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99820,
-      "name": "Enticing Arrival"
+      "name": "Enticing Arrival",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzI5cyBjaHVzaGVuZ19sb2FkX3NlbGVuYV92aWxsYWluX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "129f7f8ac18568584e0e8403dad98418e82c1fc65c7ea161534f67f7faa37484",
+        "resources": {
+          "Art/android/c/chusheng_load_selena_villain_add.unity3d": "45e61251bcdb94cdc002467dcf25b11166c6c64824a3ca201a2ed034b19bf44f",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99824,
-      "name": "Rebirth of Hope"
+      "name": "Rebirth of Hope",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzM1cxVjaHVzaGVuZ19lcmNpeXVhbl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "7db10051a84e227f23195046a3d2d9cb001060046a8d6643d452bb0fda663499",
+        "resources": {
+          "Art/android/c/chusheng_erciyuan_add.unity3d": "92b643546c9d779decc81b4e7455962340662ffbd899aacd4905eff545a7db07",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99828,
-      "name": "Arrival: Hello Kitty!"
+      "name": "Arrival: Hello Kitty!",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzM5cxpjaHVzaGVuZ19oZWxsb0tpdHR5XzAxX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybmZmZj8=",
+        "sha256": "6a3817e6ef7519891296ad63ea24d873fd89cc95023a427be1be8f578a87bdcc",
+        "resources": {
+          "Art/android/c/chusheng_helloKitty_01_add.unity3d": "0a124c9bb9df97d190856fc4fe22937eb3b3628203507c2406af609c901fcce1",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99831,
-      "name": "515! Fight!"
+      "name": "515! Fight!",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzQycxVjaHVzaGVuZ18yMDIyXzUxNV9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm7NzEw/",
+        "sha256": "755e0c26732b7281086c4aa90990dfa3fab28cfdfbe2767cb8d7cf0d3fc0916f",
+        "resources": {
+          "Art/android/c/chusheng_2022_515_add.unity3d": "b2f8f25a035ee89af922db469df0fcfa8dbb68a9ad94d048f0ccea184d05868f",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99834,
-      "name": "Foreboding Arrival"
+      "name": "Foreboding Arrival",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzQ1cxtjaHVzaGVuZ193YXJyaW9yX01vc2tvdl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZmY/",
+        "sha256": "18f223dde4da87f63842f0b2beee9580d9f930763c057b5fc5c3498d552388b4",
+        "resources": {
+          "Art/android/c/chusheng_warrior_Moskov_add.unity3d": "2ea8dcd17ef459b4b6f274c7b6f25674f11fd1a4c17de0a4b56511478a0f435a",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99838,
-      "name": "Dragon Warrior Arrives!"
+      "name": "Dragon Warrior Arrives!",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzQ5cxVjaHVzaGVuZ194aW9uZ21hb19hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZmY/",
+        "sha256": "68e95b917cc774620e3403cec203cb45b540e593bb9477a5532e68bd836a7811",
+        "resources": {
+          "Art/android/c/chusheng_xiongmao_add.unity3d": "2a72ace498f433827500b2722157f0cab2f5d6361ab28fc92b8894045c303939",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99841,
-      "name": "M3 Champion Spawn Effect"
+      "name": "M3 Champion Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzUycxZjaHVzaGVuZ19ibGFja2xpc3RfYWRkAQAAAAFDBQAAAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "7e1458672b07e64bc84508b5bf3aed45e1ee95deb28850422661f6a3582ce7f5",
+        "resources": {
+          "Art/android/c/chusheng_blacklist_add.unity3d": "20f7888dbcd9c0a798bc5803ee3c1be0c37b18a4510514164635b6146d3ebd9c",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99846,
-      "name": "The Arrival of The Exorcists"
+      "name": "The Arrival of The Exorcists",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzU5cxZjaHVzaGVuZ19zdXNoaXF1bW9fYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "6451832d05b819cbe152a88cdf28bba81b1458948022f5f0ee91dc77a34d29da",
+        "resources": {
+          "Art/android/c/chusheng_sushiqumo_add.unity3d": "f8dc3b7a0e443a160a2277fdafcad6a4b3d1cf886fa0f2da44bee4620aa2bf41",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99849,
-      "name": "MLBB X Saint Seiya Spawn Effect"
+      "name": "MLBB X Saint Seiya Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzU2cxBjaHVzaGVuZ19TRFNfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "5837b1302a6be23cdb5b06934fd1d21dbdbf0e403a205b00bebeed64ffde581f",
+        "resources": {
+          "Art/android/c/chusheng_SDS_add.unity3d": "89f64c23633caaf5761fa8ed5bf2fa8ba769481f61a93257b60aea7c66c67db8",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99858,
-      "name": "Star Arrival"
+      "name": "Star Arrival",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzYzcxZjaHVzaGVuZ19zaGlqaWViZWlfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "069cced97b06ae5ac96a2db0d254a198a6af1c6ac9a7268b6acb5f5449074525",
+        "resources": {
+          "Art/android/c/chusheng_shijiebei_add.unity3d": "1df4b9285e1777bdf14ead2303acc783831fc410ba806628778dedc18cfec1f3",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99860,
-      "name": "Fortification Arrival"
+      "name": "Fortification Arrival",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTJfYWRkLzY1cxdjaHVzaGVuZ19lcmNpeXVhbl8yX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "145d6d5c95cb50bcce59fd3e4d3dcb0a413ee52af35a19bc5c0b49aed2b10eea",
+        "resources": {
+          "Art/android/c/chusheng_erciyuan_2_add.unity3d": "d1134559923d62b0cd0ed40d8539c5c1e29321c3868ddf72a7f9b654373e9ac3",
+          "UI/android/Atlas_Performance12_add.unity3d": "1645b2d06bdf353f1c413fdadb53755365d35af6cc978642665f648b73f24669",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99864,
-      "name": "M4 Glory Spawn Effect"
+      "name": "M4 Glory Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEwOXMWY2h1c2hlbmdfTTRfYnVkaWthX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "771c316d1e3f939f1b47df860a36f305d0ea4e44ec38d289ee1c09964cdb5610",
+        "resources": {
+          "Art/android/c/chusheng_M4_budika_add.unity3d": "29761cefc374d4590025246a079f64e8940b2c5a35976ba1b21b0cdfd60d9861",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99871,
-      "name": "StarLight Spawn Effect"
+      "name": "StarLight Spawn Effect",
+      "respawn_backup": {
+        "record": "uT9pAQIAAAADAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEwNXMYY2h1c2hlbmdfeGluZ2d1YW5nXzJfYWRkAwAAAAEEAAAAEVVJX1N0YXJMaWdodF9NZW51AACMQgIAACBC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybmZm5j4=",
+        "sha256": "912309c08c52e82ef173561f5f9d03b931d6e08ed0e9462615fb2d88c0157da7",
+        "resources": {
+          "Art/android/c/chusheng_xingguang_2_add.unity3d": "770f2dbd050923e15ca9f317a6501acffd8c7afa3d6ac4c308dd1208c6d73488",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 99874,
-      "name": "Shadow Knight Spawn Effect"
+      "name": "Shadow Knight Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzExNHMUY2h1c2hlbmdfTGVvbW9yZF9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "1c20742526dd377ad48dcaa4cec7a4103f4d34f249daeea9dd2a16f73ad91a28",
+        "resources": {
+          "Art/android/c/chusheng_Leomord_add.unity3d": "847e193f316a4385216010f62c84e725fae454619a999bdc32bf535f4259bbad",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301001,
-      "name": "Coming Soon"
+      "name": "Coming Soon",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAADAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEwOXMWY2h1c2hlbmdfTTRfYnVkaWthX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "55275fa0d9ce3d7814937004ff377ab99a1759b519e56b0a5cc69dbf475dc6d4",
+        "resources": {
+          "Art/android/c/chusheng_M4_budika_add.unity3d": "29761cefc374d4590025246a079f64e8940b2c5a35976ba1b21b0cdfd60d9861",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301011,
-      "name": "Jujutsu Kaisen Spawn Effect"
+      "name": "Jujutsu Kaisen Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzExOXMUY2h1c2hlbmdfemhvdXNodV9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "2838579581c3fc1fe134183677045234098db2d6788eb2e469812201d152585a",
+        "resources": {
+          "Art/android/c/chusheng_zhoushu_add.unity3d": "d8d4b10686497a07123f3f96d561a6ed7b55874c612e66f5f074729cc75fcaaf",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301014,
-      "name": "Atomic Pop Spawn Effect"
+      "name": "Atomic Pop Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEzMHMUY2h1c2hlbmdfYWxsc3Rhcl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "f007ccd4bcfb65c51cac6e5410beada032627bf50fee8f58f3f79f53e2eb1fa1",
+        "resources": {
+          "Art/android/c/chusheng_allstar_add.unity3d": "b7d6517681b5258db47180d262fa29ed9c4f4310c6c64a8642631782c5ec2718",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301022,
-      "name": "The Exorcists Squad Spawn Effect"
+      "name": "The Exorcists Squad Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEzMXMWY2h1c2hlbmdfcXVtb3NoaV8yX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybpqZWT8=",
+        "sha256": "ba1a4187b0b4b6cce1323783cc203257c76b4c35be03a5b8f564e431fde228c3",
+        "resources": {
+          "Art/android/c/chusheng_qumoshi_2_add.unity3d": "a3d2a26e0e0f6a41a14552c537dcfc675a148ea5a33ba0fed70c6636528f6401",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301026,
-      "name": "Sky Guardian 2023 Spawn Effect"
+      "name": "Sky Guardian 2023 Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAACAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEzNXMVY2h1c2hlbmdfZGFSX25leHRfYWRkAgAAIELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzcxMPw==",
+        "sha256": "4e86dc4efc1c31d03568c6e6208aaa1b5a31ea63eeb9b04a9f3f19de58f4d505",
+        "resources": {
+          "Art/android/c/chusheng_daR_next_add.unity3d": "01c09c108ab383600160b220b6d83453cd30cf45b55c5eaeadfb05c86d2ef4ea",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301033,
-      "name": "Ducati Spawn Effect"
+      "name": "Ducati Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzE3N3MQY2h1c2hlbmdfR2FzX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "8ffa2f8a008e4135ebb41c00e769341a37f4e793adc670cb18cb99d4f84b7015",
+        "resources": {
+          "Art/android/c/chusheng_Gas_add.unity3d": "8cb634fd498b9a02b33ac6464ad7c7a75fdbd5396fce41d49f2fccc7dfd53358",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301037,
-      "name": "Beyond the Clouds Spawn Effect"
+      "name": "Beyond the Clouds Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzE0NnMSY2h1c2hlbmdfUHJvX0pfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "2e488f12beb706ad271aa7779c36c94babff2548e6e4cd612f59daf7fa2515cc",
+        "resources": {
+          "Art/android/c/chusheng_Pro_J_add.unity3d": "b9134c2cc4cb564de99bb79262200d17f8442841fe50ea79873947aea169f559",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301057,
-      "name": "Neobeasts Spawn Effect"
+      "name": "Neobeasts Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzE3M3MSY2h1c2hlbmdfcHJvX3NfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "f756a2dc8ba6464d97086440f150d151a94e1260fdd4b3bd4995ad90846a6b42",
+        "resources": {
+          "Art/android/c/chusheng_pro_s_add.unity3d": "8398f4697bab6a55e303d28294ab9eebb8a298afe0ea8825f9f7a24d329e29bd",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301060,
-      "name": "M4 Champion Spawn Effect"
+      "name": "M4 Champion Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdoAAIAAAADAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzE2OXMRY2h1c2hlbmdfRUNIT19hZGQBAAAAAdSQAQACAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "955d821308e809ac95921f4f29d83617fa803a9720fc694774a296341d38467d",
+        "resources": {
+          "Art/android/c/chusheng_ECHO_add.unity3d": "25c63abafea41355f76405ec9839eff4b814c6f77e8d677a767c6a0796b08fd8",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301067,
-      "name": "Mistbenders Spawn Effect"
+      "name": "Mistbenders Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzE5N3MSY2h1c2hlbmdfUHJvX1pfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JumpkZPg==",
+        "sha256": "02fa81d7ccf4991a5c48bfcc5e8c3b9e686c90022a6e0f5ff1b1aca2709f9064",
+        "resources": {
+          "Art/android/c/chusheng_Pro_Z_add.unity3d": "26170e8449962e1f0fc513bda573bc7a52c63f74e3c5763c09270c04432f1e33",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301073,
-      "name": "Cyber Dragon Spawn Effect"
+      "name": "Cyber Dragon Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzE5MHMRY2h1c2hlbmdfTTVfU19hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "2c06788ed3aa921a1480ba6596318843a4697bfb8c1608d843d21eaa1c3c50e9",
+        "resources": {
+          "Art/android/c/chusheng_M5_S_add.unity3d": "00dec19b4503ee69da8ababc009c38a789b392c5ee4c19e697132c11ddf780ad",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301086,
-      "name": "Shadow Wisdom Spawn Effect"
+      "name": "Shadow Wisdom Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIwM3MXY2h1c2hlbmdfZXJjaXl1YW5fM19hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZoY/",
+        "sha256": "51176289e9f23d5030f7f11eedad750427179ff30d34f149437f49877e52b4dc",
+        "resources": {
+          "Art/android/c/chusheng_erciyuan_3_add.unity3d": "4d1c29dcb70bf4501dc653d548b4dd545d44e286bdec5b11985bfd1aa478fc16",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301094,
-      "name": "Attack on Titan Spawn Effect"
+      "name": "Attack on Titan Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIxNHMQY2h1c2hlbmdfV09GX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybpqZGT4=",
+        "sha256": "7c8f2e167bd2c8caa9c1340b3fac18c00d6e9c1d7fdbc70f0958d0e73ea11c6a",
+        "resources": {
+          "Art/android/c/chusheng_WOF_add.unity3d": "25b66ac959ac398099c453c62b696397f26750a95308f80036078e23bc1a08f9",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301098,
-      "name": "SPARKLE Spawn Effect"
+      "name": "SPARKLE Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIxOHMRY2h1c2hlbmdfQVNfQV9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm6amVk/",
+        "sha256": "02853f8beee55449bbe0a6a34cf002e04423c2d76e05ffb1b830cdc764fd531a",
+        "resources": {
+          "Art/android/c/chusheng_AS_A_add.unity3d": "4663f8311ca37e3e530dfa8b806e10eee665c99a410715df04b1b5a0c19a2df5",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301107,
-      "name": "Kusanagi's Flame"
+      "name": "Kusanagi's Flame",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIyNXMQY2h1c2hlbmdfT1JPX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybs3MTD8=",
+        "sha256": "8bd5217c862704695453bf9ac9251e70a9da7744cd6fff06a0e4ed18afeeedb6",
+        "resources": {
+          "Art/android/c/chusheng_ORO_add.unity3d": "efda0415cb128ca15f378fe27c62a071ae68b8ed6c466211ea7b669ea3c79df0",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301110,
-      "name": "Reward Hub Spawn Effect"
+      "name": "Reward Hub Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIyNHMVY2h1c2hlbmdfQWlyY3JhZnRfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "930798f8924cbd9afa5a764f0defe09c64be4e9578ffd0fc8276d4f50ae930c5",
+        "resources": {
+          "Art/android/c/chusheng_Aircraft_add.unity3d": "fc691c004b3e997574987c35875edfb55b4c29456dfd4adef9b2082aa9e584b9",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301114,
-      "name": "Champion’s Arrival"
+      "name": "Champion’s Arrival",
+      "respawn_backup": {
+        "record": "uQdpAAIAAAAFAAAAG0F0bGFzX1BlcmZvcm1hbmNlMTRfYWRkLzYzcxBjaHVzaGVuZ19tY2xfYWRkAACgQgIAABhCexSuPgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "faab9a9b978f54be843c93f91190cf2bedac23242e8e30d70bd5ce3d24e67220",
+        "resources": {
+          "Art/android/c/chusheng_mcl_add.unity3d": "259fd026bfa7298110417e74ad14c77e42ad8959887059b1e5ef9d51ac7bcc07",
+          "UI/android/Atlas_Performance14_add.unity3d": "85af829f642206bacb0a2d0b1619f92114df9f70dcb357d6f5740563a4d22d09",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301117,
-      "name": "Soul Vessels Spawn Effect"
+      "name": "Soul Vessels Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIzM3MRY2h1c2hlbmdfUFJPUV9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4AAEA/",
+        "sha256": "e9ffd6b097b70895f240df8529c5bbac4d5a698a4f6d0331c1dc5e36e10257f5",
+        "resources": {
+          "Art/android/c/chusheng_PROQ_add.unity3d": "8a4036b3bdfb99d7c48212c71a88891d3d0cd6b2228b2f3b2562a6827e7e09e2",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301120,
-      "name": "MRO Spawn Effect: Champion's Arrival"
+      "name": "MRO Spawn Effect: Champion's Arrival",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIzNnMTY2h1c2hlbmdfTUNMTE9XX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "69882b48a5af357a95534ae9c97a53e9b587ef00c4a09e62ebef8f80f34eaad3",
+        "resources": {
+          "Art/android/c/chusheng_MCLLOW_add.unity3d": "fa82da33659479438b35a7f88b1b30a7ddb58a56e50799adfa7a0550e819bdff",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301123,
-      "name": "MRO Spawn Effect: Champion's Glow"
+      "name": "MRO Spawn Effect: Champion's Glow",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzIzOXMUY2h1c2hlbmdfTUNMSElHSF9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "5db3093b4a93877d8222abc490098a2c9a87e9b2f6c9bae76ebf9dcc622f5d54",
+        "resources": {
+          "Art/android/c/chusheng_MCLHIGH_add.unity3d": "5d99d00691d7a7d4d549685c94fb54c18af2bf584c184937f91831ce651bdede",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301139,
-      "name": "Kishin Densetsu Spawn Effect"
+      "name": "Kishin Densetsu Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI0NHMRY2h1c2hlbmdfU0JHSl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4zM7M/",
+        "sha256": "73eb0267817a5ef909b61d18d78aecbdaa5ecb46d34b0979fde56da67e49a3d2",
+        "resources": {
+          "Art/android/c/chusheng_SBGJ_add.unity3d": "fd0cb4189ab7907c8bffff8642b7ddf878de47bc9d1543a46ea317761c194251",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301142,
-      "name": "APBren Spawn Effect"
+      "name": "APBren Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI0OXMPY2h1c2hlbmdfTTVfYWRkAQAAAAHXBwAAAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "9f31995a6786c1b0ff531cd7cc7aa44c0d706824e475c2afa906ec8eaba386df",
+        "resources": {
+          "Art/android/c/chusheng_M5_add.unity3d": "9adcf21c40a1ad4c2666162a0d4f1dddf0702f68ef34074de1deab1860eb6552",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301161,
-      "name": "HUNTER×HUNTER Spawn Effect"
+      "name": "HUNTER×HUNTER Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI1N3MQY2h1c2hlbmdfWUtTX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybs3MTD8=",
+        "sha256": "dc5d78b347bcd84358c3218a4cc31338f04ed5d0000819b2891224bd1b9bade1",
+        "resources": {
+          "Art/android/c/chusheng_YKS_add.unity3d": "2ee574c9a3557e229f41ceee5232b76f6244e89107a8b3f81ec529462849f452",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301165,
-      "name": "Cosmic Blaze Spawn Effect"
+      "name": "Cosmic Blaze Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI3NXMSY2h1c2hlbmdfTTZ0eHpfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "e31def67448aa9ee7dec3a545ea9b6c5f6f15b5a5bb30778dc06191c4e4e4629",
+        "resources": {
+          "Art/android/c/chusheng_M6txz_add.unity3d": "3d541b585f2873966fa889cd97f4ee1b91ca81f59ff55dc79641e054484f05b9",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301170,
-      "name": "8th Anniversary Spawn Effect"
+      "name": "8th Anniversary Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI2MnMUY2h1c2hlbmdfWk5RMjAyNF9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "a5126666b30a50b071fa7233ba93700c5b5a1b5607166435d0c84669138356c7",
+        "resources": {
+          "Art/android/c/chusheng_ZNQ2024_add.unity3d": "aaf4393778ea0a3989cc9754e19523810163c067353cd4989639080e5376ccbf",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301181,
-      "name": "Bloom of Abundance Spawn Effect"
+      "name": "Bloom of Abundance Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI4MnMZY2h1c2hlbmdfY2h1bmppZV8yMDI1X2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybpqZmT8=",
+        "sha256": "32edb4d3eef17c3207bff3b8ec8526460edc1ceab5a44c668ba9d7cab15cde86",
+        "resources": {
+          "Art/android/c/chusheng_chunjie_2025_add.unity3d": "e4ef29c88f4a755492a71287f9307a243f8b5f4ac0deecc138e6d58fa2711a76",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301186,
-      "name": "Neon Edge Spawn Effect"
+      "name": "Neon Edge Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI4M3MYY2h1c2hlbmdfemhhaXl1ZTIwMjRfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzczMPg==",
+        "sha256": "c31a4e09df38293ee79f0fcce87433ae331fb8084ac109af05d8b3fb89d71a1d",
+        "resources": {
+          "Art/android/c/chusheng_zhaiyue2024_add.unity3d": "f990b472187a2b796ba1a009fb39adc134172259a8a74c3d9125ac9ec3d05224",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301189,
-      "name": "MLBB × NARUTO Spawn Effect"
+      "name": "MLBB × NARUTO Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI5NHMQY2h1c2hlbmdfU1BEX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybmZm5j4=",
+        "sha256": "c0c2816d41c81739c0baf57a7e97d239148d22951340bed836d8851d68959db6",
+        "resources": {
+          "Art/android/c/chusheng_SPD_add.unity3d": "852fce27f8a358e239e1c80a0f486e044bdabdd875f2674ee02750df2db7e606",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301195,
-      "name": "Neobeasts Phase II Spawn Effect"
+      "name": "Neobeasts Phase II Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAGkF0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzJzE2NodXNoZW5nX1Byb1MwMl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZmY/",
+        "sha256": "9db8a742042f861792ecb34c5ea068ab2acd1409e8b88c145dc44a2ecb114657",
+        "resources": {
+          "Art/android/c/chusheng_ProS02_add.unity3d": "57ad1341d7ac224b070f8ca67ea2f1845d77c56f7dab8300a94982f929620658",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301198,
-      "name": "Climb Time Spawn Effect"
+      "name": "Climb Time Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAHEF0bGFzX1BlcmZvcm1hbmNlNDBfYWRkLzI5OXMZY2h1c2hlbmdfc2hhbmdmZW4yMDI1X2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybgAAAD8=",
+        "sha256": "4830475d64f70f75d2b3fcfc47d721905a62937cacfe6840438d85430bedc2f3",
+        "resources": {
+          "Art/android/c/chusheng_shangfen2025_add.unity3d": "3eed29bba9ebf2f64e1b07672042ee1a1db7931da6f846009487a4b647a29624",
+          "UI/android/Atlas_Performance40_add.unity3d": "b1c7fac8f6d571321eb9f11104a29110ad6a7cb58176e9584ba9eedfeb5afeb8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301203,
-      "name": "Aspirants Conquest Spawn Effect"
+      "name": "Aspirants Conquest Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzIzcxNjaHVzaGVuZ19QSVhJVjRfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "faecaa5c829d994f82b2a8d8c95db396acf829f214bb318738e7e06b6c82d9b3",
+        "resources": {
+          "Art/android/c/chusheng_PIXIV4_add.unity3d": "e72258485d9143c50986b6b5c0751067d26ac57e79b3778ae8add4611ebd17c9",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301207,
-      "name": "Deepsea Odyssey Spawn Effect"
+      "name": "Deepsea Odyssey Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzEycxZjaHVzaGVuZ19qaW5nY2FpaHlfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "c9852c3ffa746325ed7a1e9e1c8180491bca976062985c49fd2bbbe824b20540",
+        "resources": {
+          "Art/android/c/chusheng_jingcaihy_add.unity3d": "41bc4682a269b6a51f200aeb6f179a8df60fc84b83fdeb54e69e8f49725ee520",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301212,
-      "name": "Power Crystal Spawn Effect"
+      "name": "Power Crystal Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzE4cx5jaHVzaGVuZ19uZW5nbGlhbmdzaHVpamluZ19hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm7NzEw/",
+        "sha256": "532fec2d69af0bfe47d0b878f9fbbdd8ec73754432cd434ce9b6e7c470420fb0",
+        "resources": {
+          "Art/android/c/chusheng_nengliangshuijing_add.unity3d": "873bc37ed8fc06b74e69216a7a67f095739d807deb13f73f12ae77fccfe89890",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301214,
-      "name": "Metro Zero Spawn Effect"
+      "name": "Metro Zero Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzE1cxFjaHVzaGVuZ19Qcm9JX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybpqZGT4=",
+        "sha256": "c3b080b3c9ff63305dae29ca97d29d729ee66870de6710889ca8824b66ee24f4",
+        "resources": {
+          "Art/android/c/chusheng_ProI_add.unity3d": "7199dd82d80b8d6cb7a30a399309bf340c77052fbdb2d970c7c8a5310f2b4a44",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301218,
-      "name": "ONIC PH Spawn Effect"
+      "name": "ONIC PH Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzI5cxNjaHVzaGVuZ19NNkZOT1BfYWRkAQAAAAGLCAAAAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "f7494da5563fc76ff3febb80d86fb53cdc8551f3bd1ed8a9af2be271d5a41e65",
+        "resources": {
+          "Art/android/c/chusheng_M6FNOP_add.unity3d": "59d0d530ebac7d1113af4a30e788e4dd95a08e867b40b1d5e493a36f13df1dbe",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301226,
-      "name": "9th Anniversary Spawn Effect"
+      "name": "9th Anniversary Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzM1cxRjaHVzaGVuZ19aTlEyMDI1X2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybpqZmT4=",
+        "sha256": "307afbc174c9d10d00e4e3cfa9b63af722c515086fcac2830eefd40892e7a802",
+        "resources": {
+          "Art/android/c/chusheng_ZNQ2025_add.unity3d": "dd73210bedf107fbc35f10a013ae9499129b040657aa7855cc671042d29b8ed3",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301238,
-      "name": "MLBB × SpongeBob SquarePants Spawn Effect"
+      "name": "MLBB × SpongeBob SquarePants Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzQwcxBjaHVzaGVuZ19TQU1fYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "9a6704b03d679a63c3ba137a61d11aab6b41f8d13091b788185155f04643014c",
+        "resources": {
+          "Art/android/c/chusheng_SAM_add.unity3d": "d6e87c5f3be320bbfccada1f801db1bca94813f346cc8abef8359f16cb5695da",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301249,
-      "name": "Soul Vessels Phase II Spawn Effect"
+      "name": "Soul Vessels Phase II Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzU5cxNjaHVzaGVuZ19wcm9xMDJfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzczMPQ==",
+        "sha256": "401154666ac5a7f4a9c1e574cff158502102ffba7a7f784e3980613331d524c6",
+        "resources": {
+          "Art/android/c/chusheng_proq02_add.unity3d": "afbfada1c039daa0bcecd1c3697ebd8d026a68cc058c6eec53ffb0c5d6ccd2e4",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301252,
-      "name": "Eternal Seasons: Spring & Fall Spawn Effect"
+      "name": "Eternal Seasons: Spring & Fall Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzc0cxhjaHVzaGVuZ19SYW1hZGFuMjAyNl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm7NzEw+",
+        "sha256": "d45cbeb9c553df506267f1b9bdbe0b3060cc45907a03ef11016602ceabc0c233",
+        "resources": {
+          "Art/android/c/chusheng_Ramadan2026_add.unity3d": "3b5e98b84795edf6c705273094673f15f5fb0969f3c09f10985be44d48de99dd",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301255,
-      "name": "Crab Bless Spawn Effect"
+      "name": "Crab Bless Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzYzcxNjaHVzaGVuZ180MG1hbGxfYWRkAgAAQELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuzcxMPw==",
+        "sha256": "ee6cdd077025bf3efc5040ecf405b0d3dd3d172deb6ca282f0766aa51a9ef2ac",
+        "resources": {
+          "Art/android/c/chusheng_40mall_add.unity3d": "9495aec8c4e436acae1a71d666356438545da28490c049d87948a19567372934",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301257,
-      "name": "Gallop to Victory Spawn Effect"
+      "name": "Gallop to Victory Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAGkF0bGFzX1BlcmZvcm1hbmNlNThfYWRkLzJzGWNodXNoZW5nX2NodW5qaWVfMjAyNl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm6amZk/",
+        "sha256": "dba08ffdfdb711d2d2c9f4b1db1155b197047f7884167f9f448e7b62b0e9d98d",
+        "resources": {
+          "Art/android/c/chusheng_chunjie_2026_add.unity3d": "f55dcdf14819d3fb28138b97a6caf532be73948dda4a19658cd13946ac955b1a",
+          "UI/android/Atlas_Performance58_add.unity3d": "a29e941c0bae7487b20bbc327150fc48083270f8d244b93d9a8ec3066f97cd3f",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301258,
-      "name": "Satria, Bangkit!"
+      "name": "Satria, Bangkit!",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzYycxFjaHVzaGVuZ19NTEFMX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybmZmZj8=",
+        "sha256": "ff14dad449f787d84ef12cfb50388c5b83bfc2a51666f8db693d71cee6f63a34",
+        "resources": {
+          "Art/android/c/chusheng_MLAL_add.unity3d": "b5f0fb0dc45412ece6bb7449e087d0e6737d0986e9838fd8c300be66994f35ca",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301259,
-      "name": "M7 Glory Spawn Effect"
+      "name": "M7 Glory Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzU3cw9jaHVzaGVuZ19NN19hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "d83ebee61be68079641020036b6c1f10590d8bebecba9bd446df163c9c2e9359",
+        "resources": {
+          "Art/android/c/chusheng_M7_add.unity3d": "1662e2061421ba64cbe298d78afd34a12b58dd209b9640ba701a66c808a5c5d2",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301260,
-      "name": "Golden Month 2026 Spawn Effect"
+      "name": "Golden Month 2026 Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNTBfYWRkLzcycxljaHVzaGVuZ196aGFpeXVlXzIwMjVfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3JuZmamPw==",
+        "sha256": "41060d09015741d1342aa074c39bcac34f5e174ba0b720a09efa342576ea02f8",
+        "resources": {
+          "Art/android/c/chusheng_zhaiyue_2025_add.unity3d": "e3a4bd3daeab9255e04e40f08b9502c0f9d9290a3824cc9ef48c1125e595a399",
+          "UI/android/Atlas_Performance50_add.unity3d": "7f638fb8414f144d01203f5ff399cac0a6353403ffe3d520d4690df4bbe4bd31",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301283,
-      "name": "Tidal Treasure Hunt Spawn Effect"
+      "name": "Tidal Treasure Hunt Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAGkF0bGFzX1BlcmZvcm1hbmNlNThfYWRkLzVzE2NodXNoZW5nX0FTMjAyNl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "02e7a51b3dd435dd8bc111d1a88cd46603bc8d370d11eba2021f1d96dac0dc03",
+        "resources": {
+          "Art/android/c/chusheng_AS2026_add.unity3d": "8387febda15328d0b3f7d440762e779f685f91560feb2d05c8c8aa0f9ac5cfee",
+          "UI/android/Atlas_Performance58_add.unity3d": "a29e941c0bae7487b20bbc327150fc48083270f8d244b93d9a8ec3066f97cd3f",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301285,
-      "name": "The Exorcists: Azure Demon Spawn Effect"
+      "name": "The Exorcists: Azure Demon Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAGkF0bGFzX1BlcmZvcm1hbmNlNThfYWRkLzdzEWNodXNoZW5nX1FNUzNfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "89b9cdaf2267c548f46c15f8af4ecc397f1e338af31f1d92949ed8b94273fed1",
+        "resources": {
+          "Art/android/c/chusheng_QMS3_add.unity3d": "a2bd6b704ecc71454eaa0a27c45afc59b8f87d8ee8da9db04c0e30fe8bdcbc67",
+          "UI/android/Atlas_Performance58_add.unity3d": "a29e941c0bae7487b20bbc327150fc48083270f8d244b93d9a8ec3066f97cd3f",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301290,
-      "name": "Ring Entry Spawn Effect"
+      "name": "Ring Entry Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAQIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNThfYWRkLzExcw9jaHVzaGVuZ19TRl9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm5mZuY+",
+        "sha256": "54e7b6eadc6d2fbc4f2512516a19e972e6a79ac618d3497c3475e7065a31a2c9",
+        "resources": {
+          "Art/android/c/chusheng_SF_add.unity3d": "3c661620c3a5748936cbeff75d92d39a0873b4006dfffa5f4b446bd71b1ef2fc",
+          "UI/android/Atlas_Performance58_add.unity3d": "a29e941c0bae7487b20bbc327150fc48083270f8d244b93d9a8ec3066f97cd3f",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301300,
-      "name": "\"Rank Party! Go!\" Spawn Effect"
+      "name": "\"Rank Party! Go!\" Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAADAAAAG0F0bGFzX1BlcmZvcm1hbmNlNThfYWRkLzE0cxljaHVzaGVuZ19zaGFuZ2ZlbjIwMjZfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "f99c907033e009ebda4be507ca9e79ca416f7a47b0762d5acb43363edbdf5aba",
+        "resources": {
+          "Art/android/c/chusheng_shangfen2026_add.unity3d": "26e7489b2362ea4d1fbb66689d47a5d8ae12014b6ffb90624d63c278c15cba6e",
+          "UI/android/Atlas_Performance58_add.unity3d": "a29e941c0bae7487b20bbc327150fc48083270f8d244b93d9a8ec3066f97cd3f",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301302,
-      "name": "10th Anniversary Spawn Effect"
+      "name": "10th Anniversary Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNThfYWRkLzE5cxRjaHVzaGVuZ19aTlEyMDI2X2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "796aac076bc446401c2a178354979111068b0541fcfc3de19889e4097c232065",
+        "resources": {
+          "Art/android/c/chusheng_ZNQ2026_add.unity3d": "ec672656330f10ace040ca99990a21269e292432061c47aaaf8e196e9e5c886b",
+          "UI/android/Atlas_Performance58_add.unity3d": "a29e941c0bae7487b20bbc327150fc48083270f8d244b93d9a8ec3066f97cd3f",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301312,
-      "name": "Aspirants Unite Spawn Effect"
+      "name": "Aspirants Unite Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNjJfYWRkLzEzcxZjaHVzaGVuZ19lcmNpeXVhbjVfYWRkAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "d9f78587c6c5fa83bb5d7016eda6fb6303ccd679e985e928dec632e06a52b423",
+        "resources": {
+          "Art/android/c/chusheng_erciyuan5_add.unity3d": "5de7cea1d50d681e16e0670dbf97fad0426b98c22b82a68cada5fd228bb9c94a",
+          "UI/android/Atlas_Performance62_add.unity3d": "4237ca136e5220fa4260f69ad127e7530f4ec1ba63ecd8a5a467f504101ce587",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301316,
-      "name": "Aurora Gaming PH Spawn Effect"
+      "name": "Aurora Gaming PH Spawn Effect",
+      "respawn_backup": {
+        "record": "ucdoAAIAAAAEAAAAGkF0bGFzX1BlcmZvcm1hbmNlNjJfYWRkLzNzEWNodXNoZW5nX003R0pfYWRkAQAAAAFjBQAAAgAAOELsUbg+CHVpMDNfc2Z4DlBsYXlfdWlfcmVib3Ju",
+        "sha256": "7325cef0f4573668491caf2e6ebc5c2f6988a2c3d93e28ae138fad545ac850ce",
+        "resources": {
+          "Art/android/c/chusheng_M7GJ_add.unity3d": "46ba290cb355e493f18fad1a96787fa4d5050a49f3eab19fff7b364b6df084eb",
+          "UI/android/Atlas_Performance62_add.unity3d": "4237ca136e5220fa4260f69ad127e7530f4ec1ba63ecd8a5a467f504101ce587",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301322,
-      "name": "MLBB × Avatar: The Last Airbender Spawn Effect"
+      "name": "MLBB × Avatar: The Last Airbender Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAGkF0bGFzX1BlcmZvcm1hbmNlNjJfYWRkLzdzEGNodXNoZW5nX2FsYV9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "f47915de6464d97f92338a6157e4f91de7094c2efd4e4ee54753fa3467792d89",
+        "resources": {
+          "Art/android/c/chusheng_ala_add.unity3d": "654730713d507c0ccf08235d54215119e326b692fdc9e77fdb86949117aaa971",
+          "UI/android/Atlas_Performance62_add.unity3d": "4237ca136e5220fa4260f69ad127e7530f4ec1ba63ecd8a5a467f504101ce587",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301330,
-      "name": "M8 Glory Spawn Effect"
+      "name": "M8 Glory Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNjJfYWRkLzE2cw9jaHVzaGVuZ19NOF9hZGQCAAA4QuxRuD4IdWkwM19zZngOUGxheV91aV9yZWJvcm4=",
+        "sha256": "0714be739029be4056ad8b83a65aae136d9416b3ec298aa798c9935952e951fa",
+        "resources": {
+          "Art/android/c/chusheng_M8_add.unity3d": "9d5a6c8d20602f2633cd5677757b3800bcdedb4c252877ddc4446b890ccdd23a",
+          "UI/android/Atlas_Performance62_add.unity3d": "4237ca136e5220fa4260f69ad127e7530f4ec1ba63ecd8a5a467f504101ce587",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 301337,
-      "name": "Golden Month 2027 Spawn Effect"
+      "name": "Golden Month 2027 Spawn Effect",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAAEAAAAG0F0bGFzX1BlcmZvcm1hbmNlNjJfYWRkLzI3cx1jaHVzaGVuZ18yN3poYWl5dWVfaHVveXVlX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "181e8db1595e72cdb4309eb746b4fb615fcbc867e324ef3c09a9d825ce571807",
+        "resources": {
+          "Art/android/c/chusheng_27zhaiyue_huoyue_add.unity3d": "1ba678e3957d91ce2df11170d3cac613a6328dedd33ed1acbf01cd78c14b148e",
+          "UI/android/Atlas_Performance62_add.unity3d": "4237ca136e5220fa4260f69ad127e7530f4ec1ba63ecd8a5a467f504101ce587",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     },
     {
       "id": 302010,
-      "name": "Test Server: Spawn"
+      "name": "Test Server: Spawn",
+      "respawn_backup": {
+        "record": "uQdoAAIAAAADAAAAHEF0bGFzX1BlcmZvcm1hbmNlMTVfYWRkLzEwOXMWY2h1c2hlbmdfTTRfYnVkaWthX2FkZAIAADhC7FG4Pgh1aTAzX3NmeA5QbGF5X3VpX3JlYm9ybg==",
+        "sha256": "55275fa0d9ce3d7814937004ff377ab99a1759b519e56b0a5cc69dbf475dc6d4",
+        "resources": {
+          "Art/android/c/chusheng_M4_budika_add.unity3d": "29761cefc374d4590025246a079f64e8940b2c5a35976ba1b21b0cdfd60d9861",
+          "UI/android/Atlas_Performance15_add.unity3d": "918e83f65cfb16c2cf0ad3d319d00f9532dbe557d502f9e3fbceba4fbec877f8",
+          "Audio/android/ui03_sfx.2021.bnk": "62f975c6991033d2da8aa499a3d38181c839c2015d2c7b02e1efc6ebb2b98906",
+          "Audio/android/ui03_sfx_append.2021.bnk": "4adfaab6ae1104173a310358f89fd8973ea3b5d88b168c3650d252281c9030a0"
+        }
+      }
     }
   ],
   "archive_revision": "2026.08.08.2"
