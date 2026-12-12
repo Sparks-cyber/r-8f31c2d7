@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.12.060456",
+  "catalog_version": "2026.12.12.070229",
   "category": {
     "id": "battle-emotes",
     "title": "Battle Emotes",
     "kind": "emote"
   },
-  "updated_at": "2026-12-12T06:04:56+00:00",
+  "updated_at": "2026-12-12T07:02:29+00:00",
   "reusable_catalog": "https://raw.githubusercontent.com/Sparkies01/DownloadScript/3aa908a70e5a15184b5428c803f5483ed48923ce/Effects/Emote/catalog.json",
   "data": [
     {
@@ -951,7 +951,8 @@
     {
       "id": 40376,
       "name": "OMG-PH@2021",
-      "backup": "/Effects/Emote/Full/40376%20-%20OMG-PH_2021%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40376%20-%20OMG-PH_2021%20Backup.zip",
+      "image": "/Effects/Emotes/40376.png"
     },
     {
       "id": 40377,
@@ -3350,7 +3351,8 @@
     {
       "id": 40737,
       "name": "Taste of Victory",
-      "backup": "/Effects/Emote/Full/40737%20-%20Taste%20of%20Victory%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40737%20-%20Taste%20of%20Victory%20Backup.zip",
+      "image": "/Effects/Emotes/40737.png"
     },
     {
       "id": 40740,
@@ -3579,7 +3581,8 @@
     {
       "id": 40774,
       "name": "Happy Rhino Day",
-      "backup": "/Effects/Emote/Full/40774%20-%20Happy%20Rhino%20Day%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40774%20-%20Happy%20Rhino%20Day%20Backup.zip",
+      "image": "/Effects/Emotes/40774.png"
     },
     {
       "id": 40775,
@@ -3626,72 +3629,86 @@
     {
       "id": 40782,
       "name": "10 Years Together",
-      "backup": "/Effects/Emote/Full/40782%20-%2010%20Years%20Together%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40782%20-%2010%20Years%20Together%20Backup.zip",
+      "image": "/Effects/Emotes/40782.png"
     },
     {
       "id": 40783,
       "name": "Aim for the Stars",
-      "backup": "/Effects/Emote/Full/40783%20-%20Aim%20for%20the%20Stars%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40783%20-%20Aim%20for%20the%20Stars%20Backup.zip",
+      "image": "/Effects/Emotes/40783.png"
     },
     {
       "id": 40784,
       "name": "Windah Gak Sabar",
-      "backup": "/Effects/Emote/Full/40784%20-%20Windah%20Gak%20Sabar%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40784%20-%20Windah%20Gak%20Sabar%20Backup.zip",
+      "image": "/Effects/Emotes/40784.png"
     },
     {
       "id": 40789,
       "name": "Enough Said",
-      "backup": "/Effects/Emote/Full/40789%20-%20Enough%20Said%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40789%20-%20Enough%20Said%20Backup.zip",
+      "image": "/Effects/Emotes/40789.png"
     },
     {
       "id": 40790,
       "name": "Boiling Mad",
-      "backup": "/Effects/Emote/Full/40790%20-%20Boiling%20Mad%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40790%20-%20Boiling%20Mad%20Backup.zip",
+      "image": "/Effects/Emotes/40790.png"
     },
     {
       "id": 40791,
       "name": "Nooo!",
-      "backup": "/Effects/Emote/Full/40791%20-%20Nooo%21%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40791%20-%20Nooo%21%20Backup.zip",
+      "image": "/Effects/Emotes/40791.png"
     },
     {
       "id": 40792,
       "name": "10th Anniversary Cake Battle Emote",
-      "backup": "/Effects/Emote/Full/40792%20-%2010th%20Anniversary%20Cake%20Battle%20Emote%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40792%20-%2010th%20Anniversary%20Cake%20Battle%20Emote%20Backup.zip",
+      "image": "/Effects/Emotes/40792.png"
     },
     {
       "id": 40793,
       "name": "It's Bang time!",
-      "backup": "/Effects/Emote/Full/40793%20-%20It_s%20Bang%20time%21%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40793%20-%20It_s%20Bang%20time%21%20Backup.zip",
+      "image": "/Effects/Emotes/40793.png"
     },
     {
       "id": 40794,
       "name": "Good Job",
-      "backup": "/Effects/Emote/Full/40794%20-%20Good%20Job%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40794%20-%20Good%20Job%20Backup.zip",
+      "image": "/Effects/Emotes/40794.png"
     },
     {
       "id": 40795,
       "name": "Money's Mine, Gotta Go!",
-      "backup": "/Effects/Emote/Full/40795%20-%20Money_s%20Mine_%20Gotta%20Go%21%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40795%20-%20Money_s%20Mine_%20Gotta%20Go%21%20Backup.zip",
+      "image": "/Effects/Emotes/40795.png"
     },
     {
       "id": 40797,
       "name": "Hmm...",
-      "backup": "/Effects/Emote/Full/40797%20-%20Hmm...%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40797%20-%20Hmm...%20Backup.zip",
+      "image": "/Effects/Emotes/40797.png"
     },
     {
       "id": 40801,
       "name": "WOI!",
-      "backup": "/Effects/Emote/Full/40801%20-%20WOI%21%20Backup.zip"
+      "backup": "/Effects/Emote/Full/40801%20-%20WOI%21%20Backup.zip",
+      "image": "/Effects/Emotes/40801.png"
     },
     {
       "id": 41800,
       "name": "Celebration Dance",
-      "backup": "/Effects/Emote/Full/41800%20-%20Celebration%20Dance%20Backup.zip"
+      "backup": "/Effects/Emote/Full/41800%20-%20Celebration%20Dance%20Backup.zip",
+      "image": "/Effects/Emotes/41800.png"
     },
     {
       "id": 41801,
       "name": "Festive Flare",
-      "backup": "/Effects/Emote/Full/41801%20-%20Festive%20Flare%20Backup.zip"
+      "backup": "/Effects/Emote/Full/41801%20-%20Festive%20Flare%20Backup.zip",
+      "image": "/Effects/Emotes/41801.png"
     }
   ]
 }
