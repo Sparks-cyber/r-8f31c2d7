@@ -1,11 +1,363 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.08.06.1",
+  "catalog_version": "2026.12.12.1",
   "category": {
     "id": "notification",
     "title": "Notification",
     "kind": "notification"
   },
-  "updated_at": "2026-08-06T00:00:00Z",
-  "data": []
+  "updated_at": "2026-12-12T13:06:29Z",
+  "data": [],
+  "slots": [
+    {
+      "id": 99700,
+      "name": "Classic",
+      "package_base": "Classic"
+    },
+    {
+      "id": 99707,
+      "name": "Shinto Shrine"
+    },
+    {
+      "id": 99708,
+      "name": "Crystal"
+    },
+    {
+      "id": 99711,
+      "name": "StarLight"
+    },
+    {
+      "id": 99727,
+      "name": "Summer Gala"
+    },
+    {
+      "id": 99742,
+      "name": "Lightborn’s Declaration "
+    },
+    {
+      "id": 99764,
+      "name": "Blazing West Killing Notification"
+    },
+    {
+      "id": 99791,
+      "name": "MLBB X Star Wars Killing Notification"
+    },
+    {
+      "id": 99798,
+      "name": "One shall stand, one shall fall."
+    },
+    {
+      "id": 99811,
+      "name": "Twilight Orb"
+    },
+    {
+      "id": 99816,
+      "name": "M3 Glorious Notification"
+    },
+    {
+      "id": 99823,
+      "name": "Showdown Killing Notification"
+    },
+    {
+      "id": 99827,
+      "name": "Notification: Say Cheese!"
+    },
+    {
+      "id": 99837,
+      "name": "Dragon Warrior Into the Fray!"
+    },
+    {
+      "id": 99845,
+      "name": "MLBB X Saint Seiya Killing Notification"
+    },
+    {
+      "id": 99863,
+      "name": "M4 Glory Killing Notification"
+    },
+    {
+      "id": 99868,
+      "name": "Stellar Brilliance Killing Notification"
+    },
+    {
+      "id": 99869,
+      "name": "King of Hell Killing Notification"
+    },
+    {
+      "id": 99870,
+      "name": "StarLight Killing Notification"
+    },
+    {
+      "id": 99887,
+      "name": "StarLight Age of Mecha"
+    },
+    {
+      "id": 301000,
+      "name": "StarLight Age of Antiquity"
+    },
+    {
+      "id": 301010,
+      "name": "Jujutsu Kaisen Killing Notification"
+    },
+    {
+      "id": 301020,
+      "name": "StarLight Last Light"
+    },
+    {
+      "id": 301021,
+      "name": "StarLight Age of Brilliance"
+    },
+    {
+      "id": 301025,
+      "name": "Squad Test"
+    },
+    {
+      "id": 301032,
+      "name": "Ducati Notification"
+    },
+    {
+      "id": 301036,
+      "name": "Beyond the Clouds Killing Notification"
+    },
+    {
+      "id": 301041,
+      "name": "Team PH-BREN Killing Notification"
+    },
+    {
+      "id": 301042,
+      "name": "Team PH-ECHO Killing Notification"
+    },
+    {
+      "id": 301043,
+      "name": "Team PH-EVOS Killing Notification"
+    },
+    {
+      "id": 301044,
+      "name": "Team PH-OMG Killing Notification"
+    },
+    {
+      "id": 301045,
+      "name": "Team PH-ONIC Killing Notification"
+    },
+    {
+      "id": 301046,
+      "name": "Team PH-RSG Killing Notification"
+    },
+    {
+      "id": 301047,
+      "name": "Team PH-TNC Killing Notification"
+    },
+    {
+      "id": 301048,
+      "name": "Team ID-AE Killing Notification"
+    },
+    {
+      "id": 301049,
+      "name": "Team ID-AURA Killing Notification"
+    },
+    {
+      "id": 301050,
+      "name": "Team ID-BTR Killing Notification"
+    },
+    {
+      "id": 301051,
+      "name": "Team ID-EVOS Killing Notification"
+    },
+    {
+      "id": 301052,
+      "name": "Team ID-GeeK Killing Notification"
+    },
+    {
+      "id": 301053,
+      "name": "Team ID-ONIC Killing Notification"
+    },
+    {
+      "id": 301054,
+      "name": "Team ID-RBL Killing Notification"
+    },
+    {
+      "id": 301055,
+      "name": "Team ID-RRQ Killing Notification"
+    },
+    {
+      "id": 301056,
+      "name": "Neobeasts Notification"
+    },
+    {
+      "id": 301066,
+      "name": "Mistbenders Notification"
+    },
+    {
+      "id": 301070,
+      "name": "7th Anniversary Notification"
+    },
+    {
+      "id": 301071,
+      "name": "Team ID-DEWA Killing Notification"
+    },
+    {
+      "id": 301072,
+      "name": "Cyber Dragon Notification"
+    },
+    {
+      "id": 301091,
+      "name": "Shadow Wisdom Notification"
+    },
+    {
+      "id": 301093,
+      "name": "Attack on Titan Killing Notification"
+    },
+    {
+      "id": 301097,
+      "name": "StarLight Adolescence"
+    },
+    {
+      "id": 301106,
+      "name": "KOF '97"
+    },
+    {
+      "id": 301113,
+      "name": "StarLight Age of Blades"
+    },
+    {
+      "id": 301116,
+      "name": "Soul Vessels Killing Notification"
+    },
+    {
+      "id": 301137,
+      "name": "StarLight Age of Fairytale"
+    },
+    {
+      "id": 301138,
+      "name": "Kishin Densetsu Notification"
+    },
+    {
+      "id": 301147,
+      "name": "8th Anniversary Killing Notification"
+    },
+    {
+      "id": 301160,
+      "name": "HUNTER×HUNTER Killing Notification"
+    },
+    {
+      "id": 301164,
+      "name": "Cosmic Blaze Notification"
+    },
+    {
+      "id": 301176,
+      "name": "StarLight Age of Ocean"
+    },
+    {
+      "id": 301179,
+      "name": "StarLight Age of Emberwisp"
+    },
+    {
+      "id": 301187,
+      "name": "Ejen Ali Killing Notification"
+    },
+    {
+      "id": 301188,
+      "name": "MLBB × NARUTO Killing Notification"
+    },
+    {
+      "id": 301192,
+      "name": "StarLight Age of Imperator"
+    },
+    {
+      "id": 301194,
+      "name": "Neobeasts Phase II Killing Notification"
+    },
+    {
+      "id": 301202,
+      "name": "Aspirants Conquest Killing Notification"
+    },
+    {
+      "id": 301206,
+      "name": "StarLight Age of Wavebreaker"
+    },
+    {
+      "id": 301213,
+      "name": "Metro Zero Killing Notification"
+    },
+    {
+      "id": 301217,
+      "name": "MLBB × SpongeBob SquarePants Notification"
+    },
+    {
+      "id": 301224,
+      "name": "9th Anniversary Killing Notification"
+    },
+    {
+      "id": 301225,
+      "name": "StarLight Age of Scalding Seas"
+    },
+    {
+      "id": 301237,
+      "name": "Soul Vessels Dynamic Killing Notification"
+    },
+    {
+      "id": 301267,
+      "name": "Crab Bless Killing Notification"
+    },
+    {
+      "id": 301271,
+      "name": "StarLight Age of Moonlight"
+    },
+    {
+      "id": 301272,
+      "name": "M7 World Cup Killing Notification"
+    },
+    {
+      "id": 301273,
+      "name": "Soul Vessels Phase II Killing Notification"
+    },
+    {
+      "id": 301274,
+      "name": "Eternal Seasons: Spring & Fall Killing Notification"
+    },
+    {
+      "id": 301277,
+      "name": "StarLight Age of Darkforge"
+    },
+    {
+      "id": 301282,
+      "name": "The Exorcists Dynamic Killing Notification"
+    },
+    {
+      "id": 301296,
+      "name": "StarLight Age of Raids"
+    },
+    {
+      "id": 301297,
+      "name": "10th Anniversary Killing Notification"
+    },
+    {
+      "id": 301298,
+      "name": "MLBB × STREET FIGHTER 6 Dynamic Killing Notification"
+    },
+    {
+      "id": 301304,
+      "name": "StarLight Age of Wave Rider"
+    },
+    {
+      "id": 301305,
+      "name": "The Aspirants Dynamic Killing Notification"
+    },
+    {
+      "id": 301320,
+      "name": "StarLight Age of Carnivals"
+    },
+    {
+      "id": 301321,
+      "name": "Blaze of Dawn Killing Notification"
+    },
+    {
+      "id": 302000,
+      "name": "Test Server: Announcement"
+    },
+    {
+      "id": 302064,
+      "name": "Mystic Meow"
+    }
+  ],
+  "archive_revision": "2026.08.06.1"
 }
