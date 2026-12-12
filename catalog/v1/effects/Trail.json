@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.08.08.3",
-  "updated_at": "2026-08-08T00:00:00Z",
+  "catalog_version": "2026.12.12.1",
+  "updated_at": "2026-12-12T15:50:11Z",
   "category": {
     "id": "trails",
     "title": "Trails",
@@ -535,5 +535,353 @@
         ]
       }
     }
-  ]
+  ],
+  "slots": [
+    {
+      "id": 99804,
+      "name": "Classic",
+      "package_base": "Classic"
+    },
+    {
+      "id": 99818,
+      "name": "M3 Glorious Trail"
+    },
+    {
+      "id": 99819,
+      "name": "Fiend Haunter Exclusive Trail"
+    },
+    {
+      "id": 99852,
+      "name": "Modena Butterfly"
+    },
+    {
+      "id": 99853,
+      "name": "Codename - Storm"
+    },
+    {
+      "id": 99854,
+      "name": "Obsidian Blade"
+    },
+    {
+      "id": 99855,
+      "name": "Conqueror"
+    },
+    {
+      "id": 99856,
+      "name": "Angelic Agent"
+    },
+    {
+      "id": 99857,
+      "name": "Cosmic Gleam"
+    },
+    {
+      "id": 99877,
+      "name": "Beatrix's Trail Effect"
+    },
+    {
+      "id": 99878,
+      "name": "Violet Spear"
+    },
+    {
+      "id": 99879,
+      "name": "StarLight Trail Effect"
+    },
+    {
+      "id": 99880,
+      "name": "Infernal Blaze"
+    },
+    {
+      "id": 99881,
+      "name": "Starfall Knight"
+    },
+    {
+      "id": 99882,
+      "name": "Psion of Tomorrow"
+    },
+    {
+      "id": 99883,
+      "name": "King of Hell"
+    },
+    {
+      "id": 99884,
+      "name": "Stellar Brilliance"
+    },
+    {
+      "id": 99885,
+      "name": "M4 Glory"
+    },
+    {
+      "id": 99888,
+      "name": "Iron Hound"
+    },
+    {
+      "id": 99889,
+      "name": "Cyber Agent"
+    },
+    {
+      "id": 301004,
+      "name": "Star Enforcer"
+    },
+    {
+      "id": 301017,
+      "name": "Sanctified Flame"
+    },
+    {
+      "id": 301018,
+      "name": "Ancient Warden"
+    },
+    {
+      "id": 301019,
+      "name": "Violet Spear"
+    },
+    {
+      "id": 301028,
+      "name": "Crimson Lion"
+    },
+    {
+      "id": 301029,
+      "name": "Eternal Guardian"
+    },
+    {
+      "id": 301031,
+      "name": "Divine Goddess"
+    },
+    {
+      "id": 301064,
+      "name": "Twilight Waltz"
+    },
+    {
+      "id": 301065,
+      "name": "Nightwalker"
+    },
+    {
+      "id": 301077,
+      "name": "M5 Glory"
+    },
+    {
+      "id": 301078,
+      "name": "Cyber Dragon"
+    },
+    {
+      "id": 301081,
+      "name": "Fury of the Deep"
+    },
+    {
+      "id": 301082,
+      "name": "Sugar Glaze"
+    },
+    {
+      "id": 301083,
+      "name": "Galactic Vanquisher"
+    },
+    {
+      "id": 301084,
+      "name": "Coming Soon"
+    },
+    {
+      "id": 301085,
+      "name": "Dynamic Streak"
+    },
+    {
+      "id": 301089,
+      "name": "Death's Shadow"
+    },
+    {
+      "id": 301090,
+      "name": "Flame Lotus"
+    },
+    {
+      "id": 301092,
+      "name": "Street Hype"
+    },
+    {
+      "id": 301102,
+      "name": "Magitech Arsenal"
+    },
+    {
+      "id": 301104,
+      "name": "Exostar Scout"
+    },
+    {
+      "id": 301111,
+      "name": "Fashion Mogul"
+    },
+    {
+      "id": 301112,
+      "name": "Dream Prowler"
+    },
+    {
+      "id": 301115,
+      "name": "Sovereign of Realms"
+    },
+    {
+      "id": 301126,
+      "name": "Hardlight Artificer"
+    },
+    {
+      "id": 301127,
+      "name": "Desert Spider"
+    },
+    {
+      "id": 301128,
+      "name": "Wisdom of the Stars"
+    },
+    {
+      "id": 301129,
+      "name": "Nutcracker Monarch"
+    },
+    {
+      "id": 301130,
+      "name": "Darkwater Terror"
+    },
+    {
+      "id": 301145,
+      "name": "Circus Reverie"
+    },
+    {
+      "id": 301146,
+      "name": "Checkered Knight"
+    },
+    {
+      "id": 301168,
+      "name": "M6 Glory"
+    },
+    {
+      "id": 301169,
+      "name": "Cosmic Blaze"
+    },
+    {
+      "id": 301177,
+      "name": "Unnamed trail"
+    },
+    {
+      "id": 301178,
+      "name": "Emberwisp Mystic"
+    },
+    {
+      "id": 301180,
+      "name": "Galactic Starhawk"
+    },
+    {
+      "id": 301183,
+      "name": "Revenant of Roses"
+    },
+    {
+      "id": 301199,
+      "name": "Imperator Vitalis"
+    },
+    {
+      "id": 301200,
+      "name": "Nightowl Huntress"
+    },
+    {
+      "id": 301201,
+      "name": "Matrix Maverick"
+    },
+    {
+      "id": 301209,
+      "name": "Royal Marshal"
+    },
+    {
+      "id": 301210,
+      "name": "Maiden of the Tide"
+    },
+    {
+      "id": 301211,
+      "name": "Chic Glamour"
+    },
+    {
+      "id": 301221,
+      "name": "Guardian Battalion"
+    },
+    {
+      "id": 301222,
+      "name": "Lord of Scalding Seas"
+    },
+    {
+      "id": 301236,
+      "name": "The Beacon"
+    },
+    {
+      "id": 301240,
+      "name": "Cosmic Finality"
+    },
+    {
+      "id": 301241,
+      "name": "M7 Glory"
+    },
+    {
+      "id": 301242,
+      "name": "Unnamed trail"
+    },
+    {
+      "id": 301243,
+      "name": "Dreaming Koi"
+    },
+    {
+      "id": 301244,
+      "name": "Fangs of Slaughter"
+    },
+    {
+      "id": 301245,
+      "name": "Starborn Resolve"
+    },
+    {
+      "id": 301278,
+      "name": "Sunset Luminance"
+    },
+    {
+      "id": 301279,
+      "name": "Smouldering Fortress"
+    },
+    {
+      "id": 301281,
+      "name": "Magitech Wraith"
+    },
+    {
+      "id": 301288,
+      "name": "Rebel Emberfang"
+    },
+    {
+      "id": 301295,
+      "name": "Starwake Corsair"
+    },
+    {
+      "id": 301307,
+      "name": "Kitsune's Shadow"
+    },
+    {
+      "id": 301308,
+      "name": "Tideborn Sailor"
+    },
+    {
+      "id": 301309,
+      "name": "Feast of Eternity"
+    },
+    {
+      "id": 301323,
+      "name": "Frostblade Duelist"
+    },
+    {
+      "id": 301338,
+      "name": "M8 Glory"
+    },
+    {
+      "id": 301339,
+      "name": "Blaze of Dawn"
+    },
+    {
+      "id": 301340,
+      "name": "Wildfang Reckoner"
+    },
+    {
+      "id": 301341,
+      "name": "Carnival of Dread"
+    },
+    {
+      "id": 302920,
+      "name": "Test Server: Trail"
+    }
+  ],
+  "archive_revision": "2026.08.08.3"
 }
