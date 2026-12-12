@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.08.09.134236",
-  "updated_at": "2026-08-09T13:42:36+00:00",
+  "catalog_version": "2026.12.12.1",
+  "updated_at": "2026-12-12T16:27:08Z",
   "category": {
     "id": "flying-vehicles",
     "title": "Flying Vehicles",
@@ -42,5 +42,29 @@
         }
       ]
     }
-  ]
+  ],
+  "slots": [
+    {
+      "id": 301234,
+      "name": "Sand Cloud"
+    },
+    {
+      "id": 301235,
+      "name": "Sand Cloud (Default Model)"
+    },
+    {
+      "id": 301247,
+      "name": "Default Flying Vehicle",
+      "package_base": "Default Flying Vehicle"
+    },
+    {
+      "id": 301275,
+      "name": "Flying Moon"
+    },
+    {
+      "id": 301287,
+      "name": "Astral Jellyfish"
+    }
+  ],
+  "archive_revision": "2026.08.09.134236"
 }
