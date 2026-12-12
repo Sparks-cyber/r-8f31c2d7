@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.11.30.1",
-  "updated_at": "2026-11-30T11:23:37.469002+00:00",
+  "catalog_version": "2026.12.12.radiant.1",
+  "updated_at": "2026-12-12T19:02:48+00:00",
   "category": {
     "id": "radiant-kits",
     "title": "Radiant Kits",
@@ -13,35 +13,65 @@
       "name": "Default Restoration",
       "description": "Restore the original MLBB files included in the official Radiant backup.",
       "image": "/Effects/RadiantKits/Default%20Restoration%20-%20Official%20Radiant%20Backup.png",
-      "script": "/Effects/RadiantKits/Default%20Restoration%20-%20Official%20Radiant%20Backup.zip"
+      "script": "/Effects/RadiantKits/Default%20Restoration%20-%20Official%20Radiant%20Backup.zip",
+      "kit_id": "default",
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "df6ba91a9cf61ed8664954f7d922d1cc08bc06198c0740114f62ba05e6b4bea9",
+      "script_sha256": "89fdbf006ab9beadc4102f653ed6167063ab7f68ad1a0082db29deae6c023f39",
+      "archive_revision": "89fdbf006ab9beadc4102f653ed6167063ab7f68ad1a0082db29deae6c023f39"
     },
     {
       "id": "alpha-revenant-of-roses-radiant",
       "name": "Alpha - Revenant of Roses",
       "description": "Install the Revenant of Roses Radiant resource kit for Alpha.",
       "image": "/Effects/RadiantKits/Alpha%20-%20Revenant%20of%20Roses%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Alpha%20-%20Revenant%20of%20Roses%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Alpha%20-%20Revenant%20of%20Roses%20-%20Radiant.zip",
+      "kit_id": 68002,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "00691180b60ff011cedafac9e299ba766588858b794c75d30ff5deaeba3f8f16",
+      "script_sha256": "4ee0df6a087123b563b4e2f7aa6f35b4ad684bced9646606daa9dc4816160166",
+      "archive_revision": "4ee0df6a087123b563b4e2f7aa6f35b4ad684bced9646606daa9dc4816160166"
     },
     {
       "id": "alucard-obsidian-blade-radiant",
       "name": "Alucard - Obsidian Blade",
       "description": "Install the Obsidian Blade Radiant resource kit for Alucard.",
       "image": "/Effects/RadiantKits/Alucard%20-%20Obsidian%20Blade%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Alucard%20-%20Obsidian%20Blade%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Alucard%20-%20Obsidian%20Blade%20-%20Radiant.zip",
+      "kit_id": 68007,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "3a5b9d39a3cf2b9b8de5dbaf48c96e9ca0894ac69722546e73af0b23a2a63adb",
+      "script_sha256": "dc4a942134fcb294c29f597ddb842f297f9f07a55a32aa7775f1259b3b3b24a2",
+      "archive_revision": "dc4a942134fcb294c29f597ddb842f297f9f07a55a32aa7775f1259b3b3b24a2"
     },
     {
       "id": "fanny-galactic-starhawk-radiant",
       "name": "Fanny - Galactic Starhawk",
       "description": "Install the Galactic Starhawk Radiant resource kit for Fanny.",
       "image": "/Effects/RadiantKits/Fanny%20-%20Galactic%20Starhawk%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Fanny%20-%20Galactic%20Starhawk%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Fanny%20-%20Galactic%20Starhawk%20-%20Radiant.zip",
+      "kit_id": 68008,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "643f46c8c7697131bd76ceebb440115a99ea84cf335b6aac5e350aa7b684e964",
+      "script_sha256": "b2ad38ae3ef7fc9ee4c79e8a9e7e6c418bc658730486c9346c223e0c4db3ea9a",
+      "archive_revision": "b2ad38ae3ef7fc9ee4c79e8a9e7e6c418bc658730486c9346c223e0c4db3ea9a"
     },
     {
       "id": "franco-king-of-hell-radiant",
       "name": "Franco - King of Hell",
       "description": "Install the King of Hell Radiant resource kit for Franco.",
       "image": "/Effects/RadiantKits/Franco%20-%20King%20of%20Hell%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Franco%20-%20King%20of%20Hell%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Franco%20-%20King%20of%20Hell%20-%20Radiant.zip",
+      "kit_id": 68005,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "abdc68660a2dfeac68a888be06e6dcc3bb98e77cdbd4196402f09852ac8953f0",
+      "script_sha256": "ea584826a02046f0ce61aa49fbb6c29b37f5f57dbc861b1d2a7154eb17469216",
+      "archive_revision": "ea584826a02046f0ce61aa49fbb6c29b37f5f57dbc861b1d2a7154eb17469216"
     },
     {
       "id": "freya-blaze-of-dawn-radiant",
@@ -49,77 +79,156 @@
       "description": "Install the Blaze of Dawn Radiant resource kit for Freya.",
       "image": "/Effects/RadiantKits/Freya%20-%20Blaze%20of%20Dawn%20-%20Radiant.png",
       "script": "/Effects/RadiantKits/Freya%20-%20Blaze%20of%20Dawn%20-%20Radiant.zip",
-      "archive_revision": "60e2555ebd801f92c5f2694497894083f7913764292b1bc481316e457c01466f"
+      "archive_revision": "6f06a642bb83790d3f8c13c61d39b68d7928e1b606a7f41ab05261877553886f",
+      "kit_id": 68017,
+      "source": "Global 2.2.38.1258.1",
+      "backup_status": "full",
+      "image_sha256": "f311b5df63601b59ed9a2821e85266602fa26e9d4fd0cee05df7939fb27441f8",
+      "script_sha256": "6f06a642bb83790d3f8c13c61d39b68d7928e1b606a7f41ab05261877553886f"
     },
     {
       "id": "freya-galactic-vanquisher-radiant",
       "name": "Freya - Galactic Vanquisher",
       "description": "Install the Galactic Vanquisher Radiant resource kit for Freya.",
       "image": "/Effects/RadiantKits/Freya%20-%20Galactic%20Vanquisher%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Freya%20-%20Galactic%20Vanquisher%20-%20Radiant.zip"
-    },
-    {
-      "id": "gatotkaca-sovereign-of-realms-radiant",
-      "name": "Gatotkaca - Sovereign of Realms",
-      "description": "Install the Sovereign of Realms Radiant resource kit for Gatotkaca.",
-      "image": "/Effects/RadiantKits/Gatotkaca%20-%20Sovereign%20of%20Realms%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Gatotkaca%20-%20Sovereign%20of%20Realms%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Freya%20-%20Galactic%20Vanquisher%20-%20Radiant.zip",
+      "kit_id": 68000,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "08e980ce1be39d79d08e78fcfb364a1354170d1d8f6c7b63f161d5e6536f0020",
+      "script_sha256": "be271265547a633576c9b5b086af49679c96bc4f166c34c30285d1dcefdf510d",
+      "archive_revision": "be271265547a633576c9b5b086af49679c96bc4f166c34c30285d1dcefdf510d"
     },
     {
       "id": "gord-conqueror-radiant",
       "name": "Gord - Conqueror",
       "description": "Install the Conqueror Radiant resource kit for Gord.",
       "image": "/Effects/RadiantKits/Gord%20-%20Conqueror%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Gord%20-%20Conqueror%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Gord%20-%20Conqueror%20-%20Radiant.zip",
+      "kit_id": 68011,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "222a29da92350626e3a2bc3acb26fa7e197fff8c8d1b9b9293ec3bce7cf2b515",
+      "script_sha256": "fa4ab5455e269d71836a6ddb5a53a413a733c4564d12ebd468b5774913ea2039",
+      "archive_revision": "fa4ab5455e269d71836a6ddb5a53a413a733c4564d12ebd468b5774913ea2039"
+    },
+    {
+      "id": "gatotkaca-sovereign-of-realms-radiant",
+      "name": "Johnson - Sovereign of Realms",
+      "description": "Sovereign of Realms Radiant Kit for Johnson.",
+      "image": "/Effects/RadiantKits/Gatotkaca%20-%20Sovereign%20of%20Realms%20-%20Radiant.png",
+      "script": "/Effects/RadiantKits/Gatotkaca%20-%20Sovereign%20of%20Realms%20-%20Radiant.zip",
+      "kit_id": 68010,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "e3ae33e34d2181d60db161514cdb82d3cdae00fdc511def504e1bbe4a15c10c2",
+      "script_sha256": "ac28565dea877ba75f528ac664fc9c5b49aa5fbc991cf31b1da87fe96c7a2aab",
+      "archive_revision": "ac28565dea877ba75f528ac664fc9c5b49aa5fbc991cf31b1da87fe96c7a2aab"
     },
     {
       "id": "kagura-feast-of-eternity-radiant",
       "name": "Kagura - Feast of Eternity",
       "description": "Install the Feast of Eternity Radiant resource kit for Kagura.",
       "image": "/Effects/RadiantKits/Kagura%20-%20Feast%20of%20Eternity%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Kagura%20-%20Feast%20of%20Eternity%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Kagura%20-%20Feast%20of%20Eternity%20-%20Radiant.zip",
+      "kit_id": 68015,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "c5c95fc269a19346d4bf979a5905d1abe3ae3f261d8fe90e0071e4cefc236802",
+      "script_sha256": "9375d23fd21ee996016c2cb27e6931d63bb0c4f5e91288d69cc4d40b0cbac7be",
+      "archive_revision": "9375d23fd21ee996016c2cb27e6931d63bb0c4f5e91288d69cc4d40b0cbac7be"
     },
     {
       "id": "layla-the-beacon-radiant",
       "name": "Layla - The Beacon",
       "description": "Install The Beacon Radiant resource kit for Layla.",
       "image": "/Effects/RadiantKits/Layla%20-%20The%20Beacon%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Layla%20-%20The%20Beacon%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Layla%20-%20The%20Beacon%20-%20Radiant.zip",
+      "kit_id": 68012,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "c4efaf0f9c783c0c719415e9520c5998a3e1b9e3cd29cf962d826147cfdcf610",
+      "script_sha256": "cef30a706c147f5422240c637e2921d4d2debd83967c93c7001adb0bc2816ca0",
+      "archive_revision": "cef30a706c147f5422240c637e2921d4d2debd83967c93c7001adb0bc2816ca0"
     },
     {
       "id": "lesley-angelic-agent-radiant",
       "name": "Lesley - Angelic Agent",
       "description": "Install the Angelic Agent Radiant resource kit for Lesley.",
       "image": "/Effects/RadiantKits/Lesley%20-%20Angelic%20Agent%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Lesley%20-%20Angelic%20Agent%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Lesley%20-%20Angelic%20Agent%20-%20Radiant.zip",
+      "kit_id": 68009,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "eec4ef51b78fbbad486f60e21c2df7e2a7579bea3316ab79644b457d98358299",
+      "script_sha256": "07180da09c5878c4f870aee7ab315dafc1fbad88483e5bf34b075b5c3f2e10ce",
+      "archive_revision": "07180da09c5878c4f870aee7ab315dafc1fbad88483e5bf34b075b5c3f2e10ce"
     },
     {
       "id": "lunox-divine-goddess-radiant",
       "name": "Lunox - Divine Goddess",
       "description": "Install the Divine Goddess Radiant resource kit for Lunox.",
       "image": "/Effects/RadiantKits/Lunox%20-%20Divine%20Goddess%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Lunox%20-%20Divine%20Goddess%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Lunox%20-%20Divine%20Goddess%20-%20Radiant.zip",
+      "kit_id": 68004,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "93697f673c30e4e9c193ac8dbe74486bc33413451c57b3f969047baab7f0f50c",
+      "script_sha256": "b11807cc525dac1e59c647144d9404e55bf13e7a53070efefbdc70dce773371d",
+      "archive_revision": "b11807cc525dac1e59c647144d9404e55bf13e7a53070efefbdc70dce773371d"
     },
     {
       "id": "miya-modena-butterfly-radiant",
       "name": "Miya - Modena Butterfly",
-      "description": "Install the Modena Butterfly Radiant resource kit for Miya.",
+      "description": "Miya - Modena Butterfly button artwork. This package contains UI files only.",
       "image": "/Effects/RadiantKits/Miya%20-%20Modena%20Butterfly%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Miya%20-%20Modena%20Butterfly%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Miya%20-%20Modena%20Butterfly%20-%20Radiant.zip",
+      "kit_id": 68013,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "partial",
+      "image_sha256": "3a8ae0b717cf97541c2d3b57edee569fab6b02e4e968d48adfe2fa6173978806",
+      "script_sha256": "bbd0d588e09752cd9fffee652b8625468088d81558d3f18f6c0d8a6bce5d27d4",
+      "archive_revision": "bbd0d588e09752cd9fffee652b8625468088d81558d3f18f6c0d8a6bce5d27d4",
+      "full_effects": false
     },
     {
       "id": "saber-codename-storm-radiant",
-      "name": "Saber - Codename Storm",
+      "name": "Saber - Codename - Storm",
       "description": "Install the Codename Storm Radiant resource kit for Saber.",
       "image": "/Effects/RadiantKits/Saber%20-%20Codename%20Storm%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Saber%20-%20Codename%20Storm%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Saber%20-%20Codename%20Storm%20-%20Radiant.zip",
+      "kit_id": 68003,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "58f5bfca4b10621965f016cbf26594e7a1ae8eeaa061b9f92157eeb8f539bcfc",
+      "script_sha256": "dd56ddc7c25d5e75cb0faf699a56e52ad1fbbf85d020178ab223804ad53f8bb9",
+      "archive_revision": "dd56ddc7c25d5e75cb0faf699a56e52ad1fbbf85d020178ab223804ad53f8bb9"
     },
     {
       "id": "starlight-radiant",
-      "name": "Starlight",
-      "description": "Install the Starlight Radiant resource kit.",
+      "name": "StarLight",
+      "description": "StarLight button artwork. This package contains UI files only.",
       "image": "/Effects/RadiantKits/Starlight%20-%20Radiant.png",
-      "script": "/Effects/RadiantKits/Starlight%20-%20Radiant.zip"
+      "script": "/Effects/RadiantKits/Starlight%20-%20Radiant.zip",
+      "kit_id": 68001,
+      "source": "Global 2.2.23.1235.1",
+      "backup_status": "full",
+      "image_sha256": "cf1d63b63f8601c8fc91520d5503644010ea349998a7aba834c248b3c1a202f7",
+      "script_sha256": "31fd8638987bf1b5474018ec7cea77daf2fa647a9a2282a6e4b3f60232e0ccab",
+      "archive_revision": "31fd8638987bf1b5474018ec7cea77daf2fa647a9a2282a6e4b3f60232e0ccab",
+      "full_effects": false
+    }
+  ],
+  "unavailable": [
+    {
+      "kit_id": 68014,
+      "name": "Gusion - Cosmic Gleam",
+      "reason": "No Gusion control atlas or corresponding effects in the Global inventory."
+    },
+    {
+      "kit_id": 68016,
+      "name": "Granger - Starfall Knight",
+      "reason": "Starfall Knight points at Modena Butterfly artwork. No distinct Granger controls found."
     }
   ]
 }
