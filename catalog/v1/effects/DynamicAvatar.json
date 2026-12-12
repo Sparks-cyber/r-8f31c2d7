@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026.12.12.1",
+  "parent_category": "Profile",
+  "storage": "bundled",
+  "category": "DynamicAvatar",
+  "source": "Global 2.2.23.1235.1",
+  "data": [
+    {
+      "kind": "default",
+      "name": "Default",
+      "official_name": "Default Dynamic Avatar",
+      "file": "Default.zip",
+      "bytes": 6667959,
+      "sha256": "910dafd8dd6b9303fec811fd42b5662250f9c32c251bdfbad3680ef2af466415",
+      "bundles": 4
+    },
+    {
+      "id": 69000,
+      "name": "Winter's Heart",
+      "official_name": "Winter's Heart Dynamic Avatar",
+      "file": "Winter's Heart.zip",
+      "bytes": 5964581,
+      "sha256": "87cc67d2fd9ebb7a6e5d7959724c5357181dc47404b2a2f8a4ad4fb1458ffdb8",
+      "bundles": 5,
+      "items": 5
+    },
+    {
+      "id": 69005,
+      "name": "ORL Special",
+      "official_name": null,
+      "file": "ORL Special.zip",
+      "bytes": 6036443,
+      "sha256": "77fbf70cae65bacceb0f3fbda15b1591ff1961b76e594c716ca9ffc29f822b46",
+      "bundles": 8,
+      "items": 5
+    },
+    {
+      "id": 69010,
+      "name": "10 Years with You",
+      "official_name": "10 Years with You Dynamic Avatar",
+      "file": "10 Years with You.zip",
+      "bytes": 29806746,
+      "sha256": "47517d0c364b99744b32baf5da9f6716638cb3ac69843889e4977ae60719e89f",
+      "bundles": 8,
+      "items": 5
+    }
+  ]
+}
