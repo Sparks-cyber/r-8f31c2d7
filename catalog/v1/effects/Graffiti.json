@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026.12.12.graffiti-v1",
+  "category": {
+    "id": "graffiti",
+    "title": "Graffiti",
+    "kind": "graffiti"
+  },
+  "default_slot": 506000,
+  "data": [
+    {
+      "id": 506000,
+      "name": "Thumbs Up",
+      "record_sha256": "d16cb941ca8160b963e524ca6d321ec4efe583ba63f4151c78d166833c103066"
+    },
+    {
+      "id": 506001,
+      "name": "Hello Kitty",
+      "record_sha256": "12be39ab886ead00d3d9e601f2ef7db2e9ec8f5d30361596f326ab31ddbbb882"
+    },
+    {
+      "id": 506002,
+      "name": "Cinnamoroll",
+      "record_sha256": "0bd23cb8ff1e5eb1e6d2dd434703b9d623674c45840a3be298684619145821b0"
+    },
+    {
+      "id": 506003,
+      "name": "PomPomPurin",
+      "record_sha256": "86837609c6e06f4ddd93b461f63dbaa4bdfdf102d2de54b1126ec254e3a696ae"
+    },
+    {
+      "id": 506004,
+      "name": "Bad Badtz-Maru",
+      "record_sha256": "db1ea3df87c50c935cfa98e41f585408728cf48f80319bb57b0d56cc6985501f"
+    },
+    {
+      "id": 506005,
+      "name": "515",
+      "record_sha256": "135ea2039e1e3640f46e544817d4f67a676573612c24a7c0c5c475c734bc061c"
+    },
+    {
+      "id": 506006,
+      "name": "Scared?",
+      "record_sha256": "7160b84b112e77a5e956b721b4975fa3fbf75f237a184677da2717e3eaf93a50"
+    },
+    {
+      "id": 506007,
+      "name": "Come on",
+      "record_sha256": "c9de8ce7d40a24fefa6f55cd79e9cb058931577d5413cc93a1580332dd458712"
+    },
+    {
+      "id": 506008,
+      "name": "Well Done",
+      "record_sha256": "1a765995c4336c0de88157465b7868b0edc0070d0dad9f9c8de72f9184fed7d0"
+    },
+    {
+      "id": 506009,
+      "name": "Go! Go! Go!",
+      "record_sha256": "245a851c39f0ac5a04e7670ca78cf41c6923d0c14c4f1586b53f49e87a91de17"
+    },
+    {
+      "id": 506010,
+      "name": "Strong, Huh?",
+      "record_sha256": "87f7e5993a7bc7e37cdd4095a92d91b8cc739778476220e830e72e637ced62d4"
+    },
+    {
+      "id": 506011,
+      "name": "Autobots",
+      "record_sha256": "e8e1c9aff915a2bf10437c82d2b1aa5c2c11f5c3eb9882704a510d1187f004b2"
+    },
+    {
+      "id": 506012,
+      "name": "Decepticons",
+      "record_sha256": "04ccb0054bc44f209a0ebc347446f82fa953e4584c2f098fef4bbc2c8c1185c2"
+    },
+    {
+      "id": 506013,
+      "name": "Call Me Designer",
+      "record_sha256": "90281d4835a3e42983281b84b74e41739a4a1b76027f14e9f53aa1158af79a1f"
+    },
+    {
+      "id": 506014,
+      "name": "Dragon Warrior",
+      "record_sha256": "a3497891124668637e3ecdc1582089071556acdfcd261884f068b52fc8df2954"
+    },
+    {
+      "id": 506015,
+      "name": "Lord of Gongmen City",
+      "record_sha256": "79dd15867aa5bcfcc15cd2749544328ca3597d7083044d1465fc7c38619507d5"
+    },
+    {
+      "id": 506016,
+      "name": "General Kai",
+      "record_sha256": "b3c0ac78a9d85dc6598a683540161f1182f0d91c6fadfb9344a2686ec4668962"
+    },
+    {
+      "id": 506017,
+      "name": "Sagittarius Seiya",
+      "record_sha256": "36126d3b879a74eab4aea9d62286ef656360920163a80f88922f906a8c5caebe"
+    },
+    {
+      "id": 506018,
+      "name": "Leo Ikki",
+      "record_sha256": "29ddd398e0385887a4be840e72ef699fecb822c5ae7760deacdcef4ab68b88a4"
+    },
+    {
+      "id": 506019,
+      "name": "Libra Shiryu",
+      "record_sha256": "12a5e5570a6382abd64895aa5b9ff79eadae3fc39005efed2cb346e7f0127813"
+    },
+    {
+      "id": 506020,
+      "name": "Exorcism Ritual",
+      "record_sha256": "72656157ea66eac41524690f283fb9829fe58b47aef831a56227444813d42093"
+    },
+    {
+      "id": 506021,
+      "name": "Angela",
+      "record_sha256": "bc34977284c12a56bc888ce2e6c8a4627f3016b3d79531e2b3f4168b27876a8f"
+    },
+    {
+      "id": 506022,
+      "name": "Ruby",
+      "record_sha256": "dd59e6900950c1ed8c9134100c5edf3115b17421027745f10570647def752e25"
+    },
+    {
+      "id": 506023,
+      "name": "StarLight",
+      "record_sha256": "c1f800e2ecd37d53e43c099a476c539baa34effbaec70326c733bbeec8405619"
+    },
+    {
+      "id": 506024,
+      "name": "M4 Glory",
+      "record_sha256": "1f1945d82c397b80bc2ef4c5c52f1c27887a62456bebf2c5e11b2d0e5d3a13a9"
+    },
+    {
+      "id": 506025,
+      "name": "Yuji Itadori",
+      "record_sha256": "b261a3980b5ce5457dc98dd21e64d9e34896418a6c60d8cc26d9bd63b3f3f7f8"
+    },
+    {
+      "id": 506026,
+      "name": "Megumi Fushiguro",
+      "record_sha256": "e1b3bd4cfbe7987026669eed5bd95d77b2a173b721f0a93053d2a506b2ba5caa"
+    },
+    {
+      "id": 506027,
+      "name": "Nobara Kugisaki",
+      "record_sha256": "d98560fdac74268c871d4dcb0e021c53bf62ed9d1c99be881093bd69ba56bab1"
+    },
+    {
+      "id": 506028,
+      "name": "Satoru Gojo",
+      "record_sha256": "fd1cd636dbbd4860ca5e70c058641b369aa216f4b14bac02bee236bb0d0a078f"
+    },
+    {
+      "id": 506029,
+      "name": "Be the Superstar",
+      "record_sha256": "b12c8684e096861e1962bc48edcfc4b1d18c20bfc2ec41a016b3e0b2f344970e"
+    },
+    {
+      "id": 506030,
+      "name": "Demon Within",
+      "record_sha256": "daa9b7f61ea347d9c9bf5b27c29355ed64cecc527671ebfbb14c66536d079b80"
+    },
+    {
+      "id": 506031,
+      "name": "Beyond the Clouds: Aerotopia",
+      "record_sha256": "1656e48f9a4798a0a76928d6fc87c1e5fee9ca99160aaf4de43837a7983806ca"
+    },
+    {
+      "id": 506032,
+      "name": "Beyond the Clouds: Jungle Tribe",
+      "record_sha256": "fd482d2f7648782f741bf9c4601afd194374dbab3038b58de3dd58e8321b2b06"
+    },
+    {
+      "id": 506033,
+      "name": "Beyond the Clouds: Ruins",
+      "record_sha256": "7f5050f71093bd0ac7e532cfd41fc105bd54dff31dde18d1d90168aa70b71196"
+    },
+    {
+      "id": 506034,
+      "name": "Ducati",
+      "record_sha256": "1ee55ff67ad2d836b22207133daa34256476ed1e8699eabca06662e2a0385023"
+    },
+    {
+      "id": 506035,
+      "name": "Alpaca",
+      "record_sha256": "3e600a5b683d28df7ec3a206d1860f8366e8fff9f403e8643999eda04994fdbf"
+    },
+    {
+      "id": 506036,
+      "name": "Fredrinn",
+      "record_sha256": "e2a04cfe15ba9b91586413c67ca5c05b5ab64b236b093e7032fcdd5828678dfd"
+    },
+    {
+      "id": 506037,
+      "name": "Lylia",
+      "record_sha256": "6fbf42b1b3146d699a653f1d0690527635ee81a149ceb60856dc69ee4243df73"
+    },
+    {
+      "id": 506038,
+      "name": "M5 Glory",
+      "record_sha256": "c103a662075404f0b27c29fdcf4e3b22239470ce972f416739099a4fedf96da5"
+    },
+    {
+      "id": 506039,
+      "name": "Nana",
+      "record_sha256": "56e587f4416166d23fcf56bd0c92146f2e2142808d817c9fc093ca3abcca47cb"
+    },
+    {
+      "id": 506040,
+      "name": "Aldous",
+      "record_sha256": "f204c0a914dfaf2fce227c99b7660a73de2a5a418598222d4fd5a7130ad08b77"
+    },
+    {
+      "id": 506041,
+      "name": "Military Police Regiment",
+      "record_sha256": "ceb77fcc5f3afac466490f3206c9d99ef5af671c5acaaf58d870f48d9466d389"
+    },
+    {
+      "id": 506042,
+      "name": "Garrison Regiment",
+      "record_sha256": "034f1515f3e119abaff609fc94a6ea52f6e8e52c25559a8d3bff9803887dcb13"
+    },
+    {
+      "id": 506043,
+      "name": "Scout Regiment",
+      "record_sha256": "6e38223547498841f5bbc1dc49fad3835638e9573ec6caeb74e051804e1fb54a"
+    },
+    {
+      "id": 506044,
+      "name": "Tech Tensai",
+      "record_sha256": "dde01d91c6838e504ba69388bf47d2940e4314e40811437e78fb22203ef4f0b2"
+    },
+    {
+      "id": 506045,
+      "name": "Deadeye Spectre",
+      "record_sha256": "77abc9cf6f57d54fad34fcedc5d2ed26521a05bfac8fe0672cf11061e712fd75"
+    },
+    {
+      "id": 506046,
+      "name": "Infernal Wyrmlord",
+      "record_sha256": "8b205d4ce189f3cc62cec0ec783fa4df523a0c21eeec4129838a820975e2ae70"
+    },
+    {
+      "id": 506047,
+      "name": "Invincible Legend!",
+      "record_sha256": "eaa642d06e9bc3f668f2ab2f9a8dfe39f8431e2e41f53e9fcc34d09e3cd74dfa"
+    },
+    {
+      "id": 506048,
+      "name": "Bound Qiongqi - Aamon",
+      "record_sha256": "6c1b7bbec12e08dc1f27b1dd964071e680cf6e40704794fdea94197600c18652"
+    },
+    {
+      "id": 506049,
+      "name": "Suppressed Taowu - Hanabi",
+      "record_sha256": "c185d54c93ffa23e6c4c433d76f4800bda5b7be4f7e738664c1c6961ca400104"
+    },
+    {
+      "id": 506050,
+      "name": "Guardian of Fate",
+      "record_sha256": "36fde36186fd788c605e5923c160a1947c3f5866497ab40381a155f5310f00cb"
+    },
+    {
+      "id": 506051,
+      "name": "M6 Ignite",
+      "record_sha256": "7a90900872f9c715398bb352290f04c69d6c69d28986a66fc8bc6cb071421aa9"
+    },
+    {
+      "id": 506052,
+      "name": "Hunter Association Logo",
+      "record_sha256": "f2f21e999d5fecb015a370d3ff95fc4dbab788f819166f127e3b885d371b3ffe"
+    },
+    {
+      "id": 506053,
+      "name": "Sharingan",
+      "record_sha256": "bda38035eb711db245fb2e334f3b2fcc5fdba4d461bd961d36b8ba8a5b02f06b"
+    },
+    {
+      "id": 506054,
+      "name": "Hidden Leaf Village",
+      "record_sha256": "19fb6a1645c9f8056936b715a629fdb526284577bb98efe3e6c9ed70848f5bf3"
+    },
+    {
+      "id": 506055,
+      "name": "Kurama",
+      "record_sha256": "99001590864ccc9ffb4d07a7931d0332a1f4054416b621558974acbf51038214"
+    },
+    {
+      "id": 506056,
+      "name": "Eternal Bloom",
+      "record_sha256": "f1da200b889704b5c555c41823e3f9eee920b4766ffab00b7752fc1dbf249252"
+    },
+    {
+      "id": 506057,
+      "name": "Coiling Scales",
+      "record_sha256": "97a9baef58e1345bda562ba31b344a2029c0ad9144d8b5a11c9797783db6f18d"
+    },
+    {
+      "id": 506058,
+      "name": "Lucky Rank-up Day!",
+      "record_sha256": "8ccd2c8f3194c9087ede080d6cefdeb6a27be5360ab52a203c3c952dace9cf61"
+    },
+    {
+      "id": 506060,
+      "name": "Vexana",
+      "record_sha256": "20bfe546c61bf06dbc00297222c659a0093d1a3440213a195f4d77c1d46fc1bc"
+    },
+    {
+      "id": 506061,
+      "name": "Guinevere",
+      "record_sha256": "8d67a9c8f3f9e1587f62c3d597a68a7c625c721be8736f9e21b7556527393ae9"
+    },
+    {
+      "id": 506062,
+      "name": "Gami Zero",
+      "record_sha256": "f4a1ad418d2a677a7cea0a8b5b4422611e6d5921e6b5d5f4b46315db01fbb6cc"
+    },
+    {
+      "id": 506063,
+      "name": "Savage Claw",
+      "record_sha256": "ad7bf62678266f6d595b88b160be82470491d689eca56b75d481e2cff1ce7054"
+    },
+    {
+      "id": 506064,
+      "name": "Sneaky Peek",
+      "record_sha256": "838d4a6587ab8fd14368e23136c3f4552ed87761ce7ad44cb01f368dfbbd11af"
+    },
+    {
+      "id": 506065,
+      "name": "Vessel of Gluttony",
+      "record_sha256": "5e34b791479f15ae0b5568164bfdbcc80449366e25525ade7c652eda0b885291"
+    },
+    {
+      "id": 506066,
+      "name": "M7 Glory",
+      "record_sha256": "f55ee71285f0abce7ff5822152fab00380e0464f982273bad29f8f2b7e377ad0"
+    },
+    {
+      "id": 506067,
+      "name": "Collector Exclusive",
+      "record_sha256": "f1d27b284fd9ec2114ba7d8b6212aada8c84c4f5f5ff582cb79cd47c08a5a427"
+    },
+    {
+      "id": 506068,
+      "name": "Eternal Seasons: Spring & Fall",
+      "record_sha256": "88d8dfaf39478c833a24725a08bc2b22bb454c76a4c09c9ea79a385e16019ba4"
+    },
+    {
+      "id": 506069,
+      "name": "MLBB × STREET FIGHTER 6",
+      "record_sha256": "d102cb74302660ad4d409d93ec77c03086eaf029a4370adaeedf0890d13ea5e8"
+    },
+    {
+      "id": 506071,
+      "name": "Aspirants Unite",
+      "record_sha256": "25a1b593100857d11e201e7c7d60571f276ad09004f301e9feed66abc1f5c768"
+    },
+    {
+      "id": 506073,
+      "name": "M8 Glory",
+      "record_sha256": "0e540cc65ec7c19c1a4183bfedd41b61aaff352f59deb49dd3a0643b92ba449e"
+    }
+  ],
+  "unavailable": [
+    {
+      "id": 506070,
+      "name": "Wait, What?",
+      "reason": "Missing effect resource"
+    },
+    {
+      "id": 506072,
+      "name": "RED",
+      "reason": "Missing effect resource"
+    }
+  ]
+}
