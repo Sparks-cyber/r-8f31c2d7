@@ -4,6 +4,535 @@
   "role": "Fighter",
   "skins": [
     {
+      "name": "Basic",
+      "Default_name": "Fierce Dragon",
+      "Splash_url": "Alpha-Fierce-Dragon.png",
+      "script": "Alpha-Fierce-Dragon-Backup.zip",
+      "Portrait_url": "Alpha-Fierce-Dragon.png",
+      "Tags": null,
+      "targets": [
+        {
+          "name": "Sea Gladiator",
+          "Portrait_url": "Alpha-Sea-Gladiator.png",
+          "Splash_url": "Alpha-Sea-Gladiator.png",
+          "script": "Alpha-Fierce-Dragon-Sea-Gladiator.zip",
+          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
+        },
+        {
+          "name": "Crimson Warrior",
+          "Portrait_url": "Alpha-Crimson-Warrior.png",
+          "Splash_url": "Alpha-Crimson-Warrior.png",
+          "script": "Alpha-Fierce-Dragon-Crimson-Warrior.zip",
+          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+        },
+        {
+          "name": "Star Enforcer",
+          "Portrait_url": "Alpha-Star-Enforcer.png",
+          "Splash_url": "Alpha-Star-Enforcer.png",
+          "script": "Alpha-Fierce-Dragon-Star-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Star-Enforcer.png"
+        },
+        {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Fierce-Dragon-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Fierce-Dragon-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Fierce-Dragon-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Fierce-Dragon-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "Mecha-King Perseus",
+          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
+          "Splash_url": "Alpha-Mecha-King-Perseus.png",
+          "script": "Alpha-Fierce-Dragon-Mecha-King-Perseus.zip",
+          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Fierce-Dragon-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
+        },
+        {
+          "name": "Revenant of Roses",
+          "Portrait_url": "Alpha-Revenant-of-Roses.png",
+          "Splash_url": "Alpha-Revenant-of-Roses.png",
+          "script": "Alpha-Fierce-Dragon-Revenant-of-Roses.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "coming_soon",
+            "embedded": false,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v1",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        }
+      ],
+      "head_url": "/Heads/Alpha-Fierce-Dragon.png"
+    },
+    {
+      "name": "Season",
+      "Default_name": "Sea Gladiator",
+      "Splash_url": "Alpha-Sea-Gladiator.png",
+      "script": "Alpha-Sea-Gladiator-Backup.zip",
+      "Portrait_url": "Alpha-Sea-Gladiator.png",
+      "Tags": [
+        "Seasons.png"
+      ],
+      "targets": [
+        {
+          "name": "Fierce Dragon",
+          "Portrait_url": "Alpha-Fierce-Dragon.png",
+          "Splash_url": "Alpha-Fierce-Dragon.png",
+          "script": "Alpha-Sea-Gladiator-Fierce-Dragon.zip",
+          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
+        },
+        {
+          "name": "Crimson Warrior",
+          "Portrait_url": "Alpha-Crimson-Warrior.png",
+          "Splash_url": "Alpha-Crimson-Warrior.png",
+          "script": "Alpha-Sea-Gladiator-Crimson-Warrior.zip",
+          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+        },
+        {
+          "name": "Star Enforcer",
+          "Portrait_url": "Alpha-Star-Enforcer.png",
+          "Splash_url": "Alpha-Star-Enforcer.png",
+          "script": "Alpha-Sea-Gladiator-Star-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Star-Enforcer.png"
+        },
+        {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Sea-Gladiator-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Sea-Gladiator-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Sea-Gladiator-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Sea-Gladiator-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "Mecha-King Perseus",
+          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
+          "Splash_url": "Alpha-Mecha-King-Perseus.png",
+          "script": "Alpha-Sea-Gladiator-Mecha-King-Perseus.zip",
+          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Sea-Gladiator-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
+        },
+        {
+          "name": "Revenant of Roses",
+          "Portrait_url": "Alpha-Revenant-of-Roses.png",
+          "Splash_url": "Alpha-Revenant-of-Roses.png",
+          "script": "Alpha-Sea-Gladiator-Revenant-of-Roses.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "coming_soon",
+            "embedded": false,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v1",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        }
+      ],
+      "head_url": "/Heads/Alpha-Sea-Gladiator.png"
+    },
+    {
+      "name": "Special",
+      "Default_name": "Crimson Warrior",
+      "Splash_url": "Alpha-Crimson-Warrior.png",
+      "script": "Alpha-Crimson-Warrior-Backup.zip",
+      "Portrait_url": "Alpha-Crimson-Warrior.png",
+      "Tags": [
+        "Special.png"
+      ],
+      "targets": [
+        {
+          "name": "Fierce Dragon",
+          "Portrait_url": "Alpha-Fierce-Dragon.png",
+          "Splash_url": "Alpha-Fierce-Dragon.png",
+          "script": "Alpha-Crimson-Warrior-Fierce-Dragon.zip",
+          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
+        },
+        {
+          "name": "Sea Gladiator",
+          "Portrait_url": "Alpha-Sea-Gladiator.png",
+          "Splash_url": "Alpha-Sea-Gladiator.png",
+          "script": "Alpha-Crimson-Warrior-Sea-Gladiator.zip",
+          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
+        },
+        {
+          "name": "Star Enforcer",
+          "Portrait_url": "Alpha-Star-Enforcer.png",
+          "Splash_url": "Alpha-Star-Enforcer.png",
+          "script": "Alpha-Crimson-Warrior-Star-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Star-Enforcer.png"
+        },
+        {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Crimson-Warrior-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Crimson-Warrior-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Crimson-Warrior-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Crimson-Warrior-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "Mecha-King Perseus",
+          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
+          "Splash_url": "Alpha-Mecha-King-Perseus.png",
+          "script": "Alpha-Crimson-Warrior-Mecha-King-Perseus.zip",
+          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Crimson-Warrior-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
+        },
+        {
+          "name": "Revenant of Roses",
+          "Portrait_url": "Alpha-Revenant-of-Roses.png",
+          "Splash_url": "Alpha-Revenant-of-Roses.png",
+          "script": "Alpha-Crimson-Warrior-Revenant-of-Roses.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "coming_soon",
+            "embedded": false,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v1",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        }
+      ],
+      "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Star Enforcer",
+      "Splash_url": "Alpha-Star-Enforcer.png",
+      "script": "Alpha-Star-Enforcer-Backup.zip",
+      "Portrait_url": "Alpha-Star-Enforcer.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Fierce Dragon",
+          "Portrait_url": "Alpha-Fierce-Dragon.png",
+          "Splash_url": "Alpha-Fierce-Dragon.png",
+          "script": "Alpha-Star-Enforcer-Fierce-Dragon.zip",
+          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
+        },
+        {
+          "name": "Sea Gladiator",
+          "Portrait_url": "Alpha-Sea-Gladiator.png",
+          "Splash_url": "Alpha-Sea-Gladiator.png",
+          "script": "Alpha-Star-Enforcer-Sea-Gladiator.zip",
+          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
+        },
+        {
+          "name": "Crimson Warrior",
+          "Portrait_url": "Alpha-Crimson-Warrior.png",
+          "Splash_url": "Alpha-Crimson-Warrior.png",
+          "script": "Alpha-Star-Enforcer-Crimson-Warrior.zip",
+          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Star-Enforcer-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Star-Enforcer-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Star-Enforcer-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "Mecha-King Perseus",
+          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
+          "Splash_url": "Alpha-Mecha-King-Perseus.png",
+          "script": "Alpha-Star-Enforcer-Mecha-King-Perseus.zip",
+          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Star-Enforcer-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
+        },
+        {
+          "name": "Revenant of Roses",
+          "Portrait_url": "Alpha-Revenant-of-Roses.png",
+          "Splash_url": "Alpha-Revenant-of-Roses.png",
+          "script": "Alpha-Star-Enforcer-Revenant-of-Roses.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "coming_soon",
+            "embedded": false,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v1",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        }
+      ],
+      "head_url": "/Heads/Alpha-Star-Enforcer.png"
+    },
+    {
+      "name": "Special",
+      "Default_name": "Nazar Sentinel",
+      "Splash_url": "Alpha-Nazar-Sentinel.png",
+      "script": "Alpha-Nazar-Sentinel-Backup.zip",
+      "Portrait_url": "Alpha-Nazar-Sentinel.png",
+      "head_url": "/Heads/Alpha-Nazar-Sentinel.png",
+      "Tags": [
+        "Special.png"
+      ],
+      "targets": [
+        {
+          "name": "Fierce Dragon",
+          "Portrait_url": "Alpha-Fierce-Dragon.png",
+          "Splash_url": "Alpha-Fierce-Dragon.png",
+          "script": "Alpha-Nazar-Sentinel-Fierce-Dragon.zip",
+          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
+        },
+        {
+          "name": "Sea Gladiator",
+          "Portrait_url": "Alpha-Sea-Gladiator.png",
+          "Splash_url": "Alpha-Sea-Gladiator.png",
+          "script": "Alpha-Nazar-Sentinel-Sea-Gladiator.zip",
+          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
+        },
+        {
+          "name": "Crimson Warrior",
+          "Portrait_url": "Alpha-Crimson-Warrior.png",
+          "Splash_url": "Alpha-Crimson-Warrior.png",
+          "script": "Alpha-Nazar-Sentinel-Crimson-Warrior.zip",
+          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+        },
+        {
+          "name": "Star Enforcer",
+          "Portrait_url": "Alpha-Star-Enforcer.png",
+          "Splash_url": "Alpha-Star-Enforcer.png",
+          "script": "Alpha-Nazar-Sentinel-Star-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Star-Enforcer.png"
+        },
+        {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Nazar-Sentinel-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Nazar-Sentinel-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Nazar-Sentinel-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "Mecha-King Perseus",
+          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
+          "Splash_url": "Alpha-Mecha-King-Perseus.png",
+          "script": "Alpha-Nazar-Sentinel-Mecha-King-Perseus.zip",
+          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Nazar-Sentinel-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
+        },
+        {
+          "name": "Revenant of Roses",
+          "Portrait_url": "Alpha-Revenant-of-Roses.png",
+          "Splash_url": "Alpha-Revenant-of-Roses.png",
+          "script": "Alpha-Nazar-Sentinel-Revenant-of-Roses.zip",
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        }
+      ]
+    },
+    {
+      "name": "Epic",
+      "Default_name": "Edict of the Sands",
+      "Splash_url": "Alpha-Edict-of-the-Sands.png",
+      "script": "Alpha-Edict-of-the-Sands-Backup.zip",
+      "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+      "head_url": "/Heads/Alpha-Edict-of-the-Sands.png",
+      "Tags": [
+        "Epic.png"
+      ],
+      "targets": [
+        {
+          "name": "Fierce Dragon",
+          "Portrait_url": "Alpha-Fierce-Dragon.png",
+          "Splash_url": "Alpha-Fierce-Dragon.png",
+          "script": "Alpha-Edict-of-the-Sands-Fierce-Dragon.zip",
+          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
+        },
+        {
+          "name": "Sea Gladiator",
+          "Portrait_url": "Alpha-Sea-Gladiator.png",
+          "Splash_url": "Alpha-Sea-Gladiator.png",
+          "script": "Alpha-Edict-of-the-Sands-Sea-Gladiator.zip",
+          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
+        },
+        {
+          "name": "Crimson Warrior",
+          "Portrait_url": "Alpha-Crimson-Warrior.png",
+          "Splash_url": "Alpha-Crimson-Warrior.png",
+          "script": "Alpha-Edict-of-the-Sands-Crimson-Warrior.zip",
+          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+        },
+        {
+          "name": "Star Enforcer",
+          "Portrait_url": "Alpha-Star-Enforcer.png",
+          "Splash_url": "Alpha-Star-Enforcer.png",
+          "script": "Alpha-Edict-of-the-Sands-Star-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Star-Enforcer.png"
+        },
+        {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Edict-of-the-Sands-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Edict-of-the-Sands-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Edict-of-the-Sands-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "Mecha-King Perseus",
+          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
+          "Splash_url": "Alpha-Mecha-King-Perseus.png",
+          "script": "Alpha-Edict-of-the-Sands-Mecha-King-Perseus.zip",
+          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Edict-of-the-Sands-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
+        },
+        {
+          "name": "Revenant of Roses",
+          "Portrait_url": "Alpha-Revenant-of-Roses.png",
+          "Splash_url": "Alpha-Revenant-of-Roses.png",
+          "script": "Alpha-Edict-of-the-Sands-Revenant-of-Roses.zip",
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+        }
+      ]
+    },
+    {
       "name": "Luckybox",
       "Default_name": "Onimusha Commander",
       "Splash_url": "Alpha-Onimusha-Commander.png",
@@ -35,13 +564,6 @@
           "head_url": "/Heads/Alpha-Crimson-Warrior.png"
         },
         {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Onimusha-Commander-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
-        },
-        {
           "name": "Star Enforcer",
           "Portrait_url": "Alpha-Star-Enforcer.png",
           "Splash_url": "Alpha-Star-Enforcer.png",
@@ -49,11 +571,39 @@
           "head_url": "/Heads/Alpha-Star-Enforcer.png"
         },
         {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Onimusha-Commander-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Onimusha-Commander-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Onimusha-Commander-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
           "name": "Mecha-King Perseus",
           "Portrait_url": "Alpha-Mecha-King-Perseus.png",
           "Splash_url": "Alpha-Mecha-King-Perseus.png",
           "script": "Alpha-Onimusha-Commander-Mecha-King-Perseus.zip",
           "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Onimusha-Commander-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
         },
         {
           "name": "Revenant of Roses",
@@ -71,251 +621,88 @@
             "restoration_protection_required": true
           },
           "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-Onimusha-Commander-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Onimusha-Commander-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-Onimusha-Commander.png"
     },
     {
-      "name": "Basic",
-      "Default_name": "Fierce Dragon",
-      "Splash_url": "Alpha-Fierce-Dragon.png",
-      "script": "Alpha-Fierce-Dragon-Backup.zip",
-      "Portrait_url": "Alpha-Fierce-Dragon.png",
-      "Tags": null,
-      "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-Fierce-Dragon-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
-        {
-          "name": "Sea Gladiator",
-          "Portrait_url": "Alpha-Sea-Gladiator.png",
-          "Splash_url": "Alpha-Sea-Gladiator.png",
-          "script": "Alpha-Fierce-Dragon-Sea-Gladiator.zip",
-          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
-        },
-        {
-          "name": "Crimson Warrior",
-          "Portrait_url": "Alpha-Crimson-Warrior.png",
-          "Splash_url": "Alpha-Crimson-Warrior.png",
-          "script": "Alpha-Fierce-Dragon-Crimson-Warrior.zip",
-          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
-        },
-        {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Fierce-Dragon-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
-        },
-        {
-          "name": "Star Enforcer",
-          "Portrait_url": "Alpha-Star-Enforcer.png",
-          "Splash_url": "Alpha-Star-Enforcer.png",
-          "script": "Alpha-Fierce-Dragon-Star-Enforcer.zip",
-          "head_url": "/Heads/Alpha-Star-Enforcer.png"
-        },
-        {
-          "name": "Mecha-King Perseus",
-          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
-          "Splash_url": "Alpha-Mecha-King-Perseus.png",
-          "script": "Alpha-Fierce-Dragon-Mecha-King-Perseus.zip",
-          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
-        },
-        {
-          "name": "Revenant of Roses",
-          "Portrait_url": "Alpha-Revenant-of-Roses.png",
-          "Splash_url": "Alpha-Revenant-of-Roses.png",
-          "script": "Alpha-Fierce-Dragon-Revenant-of-Roses.zip",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-Fierce-Dragon-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Fierce-Dragon-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
-        }
-      ],
-      "head_url": "/Heads/Alpha-Fierce-Dragon.png"
-    },
-    {
-      "name": "Season",
-      "Default_name": "Sea Gladiator",
-      "Splash_url": "Alpha-Sea-Gladiator.png",
-      "script": "Alpha-Sea-Gladiator-Backup.zip",
-      "Portrait_url": "Alpha-Sea-Gladiator.png",
+      "name": "Collector",
+      "Default_name": "Mecha-King Perseus",
+      "Splash_url": "Alpha-Mecha-King-Perseus.png",
+      "script": "Alpha-Mecha-King-Perseus-Backup.zip",
+      "Portrait_url": "Alpha-Mecha-King-Perseus.png",
       "Tags": [
-        "Seasons.png"
+        "Collector.png"
       ],
       "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-Sea-Gladiator-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
         {
           "name": "Fierce Dragon",
           "Portrait_url": "Alpha-Fierce-Dragon.png",
           "Splash_url": "Alpha-Fierce-Dragon.png",
-          "script": "Alpha-Sea-Gladiator-Fierce-Dragon.zip",
-          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
-        },
-        {
-          "name": "Crimson Warrior",
-          "Portrait_url": "Alpha-Crimson-Warrior.png",
-          "Splash_url": "Alpha-Crimson-Warrior.png",
-          "script": "Alpha-Sea-Gladiator-Crimson-Warrior.zip",
-          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
-        },
-        {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Sea-Gladiator-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
-        },
-        {
-          "name": "Star Enforcer",
-          "Portrait_url": "Alpha-Star-Enforcer.png",
-          "Splash_url": "Alpha-Star-Enforcer.png",
-          "script": "Alpha-Sea-Gladiator-Star-Enforcer.zip",
-          "head_url": "/Heads/Alpha-Star-Enforcer.png"
-        },
-        {
-          "name": "Mecha-King Perseus",
-          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
-          "Splash_url": "Alpha-Mecha-King-Perseus.png",
-          "script": "Alpha-Sea-Gladiator-Mecha-King-Perseus.zip",
-          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
-        },
-        {
-          "name": "Revenant of Roses",
-          "Portrait_url": "Alpha-Revenant-of-Roses.png",
-          "Splash_url": "Alpha-Revenant-of-Roses.png",
-          "script": "Alpha-Sea-Gladiator-Revenant-of-Roses.zip",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-Sea-Gladiator-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Sea-Gladiator-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
-        }
-      ],
-      "head_url": "/Heads/Alpha-Sea-Gladiator.png"
-    },
-    {
-      "name": "Special",
-      "Default_name": "Crimson Warrior",
-      "Splash_url": "Alpha-Crimson-Warrior.png",
-      "script": "Alpha-Crimson-Warrior-Backup.zip",
-      "Portrait_url": "Alpha-Crimson-Warrior.png",
-      "Tags": [
-        "Special.png"
-      ],
-      "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-Crimson-Warrior-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
-        {
-          "name": "Fierce Dragon",
-          "Portrait_url": "Alpha-Fierce-Dragon.png",
-          "Splash_url": "Alpha-Fierce-Dragon.png",
-          "script": "Alpha-Crimson-Warrior-Fierce-Dragon.zip",
+          "script": "Alpha-Mecha-King-Perseus-Fierce-Dragon.zip",
           "head_url": "/Heads/Alpha-Fierce-Dragon.png"
         },
         {
           "name": "Sea Gladiator",
           "Portrait_url": "Alpha-Sea-Gladiator.png",
           "Splash_url": "Alpha-Sea-Gladiator.png",
-          "script": "Alpha-Crimson-Warrior-Sea-Gladiator.zip",
+          "script": "Alpha-Mecha-King-Perseus-Sea-Gladiator.zip",
           "head_url": "/Heads/Alpha-Sea-Gladiator.png"
         },
         {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Crimson-Warrior-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
+          "name": "Crimson Warrior",
+          "Portrait_url": "Alpha-Crimson-Warrior.png",
+          "Splash_url": "Alpha-Crimson-Warrior.png",
+          "script": "Alpha-Mecha-King-Perseus-Crimson-Warrior.zip",
+          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
         },
         {
           "name": "Star Enforcer",
           "Portrait_url": "Alpha-Star-Enforcer.png",
           "Splash_url": "Alpha-Star-Enforcer.png",
-          "script": "Alpha-Crimson-Warrior-Star-Enforcer.zip",
+          "script": "Alpha-Mecha-King-Perseus-Star-Enforcer.zip",
           "head_url": "/Heads/Alpha-Star-Enforcer.png"
         },
         {
-          "name": "Mecha-King Perseus",
-          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
-          "Splash_url": "Alpha-Mecha-King-Perseus.png",
-          "script": "Alpha-Crimson-Warrior-Mecha-King-Perseus.zip",
-          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Mecha-King-Perseus-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Mecha-King-Perseus-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Mecha-King-Perseus-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Mecha-King-Perseus-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Mecha-King-Perseus-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
         },
         {
           "name": "Revenant of Roses",
           "Portrait_url": "Alpha-Revenant-of-Roses.png",
           "Splash_url": "Alpha-Revenant-of-Roses.png",
-          "script": "Alpha-Crimson-Warrior-Revenant-of-Roses.zip",
+          "script": "Alpha-Mecha-King-Perseus-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "coming_soon",
@@ -327,23 +714,9 @@
             "restoration_protection_required": true
           },
           "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-Crimson-Warrior-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Crimson-Warrior-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
-      "head_url": "/Heads/Alpha-Crimson-Warrior.png"
+      "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
     },
     {
       "name": "ABYSS",
@@ -355,13 +728,6 @@
         "ABYSS.png"
       ],
       "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-General-Void-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
         {
           "name": "Fierce Dragon",
           "Portrait_url": "Alpha-Fierce-Dragon.png",
@@ -391,6 +757,34 @@
           "head_url": "/Heads/Alpha-Star-Enforcer.png"
         },
         {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-General-Void-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-General-Void-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-General-Void-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-General-Void-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
+        },
+        {
           "name": "Mecha-King Perseus",
           "Portrait_url": "Alpha-Mecha-King-Perseus.png",
           "Splash_url": "Alpha-Mecha-King-Perseus.png",
@@ -413,188 +807,9 @@
             "restoration_protection_required": true
           },
           "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-General-Void-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-General-Void-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
         }
       ],
       "head_url": "/Heads/Alpha-General-Void.png"
-    },
-    {
-      "name": "Starlight",
-      "Default_name": "Star Enforcer",
-      "Splash_url": "Alpha-Star-Enforcer.png",
-      "script": "Alpha-Star-Enforcer-Backup.zip",
-      "Portrait_url": "Alpha-Star-Enforcer.png",
-      "Tags": [
-        "Starlight Star.png"
-      ],
-      "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-Star-Enforcer-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
-        {
-          "name": "Fierce Dragon",
-          "Portrait_url": "Alpha-Fierce-Dragon.png",
-          "Splash_url": "Alpha-Fierce-Dragon.png",
-          "script": "Alpha-Star-Enforcer-Fierce-Dragon.zip",
-          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
-        },
-        {
-          "name": "Sea Gladiator",
-          "Portrait_url": "Alpha-Sea-Gladiator.png",
-          "Splash_url": "Alpha-Sea-Gladiator.png",
-          "script": "Alpha-Star-Enforcer-Sea-Gladiator.zip",
-          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
-        },
-        {
-          "name": "Crimson Warrior",
-          "Portrait_url": "Alpha-Crimson-Warrior.png",
-          "Splash_url": "Alpha-Crimson-Warrior.png",
-          "script": "Alpha-Star-Enforcer-Crimson-Warrior.zip",
-          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
-        },
-        {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Star-Enforcer-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
-        },
-        {
-          "name": "Mecha-King Perseus",
-          "Portrait_url": "Alpha-Mecha-King-Perseus.png",
-          "Splash_url": "Alpha-Mecha-King-Perseus.png",
-          "script": "Alpha-Star-Enforcer-Mecha-King-Perseus.zip",
-          "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
-        },
-        {
-          "name": "Revenant of Roses",
-          "Portrait_url": "Alpha-Revenant-of-Roses.png",
-          "Splash_url": "Alpha-Revenant-of-Roses.png",
-          "script": "Alpha-Star-Enforcer-Revenant-of-Roses.zip",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Star-Enforcer-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
-        }
-      ],
-      "head_url": "/Heads/Alpha-Star-Enforcer.png"
-    },
-    {
-      "name": "Collector",
-      "Default_name": "Mecha-King Perseus",
-      "Splash_url": "Alpha-Mecha-King-Perseus.png",
-      "script": "Alpha-Mecha-King-Perseus-Backup.zip",
-      "Portrait_url": "Alpha-Mecha-King-Perseus.png",
-      "Tags": [
-        "Collector.png"
-      ],
-      "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-Mecha-King-Perseus-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
-        {
-          "name": "Fierce Dragon",
-          "Portrait_url": "Alpha-Fierce-Dragon.png",
-          "Splash_url": "Alpha-Fierce-Dragon.png",
-          "script": "Alpha-Mecha-King-Perseus-Fierce-Dragon.zip",
-          "head_url": "/Heads/Alpha-Fierce-Dragon.png"
-        },
-        {
-          "name": "Sea Gladiator",
-          "Portrait_url": "Alpha-Sea-Gladiator.png",
-          "Splash_url": "Alpha-Sea-Gladiator.png",
-          "script": "Alpha-Mecha-King-Perseus-Sea-Gladiator.zip",
-          "head_url": "/Heads/Alpha-Sea-Gladiator.png"
-        },
-        {
-          "name": "Crimson Warrior",
-          "Portrait_url": "Alpha-Crimson-Warrior.png",
-          "Splash_url": "Alpha-Crimson-Warrior.png",
-          "script": "Alpha-Mecha-King-Perseus-Crimson-Warrior.zip",
-          "head_url": "/Heads/Alpha-Crimson-Warrior.png"
-        },
-        {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Mecha-King-Perseus-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
-        },
-        {
-          "name": "Star Enforcer",
-          "Portrait_url": "Alpha-Star-Enforcer.png",
-          "Splash_url": "Alpha-Star-Enforcer.png",
-          "script": "Alpha-Mecha-King-Perseus-Star-Enforcer.zip",
-          "head_url": "/Heads/Alpha-Star-Enforcer.png"
-        },
-        {
-          "name": "Revenant of Roses",
-          "Portrait_url": "Alpha-Revenant-of-Roses.png",
-          "Splash_url": "Alpha-Revenant-of-Roses.png",
-          "script": "Alpha-Mecha-King-Perseus-Revenant-of-Roses.zip",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-        },
-        {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-Mecha-King-Perseus-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Mecha-King-Perseus-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
-        }
-      ],
-      "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
     },
     {
       "name": "Legend",
@@ -606,13 +821,6 @@
         "Legend.png"
       ],
       "targets": [
-        {
-          "name": "Onimusha Commander",
-          "Portrait_url": "Alpha-Onimusha-Commander.png",
-          "Splash_url": "Alpha-Onimusha-Commander.png",
-          "script": "Alpha-Revenant-of-Roses-Onimusha-Commander.zip",
-          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-        },
         {
           "name": "Fierce Dragon",
           "Portrait_url": "Alpha-Fierce-Dragon.png",
@@ -635,18 +843,39 @@
           "head_url": "/Heads/Alpha-Crimson-Warrior.png"
         },
         {
-          "name": "General Void",
-          "Portrait_url": "Alpha-General-Void.png",
-          "Splash_url": "Alpha-General-Void.png",
-          "script": "Alpha-Revenant-of-Roses-General-Void.zip",
-          "head_url": "/Heads/Alpha-General-Void.png"
-        },
-        {
           "name": "Star Enforcer",
           "Portrait_url": "Alpha-Star-Enforcer.png",
           "Splash_url": "Alpha-Star-Enforcer.png",
           "script": "Alpha-Revenant-of-Roses-Star-Enforcer.zip",
           "head_url": "/Heads/Alpha-Star-Enforcer.png"
+        },
+        {
+          "name": "Galactic Enforcer",
+          "Portrait_url": "Alpha-Galactic-Enforcer.png",
+          "Splash_url": "Alpha-Galactic-Enforcer.png",
+          "script": "Alpha-Revenant-of-Roses-Galactic-Enforcer.zip",
+          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+        },
+        {
+          "name": "Nazar Sentinel",
+          "Portrait_url": "Alpha-Nazar-Sentinel.png",
+          "Splash_url": "Alpha-Nazar-Sentinel.png",
+          "script": "Alpha-Revenant-of-Roses-Nazar-Sentinel.zip",
+          "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+        },
+        {
+          "name": "Edict of the Sands",
+          "Portrait_url": "Alpha-Edict-of-the-Sands.png",
+          "Splash_url": "Alpha-Edict-of-the-Sands.png",
+          "script": "Alpha-Revenant-of-Roses-Edict-of-the-Sands.zip",
+          "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+        },
+        {
+          "name": "Onimusha Commander",
+          "Portrait_url": "Alpha-Onimusha-Commander.png",
+          "Splash_url": "Alpha-Onimusha-Commander.png",
+          "script": "Alpha-Revenant-of-Roses-Onimusha-Commander.zip",
+          "head_url": "/Heads/Alpha-Onimusha-Commander.png"
         },
         {
           "name": "Mecha-King Perseus",
@@ -656,41 +885,14 @@
           "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
         },
         {
-          "name": "Galactic Enforcer",
-          "Portrait_url": "Alpha-Galactic-Enforcer.png",
-          "Splash_url": "Alpha-Galactic-Enforcer.png",
-          "script": "Alpha-Revenant-of-Roses-Galactic-Enforcer-Painted-01.zip",
-          "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-        },
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Revenant-of-Roses-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
+          "name": "General Void",
+          "Portrait_url": "Alpha-General-Void.png",
+          "Splash_url": "Alpha-General-Void.png",
+          "script": "Alpha-Revenant-of-Roses-General-Void.zip",
+          "head_url": "/Heads/Alpha-General-Void.png"
         }
       ],
       "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-    },
-    {
-      "name": "Epic",
-      "Default_name": "Edict of the Sands",
-      "Splash_url": "Alpha-Edict-of-the-Sands.png",
-      "script": "Alpha-Edict-of-the-Sands-Backup.zip",
-      "Portrait_url": "Alpha-Edict-of-the-Sands.png",
-      "head_url": "/Heroes/Head/Alpha.png",
-      "Tags": [
-        "Epic.png"
-      ],
-      "targets": [
-        {
-          "name": "Nazar Sentinel",
-          "Portrait_url": "Alpha-Nazar-Sentinel.png",
-          "Splash_url": "Alpha-Nazar-Sentinel.png",
-          "script": "Alpha-Edict-of-the-Sands-Nazar-Sentinel.zip",
-          "head_url": "/Heroes/Head/Alpha.png"
-        }
-      ]
     }
   ]
 }
