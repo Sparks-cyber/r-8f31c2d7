@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.08.091004",
+  "catalog_version": "2026.12.13.191903",
   "data": [
     {
       "enabled": true,
@@ -14,24 +14,13 @@
     },
     {
       "enabled": true,
-      "id": "alpha-onimusha-commander",
-      "portrait_file": "Alpha-Onimusha-Commander.png",
-      "script_file": "Alpha-Onimusha-Commander.zip",
-      "skin_name": "Onimusha Commander",
-      "splash_file": "Alpha-Onimusha-Commander.png",
-      "tag_id": "luckybox",
-      "tier": "exquisite",
-      "head_url": "/Heads/Alpha-Onimusha-Commander.png"
-    },
-    {
-      "enabled": true,
       "id": "alpha-fierce-dragon",
       "portrait_file": "Alpha-Fierce-Dragon.png",
       "script_file": "Alpha-Fierce-Dragon.zip",
       "skin_name": "Fierce Dragon",
       "splash_file": "Alpha-Fierce-Dragon.png",
       "tag_id": null,
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Alpha-Fierce-Dragon.png"
     },
     {
@@ -41,8 +30,8 @@
       "script_file": "Alpha-Sea-Gladiator.zip",
       "skin_name": "Sea Gladiator",
       "splash_file": "Alpha-Sea-Gladiator.png",
-      "tag_id": "s6",
-      "tier": "common",
+      "tag_id": null,
+      "tier": "Common",
       "head_url": "/Heads/Alpha-Sea-Gladiator.png"
     },
     {
@@ -53,19 +42,8 @@
       "skin_name": "Crimson Warrior",
       "splash_file": "Alpha-Crimson-Warrior.png",
       "tag_id": "special",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Alpha-Crimson-Warrior.png"
-    },
-    {
-      "enabled": true,
-      "id": "alpha-general-void",
-      "portrait_file": "Alpha-General-Void.png",
-      "script_file": "Alpha-General-Void.zip",
-      "skin_name": "General Void",
-      "splash_file": "Alpha-General-Void.png",
-      "tag_id": "abyss",
-      "tier": "grand",
-      "head_url": "/Heads/Alpha-General-Void.png"
     },
     {
       "enabled": true,
@@ -75,8 +53,52 @@
       "skin_name": "Star Enforcer",
       "splash_file": "Alpha-Star-Enforcer.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Alpha-Star-Enforcer.png"
+    },
+    {
+      "tag_id": "painted",
+      "id": "alpha-galactic-enforcer-painted-01",
+      "tier": "Painted",
+      "script_file": "Alpha-Galactic-Enforcer.zip",
+      "splash_file": "Alpha-Galactic-Enforcer.png",
+      "enabled": true,
+      "skin_name": "Galactic Enforcer",
+      "portrait_file": "Alpha-Galactic-Enforcer.png",
+      "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
+    },
+    {
+      "tier": "Exceptional",
+      "splash_file": "Alpha-Nazar-Sentinel.png",
+      "tag_id": "special",
+      "portrait_file": "Alpha-Nazar-Sentinel.png",
+      "script_file": "Alpha-Nazar-Sentinel.zip",
+      "skin_name": "Nazar Sentinel",
+      "enabled": true,
+      "id": "alpha-nazar-sentinel",
+      "head_url": "/Heads/Alpha-Nazar-Sentinel.png"
+    },
+    {
+      "skin_name": "Edict of the Sands",
+      "tag_id": "epic",
+      "tier": "Deluxe",
+      "splash_file": "Alpha-Edict-of-the-Sands.png",
+      "script_file": "Alpha-Edict-of-the-Sands.zip",
+      "id": "alpha-edict-of-the-sands",
+      "enabled": true,
+      "portrait_file": "Alpha-Edict-of-the-Sands.png",
+      "head_url": "/Heads/Alpha-Edict-of-the-Sands.png"
+    },
+    {
+      "enabled": true,
+      "id": "alpha-onimusha-commander",
+      "portrait_file": "Alpha-Onimusha-Commander.png",
+      "script_file": "Alpha-Onimusha-Commander.zip",
+      "skin_name": "Onimusha Commander",
+      "splash_file": "Alpha-Onimusha-Commander.png",
+      "tag_id": "luckybox",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Alpha-Onimusha-Commander.png"
     },
     {
       "enabled": true,
@@ -86,8 +108,19 @@
       "skin_name": "Mecha-King Perseus",
       "splash_file": "Alpha-Mecha-King-Perseus.png",
       "tag_id": "collector",
-      "tier": "exquisite",
+      "tier": "Exquisite",
       "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
+    },
+    {
+      "enabled": true,
+      "id": "alpha-general-void",
+      "portrait_file": "Alpha-General-Void.png",
+      "script_file": "Alpha-General-Void.zip",
+      "skin_name": "General Void",
+      "splash_file": "Alpha-General-Void.png",
+      "tag_id": "abyss",
+      "tier": "Grand",
+      "head_url": "/Heads/Alpha-General-Void.png"
     },
     {
       "enabled": true,
@@ -106,30 +139,8 @@
       "skin_name": "Revenant of Roses",
       "splash_file": "Alpha-Revenant-of-Roses.png",
       "tag_id": "legend",
-      "tier": "supreme",
+      "tier": "Supreme",
       "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
-    },
-    {
-      "enabled": true,
-      "id": "alpha-galactic-enforcer",
-      "portrait_file": "Alpha-Galactic-Enforcer.png",
-      "script_file": "Alpha-Galactic-Enforcer.zip",
-      "skin_name": "Galactic Enforcer",
-      "splash_file": "Alpha-Galactic-Enforcer.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heads/Alpha-Galactic-Enforcer.png"
-    },
-    {
-      "tier": "Exceptional",
-      "splash_file": "Alpha-Nazar-Sentinel.png",
-      "tag_id": "special",
-      "portrait_file": "Alpha-Nazar-Sentinel.png",
-      "script_file": "Alpha-Nazar-Sentinel.zip",
-      "skin_name": "Nazar Sentinel",
-      "enabled": true,
-      "id": "alpha-nazar-sentinel",
-      "head_url": "/Heroes/Head/Alpha.png"
     }
   ],
   "hero": {
@@ -142,5 +153,5 @@
   },
   "release_tag": "visual-alpha",
   "schema_version": 1,
-  "updated_at": "2026-12-08T09:10:04Z"
+  "updated_at": "2026-12-13T19:19:03Z"
 }
