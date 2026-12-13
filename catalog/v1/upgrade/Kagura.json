@@ -19,60 +19,18 @@
           "head_url": "/Heads/Kagura-Cherry-Witch.png"
         },
         {
-          "name": "Summer Festival",
-          "Portrait_url": "Kagura-Summer-Festival.png",
-          "Splash_url": "Kagura-Summer-Festival.png",
-          "script": "Kagura-Flower-Season-Summer-Festival.zip",
-          "head_url": "/Heads/Kagura-Summer-Festival.png"
-        },
-        {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Flower-Season-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
-        },
-        {
-          "name": "Rainy Walk",
-          "Portrait_url": "Kagura-Rainy-Walk.png",
-          "Splash_url": "Kagura-Rainy-Walk.png",
-          "script": "Kagura-Flower-Season-Rainy-Walk.zip",
-          "head_url": "/Heads/Kagura-Rainy-Walk.png"
-        },
-        {
-          "name": "Water Lily",
-          "Portrait_url": "Kagura-Water-Lily.png",
-          "Splash_url": "Kagura-Water-Lily.png",
-          "script": "Kagura-Flower-Season-Water-Lily.zip",
-          "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Flower-Season-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-        },
-        {
-          "name": "Beyond the Clouds Kagura",
-          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
-          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
-          "script": "Kagura-Flower-Season-Beyond-the-Clouds-Kagura.zip",
-          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
-        },
-        {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Flower-Season-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
           "name": "Amethyst Wizard",
           "Portrait_url": "Kagura-Amethyst-Wizard.png",
           "Splash_url": "Kagura-Amethyst-Wizard.png",
           "script": "Kagura-Flower-Season-Amethyst-Wizard.zip",
           "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Summer Festival",
+          "Portrait_url": "Kagura-Summer-Festival.png",
+          "Splash_url": "Kagura-Summer-Festival.png",
+          "script": "Kagura-Flower-Season-Summer-Festival.zip",
+          "head_url": "/Heads/Kagura-Summer-Festival.png"
         },
         {
           "name": "Pink Summer Festival",
@@ -82,11 +40,52 @@
           "head_url": "/Heroes/Head/Kagura.png"
         },
         {
+          "name": "Rainy Walk",
+          "Portrait_url": "Kagura-Rainy-Walk.png",
+          "Splash_url": "Kagura-Rainy-Walk.png",
+          "script": "Kagura-Flower-Season-Rainy-Walk.zip",
+          "head_url": "/Heads/Kagura-Rainy-Walk.png"
+        },
+        {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Flower-Season-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Flower-Season-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
+          "name": "Water Lily",
+          "Portrait_url": "Kagura-Water-Lily.png",
+          "Splash_url": "Kagura-Water-Lily.png",
+          "script": "Kagura-Flower-Season-Water-Lily.zip",
+          "head_url": "/Heads/Kagura-Water-Lily.png"
+        },
+        {
+          "name": "Beyond the Clouds Kagura",
+          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
+          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
+          "script": "Kagura-Flower-Season-Beyond-the-Clouds-Kagura.zip",
+          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+        },
+        {
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Flower-Season-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
+        },
+        {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
           "script": "Kagura-Flower-Season-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -127,11 +126,11 @@
           "head_url": "/Heads/Kagura-Summer-Festival.png"
         },
         {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Cherry-Witch-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+          "name": "Pink Summer Festival",
+          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
+          "Splash_url": "Kagura-Pink-Summer-Festival.png",
+          "script": "Kagura-Cherry-Witch-Pink-Summer-Festival.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
         },
         {
           "name": "Rainy Walk",
@@ -141,18 +140,25 @@
           "head_url": "/Heads/Kagura-Rainy-Walk.png"
         },
         {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Cherry-Witch-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Cherry-Witch-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
           "name": "Water Lily",
           "Portrait_url": "Kagura-Water-Lily.png",
           "Splash_url": "Kagura-Water-Lily.png",
           "script": "Kagura-Cherry-Witch-Water-Lily.zip",
           "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Cherry-Witch-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
         },
         {
           "name": "Beyond the Clouds Kagura",
@@ -162,25 +168,17 @@
           "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
         },
         {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Cherry-Witch-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Pink Summer Festival",
-          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
-          "Splash_url": "Kagura-Pink-Summer-Festival.png",
-          "script": "Kagura-Cherry-Witch-Pink-Summer-Festival.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Cherry-Witch-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
         },
         {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
           "script": "Kagura-Cherry-Witch-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -221,11 +219,11 @@
           "head_url": "/Heads/Kagura-Cherry-Witch.png"
         },
         {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Summer-Festival-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+          "name": "Amethyst Wizard",
+          "Portrait_url": "Kagura-Amethyst-Wizard.png",
+          "Splash_url": "Kagura-Amethyst-Wizard.png",
+          "script": "Kagura-Summer-Festival-Amethyst-Wizard.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
         },
         {
           "name": "Rainy Walk",
@@ -235,18 +233,25 @@
           "head_url": "/Heads/Kagura-Rainy-Walk.png"
         },
         {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Summer-Festival-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Summer-Festival-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
           "name": "Water Lily",
           "Portrait_url": "Kagura-Water-Lily.png",
           "Splash_url": "Kagura-Water-Lily.png",
           "script": "Kagura-Summer-Festival-Water-Lily.zip",
           "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Summer-Festival-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
         },
         {
           "name": "Beyond the Clouds Kagura",
@@ -256,25 +261,17 @@
           "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
         },
         {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Summer-Festival-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Amethyst Wizard",
-          "Portrait_url": "Kagura-Amethyst-Wizard.png",
-          "Splash_url": "Kagura-Amethyst-Wizard.png",
-          "script": "Kagura-Summer-Festival-Amethyst-Wizard.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Summer-Festival-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
         },
         {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
           "script": "Kagura-Summer-Festival-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -289,107 +286,6 @@
         }
       ],
       "head_url": "/Heads/Kagura-Summer-Festival.png"
-    },
-    {
-      "name": "Luckybox",
-      "Default_name": "Dragon Maiden",
-      "Splash_url": "Kagura-Dragon-Maiden.png",
-      "script": "Kagura-Dragon-Maiden-Backup.zip",
-      "Portrait_url": "Kagura-Dragon-Maiden.png",
-      "Tags": [
-        "Luckybox.png"
-      ],
-      "targets": [
-        {
-          "name": "Flower Season",
-          "Portrait_url": "Kagura-Flower-Season.png",
-          "Splash_url": "Kagura-Flower-Season.png",
-          "script": "Kagura-Dragon-Maiden-Flower-Season.zip",
-          "head_url": "/Heads/Kagura-Flower-Season.png"
-        },
-        {
-          "name": "Cherry Witch",
-          "Portrait_url": "Kagura-Cherry-Witch.png",
-          "Splash_url": "Kagura-Cherry-Witch.png",
-          "script": "Kagura-Dragon-Maiden-Cherry-Witch.zip",
-          "head_url": "/Heads/Kagura-Cherry-Witch.png"
-        },
-        {
-          "name": "Summer Festival",
-          "Portrait_url": "Kagura-Summer-Festival.png",
-          "Splash_url": "Kagura-Summer-Festival.png",
-          "script": "Kagura-Dragon-Maiden-Summer-Festival.zip",
-          "head_url": "/Heads/Kagura-Summer-Festival.png"
-        },
-        {
-          "name": "Rainy Walk",
-          "Portrait_url": "Kagura-Rainy-Walk.png",
-          "Splash_url": "Kagura-Rainy-Walk.png",
-          "script": "Kagura-Dragon-Maiden-Rainy-Walk.zip",
-          "head_url": "/Heads/Kagura-Rainy-Walk.png"
-        },
-        {
-          "name": "Water Lily",
-          "Portrait_url": "Kagura-Water-Lily.png",
-          "Splash_url": "Kagura-Water-Lily.png",
-          "script": "Kagura-Dragon-Maiden-Water-Lily.zip",
-          "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Dragon-Maiden-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-        },
-        {
-          "name": "Beyond the Clouds Kagura",
-          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
-          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
-          "script": "Kagura-Dragon-Maiden-Beyond-the-Clouds-Kagura.zip",
-          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
-        },
-        {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Dragon-Maiden-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Amethyst Wizard",
-          "Portrait_url": "Kagura-Amethyst-Wizard.png",
-          "Splash_url": "Kagura-Amethyst-Wizard.png",
-          "script": "Kagura-Dragon-Maiden-Amethyst-Wizard.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Pink Summer Festival",
-          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
-          "Splash_url": "Kagura-Pink-Summer-Festival.png",
-          "script": "Kagura-Dragon-Maiden-Pink-Summer-Festival.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Feast of Eternity",
-          "Portrait_url": "Kagura-Feast-of-Eternity.png",
-          "Splash_url": "Kagura-Feast-of-Eternity.png",
-          "script": "Kagura-Dragon-Maiden-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "available",
-            "embedded": true,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v2",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
-        }
-      ],
-      "head_url": "/Heads/Kagura-Dragon-Maiden.png"
     },
     {
       "name": "Starlight",
@@ -416,11 +312,32 @@
           "head_url": "/Heads/Kagura-Cherry-Witch.png"
         },
         {
+          "name": "Amethyst Wizard",
+          "Portrait_url": "Kagura-Amethyst-Wizard.png",
+          "Splash_url": "Kagura-Amethyst-Wizard.png",
+          "script": "Kagura-Rainy-Walk-Amethyst-Wizard.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
           "name": "Summer Festival",
           "Portrait_url": "Kagura-Summer-Festival.png",
           "Splash_url": "Kagura-Summer-Festival.png",
           "script": "Kagura-Rainy-Walk-Summer-Festival.zip",
           "head_url": "/Heads/Kagura-Summer-Festival.png"
+        },
+        {
+          "name": "Pink Summer Festival",
+          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
+          "Splash_url": "Kagura-Pink-Summer-Festival.png",
+          "script": "Kagura-Rainy-Walk-Pink-Summer-Festival.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Rainy-Walk-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
         },
         {
           "name": "Dragon Maiden",
@@ -437,13 +354,6 @@
           "head_url": "/Heads/Kagura-Water-Lily.png"
         },
         {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Rainy-Walk-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-        },
-        {
           "name": "Beyond the Clouds Kagura",
           "Portrait_url": "Kagura-Beyond-the-Clouds.png",
           "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
@@ -451,32 +361,17 @@
           "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
         },
         {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Rainy-Walk-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Amethyst Wizard",
-          "Portrait_url": "Kagura-Amethyst-Wizard.png",
-          "Splash_url": "Kagura-Amethyst-Wizard.png",
-          "script": "Kagura-Rainy-Walk-Amethyst-Wizard.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Pink Summer Festival",
-          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
-          "Splash_url": "Kagura-Pink-Summer-Festival.png",
-          "script": "Kagura-Rainy-Walk-Pink-Summer-Festival.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Rainy-Walk-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
         },
         {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
           "script": "Kagura-Rainy-Walk-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -493,91 +388,20 @@
       "head_url": "/Heads/Kagura-Rainy-Walk.png"
     },
     {
-      "name": "Annual StarLight",
-      "Default_name": "Water Lily",
-      "Splash_url": "Kagura-Water-Lily.png",
-      "script": "Kagura-Water-Lily-Backup.zip",
-      "Portrait_url": "Kagura-Water-Lily.png",
+      "name": "Epic",
+      "Default_name": "Lady Parasol",
+      "Splash_url": "Kagura-Lady-Parasol.png",
+      "script": "Kagura-Lady-Parasol-Backup.zip",
+      "Portrait_url": "Kagura-Lady-Parasol.png",
       "Tags": [
-        "Annual Starlight.png"
+        "Epic.png"
       ],
       "targets": [
-        {
-          "name": "Flower Season",
-          "Portrait_url": "Kagura-Flower-Season.png",
-          "Splash_url": "Kagura-Flower-Season.png",
-          "script": "Kagura-Water-Lily-Flower-Season.zip",
-          "head_url": "/Heads/Kagura-Flower-Season.png"
-        },
-        {
-          "name": "Cherry Witch",
-          "Portrait_url": "Kagura-Cherry-Witch.png",
-          "Splash_url": "Kagura-Cherry-Witch.png",
-          "script": "Kagura-Water-Lily-Cherry-Witch.zip",
-          "head_url": "/Heads/Kagura-Cherry-Witch.png"
-        },
-        {
-          "name": "Summer Festival",
-          "Portrait_url": "Kagura-Summer-Festival.png",
-          "Splash_url": "Kagura-Summer-Festival.png",
-          "script": "Kagura-Water-Lily-Summer-Festival.zip",
-          "head_url": "/Heads/Kagura-Summer-Festival.png"
-        },
-        {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Water-Lily-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
-        },
-        {
-          "name": "Rainy Walk",
-          "Portrait_url": "Kagura-Rainy-Walk.png",
-          "Splash_url": "Kagura-Rainy-Walk.png",
-          "script": "Kagura-Water-Lily-Rainy-Walk.zip",
-          "head_url": "/Heads/Kagura-Rainy-Walk.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Water-Lily-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-        },
-        {
-          "name": "Beyond the Clouds Kagura",
-          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
-          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
-          "script": "Kagura-Water-Lily-Beyond-the-Clouds-Kagura.zip",
-          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
-        },
-        {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Water-Lily-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Amethyst Wizard",
-          "Portrait_url": "Kagura-Amethyst-Wizard.png",
-          "Splash_url": "Kagura-Amethyst-Wizard.png",
-          "script": "Kagura-Water-Lily-Amethyst-Wizard.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Pink Summer Festival",
-          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
-          "Splash_url": "Kagura-Pink-Summer-Festival.png",
-          "script": "Kagura-Water-Lily-Pink-Summer-Festival.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
         {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
-          "script": "Kagura-Water-Lily-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
+          "script": "Kagura-Lady-Parasol-Feast-of-Eternity.zip",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -591,209 +415,7 @@
           "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
         }
       ],
-      "head_url": "/Heads/Kagura-Water-Lily.png"
-    },
-    {
-      "name": "The Exorcists",
-      "Default_name": "Exorcist Kagura",
-      "Splash_url": "Kagura-Exorcist-Kagura.png",
-      "script": "Kagura-Exorcist-Kagura-Backup.zip",
-      "Portrait_url": "Kagura-Exorcist.png",
-      "Tags": [
-        "Exorcists.png"
-      ],
-      "targets": [
-        {
-          "name": "Flower Season",
-          "Portrait_url": "Kagura-Flower-Season.png",
-          "Splash_url": "Kagura-Flower-Season.png",
-          "script": "Kagura-Exorcist-Kagura-Flower-Season.zip",
-          "head_url": "/Heads/Kagura-Flower-Season.png"
-        },
-        {
-          "name": "Cherry Witch",
-          "Portrait_url": "Kagura-Cherry-Witch.png",
-          "Splash_url": "Kagura-Cherry-Witch.png",
-          "script": "Kagura-Exorcist-Kagura-Cherry-Witch.zip",
-          "head_url": "/Heads/Kagura-Cherry-Witch.png"
-        },
-        {
-          "name": "Summer Festival",
-          "Portrait_url": "Kagura-Summer-Festival.png",
-          "Splash_url": "Kagura-Summer-Festival.png",
-          "script": "Kagura-Exorcist-Kagura-Summer-Festival.zip",
-          "head_url": "/Heads/Kagura-Summer-Festival.png"
-        },
-        {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Exorcist-Kagura-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
-        },
-        {
-          "name": "Rainy Walk",
-          "Portrait_url": "Kagura-Rainy-Walk.png",
-          "Splash_url": "Kagura-Rainy-Walk.png",
-          "script": "Kagura-Exorcist-Kagura-Rainy-Walk.zip",
-          "head_url": "/Heads/Kagura-Rainy-Walk.png"
-        },
-        {
-          "name": "Water Lily",
-          "Portrait_url": "Kagura-Water-Lily.png",
-          "Splash_url": "Kagura-Water-Lily.png",
-          "script": "Kagura-Exorcist-Kagura-Water-Lily.zip",
-          "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Beyond the Clouds Kagura",
-          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
-          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
-          "script": "Kagura-Exorcist-Kagura-Beyond-the-Clouds-Kagura.zip",
-          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
-        },
-        {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Exorcist-Kagura-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Amethyst Wizard",
-          "Portrait_url": "Kagura-Amethyst-Wizard.png",
-          "Splash_url": "Kagura-Amethyst-Wizard.png",
-          "script": "Kagura-Exorcist-Kagura-Amethyst-Wizard.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Pink Summer Festival",
-          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
-          "Splash_url": "Kagura-Pink-Summer-Festival.png",
-          "script": "Kagura-Exorcist-Kagura-Pink-Summer-Festival.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Feast of Eternity",
-          "Portrait_url": "Kagura-Feast-of-Eternity.png",
-          "Splash_url": "Kagura-Feast-of-Eternity.png",
-          "script": "Kagura-Exorcist-Kagura-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "available",
-            "embedded": true,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v2",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
-        }
-      ],
-      "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-    },
-    {
-      "name": "Clouds",
-      "Default_name": "Beyond the Clouds Kagura",
-      "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
-      "script": "Kagura-Beyond-the-Clouds-Kagura-Backup.zip",
-      "Portrait_url": "Kagura-Beyond-the-Clouds.png",
-      "Tags": [
-        "Beyond the Clouds.png"
-      ],
-      "targets": [
-        {
-          "name": "Flower Season",
-          "Portrait_url": "Kagura-Flower-Season.png",
-          "Splash_url": "Kagura-Flower-Season.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Flower-Season.zip",
-          "head_url": "/Heads/Kagura-Flower-Season.png"
-        },
-        {
-          "name": "Cherry Witch",
-          "Portrait_url": "Kagura-Cherry-Witch.png",
-          "Splash_url": "Kagura-Cherry-Witch.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Cherry-Witch.zip",
-          "head_url": "/Heads/Kagura-Cherry-Witch.png"
-        },
-        {
-          "name": "Summer Festival",
-          "Portrait_url": "Kagura-Summer-Festival.png",
-          "Splash_url": "Kagura-Summer-Festival.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Summer-Festival.zip",
-          "head_url": "/Heads/Kagura-Summer-Festival.png"
-        },
-        {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
-        },
-        {
-          "name": "Rainy Walk",
-          "Portrait_url": "Kagura-Rainy-Walk.png",
-          "Splash_url": "Kagura-Rainy-Walk.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Rainy-Walk.zip",
-          "head_url": "/Heads/Kagura-Rainy-Walk.png"
-        },
-        {
-          "name": "Water Lily",
-          "Portrait_url": "Kagura-Water-Lily.png",
-          "Splash_url": "Kagura-Water-Lily.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Water-Lily.zip",
-          "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-        },
-        {
-          "name": "Jade Blossom",
-          "Portrait_url": "Kagura-Jade-Blossom.png",
-          "Splash_url": "Kagura-Jade-Blossom.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Jade-Blossom.zip",
-          "head_url": "/Heads/Kagura-Jade-Blossom.png"
-        },
-        {
-          "name": "Amethyst Wizard",
-          "Portrait_url": "Kagura-Amethyst-Wizard.png",
-          "Splash_url": "Kagura-Amethyst-Wizard.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Amethyst-Wizard.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Pink Summer Festival",
-          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
-          "Splash_url": "Kagura-Pink-Summer-Festival.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Pink-Summer-Festival.zip",
-          "head_url": "/Heroes/Head/Kagura.png"
-        },
-        {
-          "name": "Feast of Eternity",
-          "Portrait_url": "Kagura-Feast-of-Eternity.png",
-          "Splash_url": "Kagura-Feast-of-Eternity.png",
-          "script": "Kagura-Beyond-the-Clouds-Kagura-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
-          "advanced_compatibility": {
-            "type": "second_form",
-            "status": "available",
-            "embedded": true,
-            "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v2",
-            "minimum_engine": 2,
-            "premium_required": true,
-            "restoration_protection_required": true
-          },
-          "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
-        }
-      ],
-      "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+      "head_url": "/Heads/Kagura-Lady-Parasol.png"
     },
     {
       "name": "Epic",
@@ -820,53 +442,18 @@
           "head_url": "/Heads/Kagura-Cherry-Witch.png"
         },
         {
-          "name": "Summer Festival",
-          "Portrait_url": "Kagura-Summer-Festival.png",
-          "Splash_url": "Kagura-Summer-Festival.png",
-          "script": "Kagura-Jade-Blossom-Summer-Festival.zip",
-          "head_url": "/Heads/Kagura-Summer-Festival.png"
-        },
-        {
-          "name": "Dragon Maiden",
-          "Portrait_url": "Kagura-Dragon-Maiden.png",
-          "Splash_url": "Kagura-Dragon-Maiden.png",
-          "script": "Kagura-Jade-Blossom-Dragon-Maiden.zip",
-          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
-        },
-        {
-          "name": "Rainy Walk",
-          "Portrait_url": "Kagura-Rainy-Walk.png",
-          "Splash_url": "Kagura-Rainy-Walk.png",
-          "script": "Kagura-Jade-Blossom-Rainy-Walk.zip",
-          "head_url": "/Heads/Kagura-Rainy-Walk.png"
-        },
-        {
-          "name": "Water Lily",
-          "Portrait_url": "Kagura-Water-Lily.png",
-          "Splash_url": "Kagura-Water-Lily.png",
-          "script": "Kagura-Jade-Blossom-Water-Lily.zip",
-          "head_url": "/Heads/Kagura-Water-Lily.png"
-        },
-        {
-          "name": "Exorcist Kagura",
-          "Portrait_url": "Kagura-Exorcist.png",
-          "Splash_url": "Kagura-Exorcist-Kagura.png",
-          "script": "Kagura-Jade-Blossom-Exorcist-Kagura.zip",
-          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-        },
-        {
-          "name": "Beyond the Clouds Kagura",
-          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
-          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
-          "script": "Kagura-Jade-Blossom-Beyond-the-Clouds-Kagura.zip",
-          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
-        },
-        {
           "name": "Amethyst Wizard",
           "Portrait_url": "Kagura-Amethyst-Wizard.png",
           "Splash_url": "Kagura-Amethyst-Wizard.png",
           "script": "Kagura-Jade-Blossom-Amethyst-Wizard.zip",
           "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Summer Festival",
+          "Portrait_url": "Kagura-Summer-Festival.png",
+          "Splash_url": "Kagura-Summer-Festival.png",
+          "script": "Kagura-Jade-Blossom-Summer-Festival.zip",
+          "head_url": "/Heads/Kagura-Summer-Festival.png"
         },
         {
           "name": "Pink Summer Festival",
@@ -876,11 +463,45 @@
           "head_url": "/Heroes/Head/Kagura.png"
         },
         {
+          "name": "Rainy Walk",
+          "Portrait_url": "Kagura-Rainy-Walk.png",
+          "Splash_url": "Kagura-Rainy-Walk.png",
+          "script": "Kagura-Jade-Blossom-Rainy-Walk.zip",
+          "head_url": "/Heads/Kagura-Rainy-Walk.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Jade-Blossom-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
+          "name": "Water Lily",
+          "Portrait_url": "Kagura-Water-Lily.png",
+          "Splash_url": "Kagura-Water-Lily.png",
+          "script": "Kagura-Jade-Blossom-Water-Lily.zip",
+          "head_url": "/Heads/Kagura-Water-Lily.png"
+        },
+        {
+          "name": "Beyond the Clouds Kagura",
+          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
+          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
+          "script": "Kagura-Jade-Blossom-Beyond-the-Clouds-Kagura.zip",
+          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+        },
+        {
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Jade-Blossom-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
+        },
+        {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
           "script": "Kagura-Jade-Blossom-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -897,21 +518,90 @@
       "head_url": "/Heads/Kagura-Jade-Blossom.png"
     },
     {
-      "name": "Epic",
-      "Default_name": "Lady Parasol",
-      "Splash_url": "Kagura-Lady-Parasol.png",
-      "script": "Kagura-Lady-Parasol-Backup.zip",
-      "Portrait_url": "Kagura-Lady-Parasol.png",
+      "name": "Luckybox",
+      "Default_name": "Dragon Maiden",
+      "Splash_url": "Kagura-Dragon-Maiden.png",
+      "script": "Kagura-Dragon-Maiden-Backup.zip",
+      "Portrait_url": "Kagura-Dragon-Maiden.png",
       "Tags": [
-        "Epic.png"
+        "Luckybox.png"
       ],
       "targets": [
+        {
+          "name": "Flower Season",
+          "Portrait_url": "Kagura-Flower-Season.png",
+          "Splash_url": "Kagura-Flower-Season.png",
+          "script": "Kagura-Dragon-Maiden-Flower-Season.zip",
+          "head_url": "/Heads/Kagura-Flower-Season.png"
+        },
+        {
+          "name": "Cherry Witch",
+          "Portrait_url": "Kagura-Cherry-Witch.png",
+          "Splash_url": "Kagura-Cherry-Witch.png",
+          "script": "Kagura-Dragon-Maiden-Cherry-Witch.zip",
+          "head_url": "/Heads/Kagura-Cherry-Witch.png"
+        },
+        {
+          "name": "Amethyst Wizard",
+          "Portrait_url": "Kagura-Amethyst-Wizard.png",
+          "Splash_url": "Kagura-Amethyst-Wizard.png",
+          "script": "Kagura-Dragon-Maiden-Amethyst-Wizard.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Summer Festival",
+          "Portrait_url": "Kagura-Summer-Festival.png",
+          "Splash_url": "Kagura-Summer-Festival.png",
+          "script": "Kagura-Dragon-Maiden-Summer-Festival.zip",
+          "head_url": "/Heads/Kagura-Summer-Festival.png"
+        },
+        {
+          "name": "Pink Summer Festival",
+          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
+          "Splash_url": "Kagura-Pink-Summer-Festival.png",
+          "script": "Kagura-Dragon-Maiden-Pink-Summer-Festival.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Rainy Walk",
+          "Portrait_url": "Kagura-Rainy-Walk.png",
+          "Splash_url": "Kagura-Rainy-Walk.png",
+          "script": "Kagura-Dragon-Maiden-Rainy-Walk.zip",
+          "head_url": "/Heads/Kagura-Rainy-Walk.png"
+        },
+        {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Dragon-Maiden-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Water Lily",
+          "Portrait_url": "Kagura-Water-Lily.png",
+          "Splash_url": "Kagura-Water-Lily.png",
+          "script": "Kagura-Dragon-Maiden-Water-Lily.zip",
+          "head_url": "/Heads/Kagura-Water-Lily.png"
+        },
+        {
+          "name": "Beyond the Clouds Kagura",
+          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
+          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
+          "script": "Kagura-Dragon-Maiden-Beyond-the-Clouds-Kagura.zip",
+          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+        },
+        {
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Dragon-Maiden-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
+        },
         {
           "name": "Feast of Eternity",
           "Portrait_url": "Kagura-Feast-of-Eternity.png",
           "Splash_url": "Kagura-Feast-of-Eternity.png",
-          "script": "Kagura-Lady-Parasol-Feast-of-Eternity.zip",
-          "archive_revision": "2026.11.16.kagura-feast-current-routes-v3",
+          "script": "Kagura-Dragon-Maiden-Feast-of-Eternity.zip",
           "advanced_compatibility": {
             "type": "second_form",
             "status": "available",
@@ -925,7 +615,307 @@
           "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
         }
       ],
-      "head_url": "/Heads/Kagura-Lady-Parasol.png"
+      "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+    },
+    {
+      "name": "Annual StarLight",
+      "Default_name": "Water Lily",
+      "Splash_url": "Kagura-Water-Lily.png",
+      "script": "Kagura-Water-Lily-Backup.zip",
+      "Portrait_url": "Kagura-Water-Lily.png",
+      "Tags": [
+        "Annual Starlight.png"
+      ],
+      "targets": [
+        {
+          "name": "Flower Season",
+          "Portrait_url": "Kagura-Flower-Season.png",
+          "Splash_url": "Kagura-Flower-Season.png",
+          "script": "Kagura-Water-Lily-Flower-Season.zip",
+          "head_url": "/Heads/Kagura-Flower-Season.png"
+        },
+        {
+          "name": "Cherry Witch",
+          "Portrait_url": "Kagura-Cherry-Witch.png",
+          "Splash_url": "Kagura-Cherry-Witch.png",
+          "script": "Kagura-Water-Lily-Cherry-Witch.zip",
+          "head_url": "/Heads/Kagura-Cherry-Witch.png"
+        },
+        {
+          "name": "Amethyst Wizard",
+          "Portrait_url": "Kagura-Amethyst-Wizard.png",
+          "Splash_url": "Kagura-Amethyst-Wizard.png",
+          "script": "Kagura-Water-Lily-Amethyst-Wizard.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Summer Festival",
+          "Portrait_url": "Kagura-Summer-Festival.png",
+          "Splash_url": "Kagura-Summer-Festival.png",
+          "script": "Kagura-Water-Lily-Summer-Festival.zip",
+          "head_url": "/Heads/Kagura-Summer-Festival.png"
+        },
+        {
+          "name": "Pink Summer Festival",
+          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
+          "Splash_url": "Kagura-Pink-Summer-Festival.png",
+          "script": "Kagura-Water-Lily-Pink-Summer-Festival.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Rainy Walk",
+          "Portrait_url": "Kagura-Rainy-Walk.png",
+          "Splash_url": "Kagura-Rainy-Walk.png",
+          "script": "Kagura-Water-Lily-Rainy-Walk.zip",
+          "head_url": "/Heads/Kagura-Rainy-Walk.png"
+        },
+        {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Water-Lily-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Water-Lily-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
+          "name": "Beyond the Clouds Kagura",
+          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
+          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
+          "script": "Kagura-Water-Lily-Beyond-the-Clouds-Kagura.zip",
+          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+        },
+        {
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Water-Lily-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
+        },
+        {
+          "name": "Feast of Eternity",
+          "Portrait_url": "Kagura-Feast-of-Eternity.png",
+          "Splash_url": "Kagura-Feast-of-Eternity.png",
+          "script": "Kagura-Water-Lily-Feast-of-Eternity.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "available",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
+        }
+      ],
+      "head_url": "/Heads/Kagura-Water-Lily.png"
+    },
+    {
+      "name": "Clouds",
+      "Default_name": "Beyond the Clouds Kagura",
+      "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
+      "script": "Kagura-Beyond-the-Clouds-Kagura-Backup.zip",
+      "Portrait_url": "Kagura-Beyond-the-Clouds.png",
+      "Tags": [
+        "Beyond the Clouds.png"
+      ],
+      "targets": [
+        {
+          "name": "Flower Season",
+          "Portrait_url": "Kagura-Flower-Season.png",
+          "Splash_url": "Kagura-Flower-Season.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Flower-Season.zip",
+          "head_url": "/Heads/Kagura-Flower-Season.png"
+        },
+        {
+          "name": "Cherry Witch",
+          "Portrait_url": "Kagura-Cherry-Witch.png",
+          "Splash_url": "Kagura-Cherry-Witch.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Cherry-Witch.zip",
+          "head_url": "/Heads/Kagura-Cherry-Witch.png"
+        },
+        {
+          "name": "Amethyst Wizard",
+          "Portrait_url": "Kagura-Amethyst-Wizard.png",
+          "Splash_url": "Kagura-Amethyst-Wizard.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Amethyst-Wizard.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Summer Festival",
+          "Portrait_url": "Kagura-Summer-Festival.png",
+          "Splash_url": "Kagura-Summer-Festival.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Summer-Festival.zip",
+          "head_url": "/Heads/Kagura-Summer-Festival.png"
+        },
+        {
+          "name": "Pink Summer Festival",
+          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
+          "Splash_url": "Kagura-Pink-Summer-Festival.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Pink-Summer-Festival.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Rainy Walk",
+          "Portrait_url": "Kagura-Rainy-Walk.png",
+          "Splash_url": "Kagura-Rainy-Walk.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Rainy-Walk.zip",
+          "head_url": "/Heads/Kagura-Rainy-Walk.png"
+        },
+        {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
+          "name": "Water Lily",
+          "Portrait_url": "Kagura-Water-Lily.png",
+          "Splash_url": "Kagura-Water-Lily.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Water-Lily.zip",
+          "head_url": "/Heads/Kagura-Water-Lily.png"
+        },
+        {
+          "name": "Exorcist Kagura",
+          "Portrait_url": "Kagura-Exorcist.png",
+          "Splash_url": "Kagura-Exorcist-Kagura.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Exorcist-Kagura.zip",
+          "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
+        },
+        {
+          "name": "Feast of Eternity",
+          "Portrait_url": "Kagura-Feast-of-Eternity.png",
+          "Splash_url": "Kagura-Feast-of-Eternity.png",
+          "script": "Kagura-Beyond-the-Clouds-Kagura-Feast-of-Eternity.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "available",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
+        }
+      ],
+      "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+    },
+    {
+      "name": "The Exorcists",
+      "Default_name": "Exorcist Kagura",
+      "Splash_url": "Kagura-Exorcist-Kagura.png",
+      "script": "Kagura-Exorcist-Kagura-Backup.zip",
+      "Portrait_url": "Kagura-Exorcist.png",
+      "Tags": [
+        "Exorcists.png"
+      ],
+      "targets": [
+        {
+          "name": "Flower Season",
+          "Portrait_url": "Kagura-Flower-Season.png",
+          "Splash_url": "Kagura-Flower-Season.png",
+          "script": "Kagura-Exorcist-Kagura-Flower-Season.zip",
+          "head_url": "/Heads/Kagura-Flower-Season.png"
+        },
+        {
+          "name": "Cherry Witch",
+          "Portrait_url": "Kagura-Cherry-Witch.png",
+          "Splash_url": "Kagura-Cherry-Witch.png",
+          "script": "Kagura-Exorcist-Kagura-Cherry-Witch.zip",
+          "head_url": "/Heads/Kagura-Cherry-Witch.png"
+        },
+        {
+          "name": "Amethyst Wizard",
+          "Portrait_url": "Kagura-Amethyst-Wizard.png",
+          "Splash_url": "Kagura-Amethyst-Wizard.png",
+          "script": "Kagura-Exorcist-Kagura-Amethyst-Wizard.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Summer Festival",
+          "Portrait_url": "Kagura-Summer-Festival.png",
+          "Splash_url": "Kagura-Summer-Festival.png",
+          "script": "Kagura-Exorcist-Kagura-Summer-Festival.zip",
+          "head_url": "/Heads/Kagura-Summer-Festival.png"
+        },
+        {
+          "name": "Pink Summer Festival",
+          "Portrait_url": "Kagura-Pink-Summer-Festival.png",
+          "Splash_url": "Kagura-Pink-Summer-Festival.png",
+          "script": "Kagura-Exorcist-Kagura-Pink-Summer-Festival.zip",
+          "head_url": "/Heroes/Head/Kagura.png"
+        },
+        {
+          "name": "Rainy Walk",
+          "Portrait_url": "Kagura-Rainy-Walk.png",
+          "Splash_url": "Kagura-Rainy-Walk.png",
+          "script": "Kagura-Exorcist-Kagura-Rainy-Walk.zip",
+          "head_url": "/Heads/Kagura-Rainy-Walk.png"
+        },
+        {
+          "name": "Jade Blossom",
+          "Portrait_url": "Kagura-Jade-Blossom.png",
+          "Splash_url": "Kagura-Jade-Blossom.png",
+          "script": "Kagura-Exorcist-Kagura-Jade-Blossom.zip",
+          "head_url": "/Heads/Kagura-Jade-Blossom.png"
+        },
+        {
+          "name": "Dragon Maiden",
+          "Portrait_url": "Kagura-Dragon-Maiden.png",
+          "Splash_url": "Kagura-Dragon-Maiden.png",
+          "script": "Kagura-Exorcist-Kagura-Dragon-Maiden.zip",
+          "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+        },
+        {
+          "name": "Water Lily",
+          "Portrait_url": "Kagura-Water-Lily.png",
+          "Splash_url": "Kagura-Water-Lily.png",
+          "script": "Kagura-Exorcist-Kagura-Water-Lily.zip",
+          "head_url": "/Heads/Kagura-Water-Lily.png"
+        },
+        {
+          "name": "Beyond the Clouds Kagura",
+          "Portrait_url": "Kagura-Beyond-the-Clouds.png",
+          "Splash_url": "Kagura-Beyond-the-Clouds-Kagura.png",
+          "script": "Kagura-Exorcist-Kagura-Beyond-the-Clouds-Kagura.zip",
+          "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+        },
+        {
+          "name": "Feast of Eternity",
+          "Portrait_url": "Kagura-Feast-of-Eternity.png",
+          "Splash_url": "Kagura-Feast-of-Eternity.png",
+          "script": "Kagura-Exorcist-Kagura-Feast-of-Eternity.zip",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "status": "available",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
+        }
+      ],
+      "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
     }
   ]
 }
