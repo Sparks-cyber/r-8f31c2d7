@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.07.visual-fix-v1",
+  "catalog_version": "2026.12.13.084524",
   "data": [
     {
       "enabled": true,
@@ -36,6 +36,17 @@
     },
     {
       "enabled": true,
+      "id": "kagura-amethyst-wizard",
+      "portrait_file": "Kagura-Amethyst-Wizard.png",
+      "script_file": "Kagura-Amethyst-Wizard.zip",
+      "skin_name": "Amethyst Wizard",
+      "splash_file": "Kagura-Amethyst-Wizard.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "head_url": "/Heroes/Head/Kagura.png"
+    },
+    {
+      "enabled": true,
       "id": "kagura-summer-festival",
       "portrait_file": "Kagura-Summer-Festival.png",
       "script_file": "Kagura-Summer-Festival.zip",
@@ -47,14 +58,14 @@
     },
     {
       "enabled": true,
-      "id": "kagura-dragon-maiden",
-      "portrait_file": "Kagura-Dragon-Maiden.png",
-      "script_file": "Kagura-Dragon-Maiden.zip",
-      "skin_name": "Dragon Maiden",
-      "splash_file": "Kagura-Dragon-Maiden.png",
-      "tag_id": "luckybox",
-      "tier": "exquisite",
-      "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+      "id": "kagura-pink-summer-festival",
+      "portrait_file": "Kagura-Pink-Summer-Festival.png",
+      "script_file": "Kagura-Pink-Summer-Festival.zip",
+      "skin_name": "Pink Summer Festival",
+      "splash_file": "Kagura-Pink-Summer-Festival.png",
+      "tag_id": "painted",
+      "tier": "painted",
+      "head_url": "/Heroes/Head/Kagura.png"
     },
     {
       "enabled": true,
@@ -69,36 +80,14 @@
     },
     {
       "enabled": true,
-      "id": "kagura-water-lily",
-      "portrait_file": "Kagura-Water-Lily.png",
-      "script_file": "Kagura-Water-Lily.zip",
-      "skin_name": "Water Lily",
-      "splash_file": "Kagura-Water-Lily.png",
-      "tag_id": "annual-starlight",
-      "tier": "exquisite",
-      "head_url": "/Heads/Kagura-Water-Lily.png"
-    },
-    {
-      "enabled": true,
-      "id": "kagura-exorcist-kagura",
-      "portrait_file": "Kagura-Exorcist.png",
-      "script_file": "Kagura-Exorcist-Kagura.zip",
-      "skin_name": "Exorcist Kagura",
-      "splash_file": "Kagura-Exorcist-Kagura.png",
-      "tag_id": "exorcists",
-      "tier": "grand",
-      "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
-    },
-    {
-      "enabled": true,
-      "id": "kagura-beyond-the-clouds-kagura",
-      "portrait_file": "Kagura-Beyond-the-Clouds.png",
-      "script_file": "Kagura-Beyond-the-Clouds-Kagura.zip",
-      "skin_name": "Beyond the Clouds Kagura",
-      "splash_file": "Kagura-Beyond-the-Clouds-Kagura.png",
-      "tag_id": "beyond-the-clouds",
-      "tier": "exquisite",
-      "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+      "id": "kagura-lady-parasol",
+      "portrait_file": "Kagura-Lady-Parasol.png",
+      "script_file": "Kagura-Lady-Parasol.zip",
+      "skin_name": "Lady Parasol",
+      "splash_file": "Kagura-Lady-Parasol.png",
+      "tag_id": "epic",
+      "tier": "exceptional",
+      "head_url": "/Heads/Kagura-Lady-Parasol.png"
     },
     {
       "enabled": true,
@@ -113,14 +102,47 @@
     },
     {
       "enabled": true,
-      "id": "kagura-lady-parasol",
-      "portrait_file": "Kagura-Lady-Parasol.png",
-      "script_file": "Kagura-Lady-Parasol.zip",
-      "skin_name": "Lady Parasol",
-      "splash_file": "Kagura-Lady-Parasol.png",
-      "tag_id": "epic",
-      "tier": "exceptional",
-      "head_url": "/Heads/Kagura-Lady-Parasol.png"
+      "id": "kagura-dragon-maiden",
+      "portrait_file": "Kagura-Dragon-Maiden.png",
+      "script_file": "Kagura-Dragon-Maiden.zip",
+      "skin_name": "Dragon Maiden",
+      "splash_file": "Kagura-Dragon-Maiden.png",
+      "tag_id": "luckybox",
+      "tier": "exquisite",
+      "head_url": "/Heads/Kagura-Dragon-Maiden.png"
+    },
+    {
+      "enabled": true,
+      "id": "kagura-water-lily",
+      "portrait_file": "Kagura-Water-Lily.png",
+      "script_file": "Kagura-Water-Lily.zip",
+      "skin_name": "Water Lily",
+      "splash_file": "Kagura-Water-Lily.png",
+      "tag_id": "annual-starlight",
+      "tier": "exquisite",
+      "head_url": "/Heads/Kagura-Water-Lily.png"
+    },
+    {
+      "enabled": true,
+      "id": "kagura-beyond-the-clouds-kagura",
+      "portrait_file": "Kagura-Beyond-the-Clouds.png",
+      "script_file": "Kagura-Beyond-the-Clouds-Kagura.zip",
+      "skin_name": "Beyond the Clouds Kagura",
+      "splash_file": "Kagura-Beyond-the-Clouds-Kagura.png",
+      "tag_id": "beyond-the-clouds",
+      "tier": "exquisite",
+      "head_url": "/Heads/Kagura-Beyond-the-Clouds-Kagura.png"
+    },
+    {
+      "enabled": true,
+      "id": "kagura-exorcist-kagura",
+      "portrait_file": "Kagura-Exorcist.png",
+      "script_file": "Kagura-Exorcist-Kagura.zip",
+      "skin_name": "Exorcist Kagura",
+      "splash_file": "Kagura-Exorcist-Kagura.png",
+      "tag_id": "exorcists",
+      "tier": "grand",
+      "head_url": "/Heads/Kagura-Exorcist-Kagura.png"
     },
     {
       "enabled": true,
@@ -140,30 +162,8 @@
       "skin_name": "Feast of Eternity",
       "splash_file": "Kagura-Feast-of-Eternity.png",
       "tag_id": "legend",
-      "tier": "supreme",
+      "tier": "Supreme",
       "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
-    },
-    {
-      "enabled": true,
-      "id": "kagura-amethyst-wizard",
-      "portrait_file": "Kagura-Amethyst-Wizard.png",
-      "script_file": "Kagura-Amethyst-Wizard.zip",
-      "skin_name": "Amethyst Wizard",
-      "splash_file": "Kagura-Amethyst-Wizard.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Kagura.png"
-    },
-    {
-      "enabled": true,
-      "id": "kagura-pink-summer-festival",
-      "portrait_file": "Kagura-Pink-Summer-Festival.png",
-      "script_file": "Kagura-Pink-Summer-Festival.zip",
-      "skin_name": "Pink Summer Festival",
-      "splash_file": "Kagura-Pink-Summer-Festival.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Kagura.png"
     }
   ],
   "hero": {
@@ -176,5 +176,5 @@
   },
   "release_tag": "visual-kagura",
   "schema_version": 1,
-  "updated_at": "2026-11-08"
+  "updated_at": "2026-12-13T08:45:24Z"
 }
