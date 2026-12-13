@@ -12,6 +12,13 @@
       "Tags": null,
       "targets": [
         {
+          "name": "Magitech Wraith",
+          "Portrait_url": "Obsidia-Magitech-Wraith.png",
+          "Splash_url": "Obsidia-Magitech-Wraith.png",
+          "script": "Obsidia-Undying-Remnants-Magitech-Wraith.zip",
+          "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
+        },
+        {
           "name": "Imperatrix Arashi",
           "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
           "Splash_url": "Obsidia-Imperatrix-Arashi.png",
@@ -20,6 +27,33 @@
         }
       ],
       "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Magitech Wraith",
+      "Splash_url": "Obsidia-Magitech-Wraith.png",
+      "script": "Obsidia-Magitech-Wraith-Backup.zip",
+      "Portrait_url": "Obsidia-Magitech-Wraith.png",
+      "head_url": "/Heads/Obsidia-Magitech-Wraith.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Undying Remnants",
+          "Portrait_url": "Obsidia-Undying-Remnants.png",
+          "Splash_url": "Obsidia-Undying-Remnants.png",
+          "script": "Obsidia-Magitech-Wraith-Undying-Remnants.zip",
+          "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+        },
+        {
+          "name": "Imperatrix Arashi",
+          "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
+          "Splash_url": "Obsidia-Imperatrix-Arashi.png",
+          "script": "Obsidia-Magitech-Wraith-Imperatrix-Arashi.zip",
+          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
+        }
+      ]
     },
     {
       "name": "The Aspirants",
@@ -37,6 +71,13 @@
           "Splash_url": "Obsidia-Undying-Remnants.png",
           "script": "Obsidia-Imperatrix-Arashi-Undying-Remnants.zip",
           "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+        },
+        {
+          "name": "Magitech Wraith",
+          "Portrait_url": "Obsidia-Magitech-Wraith.png",
+          "Splash_url": "Obsidia-Magitech-Wraith.png",
+          "script": "Obsidia-Imperatrix-Arashi-Magitech-Wraith.zip",
+          "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
         }
       ],
       "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
