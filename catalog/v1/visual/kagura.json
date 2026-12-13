@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.13.093053",
+  "catalog_version": "2026.12.13.113607",
   "data": [
     {
       "enabled": true,
@@ -35,14 +35,14 @@
       "head_url": "/Heads/Kagura-Cherry-Witch.png"
     },
     {
-      "enabled": true,
-      "id": "kagura-amethyst-wizard",
       "portrait_file": "Kagura-Amethyst-Wizard.png",
-      "script_file": "Kagura-Amethyst-Wizard.zip",
-      "skin_name": "Amethyst Wizard",
       "splash_file": "Kagura-Amethyst-Wizard.png",
-      "tag_id": "painted",
+      "skin_name": "Amethyst Wizard",
+      "script_file": "Kagura-Amethyst-Wizard.zip",
       "tier": "Painted",
+      "tag_id": "painted",
+      "enabled": true,
+      "id": "kagura-amethyst-wizard-painted-01",
       "head_url": "/Heads/Kagura-Amethyst-Wizard.png"
     },
     {
@@ -57,14 +57,14 @@
       "head_url": "/Heads/Kagura-Summer-Festival.png"
     },
     {
-      "enabled": true,
-      "id": "kagura-pink-summer-festival",
+      "tag_id": "painted",
       "portrait_file": "Kagura-Pink-Summer-Festival.png",
-      "script_file": "Kagura-Pink-Summer-Festival.zip",
+      "id": "kagura-pink-summer-festival-painted-01",
+      "enabled": true,
       "skin_name": "Pink Summer Festival",
       "splash_file": "Kagura-Pink-Summer-Festival.png",
-      "tag_id": "painted",
       "tier": "Painted",
+      "script_file": "Kagura-Pink-Summer-Festival.zip",
       "head_url": "/Heroes/Head/Kagura.png"
     },
     {
@@ -128,7 +128,7 @@
       "portrait_file": "Kagura-Beyond-the-Clouds.png",
       "script_file": "Kagura-Beyond-the-Clouds-Kagura.zip",
       "skin_name": "Beyond the Clouds Kagura",
-      "splash_file": "Kagura-Beyond-the-Clouds-Kagura.png",
+      "splash_file": "Kagura-Beyond-the-Clouds.png",
       "tag_id": "beyond-the-clouds",
       "tier": "Exquisite",
       "head_url": "/Heroes/Head/Kagura.png"
@@ -139,7 +139,7 @@
       "portrait_file": "Kagura-Exorcist.png",
       "script_file": "Kagura-Exorcist-Kagura.zip",
       "skin_name": "Exorcist Kagura",
-      "splash_file": "Kagura-Exorcist-Kagura.png",
+      "splash_file": "Kagura-Exorcist.png",
       "tag_id": "exorcists",
       "tier": "Grand",
       "head_url": "/Heroes/Head/Kagura.png"
@@ -176,5 +176,5 @@
   },
   "release_tag": "visual-kagura",
   "schema_version": 1,
-  "updated_at": "2026-12-13T09:30:53Z"
+  "updated_at": "2026-12-13T11:36:07Z"
 }
