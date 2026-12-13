@@ -5,56 +5,181 @@
   "skins": [
     {
       "name": "Basic",
-      "Default_name": "Super Sword",
-      "Splash_url": "Lancelot-Super-Sword.png",
-      "script": "Lancelot-Super-Sword-Backup.zip",
-      "Portrait_url": "Lancelot-Super-Sword.png",
+      "Default_name": "Masked Knight",
+      "Splash_url": "Lancelot-Masked-Knight.png",
+      "script": "Lancelot-Masked-Knight-Backup.zip",
+      "Portrait_url": "Lancelot-Masked-Knight.png",
+      "head_url": "/Heads/Lancelot-Masked-Knight.png",
       "Tags": null,
       "targets": [
         {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Super-Sword-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Masked-Knight-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Masked-Knight-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
         },
         {
           "name": "Dark Earl",
           "Portrait_url": "Lancelot-Dark-Earl.png",
           "Splash_url": "Lancelot-Dark-Earl.png",
-          "script": "Lancelot-Super-Sword-Dark-Earl.zip",
+          "script": "Lancelot-Masked-Knight-Dark-Earl.zip",
           "head_url": "/Heads/Lancelot-Dark-Earl.png"
         },
         {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Super-Sword-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Masked-Knight-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Masked-Knight-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
+        },
+        {
+          "name": "Bren Esports",
+          "Portrait_url": "Lancelot-Bren-Esports.png",
+          "Splash_url": "Lancelot-Bren-Esports.png",
+          "script": "Lancelot-Masked-Knight-Bren-Esports.zip",
+          "head_url": "/Heads/Lancelot-Bren-Esports.png"
         },
         {
           "name": "Empyrean Flame",
           "Portrait_url": "Lancelot-Empyrean-Flame.png",
           "Splash_url": "Lancelot-Empyrean-Flame.png",
-          "script": "Lancelot-Super-Sword-Empyrean-Flame.zip",
+          "script": "Lancelot-Masked-Knight-Empyrean-Flame.zip",
           "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
         },
         {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Super-Sword-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Masked-Knight-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Masked-Knight-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Masked-Knight-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
         },
         {
           "name": "Guardian of the Shrine",
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Super-Sword-Guardian-of-the-Shrine.zip",
+          "script": "Lancelot-Masked-Knight-Guardian-of-the-Shrine.zip",
           "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
         }
+      ]
+    },
+    {
+      "name": "Elite",
+      "Default_name": "Marquess of Blades",
+      "Splash_url": "Lancelot-Marquess-of-Blades.png",
+      "script": "Lancelot-Marquess-of-Blades-Backup.zip",
+      "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+      "head_url": "/Heads/Lancelot-Marquess-of-Blades.png",
+      "Tags": [
+        "Elite.png"
       ],
-      "head_url": "/Heroes/Head/Lancelot.png"
+      "targets": [
+        {
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Marquess-of-Blades-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Marquess-of-Blades-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+        },
+        {
+          "name": "Dark Earl",
+          "Portrait_url": "Lancelot-Dark-Earl.png",
+          "Splash_url": "Lancelot-Dark-Earl.png",
+          "script": "Lancelot-Marquess-of-Blades-Dark-Earl.zip",
+          "head_url": "/Heads/Lancelot-Dark-Earl.png"
+        },
+        {
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Marquess-of-Blades-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Marquess-of-Blades-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
+        },
+        {
+          "name": "Bren Esports",
+          "Portrait_url": "Lancelot-Bren-Esports.png",
+          "Splash_url": "Lancelot-Bren-Esports.png",
+          "script": "Lancelot-Marquess-of-Blades-Bren-Esports.zip",
+          "head_url": "/Heads/Lancelot-Bren-Esports.png"
+        },
+        {
+          "name": "Empyrean Flame",
+          "Portrait_url": "Lancelot-Empyrean-Flame.png",
+          "Splash_url": "Lancelot-Empyrean-Flame.png",
+          "script": "Lancelot-Marquess-of-Blades-Empyrean-Flame.zip",
+          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Marquess-of-Blades-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Marquess-of-Blades-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Marquess-of-Blades-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
+        },
+        {
+          "name": "Guardian of the Shrine",
+          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "script": "Lancelot-Marquess-of-Blades-Guardian-of-the-Shrine.zip",
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+        }
+      ]
     },
     {
       "name": "Christmas",
@@ -67,18 +192,18 @@
       ],
       "targets": [
         {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Christmas-Carnival-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Christmas-Carnival-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
         },
         {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Christmas-Carnival-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Christmas-Carnival-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
         },
         {
           "name": "Dark Earl",
@@ -88,18 +213,18 @@
           "head_url": "/Heads/Lancelot-Dark-Earl.png"
         },
         {
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Christmas-Carnival-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
           "name": "Floral Knight",
           "Portrait_url": "Lancelot-Floral-Knight.png",
           "Splash_url": "Lancelot-Floral-Knight.png",
           "script": "Lancelot-Christmas-Carnival-Floral-Knight.zip",
           "head_url": "/Heads/Lancelot-Floral-Knight.png"
-        },
-        {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Christmas-Carnival-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
         },
         {
           "name": "Bren Esports",
@@ -116,11 +241,25 @@
           "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
         },
         {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Christmas-Carnival-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Christmas-Carnival-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Christmas-Carnival-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Christmas-Carnival-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
         },
         {
           "name": "Guardian of the Shrine",
@@ -133,6 +272,456 @@
       "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
     },
     {
+      "name": "Starlight",
+      "Default_name": "Dark Earl",
+      "Splash_url": "Lancelot-Dark-Earl.png",
+      "script": "Lancelot-Dark-Earl-Backup.zip",
+      "Portrait_url": "Lancelot-Dark-Earl.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Dark-Earl-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Dark-Earl-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Dark-Earl-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+        },
+        {
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Dark-Earl-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Dark-Earl-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
+        },
+        {
+          "name": "Bren Esports",
+          "Portrait_url": "Lancelot-Bren-Esports.png",
+          "Splash_url": "Lancelot-Bren-Esports.png",
+          "script": "Lancelot-Dark-Earl-Bren-Esports.zip",
+          "head_url": "/Heads/Lancelot-Bren-Esports.png"
+        },
+        {
+          "name": "Empyrean Flame",
+          "Portrait_url": "Lancelot-Empyrean-Flame.png",
+          "Splash_url": "Lancelot-Empyrean-Flame.png",
+          "script": "Lancelot-Dark-Earl-Empyrean-Flame.zip",
+          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Dark-Earl-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Dark-Earl-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Dark-Earl-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
+        },
+        {
+          "name": "Guardian of the Shrine",
+          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "script": "Lancelot-Dark-Earl-Guardian-of-the-Shrine.zip",
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+        }
+      ],
+      "head_url": "/Heads/Lancelot-Dark-Earl.png"
+    },
+    {
+      "name": "Zodiac",
+      "Default_name": "Pisces",
+      "Splash_url": "Lancelot-Pisces.png",
+      "script": "Lancelot-Pisces-Backup.zip",
+      "Portrait_url": "Lancelot-Pisces.png",
+      "Tags": [
+        "Zodiac.png"
+      ],
+      "targets": [
+        {
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Pisces-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Pisces-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Pisces-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+        },
+        {
+          "name": "Dark Earl",
+          "Portrait_url": "Lancelot-Dark-Earl.png",
+          "Splash_url": "Lancelot-Dark-Earl.png",
+          "script": "Lancelot-Pisces-Dark-Earl.zip",
+          "head_url": "/Heads/Lancelot-Dark-Earl.png"
+        },
+        {
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Pisces-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
+        },
+        {
+          "name": "Bren Esports",
+          "Portrait_url": "Lancelot-Bren-Esports.png",
+          "Splash_url": "Lancelot-Bren-Esports.png",
+          "script": "Lancelot-Pisces-Bren-Esports.zip",
+          "head_url": "/Heads/Lancelot-Bren-Esports.png"
+        },
+        {
+          "name": "Empyrean Flame",
+          "Portrait_url": "Lancelot-Empyrean-Flame.png",
+          "Splash_url": "Lancelot-Empyrean-Flame.png",
+          "script": "Lancelot-Pisces-Empyrean-Flame.zip",
+          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Pisces-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Pisces-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Pisces-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
+        },
+        {
+          "name": "Guardian of the Shrine",
+          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "script": "Lancelot-Pisces-Guardian-of-the-Shrine.zip",
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+        }
+      ],
+      "head_url": "/Heads/Lancelot-Pisces.png"
+    },
+    {
+      "name": "Epic",
+      "Default_name": "Floral Knight",
+      "Splash_url": "Lancelot-Floral-Knight.png",
+      "script": "Lancelot-Floral-Knight-Backup.zip",
+      "Portrait_url": "Lancelot-Floral-Knight.png",
+      "Tags": [
+        "Epic.png"
+      ],
+      "targets": [
+        {
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Floral-Knight-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Floral-Knight-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Floral-Knight-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+        },
+        {
+          "name": "Dark Earl",
+          "Portrait_url": "Lancelot-Dark-Earl.png",
+          "Splash_url": "Lancelot-Dark-Earl.png",
+          "script": "Lancelot-Floral-Knight-Dark-Earl.zip",
+          "head_url": "/Heads/Lancelot-Dark-Earl.png"
+        },
+        {
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Floral-Knight-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
+          "name": "Bren Esports",
+          "Portrait_url": "Lancelot-Bren-Esports.png",
+          "Splash_url": "Lancelot-Bren-Esports.png",
+          "script": "Lancelot-Floral-Knight-Bren-Esports.zip",
+          "head_url": "/Heads/Lancelot-Bren-Esports.png"
+        },
+        {
+          "name": "Empyrean Flame",
+          "Portrait_url": "Lancelot-Empyrean-Flame.png",
+          "Splash_url": "Lancelot-Empyrean-Flame.png",
+          "script": "Lancelot-Floral-Knight-Empyrean-Flame.zip",
+          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Floral-Knight-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Floral-Knight-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Floral-Knight-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
+        },
+        {
+          "name": "Guardian of the Shrine",
+          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "script": "Lancelot-Floral-Knight-Guardian-of-the-Shrine.zip",
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+        }
+      ],
+      "head_url": "/Heads/Lancelot-Floral-Knight.png"
+    },
+    {
+      "name": "Champion",
+      "Default_name": "Bren Esports",
+      "Splash_url": "Lancelot-Bren-Esports.png",
+      "script": "Lancelot-Bren-Esports-Backup.zip",
+      "Portrait_url": "Lancelot-Bren-Esports.png",
+      "Tags": [
+        "Champion.png"
+      ],
+      "targets": [
+        {
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Bren-Esports-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Bren-Esports-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Bren-Esports-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+        },
+        {
+          "name": "Dark Earl",
+          "Portrait_url": "Lancelot-Dark-Earl.png",
+          "Splash_url": "Lancelot-Dark-Earl.png",
+          "script": "Lancelot-Bren-Esports-Dark-Earl.zip",
+          "head_url": "/Heads/Lancelot-Dark-Earl.png"
+        },
+        {
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Bren-Esports-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Bren-Esports-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
+        },
+        {
+          "name": "Empyrean Flame",
+          "Portrait_url": "Lancelot-Empyrean-Flame.png",
+          "Splash_url": "Lancelot-Empyrean-Flame.png",
+          "script": "Lancelot-Bren-Esports-Empyrean-Flame.zip",
+          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Bren-Esports-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Bren-Esports-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Bren-Esports-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
+        },
+        {
+          "name": "Guardian of the Shrine",
+          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "script": "Lancelot-Bren-Esports-Guardian-of-the-Shrine.zip",
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+        }
+      ],
+      "head_url": "/Heads/Lancelot-Bren-Esports.png"
+    },
+    {
+      "name": "Dragon Tamer",
+      "Default_name": "Empyrean Flame",
+      "Splash_url": "Lancelot-Empyrean-Flame.png",
+      "script": "Lancelot-Empyrean-Flame-Backup.zip",
+      "Portrait_url": "Lancelot-Empyrean-Flame.png",
+      "Tags": [
+        "Dragon Tamer.png"
+      ],
+      "targets": [
+        {
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Empyrean-Flame-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Empyrean-Flame-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Lancelot-Christmas-Carnival.png",
+          "Splash_url": "Lancelot-Christmas-Carnival.png",
+          "script": "Lancelot-Empyrean-Flame-Christmas-Carnival.zip",
+          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+        },
+        {
+          "name": "Dark Earl",
+          "Portrait_url": "Lancelot-Dark-Earl.png",
+          "Splash_url": "Lancelot-Dark-Earl.png",
+          "script": "Lancelot-Empyrean-Flame-Dark-Earl.zip",
+          "head_url": "/Heads/Lancelot-Dark-Earl.png"
+        },
+        {
+          "name": "Pisces",
+          "Portrait_url": "Lancelot-Pisces.png",
+          "Splash_url": "Lancelot-Pisces.png",
+          "script": "Lancelot-Empyrean-Flame-Pisces.zip",
+          "head_url": "/Heads/Lancelot-Pisces.png"
+        },
+        {
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Empyrean-Flame-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
+        },
+        {
+          "name": "Bren Esports",
+          "Portrait_url": "Lancelot-Bren-Esports.png",
+          "Splash_url": "Lancelot-Bren-Esports.png",
+          "script": "Lancelot-Empyrean-Flame-Bren-Esports.zip",
+          "head_url": "/Heads/Lancelot-Bren-Esports.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Empyrean-Flame-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Empyrean-Flame-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Empyrean-Flame-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
+        },
+        {
+          "name": "Guardian of the Shrine",
+          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
+          "script": "Lancelot-Empyrean-Flame-Guardian-of-the-Shrine.zip",
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+        }
+      ],
+      "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+    },
+    {
       "name": "Luckybox",
       "Default_name": "Royal Matador",
       "Splash_url": "Lancelot-Royal-Matador.png",
@@ -143,11 +732,18 @@
       ],
       "targets": [
         {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Royal-Matador-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Royal-Matador-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Royal-Matador-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
         },
         {
           "name": "Christmas Carnival",
@@ -178,13 +774,6 @@
           "head_url": "/Heads/Lancelot-Floral-Knight.png"
         },
         {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Royal-Matador-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
           "name": "Bren Esports",
           "Portrait_url": "Lancelot-Bren-Esports.png",
           "Splash_url": "Lancelot-Bren-Esports.png",
@@ -199,11 +788,18 @@
           "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
         },
         {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Royal-Matador-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Royal-Matador-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Royal-Matador-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
         },
         {
           "name": "Guardian of the Shrine",
@@ -216,239 +812,94 @@
       "head_url": "/Heads/Lancelot-Royal-Matador.png"
     },
     {
-      "name": "Starlight",
-      "Default_name": "Dark Earl",
-      "Splash_url": "Lancelot-Dark-Earl.png",
-      "script": "Lancelot-Dark-Earl-Backup.zip",
-      "Portrait_url": "Lancelot-Dark-Earl.png",
+      "name": "Valentine 2026",
+      "Default_name": "Blade of Devotion",
+      "Splash_url": "Lancelot-Blade-of-Devotion.png",
+      "script": "Lancelot-Blade-of-Devotion-Backup.zip",
+      "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+      "head_url": "/Heads/Lancelot-Blade-of-Devotion.png",
       "Tags": [
-        "Starlight Star.png"
+        "Valentine 2026.png"
       ],
       "targets": [
         {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Dark-Earl-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Blade-of-Devotion-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Blade-of-Devotion-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Lancelot-Christmas-Carnival.png",
           "Splash_url": "Lancelot-Christmas-Carnival.png",
-          "script": "Lancelot-Dark-Earl-Christmas-Carnival.zip",
-          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Dark-Earl-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
-        },
-        {
-          "name": "Floral Knight",
-          "Portrait_url": "Lancelot-Floral-Knight.png",
-          "Splash_url": "Lancelot-Floral-Knight.png",
-          "script": "Lancelot-Dark-Earl-Floral-Knight.zip",
-          "head_url": "/Heads/Lancelot-Floral-Knight.png"
-        },
-        {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Dark-Earl-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
-          "name": "Bren Esports",
-          "Portrait_url": "Lancelot-Bren-Esports.png",
-          "Splash_url": "Lancelot-Bren-Esports.png",
-          "script": "Lancelot-Dark-Earl-Bren-Esports.zip",
-          "head_url": "/Heads/Lancelot-Bren-Esports.png"
-        },
-        {
-          "name": "Empyrean Flame",
-          "Portrait_url": "Lancelot-Empyrean-Flame.png",
-          "Splash_url": "Lancelot-Empyrean-Flame.png",
-          "script": "Lancelot-Dark-Earl-Empyrean-Flame.zip",
-          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
-        },
-        {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Dark-Earl-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Guardian of the Shrine",
-          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Dark-Earl-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
-        }
-      ],
-      "head_url": "/Heads/Lancelot-Dark-Earl.png"
-    },
-    {
-      "name": "Zodiac",
-      "Default_name": "Pisces",
-      "Splash_url": "Lancelot-Pisces.png",
-      "script": "Lancelot-Pisces-Backup.zip",
-      "Portrait_url": "Lancelot-Pisces.png",
-      "Tags": [
-        "Zodiac.png"
-      ],
-      "targets": [
-        {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Pisces-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Lancelot-Christmas-Carnival.png",
-          "Splash_url": "Lancelot-Christmas-Carnival.png",
-          "script": "Lancelot-Pisces-Christmas-Carnival.zip",
-          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Pisces-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
-        },
-        {
-          "name": "Dark Earl",
-          "Portrait_url": "Lancelot-Dark-Earl.png",
-          "Splash_url": "Lancelot-Dark-Earl.png",
-          "script": "Lancelot-Pisces-Dark-Earl.zip",
-          "head_url": "/Heads/Lancelot-Dark-Earl.png"
-        },
-        {
-          "name": "Floral Knight",
-          "Portrait_url": "Lancelot-Floral-Knight.png",
-          "Splash_url": "Lancelot-Floral-Knight.png",
-          "script": "Lancelot-Pisces-Floral-Knight.zip",
-          "head_url": "/Heads/Lancelot-Floral-Knight.png"
-        },
-        {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Pisces-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
-          "name": "Bren Esports",
-          "Portrait_url": "Lancelot-Bren-Esports.png",
-          "Splash_url": "Lancelot-Bren-Esports.png",
-          "script": "Lancelot-Pisces-Bren-Esports.zip",
-          "head_url": "/Heads/Lancelot-Bren-Esports.png"
-        },
-        {
-          "name": "Empyrean Flame",
-          "Portrait_url": "Lancelot-Empyrean-Flame.png",
-          "Splash_url": "Lancelot-Empyrean-Flame.png",
-          "script": "Lancelot-Pisces-Empyrean-Flame.zip",
-          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
-        },
-        {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Pisces-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Guardian of the Shrine",
-          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Pisces-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
-        }
-      ],
-      "head_url": "/Heads/Lancelot-Pisces.png"
-    },
-    {
-      "name": "Epic",
-      "Default_name": "Floral Knight",
-      "Splash_url": "Lancelot-Floral-Knight.png",
-      "script": "Lancelot-Floral-Knight-Backup.zip",
-      "Portrait_url": "Lancelot-Floral-Knight.png",
-      "Tags": [
-        "Epic.png"
-      ],
-      "targets": [
-        {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Floral-Knight-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Lancelot-Christmas-Carnival.png",
-          "Splash_url": "Lancelot-Christmas-Carnival.png",
-          "script": "Lancelot-Floral-Knight-Christmas-Carnival.zip",
+          "script": "Lancelot-Blade-of-Devotion-Christmas-Carnival.zip",
           "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
         },
         {
           "name": "Dark Earl",
           "Portrait_url": "Lancelot-Dark-Earl.png",
           "Splash_url": "Lancelot-Dark-Earl.png",
-          "script": "Lancelot-Floral-Knight-Dark-Earl.zip",
+          "script": "Lancelot-Blade-of-Devotion-Dark-Earl.zip",
           "head_url": "/Heads/Lancelot-Dark-Earl.png"
         },
         {
           "name": "Pisces",
           "Portrait_url": "Lancelot-Pisces.png",
           "Splash_url": "Lancelot-Pisces.png",
-          "script": "Lancelot-Floral-Knight-Pisces.zip",
+          "script": "Lancelot-Blade-of-Devotion-Pisces.zip",
           "head_url": "/Heads/Lancelot-Pisces.png"
         },
         {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Floral-Knight-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
+          "name": "Floral Knight",
+          "Portrait_url": "Lancelot-Floral-Knight.png",
+          "Splash_url": "Lancelot-Floral-Knight.png",
+          "script": "Lancelot-Blade-of-Devotion-Floral-Knight.zip",
+          "head_url": "/Heads/Lancelot-Floral-Knight.png"
         },
         {
           "name": "Bren Esports",
           "Portrait_url": "Lancelot-Bren-Esports.png",
           "Splash_url": "Lancelot-Bren-Esports.png",
-          "script": "Lancelot-Floral-Knight-Bren-Esports.zip",
+          "script": "Lancelot-Blade-of-Devotion-Bren-Esports.zip",
           "head_url": "/Heads/Lancelot-Bren-Esports.png"
         },
         {
           "name": "Empyrean Flame",
           "Portrait_url": "Lancelot-Empyrean-Flame.png",
           "Splash_url": "Lancelot-Empyrean-Flame.png",
-          "script": "Lancelot-Floral-Knight-Empyrean-Flame.zip",
+          "script": "Lancelot-Blade-of-Devotion-Empyrean-Flame.zip",
           "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
         },
         {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Floral-Knight-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Blade-of-Devotion-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Blade-of-Devotion-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
         },
         {
           "name": "Guardian of the Shrine",
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Floral-Knight-Guardian-of-the-Shrine.zip",
+          "script": "Lancelot-Blade-of-Devotion-Guardian-of-the-Shrine.zip",
           "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
         }
-      ],
-      "head_url": "/Heads/Lancelot-Floral-Knight.png"
+      ]
     },
     {
       "name": "Dawning Stars",
@@ -461,11 +912,18 @@
       ],
       "targets": [
         {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Swordmaster-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Swordmaster-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Swordmaster-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
         },
         {
           "name": "Christmas Carnival",
@@ -473,13 +931,6 @@
           "Splash_url": "Lancelot-Christmas-Carnival.png",
           "script": "Lancelot-Swordmaster-Christmas-Carnival.zip",
           "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Swordmaster-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
         },
         {
           "name": "Dark Earl",
@@ -517,11 +968,18 @@
           "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
         },
         {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Swordmaster-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Swordmaster-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Swordmaster-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
         },
         {
           "name": "Guardian of the Shrine",
@@ -534,248 +992,6 @@
       "head_url": "/Heads/Lancelot-Swordmaster.png"
     },
     {
-      "name": "Champion",
-      "Default_name": "Bren Esports",
-      "Splash_url": "Lancelot-Bren-Esports.png",
-      "script": "Lancelot-Bren-Esports-Backup.zip",
-      "Portrait_url": "Lancelot-Bren-Esports.png",
-      "Tags": [
-        "Champion.png"
-      ],
-      "targets": [
-        {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Bren-Esports-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Lancelot-Christmas-Carnival.png",
-          "Splash_url": "Lancelot-Christmas-Carnival.png",
-          "script": "Lancelot-Bren-Esports-Christmas-Carnival.zip",
-          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Bren-Esports-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
-        },
-        {
-          "name": "Dark Earl",
-          "Portrait_url": "Lancelot-Dark-Earl.png",
-          "Splash_url": "Lancelot-Dark-Earl.png",
-          "script": "Lancelot-Bren-Esports-Dark-Earl.zip",
-          "head_url": "/Heads/Lancelot-Dark-Earl.png"
-        },
-        {
-          "name": "Pisces",
-          "Portrait_url": "Lancelot-Pisces.png",
-          "Splash_url": "Lancelot-Pisces.png",
-          "script": "Lancelot-Bren-Esports-Pisces.zip",
-          "head_url": "/Heads/Lancelot-Pisces.png"
-        },
-        {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Bren-Esports-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
-          "name": "Empyrean Flame",
-          "Portrait_url": "Lancelot-Empyrean-Flame.png",
-          "Splash_url": "Lancelot-Empyrean-Flame.png",
-          "script": "Lancelot-Bren-Esports-Empyrean-Flame.zip",
-          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
-        },
-        {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Bren-Esports-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Guardian of the Shrine",
-          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Bren-Esports-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
-        }
-      ],
-      "head_url": "/Heads/Lancelot-Bren-Esports.png"
-    },
-    {
-      "name": "Dragon Tamer",
-      "Default_name": "Empyrean Flame",
-      "Splash_url": "Lancelot-Empyrean-Flame.png",
-      "script": "Lancelot-Empyrean-Flame-Backup.zip",
-      "Portrait_url": "Lancelot-Empyrean-Flame.png",
-      "Tags": [
-        "Dragon Tamer.png"
-      ],
-      "targets": [
-        {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Empyrean-Flame-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Lancelot-Christmas-Carnival.png",
-          "Splash_url": "Lancelot-Christmas-Carnival.png",
-          "script": "Lancelot-Empyrean-Flame-Christmas-Carnival.zip",
-          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Empyrean-Flame-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
-        },
-        {
-          "name": "Dark Earl",
-          "Portrait_url": "Lancelot-Dark-Earl.png",
-          "Splash_url": "Lancelot-Dark-Earl.png",
-          "script": "Lancelot-Empyrean-Flame-Dark-Earl.zip",
-          "head_url": "/Heads/Lancelot-Dark-Earl.png"
-        },
-        {
-          "name": "Pisces",
-          "Portrait_url": "Lancelot-Pisces.png",
-          "Splash_url": "Lancelot-Pisces.png",
-          "script": "Lancelot-Empyrean-Flame-Pisces.zip",
-          "head_url": "/Heads/Lancelot-Pisces.png"
-        },
-        {
-          "name": "Floral Knight",
-          "Portrait_url": "Lancelot-Floral-Knight.png",
-          "Splash_url": "Lancelot-Floral-Knight.png",
-          "script": "Lancelot-Empyrean-Flame-Floral-Knight.zip",
-          "head_url": "/Heads/Lancelot-Floral-Knight.png"
-        },
-        {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Empyrean-Flame-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
-          "name": "Bren Esports",
-          "Portrait_url": "Lancelot-Bren-Esports.png",
-          "Splash_url": "Lancelot-Bren-Esports.png",
-          "script": "Lancelot-Empyrean-Flame-Bren-Esports.zip",
-          "head_url": "/Heads/Lancelot-Bren-Esports.png"
-        },
-        {
-          "name": "Marques of Blades",
-          "Portrait_url": "Lancelot-Marques-of-Blades.png",
-          "Splash_url": "Lancelot-Marques-of-Blades.png",
-          "script": "Lancelot-Empyrean-Flame-Marques-of-Blades.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Guardian of the Shrine",
-          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Empyrean-Flame-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
-        }
-      ],
-      "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
-    },
-    {
-      "name": "Elite",
-      "Default_name": "Marques of Blades",
-      "Splash_url": "Lancelot-Marques-of-Blades.png",
-      "script": "Lancelot-Marques-of-Blades-Backup.zip",
-      "Portrait_url": "Lancelot-Marques-of-Blades.png",
-      "Tags": [
-        "Elite.png"
-      ],
-      "targets": [
-        {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Marques-of-Blades-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Lancelot-Christmas-Carnival.png",
-          "Splash_url": "Lancelot-Christmas-Carnival.png",
-          "script": "Lancelot-Marques-of-Blades-Christmas-Carnival.zip",
-          "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Marques-of-Blades-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
-        },
-        {
-          "name": "Dark Earl",
-          "Portrait_url": "Lancelot-Dark-Earl.png",
-          "Splash_url": "Lancelot-Dark-Earl.png",
-          "script": "Lancelot-Marques-of-Blades-Dark-Earl.zip",
-          "head_url": "/Heads/Lancelot-Dark-Earl.png"
-        },
-        {
-          "name": "Pisces",
-          "Portrait_url": "Lancelot-Pisces.png",
-          "Splash_url": "Lancelot-Pisces.png",
-          "script": "Lancelot-Marques-of-Blades-Pisces.zip",
-          "head_url": "/Heads/Lancelot-Pisces.png"
-        },
-        {
-          "name": "Floral Knight",
-          "Portrait_url": "Lancelot-Floral-Knight.png",
-          "Splash_url": "Lancelot-Floral-Knight.png",
-          "script": "Lancelot-Marques-of-Blades-Floral-Knight.zip",
-          "head_url": "/Heads/Lancelot-Floral-Knight.png"
-        },
-        {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Marques-of-Blades-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
-          "name": "Bren Esports",
-          "Portrait_url": "Lancelot-Bren-Esports.png",
-          "Splash_url": "Lancelot-Bren-Esports.png",
-          "script": "Lancelot-Marques-of-Blades-Bren-Esports.zip",
-          "head_url": "/Heads/Lancelot-Bren-Esports.png"
-        },
-        {
-          "name": "Empyrean Flame",
-          "Portrait_url": "Lancelot-Empyrean-Flame.png",
-          "Splash_url": "Lancelot-Empyrean-Flame.png",
-          "script": "Lancelot-Marques-of-Blades-Empyrean-Flame.zip",
-          "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
-        },
-        {
-          "name": "Guardian of the Shrine",
-          "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
-          "script": "Lancelot-Marques-of-Blades-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
-        }
-      ],
-      "head_url": "/Heroes/Head/Lancelot.png"
-    },
-    {
       "name": "Kishin Densetsu",
       "Default_name": "Guardian of the Shrine",
       "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
@@ -786,11 +1002,18 @@
       ],
       "targets": [
         {
-          "name": "Super Sword",
-          "Portrait_url": "Lancelot-Super-Sword.png",
-          "Splash_url": "Lancelot-Super-Sword.png",
-          "script": "Lancelot-Guardian-of-the-Shrine-Super-Sword.zip",
-          "head_url": "/Heroes/Head/Lancelot.png"
+          "name": "Masked Knight",
+          "Portrait_url": "Lancelot-Masked-Knight.png",
+          "Splash_url": "Lancelot-Masked-Knight.png",
+          "script": "Lancelot-Guardian-of-the-Shrine-Masked-Knight.zip",
+          "head_url": "/Heads/Lancelot-Masked-Knight.png"
+        },
+        {
+          "name": "Marquess of Blades",
+          "Portrait_url": "Lancelot-Marquess-of-Blades.png",
+          "Splash_url": "Lancelot-Marquess-of-Blades.png",
+          "script": "Lancelot-Guardian-of-the-Shrine-Marquess-of-Blades.zip",
+          "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
         },
         {
           "name": "Christmas Carnival",
@@ -798,13 +1021,6 @@
           "Splash_url": "Lancelot-Christmas-Carnival.png",
           "script": "Lancelot-Guardian-of-the-Shrine-Christmas-Carnival.zip",
           "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-          "name": "Royal Matador",
-          "Portrait_url": "Lancelot-Royal-Matador.png",
-          "Splash_url": "Lancelot-Royal-Matador.png",
-          "script": "Lancelot-Guardian-of-the-Shrine-Royal-Matador.zip",
-          "head_url": "/Heads/Lancelot-Royal-Matador.png"
         },
         {
           "name": "Dark Earl",
@@ -828,13 +1044,6 @@
           "head_url": "/Heads/Lancelot-Floral-Knight.png"
         },
         {
-          "name": "Swordmaster",
-          "Portrait_url": "Lancelot-Swordmaster.png",
-          "Splash_url": "Lancelot-Swordmaster.png",
-          "script": "Lancelot-Guardian-of-the-Shrine-Swordmaster.zip",
-          "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
           "name": "Bren Esports",
           "Portrait_url": "Lancelot-Bren-Esports.png",
           "Splash_url": "Lancelot-Bren-Esports.png",
@@ -847,6 +1056,27 @@
           "Splash_url": "Lancelot-Empyrean-Flame.png",
           "script": "Lancelot-Guardian-of-the-Shrine-Empyrean-Flame.zip",
           "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+        },
+        {
+          "name": "Royal Matador",
+          "Portrait_url": "Lancelot-Royal-Matador.png",
+          "Splash_url": "Lancelot-Royal-Matador.png",
+          "script": "Lancelot-Guardian-of-the-Shrine-Royal-Matador.zip",
+          "head_url": "/Heads/Lancelot-Royal-Matador.png"
+        },
+        {
+          "name": "Blade of Devotion",
+          "Portrait_url": "Lancelot-Blade-of-Devotion.png",
+          "Splash_url": "Lancelot-Blade-of-Devotion.png",
+          "script": "Lancelot-Guardian-of-the-Shrine-Blade-of-Devotion.zip",
+          "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+        },
+        {
+          "name": "Swordmaster",
+          "Portrait_url": "Lancelot-Swordmaster.png",
+          "Splash_url": "Lancelot-Swordmaster.png",
+          "script": "Lancelot-Guardian-of-the-Shrine-Swordmaster.zip",
+          "head_url": "/Heads/Lancelot-Swordmaster.png"
         }
       ],
       "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
