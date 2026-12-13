@@ -19,11 +19,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Golden-Bullet-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Golden-Bullet-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
+        },
+        {
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Golden-Bullet-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -40,18 +47,18 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Golden-Bullet-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
           "name": "Blazing Trace",
           "Portrait_url": "Claude-Blazing-Trace.png",
           "Splash_url": "Claude-Blazing-Trace.png",
           "script": "Claude-Golden-Bullet-Blazing-Trace.zip",
           "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Golden-Bullet-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Heart Aflame",
@@ -68,32 +75,32 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Golden-Bullet-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Golden-Bullet-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Golden-Bullet-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
+        },
+        {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Golden-Bullet-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Golden-Bullet-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Golden-Bullet-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Golden-Bullet-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
       ],
       "head_url": "/Heads/Claude-Golden-Bullet.png"
@@ -116,18 +123,18 @@
           "head_url": "/Heads/Claude-Golden-Bullet.png"
         },
         {
-          "name": "Mecha Dragon",
-          "Portrait_url": "Claude-Mecha-Dragon.png",
-          "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Plunderous-Pirate-Mecha-Dragon.zip",
-          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Plunderous-Pirate-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Plunderous-Pirate-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Plunderous-Pirate-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -144,11 +151,18 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Plunderous-Pirate-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Plunderous-Pirate-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
+          "name": "Blazing Trace",
+          "Portrait_url": "Claude-Blazing-Trace.png",
+          "Splash_url": "Claude-Blazing-Trace.png",
+          "script": "Claude-Plunderous-Pirate-Blazing-Trace.zip",
+          "head_url": "/Heads/Claude-Blazing-Trace.png"
         },
         {
           "name": "Heart Aflame",
@@ -165,146 +179,43 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
-          "name": "Cosmic Blaze",
-          "Portrait_url": "Claude-Cosmic-Blaze.png",
-          "Splash_url": "Claude-Cosmic-Blaze.png",
-          "script": "Claude-Plunderous-Pirate-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Plunderous-Pirate-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Plunderous-Pirate-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
           "name": "Challenger's Flare",
           "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
           "script": "Claude-Plunderous-Pirate-Challenger-s-Flare.zip",
           "head_url": "/Heads/Claude-Challenger-s-Flare.png"
-        }
-      ],
-      "head_url": "/Heads/Claude-Plunderous-Pirate.png"
-    },
-    {
-      "name": "Luckybox",
-      "Default_name": "Mecha Dragon",
-      "Splash_url": "Claude-Mecha-Dragon.png",
-      "script": "Claude-Mecha-Dragon-Backup.zip",
-      "Portrait_url": "Claude-Mecha-Dragon.png",
-      "Tags": [
-        "Luckybox.png"
-      ],
-      "targets": [
-        {
-          "name": "Golden Bullet",
-          "Portrait_url": "Claude-Golden-Bullet.png",
-          "Splash_url": "Claude-Golden-Bullet.png",
-          "script": "Claude-Mecha-Dragon-Golden-Bullet.zip",
-          "head_url": "/Heads/Claude-Golden-Bullet.png"
         },
         {
-          "name": "Plunderous Pirate",
-          "Portrait_url": "Claude-Plunderous-Pirate.png",
-          "Splash_url": "Claude-Plunderous-Pirate.png",
-          "script": "Claude-Mecha-Dragon-Plunderous-Pirate.zip",
-          "head_url": "/Heads/Claude-Plunderous-Pirate.png"
-        },
-        {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Mecha-Dragon-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Claude-Christmas-Carnival.png",
-          "Splash_url": "Claude-Christmas-Carnival.png",
-          "script": "Claude-Mecha-Dragon-Christmas-Carnival.zip",
-          "head_url": "/Heads/Claude-Christmas-Carnival.png"
-        },
-        {
-          "name": "Earth's Mightiest",
-          "Portrait_url": "Claude-Earth-s-Mightiest.png",
-          "Splash_url": "Claude-Earth-s-Mightiest.png",
-          "script": "Claude-Mecha-Dragon-Earth-s-Mightiest.zip",
-          "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
-        },
-        {
-          "name": "Blazing Trace",
-          "Portrait_url": "Claude-Blazing-Trace.png",
-          "Splash_url": "Claude-Blazing-Trace.png",
-          "script": "Claude-Mecha-Dragon-Blazing-Trace.zip",
-          "head_url": "/Heads/Claude-Blazing-Trace.png"
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Plunderous-Pirate-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
         },
         {
           "name": "Bad Bro",
           "Portrait_url": "Claude-Bad-Bro.png",
           "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Mecha-Dragon-Bad-Bro.zip",
+          "script": "Claude-Plunderous-Pirate-Bad-Bro.zip",
           "head_url": "/Heads/Claude-Bad-Bro.png"
-        },
-        {
-          "name": "Heart Aflame",
-          "Portrait_url": "Claude-Heart-Aflame.png",
-          "Splash_url": "Claude-Heart-Aflame.png",
-          "script": "Claude-Mecha-Dragon-Heart-Aflame.zip",
-          "head_url": "/Heads/Claude-Heart-Aflame.png"
-        },
-        {
-          "name": "Challenger's Spark",
-          "Portrait_url": "Claude-Challenger-s-Spark.png",
-          "Splash_url": "Claude-Challenger-s-Spark.png",
-          "script": "Claude-Mecha-Dragon-Challenger-s-Spark.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
-          "script": "Claude-Mecha-Dragon-Cosmic-Blaze.zip",
+          "script": "Claude-Plunderous-Pirate-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Mecha-Dragon-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Mecha-Dragon-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Mecha-Dragon-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
       ],
-      "head_url": "/Heads/Claude-Mecha-Dragon.png"
+      "head_url": "/Heads/Claude-Plunderous-Pirate.png"
     },
     {
       "name": "Summer",
-      "Default_name": "Lifeguard",
-      "Splash_url": "Claude-Lifeguard.png",
-      "script": "Claude-Lifeguard-Backup.zip",
-      "Portrait_url": "Claude-Lifeguard.png",
+      "Default_name": "Summer Chill",
+      "Splash_url": "Claude-Summer-Chill.png",
+      "script": "Claude-Summer-Chill-Backup.zip",
+      "Portrait_url": "Claude-Summer-Chill.png",
+      "head_url": "/Heads/Claude-Summer-Chill.png",
       "Tags": [
         "Summer.png"
       ],
@@ -313,88 +224,87 @@
           "name": "Golden Bullet",
           "Portrait_url": "Claude-Golden-Bullet.png",
           "Splash_url": "Claude-Golden-Bullet.png",
-          "script": "Claude-Lifeguard-Golden-Bullet.zip",
+          "script": "Claude-Summer-Chill-Golden-Bullet.zip",
           "head_url": "/Heads/Claude-Golden-Bullet.png"
         },
         {
           "name": "Plunderous Pirate",
           "Portrait_url": "Claude-Plunderous-Pirate.png",
           "Splash_url": "Claude-Plunderous-Pirate.png",
-          "script": "Claude-Lifeguard-Plunderous-Pirate.zip",
+          "script": "Claude-Summer-Chill-Plunderous-Pirate.zip",
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
-        },
-        {
-          "name": "Mecha Dragon",
-          "Portrait_url": "Claude-Mecha-Dragon.png",
-          "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Lifeguard-Mecha-Dragon.zip",
-          "head_url": "/Heads/Claude-Mecha-Dragon.png"
         },
         {
           "name": "Christmas Carnival",
           "Portrait_url": "Claude-Christmas-Carnival.png",
           "Splash_url": "Claude-Christmas-Carnival.png",
-          "script": "Claude-Lifeguard-Christmas-Carnival.zip",
+          "script": "Claude-Summer-Chill-Christmas-Carnival.zip",
           "head_url": "/Heads/Claude-Christmas-Carnival.png"
         },
         {
           "name": "Earth's Mightiest",
           "Portrait_url": "Claude-Earth-s-Mightiest.png",
           "Splash_url": "Claude-Earth-s-Mightiest.png",
-          "script": "Claude-Lifeguard-Earth-s-Mightiest.zip",
+          "script": "Claude-Summer-Chill-Earth-s-Mightiest.zip",
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
+        },
+        {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Summer-Chill-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
         },
         {
           "name": "Blazing Trace",
           "Portrait_url": "Claude-Blazing-Trace.png",
           "Splash_url": "Claude-Blazing-Trace.png",
-          "script": "Claude-Lifeguard-Blazing-Trace.zip",
+          "script": "Claude-Summer-Chill-Blazing-Trace.zip",
           "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Lifeguard-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Heart Aflame",
           "Portrait_url": "Claude-Heart-Aflame.png",
           "Splash_url": "Claude-Heart-Aflame.png",
-          "script": "Claude-Lifeguard-Heart-Aflame.zip",
+          "script": "Claude-Summer-Chill-Heart-Aflame.zip",
           "head_url": "/Heads/Claude-Heart-Aflame.png"
         },
         {
           "name": "Challenger's Spark",
           "Portrait_url": "Claude-Challenger-s-Spark.png",
           "Splash_url": "Claude-Challenger-s-Spark.png",
-          "script": "Claude-Lifeguard-Challenger-s-Spark.zip",
+          "script": "Claude-Summer-Chill-Challenger-s-Spark.zip",
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+        },
+        {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Summer-Chill-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Summer-Chill-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Summer-Chill-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
-          "script": "Claude-Lifeguard-Cosmic-Blaze.zip",
+          "script": "Claude-Summer-Chill-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Lifeguard-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Lifeguard-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
-      ],
-      "head_url": "/Heroes/Head/Claude.png"
+      ]
     },
     {
       "name": "Christmas",
@@ -421,11 +331,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Christmas-Carnival-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Christmas-Carnival-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
+        },
+        {
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Christmas-Carnival-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Earth's Mightiest",
@@ -435,18 +352,18 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Christmas-Carnival-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
           "name": "Blazing Trace",
           "Portrait_url": "Claude-Blazing-Trace.png",
           "Splash_url": "Claude-Blazing-Trace.png",
           "script": "Claude-Christmas-Carnival-Blazing-Trace.zip",
           "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Christmas-Carnival-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Heart Aflame",
@@ -463,32 +380,32 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Christmas-Carnival-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Christmas-Carnival-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Christmas-Carnival-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
+        },
+        {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Christmas-Carnival-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Christmas-Carnival-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Christmas-Carnival-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Christmas-Carnival-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
       ],
       "head_url": "/Heads/Claude-Christmas-Carnival.png"
@@ -518,11 +435,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Earth-s-Mightiest-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Earth-s-Mightiest-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
+        },
+        {
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Earth-s-Mightiest-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -539,13 +463,6 @@
           "head_url": "/Heads/Claude-Blazing-Trace.png"
         },
         {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Earth-s-Mightiest-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
-        },
-        {
           "name": "Heart Aflame",
           "Portrait_url": "Claude-Heart-Aflame.png",
           "Splash_url": "Claude-Heart-Aflame.png",
@@ -560,25 +477,32 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Earth-s-Mightiest-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Earth-s-Mightiest-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Earth-s-Mightiest-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
+        },
+        {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Earth-s-Mightiest-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Earth-s-Mightiest-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Earth-s-Mightiest-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
       ],
       "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
@@ -608,18 +532,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Mecha Dragon",
-          "Portrait_url": "Claude-Mecha-Dragon.png",
-          "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Blazing-Trace-Mecha-Dragon.zip",
-          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Blazing-Trace-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Blazing-Trace-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Blazing-Trace-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -636,11 +560,11 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Blazing-Trace-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Blazing-Trace-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
         },
         {
           "name": "Heart Aflame",
@@ -657,132 +581,35 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
-          "name": "Cosmic Blaze",
-          "Portrait_url": "Claude-Cosmic-Blaze.png",
-          "Splash_url": "Claude-Cosmic-Blaze.png",
-          "script": "Claude-Blazing-Trace-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Blazing-Trace-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Blazing-Trace-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
           "name": "Challenger's Flare",
           "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
           "script": "Claude-Blazing-Trace-Challenger-s-Flare.zip",
           "head_url": "/Heads/Claude-Challenger-s-Flare.png"
-        }
-      ],
-      "head_url": "/Heads/Claude-Blazing-Trace.png"
-    },
-    {
-      "name": "Sanrio",
-      "Default_name": "Bad Bro",
-      "Splash_url": "Claude-Bad-Bro.png",
-      "script": "Claude-Bad-Bro-Backup.zip",
-      "Portrait_url": "Claude-Bad-Bro.png",
-      "Tags": [
-        "Sanrio Characters.png"
-      ],
-      "targets": [
-        {
-          "name": "Golden Bullet",
-          "Portrait_url": "Claude-Golden-Bullet.png",
-          "Splash_url": "Claude-Golden-Bullet.png",
-          "script": "Claude-Bad-Bro-Golden-Bullet.zip",
-          "head_url": "/Heads/Claude-Golden-Bullet.png"
-        },
-        {
-          "name": "Plunderous Pirate",
-          "Portrait_url": "Claude-Plunderous-Pirate.png",
-          "Splash_url": "Claude-Plunderous-Pirate.png",
-          "script": "Claude-Bad-Bro-Plunderous-Pirate.zip",
-          "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
           "name": "Mecha Dragon",
           "Portrait_url": "Claude-Mecha-Dragon.png",
           "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Bad-Bro-Mecha-Dragon.zip",
+          "script": "Claude-Blazing-Trace-Mecha-Dragon.zip",
           "head_url": "/Heads/Claude-Mecha-Dragon.png"
         },
         {
-          "name": "Christmas Carnival",
-          "Portrait_url": "Claude-Christmas-Carnival.png",
-          "Splash_url": "Claude-Christmas-Carnival.png",
-          "script": "Claude-Bad-Bro-Christmas-Carnival.zip",
-          "head_url": "/Heads/Claude-Christmas-Carnival.png"
-        },
-        {
-          "name": "Earth's Mightiest",
-          "Portrait_url": "Claude-Earth-s-Mightiest.png",
-          "Splash_url": "Claude-Earth-s-Mightiest.png",
-          "script": "Claude-Bad-Bro-Earth-s-Mightiest.zip",
-          "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
-        },
-        {
-          "name": "Blazing Trace",
-          "Portrait_url": "Claude-Blazing-Trace.png",
-          "Splash_url": "Claude-Blazing-Trace.png",
-          "script": "Claude-Bad-Bro-Blazing-Trace.zip",
-          "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Heart Aflame",
-          "Portrait_url": "Claude-Heart-Aflame.png",
-          "Splash_url": "Claude-Heart-Aflame.png",
-          "script": "Claude-Bad-Bro-Heart-Aflame.zip",
-          "head_url": "/Heads/Claude-Heart-Aflame.png"
-        },
-        {
-          "name": "Challenger's Spark",
-          "Portrait_url": "Claude-Challenger-s-Spark.png",
-          "Splash_url": "Claude-Challenger-s-Spark.png",
-          "script": "Claude-Bad-Bro-Challenger-s-Spark.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Blazing-Trace-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
-          "script": "Claude-Bad-Bro-Cosmic-Blaze.zip",
+          "script": "Claude-Blazing-Trace-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Bad-Bro-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Bad-Bro-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Bad-Bro-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
       ],
-      "head_url": "/Heads/Claude-Bad-Bro.png"
+      "head_url": "/Heads/Claude-Blazing-Trace.png"
     },
     {
       "name": "Valentine",
@@ -809,18 +636,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Mecha Dragon",
-          "Portrait_url": "Claude-Mecha-Dragon.png",
-          "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Heart-Aflame-Mecha-Dragon.zip",
-          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Heart-Aflame-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Heart-Aflame-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Heart-Aflame-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -837,18 +664,18 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Heart-Aflame-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
           "name": "Blazing Trace",
           "Portrait_url": "Claude-Blazing-Trace.png",
           "Splash_url": "Claude-Blazing-Trace.png",
           "script": "Claude-Heart-Aflame-Blazing-Trace.zip",
           "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Heart-Aflame-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Challenger's Spark",
@@ -858,32 +685,32 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Heart-Aflame-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Heart-Aflame-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Heart-Aflame-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
+        },
+        {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Heart-Aflame-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-        },
-        {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Heart-Aflame-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Heart-Aflame-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "Challenger's Flare",
-          "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
-          "script": "Claude-Heart-Aflame-Challenger-s-Flare.zip",
-          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
         }
       ],
       "head_url": "/Heads/Claude-Heart-Aflame.png"
@@ -913,18 +740,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Mecha Dragon",
-          "Portrait_url": "Claude-Mecha-Dragon.png",
-          "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Challenger-s-Spark-Mecha-Dragon.zip",
-          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Challenger-s-Spark-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Challenger-s-Spark-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Challenger-s-Spark-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -941,18 +768,18 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Challenger-s-Spark-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
           "name": "Blazing Trace",
           "Portrait_url": "Claude-Blazing-Trace.png",
           "Splash_url": "Claude-Blazing-Trace.png",
           "script": "Claude-Challenger-s-Spark-Blazing-Trace.zip",
           "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Challenger-s-Spark-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Heart Aflame",
@@ -962,28 +789,236 @@
           "head_url": "/Heads/Claude-Heart-Aflame.png"
         },
         {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Challenger-s-Spark-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Challenger-s-Spark-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
+        },
+        {
           "name": "Cosmic Blaze",
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Challenger-s-Spark-Cosmic-Blaze.zip",
           "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+        }
+      ],
+      "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+    },
+    {
+      "name": "Luckybox",
+      "Default_name": "Mecha Dragon",
+      "Splash_url": "Claude-Mecha-Dragon.png",
+      "script": "Claude-Mecha-Dragon-Backup.zip",
+      "Portrait_url": "Claude-Mecha-Dragon.png",
+      "Tags": [
+        "Luckybox.png"
+      ],
+      "targets": [
+        {
+          "name": "Golden Bullet",
+          "Portrait_url": "Claude-Golden-Bullet.png",
+          "Splash_url": "Claude-Golden-Bullet.png",
+          "script": "Claude-Mecha-Dragon-Golden-Bullet.zip",
+          "head_url": "/Heads/Claude-Golden-Bullet.png"
+        },
+        {
+          "name": "Plunderous Pirate",
+          "Portrait_url": "Claude-Plunderous-Pirate.png",
+          "Splash_url": "Claude-Plunderous-Pirate.png",
+          "script": "Claude-Mecha-Dragon-Plunderous-Pirate.zip",
+          "head_url": "/Heads/Claude-Plunderous-Pirate.png"
+        },
+        {
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Mecha-Dragon-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
         },
         {
           "name": "Chill Summer",
           "Portrait_url": "Claude-Chill-Summer.png",
           "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Challenger-s-Spark-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "script": "Claude-Mecha-Dragon-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Claude-Christmas-Carnival.png",
+          "Splash_url": "Claude-Christmas-Carnival.png",
+          "script": "Claude-Mecha-Dragon-Christmas-Carnival.zip",
+          "head_url": "/Heads/Claude-Christmas-Carnival.png"
+        },
+        {
+          "name": "Earth's Mightiest",
+          "Portrait_url": "Claude-Earth-s-Mightiest.png",
+          "Splash_url": "Claude-Earth-s-Mightiest.png",
+          "script": "Claude-Mecha-Dragon-Earth-s-Mightiest.zip",
+          "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
           "name": "MSC Mightiest",
           "Portrait_url": "Claude-MSC-Mightiest.png",
           "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Challenger-s-Spark-MSC-Mightiest.zip",
+          "script": "Claude-Mecha-Dragon-MSC-Mightiest.zip",
           "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
+          "name": "Blazing Trace",
+          "Portrait_url": "Claude-Blazing-Trace.png",
+          "Splash_url": "Claude-Blazing-Trace.png",
+          "script": "Claude-Mecha-Dragon-Blazing-Trace.zip",
+          "head_url": "/Heads/Claude-Blazing-Trace.png"
+        },
+        {
+          "name": "Heart Aflame",
+          "Portrait_url": "Claude-Heart-Aflame.png",
+          "Splash_url": "Claude-Heart-Aflame.png",
+          "script": "Claude-Mecha-Dragon-Heart-Aflame.zip",
+          "head_url": "/Heads/Claude-Heart-Aflame.png"
+        },
+        {
+          "name": "Challenger's Spark",
+          "Portrait_url": "Claude-Challenger-s-Spark.png",
+          "Splash_url": "Claude-Challenger-s-Spark.png",
+          "script": "Claude-Mecha-Dragon-Challenger-s-Spark.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+        },
+        {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Mecha-Dragon-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Mecha-Dragon-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
+        },
+        {
+          "name": "Cosmic Blaze",
+          "Portrait_url": "Claude-Cosmic-Blaze.png",
+          "Splash_url": "Claude-Cosmic-Blaze.png",
+          "script": "Claude-Mecha-Dragon-Cosmic-Blaze.zip",
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
         }
       ],
-      "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+      "head_url": "/Heads/Claude-Mecha-Dragon.png"
+    },
+    {
+      "name": "Sanrio",
+      "Default_name": "Bad Bro",
+      "Splash_url": "Claude-Bad-Bro.png",
+      "script": "Claude-Bad-Bro-Backup.zip",
+      "Portrait_url": "Claude-Bad-Bro.png",
+      "Tags": [
+        "Sanrio Characters.png"
+      ],
+      "targets": [
+        {
+          "name": "Golden Bullet",
+          "Portrait_url": "Claude-Golden-Bullet.png",
+          "Splash_url": "Claude-Golden-Bullet.png",
+          "script": "Claude-Bad-Bro-Golden-Bullet.zip",
+          "head_url": "/Heads/Claude-Golden-Bullet.png"
+        },
+        {
+          "name": "Plunderous Pirate",
+          "Portrait_url": "Claude-Plunderous-Pirate.png",
+          "Splash_url": "Claude-Plunderous-Pirate.png",
+          "script": "Claude-Bad-Bro-Plunderous-Pirate.zip",
+          "head_url": "/Heads/Claude-Plunderous-Pirate.png"
+        },
+        {
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Bad-Bro-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
+        },
+        {
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Bad-Bro-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
+        },
+        {
+          "name": "Christmas Carnival",
+          "Portrait_url": "Claude-Christmas-Carnival.png",
+          "Splash_url": "Claude-Christmas-Carnival.png",
+          "script": "Claude-Bad-Bro-Christmas-Carnival.zip",
+          "head_url": "/Heads/Claude-Christmas-Carnival.png"
+        },
+        {
+          "name": "Earth's Mightiest",
+          "Portrait_url": "Claude-Earth-s-Mightiest.png",
+          "Splash_url": "Claude-Earth-s-Mightiest.png",
+          "script": "Claude-Bad-Bro-Earth-s-Mightiest.zip",
+          "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
+        },
+        {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Bad-Bro-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
+          "name": "Blazing Trace",
+          "Portrait_url": "Claude-Blazing-Trace.png",
+          "Splash_url": "Claude-Blazing-Trace.png",
+          "script": "Claude-Bad-Bro-Blazing-Trace.zip",
+          "head_url": "/Heads/Claude-Blazing-Trace.png"
+        },
+        {
+          "name": "Heart Aflame",
+          "Portrait_url": "Claude-Heart-Aflame.png",
+          "Splash_url": "Claude-Heart-Aflame.png",
+          "script": "Claude-Bad-Bro-Heart-Aflame.zip",
+          "head_url": "/Heads/Claude-Heart-Aflame.png"
+        },
+        {
+          "name": "Challenger's Spark",
+          "Portrait_url": "Claude-Challenger-s-Spark.png",
+          "Splash_url": "Claude-Challenger-s-Spark.png",
+          "script": "Claude-Bad-Bro-Challenger-s-Spark.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+        },
+        {
+          "name": "Challenger's Flare",
+          "Portrait_url": "Claude-Challenger-s-Flare.png",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
+          "script": "Claude-Bad-Bro-Challenger-s-Flare.zip",
+          "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Bad-Bro-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Cosmic Blaze",
+          "Portrait_url": "Claude-Cosmic-Blaze.png",
+          "Splash_url": "Claude-Cosmic-Blaze.png",
+          "script": "Claude-Bad-Bro-Cosmic-Blaze.zip",
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+        }
+      ],
+      "head_url": "/Heads/Claude-Bad-Bro.png"
     },
     {
       "name": "PRIME",
@@ -1010,18 +1045,18 @@
           "head_url": "/Heads/Claude-Plunderous-Pirate.png"
         },
         {
-          "name": "Mecha Dragon",
-          "Portrait_url": "Claude-Mecha-Dragon.png",
-          "Splash_url": "Claude-Mecha-Dragon.png",
-          "script": "Claude-Cosmic-Blaze-Mecha-Dragon.zip",
-          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+          "name": "Summer Chill",
+          "Portrait_url": "Claude-Summer-Chill.png",
+          "Splash_url": "Claude-Summer-Chill.png",
+          "script": "Claude-Cosmic-Blaze-Summer-Chill.zip",
+          "head_url": "/Heads/Claude-Summer-Chill.png"
         },
         {
-          "name": "Lifeguard",
-          "Portrait_url": "Claude-Lifeguard.png",
-          "Splash_url": "Claude-Lifeguard.png",
-          "script": "Claude-Cosmic-Blaze-Lifeguard.zip",
-          "head_url": "/Heroes/Head/Claude.png"
+          "name": "Chill Summer",
+          "Portrait_url": "Claude-Chill-Summer.png",
+          "Splash_url": "Claude-Chill-Summer.png",
+          "script": "Claude-Cosmic-Blaze-Chill-Summer.zip",
+          "head_url": "/Heads/Claude-Chill-Summer.png"
         },
         {
           "name": "Christmas Carnival",
@@ -1038,18 +1073,18 @@
           "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
         },
         {
+          "name": "MSC Mightiest",
+          "Portrait_url": "Claude-MSC-Mightiest.png",
+          "Splash_url": "Claude-MSC-Mightiest.png",
+          "script": "Claude-Cosmic-Blaze-MSC-Mightiest.zip",
+          "head_url": "/Heroes/Head/Claude.png"
+        },
+        {
           "name": "Blazing Trace",
           "Portrait_url": "Claude-Blazing-Trace.png",
           "Splash_url": "Claude-Blazing-Trace.png",
           "script": "Claude-Cosmic-Blaze-Blazing-Trace.zip",
           "head_url": "/Heads/Claude-Blazing-Trace.png"
-        },
-        {
-          "name": "Bad Bro",
-          "Portrait_url": "Claude-Bad-Bro.png",
-          "Splash_url": "Claude-Bad-Bro.png",
-          "script": "Claude-Cosmic-Blaze-Bad-Bro.zip",
-          "head_url": "/Heads/Claude-Bad-Bro.png"
         },
         {
           "name": "Heart Aflame",
@@ -1066,25 +1101,25 @@
           "head_url": "/Heads/Claude-Challenger-s-Spark.png"
         },
         {
-          "name": "Chill Summer",
-          "Portrait_url": "Claude-Chill-Summer.png",
-          "Splash_url": "Claude-Chill-Summer.png",
-          "script": "Claude-Cosmic-Blaze-Chill-Summer.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
-          "name": "MSC Mightiest",
-          "Portrait_url": "Claude-MSC-Mightiest.png",
-          "Splash_url": "Claude-MSC-Mightiest.png",
-          "script": "Claude-Cosmic-Blaze-MSC-Mightiest.zip",
-          "head_url": "/Heroes/Head/Claude.png"
-        },
-        {
           "name": "Challenger's Flare",
           "Portrait_url": "Claude-Challenger-s-Flare.png",
-          "Splash_url": "Claude - Challenger's Flare.jpg",
+          "Splash_url": "Claude-Challenger-s-Flare.png",
           "script": "Claude-Cosmic-Blaze-Challenger-s-Flare.zip",
           "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+        },
+        {
+          "name": "Mecha Dragon",
+          "Portrait_url": "Claude-Mecha-Dragon.png",
+          "Splash_url": "Claude-Mecha-Dragon.png",
+          "script": "Claude-Cosmic-Blaze-Mecha-Dragon.zip",
+          "head_url": "/Heads/Claude-Mecha-Dragon.png"
+        },
+        {
+          "name": "Bad Bro",
+          "Portrait_url": "Claude-Bad-Bro.png",
+          "Splash_url": "Claude-Bad-Bro.png",
+          "script": "Claude-Cosmic-Blaze-Bad-Bro.zip",
+          "head_url": "/Heads/Claude-Bad-Bro.png"
         }
       ],
       "head_url": "/Heads/Claude-Cosmic-Blaze.png"
