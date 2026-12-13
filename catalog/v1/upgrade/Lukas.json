@@ -12,6 +12,14 @@
       "Tags": null,
       "targets": [
         {
+          "name": "Wildfang Reckoner",
+          "Portrait_url": "Lukas-Wildfang-Reckoner.png",
+          "Splash_url": "Lukas-Wildfang-Reckoner.png",
+          "script": "Lukas-Ardent-Roar-Wildfang-Reckoner.zip",
+          "archive_revision": "ba0957e8504d69ca6600ba02de11d25f11c21e863866820f3963ebaa06e2cbaf",
+          "head_url": "/Heads/Lukas-Wildfang-Reckoner.png"
+        },
+        {
           "name": "Naruto Uzumaki",
           "Portrait_url": "Lukas-Naruto-Uzumaki.png",
           "Splash_url": "Lukas-Naruto-Uzumaki.png",
@@ -28,14 +36,6 @@
           "head_url": "/Heads/Lukas-Naruto-Uzumaki.png"
         },
         {
-          "name": "Wildfang Reckoner",
-          "Portrait_url": "Lukas-Wildfang-Reckoner.png",
-          "Splash_url": "Lukas-Wildfang-Reckoner.png",
-          "script": "Lukas-Ardent-Roar-Wildfang-Reckoner.zip",
-          "archive_revision": "ba0957e8504d69ca6600ba02de11d25f11c21e863866820f3963ebaa06e2cbaf",
-          "head_url": "/Heads/Lukas-Wildfang-Reckoner.png"
-        },
-        {
           "name": "Jadehorn Reckoner",
           "Portrait_url": "Lukas-Jadehorn-Reckoner.png",
           "Splash_url": "Lukas-Wildfang-Reckoner.png",
@@ -44,15 +44,36 @@
           "head_url": "/Heroes/Head/Lukas.png"
         },
         {
-          "name": "Wildfang Reckoner (Painted)",
+          "name": "StarfuryReckoner",
           "Portrait_url": "Lukas-Wildfang-Reckoner-Colour02.png",
           "Splash_url": "Lukas-Wildfang-Reckoner-Colour02.png",
           "script": "Lukas-Ardent-Roar-Wildfang-Reckoner-Colour02.zip",
           "archive_revision": "f49e755f887ad1075809168c4b4b9176c5ecc01583f53437db7a90a7a9114ad7",
+          "enabled": true,
           "head_url": "/Heroes/Head/Lukas.png"
         }
       ],
       "head_url": "/Heads/Lukas-Ardent-Roar.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Wildfang Reckoner",
+      "Splash_url": "Lukas-Wildfang-Reckoner.png",
+      "script": "Lukas-Wildfang-Reckoner-Backup.zip",
+      "Portrait_url": "Lukas-Wildfang-Reckoner.png",
+      "head_url": "/Heads/Lukas-Wildfang-Reckoner.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Naruto Uzumaki",
+          "Portrait_url": "Lukas-Naruto-Uzumaki.png",
+          "Splash_url": "Lukas-Naruto-Uzumaki.png",
+          "script": "Lukas-Wildfang-Reckoner-Naruto-Uzumaki.zip",
+          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png"
+        }
+      ]
     }
   ]
 }
