@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.03.172203",
+  "catalog_version": "2026.12.13.182102",
   "data": [
     {
       "enabled": true,
@@ -20,7 +20,7 @@
       "skin_name": "Golden Bullet",
       "splash_file": "Claude-Golden-Bullet.png",
       "tag_id": null,
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Claude-Golden-Bullet.png"
     },
     {
@@ -31,19 +31,8 @@
       "skin_name": "Plunderous Pirate",
       "splash_file": "Claude-Plunderous-Pirate.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Claude-Plunderous-Pirate.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-mecha-dragon",
-      "portrait_file": "Claude-Mecha-Dragon.png",
-      "script_file": "Claude-Mecha-Dragon.zip",
-      "skin_name": "Mecha Dragon",
-      "splash_file": "Claude-Mecha-Dragon.png",
-      "tag_id": "luckybox",
-      "tier": "exquisite",
-      "head_url": "/Heads/Claude-Mecha-Dragon.png"
     },
     {
       "enabled": true,
@@ -53,107 +42,8 @@
       "skin_name": "Summer Chill",
       "splash_file": "Claude-Summer-Chill.png",
       "tag_id": "summer",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Claude-Summer-Chill.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-christmas-carnival",
-      "portrait_file": "Claude-Christmas-Carnival.png",
-      "script_file": "Claude-Christmas-Carnival.zip",
-      "skin_name": "Christmas Carnival",
-      "splash_file": "Claude-Christmas-Carnival.png",
-      "tag_id": "christmas",
-      "tier": "exceptional",
-      "head_url": "/Heads/Claude-Christmas-Carnival.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-earth-s-mightiest",
-      "portrait_file": "Claude-Earth-s-Mightiest.png",
-      "script_file": "Claude-Earth-s-Mightiest.zip",
-      "skin_name": "Earth's Mightiest",
-      "splash_file": "Claude-Earth-s-Mightiest.png",
-      "tag_id": "msc-2021",
-      "tier": "exceptional",
-      "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-blazing-trace",
-      "portrait_file": "Claude-Blazing-Trace.png",
-      "script_file": "Claude-Blazing-Trace.zip",
-      "skin_name": "Blazing Trace",
-      "splash_file": "Claude-Blazing-Trace.png",
-      "tag_id": "blazing-bounties",
-      "tier": "deluxe",
-      "head_url": "/Heads/Claude-Blazing-Trace.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-bad-bro",
-      "portrait_file": "Claude-Bad-Bro.png",
-      "script_file": "Claude-Bad-Bro.zip",
-      "skin_name": "Bad Bro",
-      "splash_file": "Claude-Bad-Bro.png",
-      "tag_id": "sanrio-characters",
-      "tier": "grand",
-      "head_url": "/Heads/Claude-Bad-Bro.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-heart-aflame",
-      "portrait_file": "Claude-Heart-Aflame.png",
-      "script_file": "Claude-Heart-Aflame.zip",
-      "skin_name": "Heart Aflame",
-      "splash_file": "Claude-Heart-Aflame.png",
-      "tag_id": "valentine",
-      "tier": "deluxe",
-      "head_url": "/Heads/Claude-Heart-Aflame.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-challenger-s-spark",
-      "portrait_file": "Claude-Challenger-s-Spark.png",
-      "script_file": "Claude-Challenger-s-Spark.zip",
-      "skin_name": "Challenger's Spark",
-      "splash_file": "Claude-Challenger-s-Spark.png",
-      "tag_id": "m6",
-      "tier": "deluxe",
-      "head_url": "/Heads/Claude-Challenger-s-Spark.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-cosmic-blaze",
-      "portrait_file": "Claude-Cosmic-Blaze.png",
-      "script_file": "Claude-Cosmic-Blaze.zip",
-      "skin_name": "Cosmic Blaze",
-      "splash_file": "Claude-Cosmic-Blaze.png",
-      "tag_id": "prime",
-      "tier": "grand",
-      "head_url": "/Heads/Claude-Cosmic-Blaze.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-msc-mightiest-painted-01",
-      "portrait_file": "Claude-MSC-Mightiest.png",
-      "script_file": "Claude-MSC-Mightiest.zip",
-      "skin_name": "MSC Mightiest",
-      "splash_file": "Claude-MSC-Mightiest.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Claude.png"
-    },
-    {
-      "enabled": true,
-      "id": "claude-challenger-s-flare-painted-01",
-      "portrait_file": "Claude-Challenger-s-Flare.png",
-      "script_file": "Claude-Challenger-s-Flare.zip",
-      "skin_name": "Challenger's Flare",
-      "splash_file": "Claude - Challenger's Flare.jpg",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heads/Claude-Challenger-s-Flare.png"
     },
     {
       "enabled": true,
@@ -164,7 +54,117 @@
       "splash_file": "Claude-Chill-Summer.png",
       "tag_id": "painted",
       "tier": "Exceptional",
+      "head_url": "/Heads/Claude-Chill-Summer.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-christmas-carnival",
+      "portrait_file": "Claude-Christmas-Carnival.png",
+      "script_file": "Claude-Christmas-Carnival.zip",
+      "skin_name": "Christmas Carnival",
+      "splash_file": "Claude-Christmas-Carnival.png",
+      "tag_id": "christmas",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Claude-Christmas-Carnival.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-earth-s-mightiest",
+      "portrait_file": "Claude-Earth-s-Mightiest.png",
+      "script_file": "Claude-Earth-s-Mightiest.zip",
+      "skin_name": "Earth's Mightiest",
+      "splash_file": "Claude-Earth-s-Mightiest.png",
+      "tag_id": "msc-2021",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-msc-mightiest-painted-01",
+      "portrait_file": "Claude-MSC-Mightiest.png",
+      "script_file": "Claude-MSC-Mightiest.zip",
+      "skin_name": "MSC Mightiest",
+      "splash_file": "Claude-MSC-Mightiest.png",
+      "tag_id": "painted",
+      "tier": "Painted",
       "head_url": "/Heroes/Head/Claude.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-blazing-trace",
+      "portrait_file": "Claude-Blazing-Trace.png",
+      "script_file": "Claude-Blazing-Trace.zip",
+      "skin_name": "Blazing Trace",
+      "splash_file": "Claude-Blazing-Trace.png",
+      "tag_id": "blazing-bounties",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Claude-Blazing-Trace.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-heart-aflame",
+      "portrait_file": "Claude-Heart-Aflame.png",
+      "script_file": "Claude-Heart-Aflame.zip",
+      "skin_name": "Heart Aflame",
+      "splash_file": "Claude-Heart-Aflame.png",
+      "tag_id": "valentine",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Claude-Heart-Aflame.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-challenger-s-spark",
+      "portrait_file": "Claude-Challenger-s-Spark.png",
+      "script_file": "Claude-Challenger-s-Spark.zip",
+      "skin_name": "Challenger's Spark",
+      "splash_file": "Claude-Challenger-s-Spark.png",
+      "tag_id": "m6",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Claude-Challenger-s-Spark.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-challenger-s-flare-painted-01",
+      "portrait_file": "Claude-Challenger-s-Flare.png",
+      "script_file": "Claude-Challenger-s-Flare.zip",
+      "skin_name": "Challenger's Flare",
+      "splash_file": "Claude-Challenger-s-Flare.png",
+      "tag_id": "painted",
+      "tier": "Painted",
+      "head_url": "/Heads/Claude-Challenger-s-Flare.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-mecha-dragon",
+      "portrait_file": "Claude-Mecha-Dragon.png",
+      "script_file": "Claude-Mecha-Dragon.zip",
+      "skin_name": "Mecha Dragon",
+      "splash_file": "Claude-Mecha-Dragon.png",
+      "tag_id": "luckybox",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Claude-Mecha-Dragon.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-bad-bro",
+      "portrait_file": "Claude-Bad-Bro.png",
+      "script_file": "Claude-Bad-Bro.zip",
+      "skin_name": "Bad Bro",
+      "splash_file": "Claude-Bad-Bro.png",
+      "tag_id": "sanrio-characters",
+      "tier": "Grand",
+      "head_url": "/Heads/Claude-Bad-Bro.png"
+    },
+    {
+      "enabled": true,
+      "id": "claude-cosmic-blaze",
+      "portrait_file": "Claude-Cosmic-Blaze.png",
+      "script_file": "Claude-Cosmic-Blaze.zip",
+      "skin_name": "Cosmic Blaze",
+      "splash_file": "Claude-Cosmic-Blaze.png",
+      "tag_id": "prime",
+      "tier": "Grand",
+      "head_url": "/Heads/Claude-Cosmic-Blaze.png"
     }
   ],
   "hero": {
@@ -177,5 +177,5 @@
   },
   "release_tag": "visual-claude",
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:22:03.996767Z"
+  "updated_at": "2026-12-13T18:21:02Z"
 }
