@@ -19,6 +19,20 @@
           "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
         },
         {
+          "name": "Lightwave Artificer",
+          "Portrait_url": "Xavier-Lightwave-Artificer.png",
+          "Splash_url": "Xavier-Lightwave-Artificer.png",
+          "script": "Xavier-Verdict-of-Light-Lightwave-Artificer.zip",
+          "head_url": "/Heads/Xavier-Lightwave-Artificer.png"
+        },
+        {
+          "name": "Holotech Artificer",
+          "Portrait_url": "Xavier-Holotech-Artificer.png",
+          "Splash_url": "Xavier-Holotech-Artificer.png",
+          "script": "Xavier-Verdict-of-Light-Holotech-Artificer.zip",
+          "head_url": "/Heads/Xavier-Holotech-Artificer.png"
+        },
+        {
           "name": "Beyond the Clouds Xavier",
           "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
           "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
@@ -26,62 +40,21 @@
           "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
         },
         {
-          "name": "Lightwave Artificer Painted 01",
-          "Portrait_url": "Xavier-Lightwave-Artificer.png",
-          "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Verdict-of-Light-Lightwave-Artificer-Painted-01.zip",
-          "head_url": "/Heroes/Head/Xavier.png"
+          "name": "Sunborn Monarch",
+          "Portrait_url": "Xavier-Sunborn-Monarch.png",
+          "Splash_url": "Xavier-Sunborn-Monarch.png",
+          "script": "Xavier-Verdict-of-Light-Sunborn-Monarch.zip",
+          "head_url": "/Heads/Xavier-Sunborn-Monarch.png"
+        },
+        {
+          "name": "Satoru Gojo",
+          "Portrait_url": "Xavier-Satoru-Gojo.png",
+          "Splash_url": "Xavier-Satoru-Gojo.png",
+          "script": "Xavier-Verdict-of-Light-Satoru-Gojo.zip",
+          "head_url": "/Heads/Xavier-Satoru-Gojo.png"
         }
       ],
       "head_url": "/Heads/Xavier-Verdict-of-Light.png"
-    },
-    {
-      "name": "Jujutsu Kaisen",
-      "Default_name": "Satoru Gojo",
-      "Splash_url": "Xavier-Satoru-Gojo.png",
-      "script": "Xavier-Satoru-Gojo-Backup.zip",
-      "Portrait_url": "Xavier-Satoru-Gojo.png",
-      "Tags": [
-        "Jujutsu Kaisen.png"
-      ],
-      "targets": [
-        {
-          "name": "Verdict of Light",
-          "Portrait_url": "Xavier-Verdict-of-Light.png",
-          "Splash_url": "Xavier-Verdict-of-Light.png",
-          "script": "Xavier-Satoru-Gojo-Verdict-of-Light.zip",
-          "head_url": "/Heads/Xavier-Verdict-of-Light.png"
-        },
-        {
-          "name": "Hardlight Artificer",
-          "Portrait_url": "Xavier-Hardlight-Artificer.png",
-          "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Satoru-Gojo-Hardlight-Artificer.zip",
-          "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
-        },
-        {
-          "name": "Beyond the Clouds Xavier",
-          "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
-          "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
-          "script": "Xavier-Satoru-Gojo-Beyond-the-Clouds-Xavier.zip",
-          "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
-        },
-        {
-          "name": "Lightwave Artificer Painted 01",
-          "Portrait_url": "Xavier-Lightwave-Artificer.png",
-          "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Satoru-Gojo-Lightwave-Artificer-Painted-01.zip",
-          "head_url": "/Heroes/Head/Xavier.png"
-        },
-        {
-          "name": "Holotech Artificer",
-          "Portrait_url": "Xavier-Holotech-Artificer.png",
-          "Splash_url": "Xavier - Holotech Artificer.jpg",
-          "script": "Xavier-Satoru-Gojo-Holotech-Artificer.zip",
-          "head_url": "/Heads/Xavier-Holotech-Artificer.png"
-        }
-      ],
-      "head_url": "/Heads/Xavier-Satoru-Gojo.png"
     },
     {
       "name": "Starlight",
@@ -106,6 +79,20 @@
           "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
           "script": "Xavier-Hardlight-Artificer-Beyond-the-Clouds-Xavier.zip",
           "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
+        },
+        {
+          "name": "Sunborn Monarch",
+          "Portrait_url": "Xavier-Sunborn-Monarch.png",
+          "Splash_url": "Xavier-Sunborn-Monarch.png",
+          "script": "Xavier-Hardlight-Artificer-Sunborn-Monarch.zip",
+          "head_url": "/Heads/Xavier-Sunborn-Monarch.png"
+        },
+        {
+          "name": "Satoru Gojo",
+          "Portrait_url": "Xavier-Satoru-Gojo.png",
+          "Splash_url": "Xavier-Satoru-Gojo.png",
+          "script": "Xavier-Hardlight-Artificer-Satoru-Gojo.zip",
+          "head_url": "/Heads/Xavier-Satoru-Gojo.png"
         }
       ],
       "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
@@ -135,48 +122,145 @@
           "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
         },
         {
-          "name": "Lightwave Artificer Painted 01",
+          "name": "Lightwave Artificer",
           "Portrait_url": "Xavier-Lightwave-Artificer.png",
-          "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Beyond-the-Clouds-Xavier-Lightwave-Artificer-Painted-01.zip",
-          "head_url": "/Heroes/Head/Xavier.png"
+          "Splash_url": "Xavier-Lightwave-Artificer.png",
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Lightwave-Artificer.zip",
+          "head_url": "/Heads/Xavier-Lightwave-Artificer.png"
         },
         {
           "name": "Holotech Artificer",
           "Portrait_url": "Xavier-Holotech-Artificer.png",
-          "Splash_url": "Xavier - Holotech Artificer.jpg",
+          "Splash_url": "Xavier-Holotech-Artificer.png",
           "script": "Xavier-Beyond-the-Clouds-Xavier-Holotech-Artificer.zip",
           "head_url": "/Heads/Xavier-Holotech-Artificer.png"
+        },
+        {
+          "name": "Sunborn Monarch",
+          "Portrait_url": "Xavier-Sunborn-Monarch.png",
+          "Splash_url": "Xavier-Sunborn-Monarch.png",
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Sunborn-Monarch.zip",
+          "head_url": "/Heads/Xavier-Sunborn-Monarch.png"
+        },
+        {
+          "name": "Satoru Gojo",
+          "Portrait_url": "Xavier-Satoru-Gojo.png",
+          "Splash_url": "Xavier-Satoru-Gojo.png",
+          "script": "Xavier-Beyond-the-Clouds-Xavier-Satoru-Gojo.zip",
+          "head_url": "/Heads/Xavier-Satoru-Gojo.png"
         }
       ],
       "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
     },
     {
-      "name": "Starlight",
-      "Default_name": "Lightwave Artificer Skin 05",
-      "Splash_url": "Xavier-Lightwave-Artificer.png",
-      "script": "Xavier-Lightwave-Artificer-Skin-05-Backup.zip",
-      "Portrait_url": "Xavier-Lightwave-Artificer.png",
+      "name": "Collector",
+      "Default_name": "Sunborn Monarch",
+      "Splash_url": "Xavier-Sunborn-Monarch.png",
+      "script": "Xavier-Sunborn-Monarch-Backup.zip",
+      "Portrait_url": "Xavier-Sunborn-Monarch.png",
+      "head_url": "/Heads/Xavier-Sunborn-Monarch.png",
       "Tags": [
-        "Starlight Star.png"
+        "Collector.png"
       ],
       "targets": [
         {
-          "name": "Lightwave Artificer Painted 01",
-          "Portrait_url": "Xavier-Lightwave-Artificer.png",
+          "name": "Verdict of Light",
+          "Portrait_url": "Xavier-Verdict-of-Light.png",
+          "Splash_url": "Xavier-Verdict-of-Light.png",
+          "script": "Xavier-Sunborn-Monarch-Verdict-of-Light.zip",
+          "head_url": "/Heads/Xavier-Verdict-of-Light.png"
+        },
+        {
+          "name": "Hardlight Artificer",
+          "Portrait_url": "Xavier-Hardlight-Artificer.png",
           "Splash_url": "Xavier-Hardlight-Artificer.png",
-          "script": "Xavier-Lightwave-Artificer-Skin-05-Lightwave-Artificer-Painted-01.zip",
-          "head_url": "/Heroes/Head/Xavier.png"
+          "script": "Xavier-Sunborn-Monarch-Hardlight-Artificer.zip",
+          "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
+        },
+        {
+          "name": "Lightwave Artificer",
+          "Portrait_url": "Xavier-Lightwave-Artificer.png",
+          "Splash_url": "Xavier-Lightwave-Artificer.png",
+          "script": "Xavier-Sunborn-Monarch-Lightwave-Artificer.zip",
+          "head_url": "/Heads/Xavier-Lightwave-Artificer.png"
         },
         {
           "name": "Holotech Artificer",
           "Portrait_url": "Xavier-Holotech-Artificer.png",
-          "Splash_url": "Xavier - Holotech Artificer.jpg",
-          "script": "Xavier-Lightwave-Artificer-Skin-05-Holotech-Artificer.zip",
+          "Splash_url": "Xavier-Holotech-Artificer.png",
+          "script": "Xavier-Sunborn-Monarch-Holotech-Artificer.zip",
           "head_url": "/Heads/Xavier-Holotech-Artificer.png"
+        },
+        {
+          "name": "Beyond the Clouds Xavier",
+          "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
+          "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
+          "script": "Xavier-Sunborn-Monarch-Beyond-the-Clouds-Xavier.zip",
+          "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
+        },
+        {
+          "name": "Satoru Gojo",
+          "Portrait_url": "Xavier-Satoru-Gojo.png",
+          "Splash_url": "Xavier-Satoru-Gojo.png",
+          "script": "Xavier-Sunborn-Monarch-Satoru-Gojo.zip",
+          "head_url": "/Heads/Xavier-Satoru-Gojo.png"
+        }
+      ]
+    },
+    {
+      "name": "Jujutsu Kaisen",
+      "Default_name": "Satoru Gojo",
+      "Splash_url": "Xavier-Satoru-Gojo.png",
+      "script": "Xavier-Satoru-Gojo-Backup.zip",
+      "Portrait_url": "Xavier-Satoru-Gojo.png",
+      "Tags": [
+        "Jujutsu Kaisen.png"
+      ],
+      "targets": [
+        {
+          "name": "Verdict of Light",
+          "Portrait_url": "Xavier-Verdict-of-Light.png",
+          "Splash_url": "Xavier-Verdict-of-Light.png",
+          "script": "Xavier-Satoru-Gojo-Verdict-of-Light.zip",
+          "head_url": "/Heads/Xavier-Verdict-of-Light.png"
+        },
+        {
+          "name": "Hardlight Artificer",
+          "Portrait_url": "Xavier-Hardlight-Artificer.png",
+          "Splash_url": "Xavier-Hardlight-Artificer.png",
+          "script": "Xavier-Satoru-Gojo-Hardlight-Artificer.zip",
+          "head_url": "/Heads/Xavier-Hardlight-Artificer.png"
+        },
+        {
+          "name": "Lightwave Artificer",
+          "Portrait_url": "Xavier-Lightwave-Artificer.png",
+          "Splash_url": "Xavier-Lightwave-Artificer.png",
+          "script": "Xavier-Satoru-Gojo-Lightwave-Artificer.zip",
+          "head_url": "/Heads/Xavier-Lightwave-Artificer.png"
+        },
+        {
+          "name": "Holotech Artificer",
+          "Portrait_url": "Xavier-Holotech-Artificer.png",
+          "Splash_url": "Xavier-Holotech-Artificer.png",
+          "script": "Xavier-Satoru-Gojo-Holotech-Artificer.zip",
+          "head_url": "/Heads/Xavier-Holotech-Artificer.png"
+        },
+        {
+          "name": "Beyond the Clouds Xavier",
+          "Portrait_url": "Xavier-Beyond-the-Clouds-Xavier.png",
+          "Splash_url": "Xavier-Beyond-the-Clouds-Xavier.png",
+          "script": "Xavier-Satoru-Gojo-Beyond-the-Clouds-Xavier.zip",
+          "head_url": "/Heads/Xavier-Beyond-the-Clouds-Xavier.png"
+        },
+        {
+          "name": "Sunborn Monarch",
+          "Portrait_url": "Xavier-Sunborn-Monarch.png",
+          "Splash_url": "Xavier-Sunborn-Monarch.png",
+          "script": "Xavier-Satoru-Gojo-Sunborn-Monarch.zip",
+          "head_url": "/Heads/Xavier-Sunborn-Monarch.png"
         }
       ],
-      "head_url": "/Heroes/Head/Xavier.png"
+      "head_url": "/Heads/Xavier-Satoru-Gojo.png"
     }
   ]
 }
