@@ -26,6 +26,13 @@
           "head_url": "/Heads/Yin-Yuji-Itadori.png"
         },
         {
+          "name": "Eren",
+          "Portrait_url": "Yin-Eren.png",
+          "Splash_url": "Yin-Eren.png",
+          "script": "Yin-Fists-of-Valor-Eren.zip",
+          "head_url": "/Heads/Yin-Eren.png"
+        },
+        {
           "name": "Immortal Guardian Painted 01",
           "Portrait_url": "Yin-Immortal-Guardian.png",
           "Splash_url": "Yin-Eternal-Guardian.png",
@@ -34,6 +41,47 @@
         }
       ],
       "head_url": "/Heads/Yin-Fists-of-Valor.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Eternal Guardian",
+      "Splash_url": "Yin-Eternal-Guardian.png",
+      "script": "Yin-Eternal-Guardian-Backup.zip",
+      "Portrait_url": "Yin-Eternal-Guardian.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Fists of Valor",
+          "Portrait_url": "Yin-Fists-of-Valor.png",
+          "Splash_url": "Yin-Fists-of-Valor.png",
+          "script": "Yin-Eternal-Guardian-Fists-of-Valor.zip",
+          "head_url": "/Heads/Yin-Fists-of-Valor.png"
+        },
+        {
+          "name": "M-World Yin",
+          "Portrait_url": "Yin-M-World-Yin.png",
+          "Splash_url": "Yin-M-World-Yin.png",
+          "script": "Yin-Eternal-Guardian-M-World-Yin.zip",
+          "head_url": "/Heads/Yin-M-World-Yin.png"
+        },
+        {
+          "name": "Yuji Itadori",
+          "Portrait_url": "Yin-Yuji-Itadori.png",
+          "Splash_url": "Yin-Yuji-Itadori.png",
+          "script": "Yin-Eternal-Guardian-Yuji-Itadori.zip",
+          "head_url": "/Heads/Yin-Yuji-Itadori.png"
+        },
+        {
+          "name": "Eren",
+          "Portrait_url": "Yin-Eren.png",
+          "Splash_url": "Yin-Eren.png",
+          "script": "Yin-Eternal-Guardian-Eren.zip",
+          "head_url": "/Heads/Yin-Eren.png"
+        }
+      ],
+      "head_url": "/Heads/Yin-Eternal-Guardian.png"
     },
     {
       "name": "M-World",
@@ -58,6 +106,13 @@
           "Splash_url": "Yin-Yuji-Itadori.png",
           "script": "Yin-M-World-Yin-Yuji-Itadori.zip",
           "head_url": "/Heads/Yin-Yuji-Itadori.png"
+        },
+        {
+          "name": "Eren",
+          "Portrait_url": "Yin-Eren.png",
+          "Splash_url": "Yin-Eren.png",
+          "script": "Yin-M-World-Yin-Eren.zip",
+          "head_url": "/Heads/Yin-Eren.png"
         },
         {
           "name": "Immortal Guardian Painted 01",
@@ -94,6 +149,13 @@
           "head_url": "/Heads/Yin-M-World-Yin.png"
         },
         {
+          "name": "Eren",
+          "Portrait_url": "Yin-Eren.png",
+          "Splash_url": "Yin-Eren.png",
+          "script": "Yin-Yuji-Itadori-Eren.zip",
+          "head_url": "/Heads/Yin-Eren.png"
+        },
+        {
           "name": "Immortal Guardian Painted 01",
           "Portrait_url": "Yin-Immortal-Guardian.png",
           "Splash_url": "Yin-Eternal-Guardian.png",
@@ -102,40 +164,6 @@
         }
       ],
       "head_url": "/Heads/Yin-Yuji-Itadori.png"
-    },
-    {
-      "name": "Starlight",
-      "Default_name": "Eternal Guardian",
-      "Splash_url": "Yin-Eternal-Guardian.png",
-      "script": "Yin-Eternal-Guardian-Backup.zip",
-      "Portrait_url": "Yin-Eternal-Guardian.png",
-      "Tags": [
-        "Starlight Star.png"
-      ],
-      "targets": [
-        {
-          "name": "Fists of Valor",
-          "Portrait_url": "Yin-Fists-of-Valor.png",
-          "Splash_url": "Yin-Fists-of-Valor.png",
-          "script": "Yin-Eternal-Guardian-Fists-of-Valor.zip",
-          "head_url": "/Heads/Yin-Fists-of-Valor.png"
-        },
-        {
-          "name": "M-World Yin",
-          "Portrait_url": "Yin-M-World-Yin.png",
-          "Splash_url": "Yin-M-World-Yin.png",
-          "script": "Yin-Eternal-Guardian-M-World-Yin.zip",
-          "head_url": "/Heads/Yin-M-World-Yin.png"
-        },
-        {
-          "name": "Yuji Itadori",
-          "Portrait_url": "Yin-Yuji-Itadori.png",
-          "Splash_url": "Yin-Yuji-Itadori.png",
-          "script": "Yin-Eternal-Guardian-Yuji-Itadori.zip",
-          "head_url": "/Heads/Yin-Yuji-Itadori.png"
-        }
-      ],
-      "head_url": "/Heads/Yin-Eternal-Guardian.png"
     },
     {
       "name": "Attack on Titan",
