@@ -1,8 +1,22 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.12.18.050748",
-    "updated_at": "2026-12-18T05:07:48+00:00",
+    "catalog_version": "2026.12.18.052102",
+    "updated_at": "2026-12-18T05:21:02+00:00",
     "data": [
+        {
+            "id": "lesley-angelic-agent",
+            "hero_id": 53,
+            "hero_name": "Lesley",
+            "skin_name": "Angelic Agent",
+            "tier": "Supreme",
+            "tag_id": "legend",
+            "tag_endpoint": "Heroes/Tags/Legend.png",
+            "head_url": "/Heads/Lesley-Angelic-Agent.png",
+            "splash_endpoint": "Heroes/Splash/Lesley-Angelic-Agent.png",
+            "script_endpoint": "visual-lesley/Lesley-Angelic-Agent.zip",
+            "sort_order": -2,
+            "enabled": true
+        },
         {
             "id": "kadita-katara",
             "hero_id": 75,
