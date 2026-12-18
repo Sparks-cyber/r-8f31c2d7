@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.18.124003",
+  "catalog_version": "2026.12.18.124106",
   "data": [
     {
       "enabled": true,
@@ -118,8 +118,8 @@
       "script_file": "Moskov-Twilight-Dragon.zip",
       "skin_name": "Twilight Dragon",
       "splash_file": "Moskov-Twilight-Dragon.png",
-      "tag_id": "luckybox",
-      "tier": "exquisite",
+      "tag_id": "special",
+      "tier": "Exquisite",
       "head_url": "/Heads/Moskov-Twilight-Dragon.png"
     },
     {
@@ -166,5 +166,5 @@
   },
   "release_tag": "visual-moskov",
   "schema_version": 1,
-  "updated_at": "2026-12-18T12:40:03Z"
+  "updated_at": "2026-12-18T12:41:06Z"
 }
