@@ -1,8 +1,22 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.12.18.050158",
-    "updated_at": "2026-12-18T05:01:58+00:00",
+    "catalog_version": "2026.12.18.050748",
+    "updated_at": "2026-12-18T05:07:48+00:00",
     "data": [
+        {
+            "id": "kadita-katara",
+            "hero_id": 75,
+            "hero_name": "Kadita",
+            "skin_name": "Katara",
+            "tier": "Deluxe",
+            "tag_id": "avatar",
+            "tag_endpoint": "Heroes/Tags/Avatar.png",
+            "head_url": "/Heads/Kadita-Katara.png",
+            "splash_endpoint": "Heroes/Splash/Kadita-Katara.png",
+            "script_endpoint": "visual-kadita/Kadita-Katara.zip",
+            "sort_order": -1,
+            "enabled": true
+        },
         {
             "id": "zilong-aang",
             "hero_id": 16,
