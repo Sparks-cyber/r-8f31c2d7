@@ -1,22 +1,8 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.12.18.052102",
-    "updated_at": "2026-12-18T05:21:02+00:00",
+    "catalog_version": "2026.12.18.052237",
+    "updated_at": "2026-12-18T05:22:37+00:00",
     "data": [
-        {
-            "id": "lesley-angelic-agent",
-            "hero_id": 53,
-            "hero_name": "Lesley",
-            "skin_name": "Angelic Agent",
-            "tier": "Supreme",
-            "tag_id": "legend",
-            "tag_endpoint": "Heroes/Tags/Legend.png",
-            "head_url": "/Heads/Lesley-Angelic-Agent.png",
-            "splash_endpoint": "Heroes/Splash/Lesley-Angelic-Agent.png",
-            "script_endpoint": "visual-lesley/Lesley-Angelic-Agent.zip",
-            "sort_order": -2,
-            "enabled": true
-        },
         {
             "id": "kadita-katara",
             "hero_id": 75,
@@ -28,7 +14,7 @@
             "head_url": "/Heads/Kadita-Katara.png",
             "splash_endpoint": "Heroes/Splash/Kadita-Katara.png",
             "script_endpoint": "visual-kadita/Kadita-Katara.zip",
-            "sort_order": -1,
+            "sort_order": 1,
             "enabled": true
         },
         {
@@ -42,7 +28,7 @@
             "head_url": "/Heads/Zilong-Aang.png",
             "splash_endpoint": "Heroes/Splash/Zilong-Aang.png",
             "script_endpoint": "visual-zilong/Zilong-Aang.zip",
-            "sort_order": 0,
+            "sort_order": 2,
             "enabled": true
         },
         {
@@ -55,7 +41,7 @@
             "tag_endpoint": "Heroes/Tags/Prime.png",
             "splash_endpoint": "Heroes/Splash/Freya-Blaze-of-Dawn.png",
             "script_endpoint": "visual-freya/Freya-Blaze-of-Dawn.zip",
-            "sort_order": 1,
+            "sort_order": 3,
             "enabled": true,
             "head_url": "/Heads/Freya-Blaze-of-Dawn.png"
         },
@@ -69,7 +55,7 @@
             "tag_endpoint": "Heroes/Tags/M8.png",
             "splash_endpoint": "Heroes/Splash/Freya-Ardent-Blaze.png",
             "script_endpoint": "visual-freya/Freya-Ardent-Blaze.zip",
-            "sort_order": 2,
+            "sort_order": 4,
             "enabled": true,
             "head_url": "/Heads/Freya-Ardent-Blaze.png"
         },
@@ -83,7 +69,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Freya-Ethereal-Blaze.png",
             "script_endpoint": "visual-freya/Freya-Ethereal-Blaze.zip",
-            "sort_order": 3,
+            "sort_order": 5,
             "enabled": true,
             "head_url": "/Heads/Freya-Ethereal-Blaze.png"
         },
@@ -97,7 +83,7 @@
             "tag_endpoint": "Heroes/Tags/Epic.png",
             "splash_endpoint": "Heroes/Splash/Zetian-Timeless-Jade.png",
             "script_endpoint": "visual-zetian/Zetian-Timeless-Jade.zip",
-            "sort_order": 4,
+            "sort_order": 6,
             "enabled": true,
             "head_url": "/Heads/Zetian-Timeless-Jade.png"
         },
@@ -111,7 +97,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Zetian-Elysian-Luminance.png",
             "script_endpoint": "visual-zetian/Zetian-Elysian-Luminance.zip",
-            "sort_order": 5,
+            "sort_order": 7,
             "enabled": true,
             "head_url": "/Heads/Zetian-Elysian-Luminance.png"
         },
@@ -125,7 +111,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Zetian-Sunset-Luminance.png",
             "script_endpoint": "visual-zetian/Zetian-Golden-Luminance.zip",
-            "sort_order": 6,
+            "sort_order": 8,
             "enabled": true,
             "head_url": "/Heads/Zetian-Golden-Luminance.png"
         },
@@ -139,7 +125,7 @@
             "tag_endpoint": "Heroes/Tags/Starlight%20Star.png",
             "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner.png",
             "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner.zip",
-            "sort_order": 7,
+            "sort_order": 9,
             "enabled": true,
             "head_url": "/Heads/Lukas-Wildfang-Reckoner.png"
         },
@@ -153,7 +139,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner-Colour02.png",
             "script_endpoint": "visual-lukas/Lukas-Wildfang-Reckoner-Colour02.zip",
-            "sort_order": 8,
+            "sort_order": 10,
             "enabled": true,
             "head_url": "/Heroes/Head/Lukas.png"
         },
@@ -167,7 +153,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Lukas-Wildfang-Reckoner.png",
             "script_endpoint": "visual-lukas/Lukas-Jadehorn-Reckoner.zip",
-            "sort_order": 9,
+            "sort_order": 11,
             "enabled": true,
             "head_url": "/Heroes/Head/Lukas.png"
         },
@@ -181,7 +167,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Franco-Carnival-of-Dread-Colour02.png",
             "script_endpoint": "visual-franco/Franco-Carnival-of-Dread-Colour02.zip",
-            "sort_order": 10,
+            "sort_order": 12,
             "enabled": true,
             "head_url": "/Heroes/Head/Franco.png"
         },
@@ -195,7 +181,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Franco-Carnival-of-Dread.png",
             "script_endpoint": "visual-franco/Franco-Carnival-of-Dread-Colour01.zip",
-            "sort_order": 11,
+            "sort_order": 13,
             "enabled": true,
             "head_url": "/Heroes/Head/Franco.png"
         },
@@ -209,7 +195,7 @@
             "tag_endpoint": "Heroes/Tags/Starlight%20Star.png",
             "splash_endpoint": "Heroes/Splash/Franco-Carnival-of-Dread.png",
             "script_endpoint": "visual-franco/Franco-Carnival-of-Dread.zip",
-            "sort_order": 12,
+            "sort_order": 14,
             "enabled": true,
             "head_url": "/Heads/Franco-Carnival-of-Dread.png"
         },
@@ -223,7 +209,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Suyou-Frostblade-Duelist.png",
             "script_endpoint": "visual-suyou/Suyou-Frostblade-Duelist-Colour02.zip",
-            "sort_order": 13,
+            "sort_order": 15,
             "enabled": true,
             "head_url": "/Heads/Suyou-Frostblade-Duelist.png"
         },
@@ -237,7 +223,7 @@
             "tag_endpoint": "Heroes/Tags/FMVP.png",
             "splash_endpoint": "Heroes/Splash/Grock-Colossus-of-Light.png",
             "script_endpoint": "visual-grock/Grock-Colossus-of-Light.zip",
-            "sort_order": 14,
+            "sort_order": 16,
             "enabled": true,
             "head_url": "/Heads/Grock-Colossus-of-Light.png"
         },
@@ -251,7 +237,7 @@
             "tag_endpoint": "Heroes/Tags/Champion.png",
             "splash_endpoint": "Heroes/Splash/Lapu-Lapu-Aurora-Gaming-PH.png",
             "script_endpoint": "visual-lapu-lapu/Lapu-Lapu-Aurora-Gaming-PH.zip",
-            "sort_order": 15,
+            "sort_order": 17,
             "enabled": true,
             "head_url": "/Heads/Lapu-Lapu-Aurora-Gaming-PH.png"
         },
@@ -265,7 +251,7 @@
             "tag_endpoint": "Heroes/Tags/SpongeBob SquarePants.png",
             "splash_endpoint": "Heroes/Splash/Bane-Mr-Krabs.png",
             "script_endpoint": "visual-bane/Bane-Mr-Krabs.zip",
-            "sort_order": 16,
+            "sort_order": 18,
             "enabled": true,
             "head_url": "/Heads/Bane-Mr-Krabs.png"
         },
@@ -279,7 +265,7 @@
             "tag_endpoint": "Heroes/Tags/Legend.png",
             "splash_endpoint": "Heroes/Splash/Kagura-Feast-of-Eternity.png",
             "script_endpoint": "visual-kagura/Kagura-Feast-of-Eternity.zip",
-            "sort_order": 17,
+            "sort_order": 19,
             "enabled": true,
             "head_url": "/Heads/Kagura-Feast-of-Eternity.png"
         },
@@ -293,7 +279,7 @@
             "tag_endpoint": "Heroes/Tags/Annual Starlight.png",
             "splash_endpoint": "Heroes/Splash/Aldous-Oni-Kabuto.png",
             "script_endpoint": "visual-aldous/Aldous-Oni-Kabuto.zip",
-            "sort_order": 18,
+            "sort_order": 20,
             "enabled": true,
             "head_url": "/Heads/Aldous-Oni-Kabuto.png"
         },
@@ -307,7 +293,7 @@
             "tag_endpoint": "Heroes/Tags/Create.png",
             "splash_endpoint": "Heroes/Splash/Zilong-Ascendant-of-Flame.png",
             "script_endpoint": "visual-zilong/Zilong-Ascendant-of-Flame.zip",
-            "sort_order": 19,
+            "sort_order": 21,
             "enabled": true,
             "head_url": "/Heads/Zilong-Ascendant-of-Flame.png"
         },
@@ -321,7 +307,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Hayabusa-Kitsune-s-Blade.png",
             "script_endpoint": "visual-hayabusa/Hayabusa-Kitsune-s-Blade.zip",
-            "sort_order": 20,
+            "sort_order": 22,
             "enabled": true,
             "head_url": "/Heads/Hayabusa-Kitsune-s-Blade.png"
         },
@@ -335,7 +321,7 @@
             "tag_endpoint": "Heroes/Tags/Painted.png",
             "splash_endpoint": "Heroes/Splash/Hayabusa-Kitsune-s-Phantom.png",
             "script_endpoint": "visual-hayabusa/Hayabusa-Kitsune-s-Phantom.zip",
-            "sort_order": 21,
+            "sort_order": 23,
             "enabled": true,
             "head_url": "/Heads/Hayabusa-Kitsune-s-Phantom.png"
         },
@@ -349,7 +335,7 @@
             "tag_endpoint": "Heroes/Tags/Starlight Star.png",
             "splash_endpoint": "Heroes/Splash/Hayabusa-Kitsune-s-Shadow.png",
             "script_endpoint": "visual-hayabusa/Hayabusa-Kitsune-s-Shadow.zip",
-            "sort_order": 22,
+            "sort_order": 24,
             "enabled": true,
             "head_url": "/Heads/Hayabusa-Kitsune-s-Shadow.png"
         },
@@ -363,7 +349,7 @@
             "tag_endpoint": "Heroes/Tags/The Aspirants.png",
             "splash_endpoint": "Heroes/Splash/Selena-Silverbolt-Raiko.png",
             "script_endpoint": "visual-selena/Selena-Silverbolt-Raiko.zip",
-            "sort_order": 23,
+            "sort_order": 25,
             "enabled": true,
             "head_url": "/Heads/Selena-Silverbolt-Raiko.png"
         },
@@ -377,7 +363,7 @@
             "tag_endpoint": "Heroes/Tags/The Aspirants.png",
             "splash_endpoint": "Heroes/Splash/Obsidia-Imperatrix-Arashi.png",
             "script_endpoint": "visual-obsidia/Obsidia-Imperatrix-Arashi.zip",
-            "sort_order": 24,
+            "sort_order": 26,
             "enabled": true,
             "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
         },
@@ -391,7 +377,7 @@
             "tag_endpoint": "Heroes/Tags/Annual Starlight.png",
             "splash_endpoint": "Heroes/Splash/Sun-Queller-of-Chaos.png",
             "script_endpoint": "visual-sun/Sun-Queller-of-Chaos.zip",
-            "sort_order": 25,
+            "sort_order": 27,
             "enabled": true,
             "head_url": "/Heads/Sun-Queller-of-Chaos.png"
         },
@@ -405,7 +391,7 @@
             "tag_endpoint": "Heroes/Tags/Collector.png",
             "splash_endpoint": "Heroes/Splash/Yi-Sun-shin-Lone-Destructor.png",
             "script_endpoint": "visual-yi-sun-shin/Yi-Sun-shin-Lone-Destructor.zip",
-            "sort_order": 26,
+            "sort_order": 28,
             "enabled": true,
             "head_url": "/Heads/Yi-Sun-shin-Lone-Destructor.png"
         },
@@ -419,7 +405,7 @@
             "tag_endpoint": "Heroes/Tags/Nexus Sea.png",
             "splash_endpoint": "Heroes/Splash/Nolan-The-Navigator.png",
             "script_endpoint": "visual-nolan/Nolan-The-Navigator.zip",
-            "sort_order": 27,
+            "sort_order": 29,
             "enabled": true,
             "head_url": "/Heads/Nolan-The-Navigator.png"
         },
@@ -433,7 +419,7 @@
             "tag_endpoint": "Heroes/Tags/Nexus Sea.png",
             "splash_endpoint": "Heroes/Splash/Thamuz-Nexus-Sea.png",
             "script_endpoint": "visual-thamuz/Thamuz-The-Annihilator.zip",
-            "sort_order": 28,
+            "sort_order": 30,
             "enabled": true,
             "head_url": "/Heroes/Head/Thamuz.png"
         },
@@ -447,7 +433,7 @@
             "tag_endpoint": "Heroes/Tags/Legend.png",
             "splash_endpoint": "Heroes/Splash/Alucard-Obsidian-Blade.png",
             "script_endpoint": "visual-alucard/Alucard-Obsidian-Blade.zip",
-            "sort_order": 29,
+            "sort_order": 31,
             "enabled": true,
             "head_url": "/Heads/Alucard-Obsidian-Blade.png"
         },
@@ -461,7 +447,7 @@
             "tag_endpoint": "Heroes/Tags/Naruto Shippuden.png",
             "splash_endpoint": "Heroes/Splash/Lukas-Naruto-Uzumaki.png",
             "script_endpoint": "visual-lukas/Lukas-Naruto-Uzumaki.zip",
-            "sort_order": 30,
+            "sort_order": 32,
             "enabled": true,
             "head_url": "/Heads/Lukas-Naruto-Uzumaki.png"
         },
@@ -475,7 +461,7 @@
             "tag_endpoint": "Heroes/Tags/Collector.png",
             "splash_endpoint": "Heroes/Splash/Sun-Celestial-Rebel.png",
             "script_endpoint": "visual-sun/Sun-Celestial-Rebel.zip",
-            "sort_order": 31,
+            "sort_order": 33,
             "enabled": true,
             "head_url": "/Heads/Sun-Celestial-Rebel.png"
         },
@@ -489,7 +475,7 @@
             "tag_endpoint": "Heroes/Tags/Legend.png",
             "splash_endpoint": "Heroes/Splash/Fanny-Galactic-Starhawk.png",
             "script_endpoint": "visual-fanny/Fanny-Galactic-Starhawk.zip",
-            "sort_order": 32,
+            "sort_order": 34,
             "enabled": true,
             "head_url": "/Heads/Fanny-Galactic-Starhawk.png"
         },
@@ -503,7 +489,7 @@
             "tag_endpoint": "Heroes/Tags/Legend.png",
             "splash_endpoint": "Heroes/Splash/Layla-The-Beacon.png",
             "script_endpoint": "visual-layla/Layla-The-Beacon.zip",
-            "sort_order": 33,
+            "sort_order": 35,
             "enabled": true,
             "head_url": "/Heads/Layla-The-Beacon.png"
         },
@@ -517,7 +503,7 @@
             "tag_endpoint": "Heroes/Tags/NeoBeasts.png",
             "splash_endpoint": "Heroes/Splash/Brody-Neobeast-Brody.png",
             "script_endpoint": "visual-brody/Brody-Neobeast-Brody.zip",
-            "sort_order": 34,
+            "sort_order": 36,
             "enabled": true,
             "head_url": "/Heads/Brody-Neobeast-Brody.png"
         },
@@ -531,7 +517,7 @@
             "tag_endpoint": "Heroes/Tags/Soul Vessels.png",
             "splash_endpoint": "Heroes/Splash/Clint-Vessel-of-Ruin.png",
             "script_endpoint": "visual-clint/Clint-Vessel-of-Ruin.zip",
-            "sort_order": 35,
+            "sort_order": 37,
             "enabled": true,
             "head_url": "/Heads/Clint-Vessel-of-Ruin.png"
         },
@@ -545,7 +531,7 @@
             "tag_endpoint": "Heroes/Tags/Collector.png",
             "splash_endpoint": "Heroes/Splash/bruno-the-purifier.jpg",
             "script_endpoint": "visual-bruno/Bruno-The-Purifier.zip",
-            "sort_order": 36,
+            "sort_order": 38,
             "enabled": true,
             "head_url": "/Heads/Bruno-The-Purifier.png"
         },
@@ -559,7 +545,7 @@
             "tag_endpoint": "Heroes/Tags/Special.png",
             "splash_endpoint": "Heroes/Splash/Kimmy-Starbound-Sentry.png",
             "script_endpoint": "visual-kimmy/Kimmy-Starbound-Sentry.zip",
-            "sort_order": 37,
+            "sort_order": 39,
             "enabled": true,
             "head_url": "/Heads/Kimmy-Starbound-Sentry.png"
         },
@@ -573,7 +559,7 @@
             "tag_endpoint": "Heroes/Tags/Special.png",
             "splash_endpoint": "Heroes/Splash/Aulus-War-Lion.png",
             "script_endpoint": "visual-aulus/Aulus-War-Lion.zip",
-            "sort_order": 38,
+            "sort_order": 40,
             "enabled": true,
             "head_url": "/Heads/Aulus-War-Lion.png"
         },
@@ -587,7 +573,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Paquito - CJ.png",
             "script_endpoint": "custom-paquito/Paquito-CJ.zip",
-            "sort_order": 39,
+            "sort_order": 41,
             "enabled": true,
             "head_url": "/Heroes/Head/Paquito.png"
         },
@@ -601,7 +587,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Balmond - Big Smoke.png",
             "script_endpoint": "custom-balmond/Balmond-Big-Smoke.zip",
-            "sort_order": 40,
+            "sort_order": 42,
             "enabled": true,
             "head_url": "/Heroes/Head/Balmond.png"
         },
@@ -615,7 +601,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Alpha - Homelander.png",
             "script_endpoint": "custom-alpha/Alpha-Homelander.zip",
-            "sort_order": 41,
+            "sort_order": 43,
             "enabled": true,
             "head_url": "/Heroes/Head/Alpha.png"
         },
@@ -629,7 +615,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Alucard - Finn.png",
             "script_endpoint": "custom-alucard/Alucard-Finn.zip",
-            "sort_order": 42,
+            "sort_order": 44,
             "enabled": true,
             "head_url": "/Heroes/Head/Alucard.png"
         },
@@ -643,7 +629,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Argus - Steve.png",
             "script_endpoint": "custom-argus/Argus-Steve.zip",
-            "sort_order": 43,
+            "sort_order": 45,
             "enabled": true,
             "head_url": "/Heroes/Head/Argus.png"
         },
@@ -657,7 +643,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Barats - Colossal Titan.png",
             "script_endpoint": "custom-barats/Barats-Colossal-Titan.zip",
-            "sort_order": 44,
+            "sort_order": 46,
             "enabled": true,
             "head_url": "/Heroes/Head/Barats.png"
         },
@@ -671,7 +657,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Chou - Mc Donald's.png",
             "script_endpoint": "custom-chou/Chou-Mc-Donald-s.zip",
-            "sort_order": 45,
+            "sort_order": 47,
             "enabled": true,
             "head_url": "/Heroes/Head/Chou.png"
         },
@@ -685,7 +671,7 @@
             "tag_endpoint": "",
             "splash_endpoint": "Custom/Splash/Paquito - Jollibee.png",
             "script_endpoint": "custom-paquito/Paquito-Jollibee.zip",
-            "sort_order": 46,
+            "sort_order": 48,
             "enabled": true,
             "head_url": "/Heroes/Head/Paquito.png"
         },
@@ -699,7 +685,7 @@
             "tag_endpoint": "Heroes/Tags/Collector Titans.png",
             "splash_endpoint": "Heroes/Splash/Argus-Raiden-Maru.png",
             "script_endpoint": "visual-argus/Argus-Raiden-Maru.zip",
-            "sort_order": 47,
+            "sort_order": 49,
             "enabled": true,
             "head_url": "/Heads/Argus-Raiden-Maru.png"
         },
@@ -713,7 +699,7 @@
             "tag_endpoint": "Heroes/Tags/Collector Titans.png",
             "splash_endpoint": "Heroes/Splash/Helcurt-Kaiju-of-the-Deep.png",
             "script_endpoint": "visual-helcurt/Helcurt-Kaiju-of-the-Deep.zip",
-            "sort_order": 48,
+            "sort_order": 50,
             "enabled": true,
             "head_url": "/Heads/Helcurt-Kaiju-of-the-Deep.png"
         },
@@ -727,7 +713,7 @@
             "tag_endpoint": "Heroes/Tags/Collector Titans.png",
             "splash_endpoint": "Heroes/Splash/Balmond-Vulcan-Lionheart.png",
             "script_endpoint": "visual-balmond/Balmond-Vulcan-Lionheart.zip",
-            "sort_order": 49,
+            "sort_order": 51,
             "enabled": true,
             "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
         },
@@ -741,7 +727,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Chou-Ken-Outfit-1.png",
             "script_endpoint": "Skins/Painted/Chou/Ken Outfit 1.zip",
-            "sort_order": 50,
+            "sort_order": 52,
             "enabled": true,
             "head_url": "/Heads/Chou-Ken-Outfit-1.png"
         },
@@ -755,7 +741,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Chou-Ken-Outfit-2.png",
             "script_endpoint": "visual-chou/Chou-Ken-2.zip",
-            "sort_order": 51,
+            "sort_order": 53,
             "enabled": true,
             "head_url": "/Heads/Chou-Ken-Outfit-2.png"
         },
@@ -769,7 +755,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Paquito-Ryu.png",
             "script_endpoint": "Skins/Painted/Paquito/Ryu Outfit 1.zip",
-            "sort_order": 52,
+            "sort_order": 54,
             "enabled": true,
             "head_url": "/Heads/Paquito-Ryu-Outfit-1.png"
         },
@@ -783,7 +769,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Paquito-Ryu.png",
             "script_endpoint": "visual-paquito/Paquito-Ryu-2.zip",
-            "sort_order": 53,
+            "sort_order": 55,
             "enabled": true,
             "head_url": "/Heroes/Head/Paquito.png"
         },
@@ -797,7 +783,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Dyrroth-Guile.png",
             "script_endpoint": "Skins/Painted/Dyrroth/Guile Outfit 1.zip",
-            "sort_order": 54,
+            "sort_order": 56,
             "enabled": true,
             "head_url": "/Heads/Dyrroth-Guile-Outfit-1.png"
         },
@@ -811,7 +797,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Dyrroth-Guile.png",
             "script_endpoint": "visual-dyrroth/Dyrroth-Guile-2.zip",
-            "sort_order": 55,
+            "sort_order": 57,
             "enabled": true,
             "head_url": "/Heroes/Head/Dyrroth.png"
         },
@@ -825,7 +811,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Guinevere-Chun-Li.png",
             "script_endpoint": "Skins/Painted/Guinevere/Chun-Li Outfit 1.zip",
-            "sort_order": 56,
+            "sort_order": 58,
             "enabled": true,
             "head_url": "/Heads/Guinevere-Chun-Li-Outfit-1.png"
         },
@@ -839,7 +825,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Guinevere-Chun-Li-Outfit-2.png",
             "script_endpoint": "visual-guinevere/Guinevere-Chun-Li-2.zip",
-            "sort_order": 57,
+            "sort_order": 59,
             "enabled": true,
             "head_url": "/Heads/Guinevere-Chun-Li-Outfit-2.png"
         },
@@ -853,7 +839,7 @@
             "tag_endpoint": "Heroes/Tags/Epic.png",
             "splash_endpoint": "Heroes/Splash/Martis-Wild-Renegade.png",
             "script_endpoint": "visual-martis/Martis-Wild-Renegade.zip",
-            "sort_order": 58,
+            "sort_order": 60,
             "enabled": true,
             "head_url": "/Heads/Martis-Wild-Renegade.png"
         },
@@ -867,7 +853,7 @@
             "tag_endpoint": "Heroes/Tags/Tides.png",
             "splash_endpoint": "Heroes/Splash/Ling-Phantom-Current.png",
             "script_endpoint": "visual-ling/Ling-Phantom-Current.zip",
-            "sort_order": 59,
+            "sort_order": 61,
             "enabled": true,
             "head_url": "/Heads/Ling-Phantom-Current.png"
         },
@@ -881,7 +867,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Paquito-Ryu.png",
             "script_endpoint": "visual-paquito/Paquito-Ryu-2.zip",
-            "sort_order": 60,
+            "sort_order": 62,
             "enabled": true,
             "head_url": "/Heads/Paquito-Ryu.png"
         },
@@ -895,7 +881,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Dyrroth-Guile.png",
             "script_endpoint": "visual-dyrroth/Dyrroth-Guile-2.zip",
-            "sort_order": 61,
+            "sort_order": 63,
             "enabled": true,
             "head_url": "/Heads/Dyrroth-Guile.png"
         },
@@ -909,7 +895,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Guinevere-Chun-Li-Outfit-2.png",
             "script_endpoint": "visual-guinevere/Guinevere-Chun-Li-2.zip",
-            "sort_order": 62,
+            "sort_order": 64,
             "enabled": true,
             "head_url": "/Heroes/Head/Guinevere.png"
         },
@@ -923,7 +909,7 @@
             "tag_endpoint": "Heroes/Tags/Street Fighter.png",
             "splash_endpoint": "Heroes/Splash/Chou-Ken-Outfit-2.png",
             "script_endpoint": "visual-chou/Chou-Ken-2.zip",
-            "sort_order": 63,
+            "sort_order": 65,
             "enabled": true,
             "head_url": "/Heroes/Head/Chou.png"
         },
@@ -937,7 +923,7 @@
             "tag_endpoint": "Heroes/Tags/Collector.png",
             "splash_endpoint": "Heroes/Splash/Alice-Dreaming-Mornach.png",
             "script_endpoint": "visual-alice/Alice-Dreaming-Monarch.zip",
-            "sort_order": 64,
+            "sort_order": 66,
             "enabled": true,
             "head_url": "/Heroes/Head/Alice.png"
         },
@@ -951,7 +937,7 @@
             "tag_endpoint": "Heroes/Tags/Special.png",
             "splash_endpoint": "Heroes/Splash/Hanabi-Twin-Crescent.png",
             "script_endpoint": "visual-hanabi/Hanabi-Twin-Crescent.zip",
-            "sort_order": 65,
+            "sort_order": 67,
             "enabled": true,
             "head_url": "/Heads/Hanabi-Twin-Crescent.png"
         }
