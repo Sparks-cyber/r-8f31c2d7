@@ -19,6 +19,13 @@
           "head_url": "/Heads/Ling-Street-Punk.png"
         },
         {
+          "name": "Cosmo Guard",
+          "Portrait_url": "Ling-Cosmo-Guard.png",
+          "Splash_url": "Ling-Cosmo-Guard.png",
+          "script": "Ling-Fiery-Dance-Cosmo-Guard.zip",
+          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+        },
+        {
           "name": "Night Shade",
           "Portrait_url": "Ling-Night-Shade.png",
           "Splash_url": "Ling-Night-Shade.png",
@@ -26,11 +33,18 @@
           "head_url": "/Heads/Ling-Night-Shade.png"
         },
         {
-          "name": "Cosmo Guard",
-          "Portrait_url": "Ling-Cosmo-Guard.png",
-          "Splash_url": "Ling-Cosmo-Guard.png",
-          "script": "Ling-Fiery-Dance-Cosmo-Guard.zip",
-          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Fiery-Dance-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Fiery-Dance-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
         },
         {
           "name": "Serene Plume",
@@ -40,11 +54,18 @@
           "head_url": "/Heads/Ling-Serene-Plume.png"
         },
         {
-          "name": "M-World Ling",
-          "Portrait_url": "Ling-M-World-Ling.png",
-          "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Fiery-Dance-M-World-Ling.zip",
-          "head_url": "/Heads/Ling-M-World-Ling.png"
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Fiery-Dance-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Fiery-Dance-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
         }
       ],
       "head_url": "/Heads/Ling-Fiery-Dance.png"
@@ -67,6 +88,13 @@
           "head_url": "/Heads/Ling-Fiery-Dance.png"
         },
         {
+          "name": "Cosmo Guard",
+          "Portrait_url": "Ling-Cosmo-Guard.png",
+          "Splash_url": "Ling-Cosmo-Guard.png",
+          "script": "Ling-Street-Punk-Cosmo-Guard.zip",
+          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+        },
+        {
           "name": "Night Shade",
           "Portrait_url": "Ling-Night-Shade.png",
           "Splash_url": "Ling-Night-Shade.png",
@@ -74,11 +102,18 @@
           "head_url": "/Heads/Ling-Night-Shade.png"
         },
         {
-          "name": "Cosmo Guard",
-          "Portrait_url": "Ling-Cosmo-Guard.png",
-          "Splash_url": "Ling-Cosmo-Guard.png",
-          "script": "Ling-Street-Punk-Cosmo-Guard.zip",
-          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Street-Punk-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Street-Punk-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
         },
         {
           "name": "Serene Plume",
@@ -88,55 +123,21 @@
           "head_url": "/Heads/Ling-Serene-Plume.png"
         },
         {
-          "name": "M-World Ling",
-          "Portrait_url": "Ling-M-World-Ling.png",
-          "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Street-Punk-M-World-Ling.zip",
-          "head_url": "/Heads/Ling-M-World-Ling.png"
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Street-Punk-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Street-Punk-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
         }
       ],
       "head_url": "/Heads/Ling-Street-Punk.png"
-    },
-    {
-      "name": "Dragon Tamer",
-      "Default_name": "Night Shade",
-      "Splash_url": "Ling-Night-Shade.png",
-      "script": "Ling-Night-Shade-Backup.zip",
-      "Portrait_url": "Ling-Night-Shade.png",
-      "Tags": [
-        "Dragon Tamer.png"
-      ],
-      "targets": [
-        {
-          "name": "Fiery Dance",
-          "Portrait_url": "Ling-Fiery-Dance.png",
-          "Splash_url": "Ling-Fiery-Dance.png",
-          "script": "Ling-Night-Shade-Fiery-Dance.zip",
-          "head_url": "/Heads/Ling-Fiery-Dance.png"
-        },
-        {
-          "name": "Street Punk",
-          "Portrait_url": "Ling-Street-Punk.png",
-          "Splash_url": "Ling-Street-Punk.png",
-          "script": "Ling-Night-Shade-Street-Punk.zip",
-          "head_url": "/Heads/Ling-Street-Punk.png"
-        },
-        {
-          "name": "Serene Plume",
-          "Portrait_url": "Ling-Serene-Plume.png",
-          "Splash_url": "Ling-Serene-Plume.png",
-          "script": "Ling-Night-Shade-Serene-Plume.zip",
-          "head_url": "/Heads/Ling-Serene-Plume.png"
-        },
-        {
-          "name": "M-World Ling",
-          "Portrait_url": "Ling-M-World-Ling.png",
-          "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Night-Shade-M-World-Ling.zip",
-          "head_url": "/Heads/Ling-M-World-Ling.png"
-        }
-      ],
-      "head_url": "/Heads/Ling-Night-Shade.png"
     },
     {
       "name": "Special",
@@ -170,6 +171,20 @@
           "head_url": "/Heads/Ling-Night-Shade.png"
         },
         {
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Cosmo-Guard-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Cosmo-Guard-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
+        },
+        {
           "name": "Serene Plume",
           "Portrait_url": "Ling-Serene-Plume.png",
           "Splash_url": "Ling-Serene-Plume.png",
@@ -177,62 +192,90 @@
           "head_url": "/Heads/Ling-Serene-Plume.png"
         },
         {
-          "name": "M-World Ling",
-          "Portrait_url": "Ling-M-World-Ling.png",
-          "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Cosmo-Guard-M-World-Ling.zip",
-          "head_url": "/Heads/Ling-M-World-Ling.png"
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Cosmo-Guard-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Cosmo-Guard-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
         }
       ],
       "head_url": "/Heads/Ling-Cosmo-Guard.png"
     },
     {
-      "name": "Collector",
-      "Default_name": "Serene Plume",
-      "Splash_url": "Ling-Serene-Plume.png",
-      "script": "Ling-Serene-Plume-Backup.zip",
-      "Portrait_url": "Ling-Serene-Plume.png",
+      "name": "Dragon Tamer",
+      "Default_name": "Night Shade",
+      "Splash_url": "Ling-Night-Shade.png",
+      "script": "Ling-Night-Shade-Backup.zip",
+      "Portrait_url": "Ling-Night-Shade.png",
       "Tags": [
-        "Collector.png"
+        "Dragon Tamer.png"
       ],
       "targets": [
         {
           "name": "Fiery Dance",
           "Portrait_url": "Ling-Fiery-Dance.png",
           "Splash_url": "Ling-Fiery-Dance.png",
-          "script": "Ling-Serene-Plume-Fiery-Dance.zip",
+          "script": "Ling-Night-Shade-Fiery-Dance.zip",
           "head_url": "/Heads/Ling-Fiery-Dance.png"
         },
         {
           "name": "Street Punk",
           "Portrait_url": "Ling-Street-Punk.png",
           "Splash_url": "Ling-Street-Punk.png",
-          "script": "Ling-Serene-Plume-Street-Punk.zip",
+          "script": "Ling-Night-Shade-Street-Punk.zip",
           "head_url": "/Heads/Ling-Street-Punk.png"
-        },
-        {
-          "name": "Night Shade",
-          "Portrait_url": "Ling-Night-Shade.png",
-          "Splash_url": "Ling-Night-Shade.png",
-          "script": "Ling-Serene-Plume-Night-Shade.zip",
-          "head_url": "/Heads/Ling-Night-Shade.png"
         },
         {
           "name": "Cosmo Guard",
           "Portrait_url": "Ling-Cosmo-Guard.png",
           "Splash_url": "Ling-Cosmo-Guard.png",
-          "script": "Ling-Serene-Plume-Cosmo-Guard.zip",
+          "script": "Ling-Night-Shade-Cosmo-Guard.zip",
           "head_url": "/Heads/Ling-Cosmo-Guard.png"
         },
         {
           "name": "M-World Ling",
           "Portrait_url": "Ling-M-World-Ling.png",
           "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Serene-Plume-M-World-Ling.zip",
+          "script": "Ling-Night-Shade-M-World-Ling.zip",
           "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Night-Shade-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
+        },
+        {
+          "name": "Serene Plume",
+          "Portrait_url": "Ling-Serene-Plume.png",
+          "Splash_url": "Ling-Serene-Plume.png",
+          "script": "Ling-Night-Shade-Serene-Plume.zip",
+          "head_url": "/Heads/Ling-Serene-Plume.png"
+        },
+        {
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Night-Shade-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Night-Shade-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
         }
       ],
-      "head_url": "/Heads/Ling-Serene-Plume.png"
+      "head_url": "/Heads/Ling-Night-Shade.png"
     },
     {
       "name": "M-World",
@@ -259,13 +302,6 @@
           "head_url": "/Heads/Ling-Street-Punk.png"
         },
         {
-          "name": "Night Shade",
-          "Portrait_url": "Ling-Night-Shade.png",
-          "Splash_url": "Ling-Night-Shade.png",
-          "script": "Ling-M-World-Ling-Night-Shade.zip",
-          "head_url": "/Heads/Ling-Night-Shade.png"
-        },
-        {
           "name": "Cosmo Guard",
           "Portrait_url": "Ling-Cosmo-Guard.png",
           "Splash_url": "Ling-Cosmo-Guard.png",
@@ -273,14 +309,180 @@
           "head_url": "/Heads/Ling-Cosmo-Guard.png"
         },
         {
+          "name": "Night Shade",
+          "Portrait_url": "Ling-Night-Shade.png",
+          "Splash_url": "Ling-Night-Shade.png",
+          "script": "Ling-M-World-Ling-Night-Shade.zip",
+          "head_url": "/Heads/Ling-Night-Shade.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-M-World-Ling-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
+        },
+        {
           "name": "Serene Plume",
           "Portrait_url": "Ling-Serene-Plume.png",
           "Splash_url": "Ling-Serene-Plume.png",
           "script": "Ling-M-World-Ling-Serene-Plume.zip",
           "head_url": "/Heads/Ling-Serene-Plume.png"
+        },
+        {
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-M-World-Ling-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-M-World-Ling-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
         }
       ],
       "head_url": "/Heads/Ling-M-World-Ling.png"
+    },
+    {
+      "name": "Lightborn",
+      "Default_name": "Phantom Current",
+      "Splash_url": "Ling-Phantom-Current.png",
+      "script": "Ling-Phantom-Current-Backup.zip",
+      "Portrait_url": "Ling-Phantom-Current.png",
+      "head_url": "/Heads/Ling-Phantom-Current.png",
+      "Tags": [
+        "Lightborn.png"
+      ],
+      "targets": [
+        {
+          "name": "Fiery Dance",
+          "Portrait_url": "Ling-Fiery-Dance.png",
+          "Splash_url": "Ling-Fiery-Dance.png",
+          "script": "Ling-Phantom-Current-Fiery-Dance.zip",
+          "head_url": "/Heads/Ling-Fiery-Dance.png"
+        },
+        {
+          "name": "Street Punk",
+          "Portrait_url": "Ling-Street-Punk.png",
+          "Splash_url": "Ling-Street-Punk.png",
+          "script": "Ling-Phantom-Current-Street-Punk.zip",
+          "head_url": "/Heads/Ling-Street-Punk.png"
+        },
+        {
+          "name": "Cosmo Guard",
+          "Portrait_url": "Ling-Cosmo-Guard.png",
+          "Splash_url": "Ling-Cosmo-Guard.png",
+          "script": "Ling-Phantom-Current-Cosmo-Guard.zip",
+          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+        },
+        {
+          "name": "Night Shade",
+          "Portrait_url": "Ling-Night-Shade.png",
+          "Splash_url": "Ling-Night-Shade.png",
+          "script": "Ling-Phantom-Current-Night-Shade.zip",
+          "head_url": "/Heads/Ling-Night-Shade.png"
+        },
+        {
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Phantom-Current-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Serene Plume",
+          "Portrait_url": "Ling-Serene-Plume.png",
+          "Splash_url": "Ling-Serene-Plume.png",
+          "script": "Ling-Phantom-Current-Serene-Plume.zip",
+          "head_url": "/Heads/Ling-Serene-Plume.png"
+        },
+        {
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Phantom-Current-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Phantom-Current-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
+        }
+      ]
+    },
+    {
+      "name": "Collector",
+      "Default_name": "Serene Plume",
+      "Splash_url": "Ling-Serene-Plume.png",
+      "script": "Ling-Serene-Plume-Backup.zip",
+      "Portrait_url": "Ling-Serene-Plume.png",
+      "Tags": [
+        "Collector.png"
+      ],
+      "targets": [
+        {
+          "name": "Fiery Dance",
+          "Portrait_url": "Ling-Fiery-Dance.png",
+          "Splash_url": "Ling-Fiery-Dance.png",
+          "script": "Ling-Serene-Plume-Fiery-Dance.zip",
+          "head_url": "/Heads/Ling-Fiery-Dance.png"
+        },
+        {
+          "name": "Street Punk",
+          "Portrait_url": "Ling-Street-Punk.png",
+          "Splash_url": "Ling-Street-Punk.png",
+          "script": "Ling-Serene-Plume-Street-Punk.zip",
+          "head_url": "/Heads/Ling-Street-Punk.png"
+        },
+        {
+          "name": "Cosmo Guard",
+          "Portrait_url": "Ling-Cosmo-Guard.png",
+          "Splash_url": "Ling-Cosmo-Guard.png",
+          "script": "Ling-Serene-Plume-Cosmo-Guard.zip",
+          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+        },
+        {
+          "name": "Night Shade",
+          "Portrait_url": "Ling-Night-Shade.png",
+          "Splash_url": "Ling-Night-Shade.png",
+          "script": "Ling-Serene-Plume-Night-Shade.zip",
+          "head_url": "/Heads/Ling-Night-Shade.png"
+        },
+        {
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Serene-Plume-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Serene-Plume-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
+        },
+        {
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Serene-Plume-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
+        },
+        {
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Serene-Plume-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
+        }
+      ],
+      "head_url": "/Heads/Ling-Serene-Plume.png"
     },
     {
       "name": "Kung Fu Panda",
@@ -307,6 +509,13 @@
           "head_url": "/Heads/Ling-Street-Punk.png"
         },
         {
+          "name": "Cosmo Guard",
+          "Portrait_url": "Ling-Cosmo-Guard.png",
+          "Splash_url": "Ling-Cosmo-Guard.png",
+          "script": "Ling-Lord-Shen-Cosmo-Guard.zip",
+          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+        },
+        {
           "name": "Night Shade",
           "Portrait_url": "Ling-Night-Shade.png",
           "Splash_url": "Ling-Night-Shade.png",
@@ -314,11 +523,18 @@
           "head_url": "/Heads/Ling-Night-Shade.png"
         },
         {
-          "name": "Cosmo Guard",
-          "Portrait_url": "Ling-Cosmo-Guard.png",
-          "Splash_url": "Ling-Cosmo-Guard.png",
-          "script": "Ling-Lord-Shen-Cosmo-Guard.zip",
-          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Lord-Shen-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Lord-Shen-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
         },
         {
           "name": "Serene Plume",
@@ -328,11 +544,11 @@
           "head_url": "/Heads/Ling-Serene-Plume.png"
         },
         {
-          "name": "M-World Ling",
-          "Portrait_url": "Ling-M-World-Ling.png",
-          "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Lord-Shen-M-World-Ling.zip",
-          "head_url": "/Heads/Ling-M-World-Ling.png"
+          "name": "Neobeast Ling",
+          "Portrait_url": "Ling-Neobeast-Ling.png",
+          "Splash_url": "Ling-Neobeast-Ling.png",
+          "script": "Ling-Lord-Shen-Neobeast-Ling.zip",
+          "head_url": "/Heads/Ling-Neobeast-Ling.png"
         }
       ],
       "head_url": "/Heads/Ling-Lord-Shen.png"
@@ -362,6 +578,13 @@
           "head_url": "/Heads/Ling-Street-Punk.png"
         },
         {
+          "name": "Cosmo Guard",
+          "Portrait_url": "Ling-Cosmo-Guard.png",
+          "Splash_url": "Ling-Cosmo-Guard.png",
+          "script": "Ling-Neobeast-Ling-Cosmo-Guard.zip",
+          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+        },
+        {
           "name": "Night Shade",
           "Portrait_url": "Ling-Night-Shade.png",
           "Splash_url": "Ling-Night-Shade.png",
@@ -369,11 +592,18 @@
           "head_url": "/Heads/Ling-Night-Shade.png"
         },
         {
-          "name": "Cosmo Guard",
-          "Portrait_url": "Ling-Cosmo-Guard.png",
-          "Splash_url": "Ling-Cosmo-Guard.png",
-          "script": "Ling-Neobeast-Ling-Cosmo-Guard.zip",
-          "head_url": "/Heads/Ling-Cosmo-Guard.png"
+          "name": "M-World Ling",
+          "Portrait_url": "Ling-M-World-Ling.png",
+          "Splash_url": "Ling-M-World-Ling.png",
+          "script": "Ling-Neobeast-Ling-M-World-Ling.zip",
+          "head_url": "/Heads/Ling-M-World-Ling.png"
+        },
+        {
+          "name": "Phantom Current",
+          "Portrait_url": "Ling-Phantom-Current.png",
+          "Splash_url": "Ling-Phantom-Current.png",
+          "script": "Ling-Neobeast-Ling-Phantom-Current.zip",
+          "head_url": "/Heads/Ling-Phantom-Current.png"
         },
         {
           "name": "Serene Plume",
@@ -383,11 +613,11 @@
           "head_url": "/Heads/Ling-Serene-Plume.png"
         },
         {
-          "name": "M-World Ling",
-          "Portrait_url": "Ling-M-World-Ling.png",
-          "Splash_url": "Ling-M-World-Ling.png",
-          "script": "Ling-Neobeast-Ling-M-World-Ling.zip",
-          "head_url": "/Heads/Ling-M-World-Ling.png"
+          "name": "Lord Shen",
+          "Portrait_url": "Ling-Lord-Shen.png",
+          "Splash_url": "Ling-Lord-Shen.png",
+          "script": "Ling-Neobeast-Ling-Lord-Shen.zip",
+          "head_url": "/Heads/Ling-Lord-Shen.png"
         }
       ],
       "head_url": "/Heads/Ling-Neobeast-Ling.png"
