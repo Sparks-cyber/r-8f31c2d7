@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.30.065921",
+  "catalog_version": "2026.12.19.183202",
   "data": [
     {
       "enabled": true,
@@ -20,19 +20,8 @@
       "skin_name": "Venerated Vigilance",
       "splash_file": "Suyou-Venerated-Vigilance.png",
       "tag_id": null,
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Suyou-Venerated-Vigilance.png"
-    },
-    {
-      "enabled": true,
-      "id": "suyou-sasuke-uchiha",
-      "portrait_file": "Suyou-Sasuke-Uchiha.png",
-      "script_file": "Suyou-Sasuke-Uchiha.zip",
-      "skin_name": "Sasuke Uchiha",
-      "splash_file": "Suyou-Sasuke-Uchiha.png",
-      "tag_id": "naruto-shippuden",
-      "tier": "grand",
-      "head_url": "/Heads/Suyou-Sasuke-Uchiha.png"
     },
     {
       "enabled": true,
@@ -42,8 +31,19 @@
       "skin_name": "Frostblade Duelist",
       "splash_file": "Suyou-Frostblade-Duelist.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Suyou-Frostblade-Duelist.png"
+    },
+    {
+      "enabled": true,
+      "id": "suyou-sasuke-uchiha",
+      "portrait_file": "Suyou-Sasuke-Uchiha.png",
+      "script_file": "Suyou-Sasuke-Uchiha.zip",
+      "skin_name": "Sasuke Uchiha",
+      "splash_file": "Suyou-Sasuke-Uchiha.png",
+      "tag_id": "naruto-shippuden",
+      "tier": "Grand",
+      "head_url": "/Heads/Suyou-Sasuke-Uchiha.png"
     },
     {
       "enabled": true,
@@ -81,5 +81,5 @@
   },
   "release_tag": "visual-suyou",
   "schema_version": 1,
-  "updated_at": "2026-11-30T06:59:21+00:00"
+  "updated_at": "2026-12-19T18:32:02Z"
 }
