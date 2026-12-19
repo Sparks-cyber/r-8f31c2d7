@@ -1,0 +1,32 @@
+name: Sync public beta catalog
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: beta-catalog-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: catalog/v1/beta
+      - name: Fetch public app cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 30 --retry 2 \
+            -H 'Content-Type: application/json' \
+            --data "{\"deviceId\":\"$(openssl rand -hex 32)\"}" \
+            https://api.nix-tools.com/admin-api/v2/beta/available |
+            jq -e 'if (.apps | type) == "array" and all(.apps[]; all(.package_name,.name,.icon_url,.group_url,.tester_url,.app_url; type == "string" and length > 0)) then {apps: [.apps[] | {package_name,name,icon_url,group_url,tester_url,app_url}]} else error("Invalid catalog") end' > "$RUNNER_TEMP/apps.json"
+          cp "$RUNNER_TEMP/apps.json" catalog/v1/beta/apps.json
+          git add catalog/v1/beta/apps.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Sync public beta apps'
+            git push
+          fi
