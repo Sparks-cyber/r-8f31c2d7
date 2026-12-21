@@ -12,18 +12,18 @@
       "Tags": null,
       "targets": [
         {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Hip-hop-Boy-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
           "name": "King of Muay Thai",
           "Portrait_url": "Chou-King-of-Muay-Thai.png",
           "Splash_url": "Chou-King-of-Muay-Thai.png",
           "script": "Chou-Hip-hop-Boy-King-of-Muay-Thai.zip",
           "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Hip-hop-Boy-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Furious Tiger",
@@ -33,11 +33,11 @@
           "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Hip-hop-Boy-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Hip-hop-Boy-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Go Ballistic",
@@ -47,11 +47,11 @@
           "head_url": "/Heads/Chou-Go-Ballistic.png"
         },
         {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Hip-hop-Boy-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Hip-hop-Boy-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
         },
         {
           "name": "S.T.U.N. Chou",
@@ -68,13 +68,6 @@
           "head_url": "/Heads/Chou-Dragon-Shiryu.png"
         },
         {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Hip-hop-Boy-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
           "name": "ECHO",
           "Portrait_url": "Chou-ECHO.png",
           "Splash_url": "Chou-ECHO.png",
@@ -82,11 +75,32 @@
           "head_url": "/Heads/Chou-ECHO.png"
         },
         {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Hip-hop-Boy-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Hip-hop-Boy-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Hip-hop-Boy-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Hip-hop-Boy-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Hip-hop-Boy-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
         },
         {
           "name": "Ken (Outfit 2)",
@@ -96,21 +110,826 @@
           "head_url": "/Heads/Chou-Ken-Outfit-2.png"
         },
         {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Hip-hop-Boy-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Hip-hop-Boy-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ],
+      "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+    },
+    {
+      "name": "Elite",
+      "Default_name": "King of Muay Thai",
+      "Splash_url": "Chou-King-of-Muay-Thai.png",
+      "script": "Chou-King-of-Muay-Thai-Backup.zip",
+      "Portrait_url": "Chou-King-of-Muay-Thai.png",
+      "Tags": [
+        "Elite.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-King-of-Muay-Thai-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "Furious Tiger",
+          "Portrait_url": "Chou-Furious-Tiger.png",
+          "Splash_url": "Chou-Furious-Tiger.png",
+          "script": "Chou-King-of-Muay-Thai-Furious-Tiger.zip",
+          "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
           "name": "Red Tiger",
           "Portrait_url": "Chou-Red-Tiger.png",
           "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Hip-hop-Boy-Red-Tiger.zip",
+          "script": "Chou-King-of-Muay-Thai-Red-Tiger.zip",
           "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Go Ballistic",
+          "Portrait_url": "Chou-Go-Ballistic.png",
+          "Splash_url": "Chou-Go-Ballistic.png",
+          "script": "Chou-King-of-Muay-Thai-Go-Ballistic.zip",
+          "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-King-of-Muay-Thai-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+        },
+        {
+          "name": "S.T.U.N. Chou",
+          "Portrait_url": "Chou-S-T-U-N-Chou.png",
+          "Splash_url": "Chou-S-T-U-N-Chou.png",
+          "script": "Chou-King-of-Muay-Thai-S-T-U-N-Chou.zip",
+          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+        },
+        {
+          "name": "Dragon Shiryu",
+          "Portrait_url": "Chou-Dragon-Shiryu.png",
+          "Splash_url": "Chou-Dragon-Shiryu.png",
+          "script": "Chou-King-of-Muay-Thai-Dragon-Shiryu.zip",
+          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+        },
+        {
+          "name": "ECHO",
+          "Portrait_url": "Chou-ECHO.png",
+          "Splash_url": "Chou-ECHO.png",
+          "script": "Chou-King-of-Muay-Thai-ECHO.zip",
+          "head_url": "/Heads/Chou-ECHO.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-King-of-Muay-Thai-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-King-of-Muay-Thai-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-King-of-Muay-Thai-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-King-of-Muay-Thai-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-King-of-Muay-Thai-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-King-of-Muay-Thai-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
         }
       ],
-      "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+      "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+    },
+    {
+      "name": "Special",
+      "Default_name": "Furious Tiger",
+      "Splash_url": "Chou-Furious-Tiger.png",
+      "script": "Chou-Furious-Tiger-Backup.zip",
+      "Portrait_url": "Chou-Furious-Tiger.png",
+      "Tags": [
+        "Special.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-Furious-Tiger-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "King of Muay Thai",
+          "Portrait_url": "Chou-King-of-Muay-Thai.png",
+          "Splash_url": "Chou-King-of-Muay-Thai.png",
+          "script": "Chou-Furious-Tiger-King-of-Muay-Thai.zip",
+          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Furious-Tiger-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Go Ballistic",
+          "Portrait_url": "Chou-Go-Ballistic.png",
+          "Splash_url": "Chou-Go-Ballistic.png",
+          "script": "Chou-Furious-Tiger-Go-Ballistic.zip",
+          "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Furious-Tiger-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+        },
+        {
+          "name": "S.T.U.N. Chou",
+          "Portrait_url": "Chou-S-T-U-N-Chou.png",
+          "Splash_url": "Chou-S-T-U-N-Chou.png",
+          "script": "Chou-Furious-Tiger-S-T-U-N-Chou.zip",
+          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+        },
+        {
+          "name": "Dragon Shiryu",
+          "Portrait_url": "Chou-Dragon-Shiryu.png",
+          "Splash_url": "Chou-Dragon-Shiryu.png",
+          "script": "Chou-Furious-Tiger-Dragon-Shiryu.zip",
+          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+        },
+        {
+          "name": "ECHO",
+          "Portrait_url": "Chou-ECHO.png",
+          "Splash_url": "Chou-ECHO.png",
+          "script": "Chou-Furious-Tiger-ECHO.zip",
+          "head_url": "/Heads/Chou-ECHO.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Furious-Tiger-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Furious-Tiger-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Furious-Tiger-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Furious-Tiger-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-Furious-Tiger-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Furious-Tiger-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ],
+      "head_url": "/Heads/Chou-Furious-Tiger.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Go Ballistic",
+      "Splash_url": "Chou-Go-Ballistic.png",
+      "script": "Chou-Go-Ballistic-Backup.zip",
+      "Portrait_url": "Chou-Go-Ballistic.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-Go-Ballistic-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "King of Muay Thai",
+          "Portrait_url": "Chou-King-of-Muay-Thai.png",
+          "Splash_url": "Chou-King-of-Muay-Thai.png",
+          "script": "Chou-Go-Ballistic-King-of-Muay-Thai.zip",
+          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Go-Ballistic-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Furious Tiger",
+          "Portrait_url": "Chou-Furious-Tiger.png",
+          "Splash_url": "Chou-Furious-Tiger.png",
+          "script": "Chou-Go-Ballistic-Furious-Tiger.zip",
+          "head_url": "/Heads/Chou-Furious-Tiger.png"
+        },
+        {
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Go-Ballistic-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Go-Ballistic-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+        },
+        {
+          "name": "S.T.U.N. Chou",
+          "Portrait_url": "Chou-S-T-U-N-Chou.png",
+          "Splash_url": "Chou-S-T-U-N-Chou.png",
+          "script": "Chou-Go-Ballistic-S-T-U-N-Chou.zip",
+          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+        },
+        {
+          "name": "Dragon Shiryu",
+          "Portrait_url": "Chou-Dragon-Shiryu.png",
+          "Splash_url": "Chou-Dragon-Shiryu.png",
+          "script": "Chou-Go-Ballistic-Dragon-Shiryu.zip",
+          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+        },
+        {
+          "name": "ECHO",
+          "Portrait_url": "Chou-ECHO.png",
+          "Splash_url": "Chou-ECHO.png",
+          "script": "Chou-Go-Ballistic-ECHO.zip",
+          "head_url": "/Heads/Chou-ECHO.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Go-Ballistic-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Go-Ballistic-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Go-Ballistic-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Go-Ballistic-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-Go-Ballistic-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Go-Ballistic-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ],
+      "head_url": "/Heads/Chou-Go-Ballistic.png"
+    },
+    {
+      "name": "Special 10th",
+      "Default_name": "Starforger's Glory",
+      "Splash_url": "Chou-Starforger-s-Glory.png",
+      "script": "Chou-Starforger-s-Glory-Backup.zip",
+      "Portrait_url": "Chou-Starforger-s-Glory.png",
+      "head_url": "/Heads/Chou-Starforger-s-Glory.png",
+      "Tags": [
+        "Special 10th.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-Starforger-s-Glory-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "King of Muay Thai",
+          "Portrait_url": "Chou-King-of-Muay-Thai.png",
+          "Splash_url": "Chou-King-of-Muay-Thai.png",
+          "script": "Chou-Starforger-s-Glory-King-of-Muay-Thai.zip",
+          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Starforger-s-Glory-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Furious Tiger",
+          "Portrait_url": "Chou-Furious-Tiger.png",
+          "Splash_url": "Chou-Furious-Tiger.png",
+          "script": "Chou-Starforger-s-Glory-Furious-Tiger.zip",
+          "head_url": "/Heads/Chou-Furious-Tiger.png"
+        },
+        {
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Starforger-s-Glory-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Go Ballistic",
+          "Portrait_url": "Chou-Go-Ballistic.png",
+          "Splash_url": "Chou-Go-Ballistic.png",
+          "script": "Chou-Starforger-s-Glory-Go-Ballistic.zip",
+          "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "S.T.U.N. Chou",
+          "Portrait_url": "Chou-S-T-U-N-Chou.png",
+          "Splash_url": "Chou-S-T-U-N-Chou.png",
+          "script": "Chou-Starforger-s-Glory-S-T-U-N-Chou.zip",
+          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+        },
+        {
+          "name": "Dragon Shiryu",
+          "Portrait_url": "Chou-Dragon-Shiryu.png",
+          "Splash_url": "Chou-Dragon-Shiryu.png",
+          "script": "Chou-Starforger-s-Glory-Dragon-Shiryu.zip",
+          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+        },
+        {
+          "name": "ECHO",
+          "Portrait_url": "Chou-ECHO.png",
+          "Splash_url": "Chou-ECHO.png",
+          "script": "Chou-Starforger-s-Glory-ECHO.zip",
+          "head_url": "/Heads/Chou-ECHO.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Starforger-s-Glory-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Starforger-s-Glory-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Starforger-s-Glory-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Starforger-s-Glory-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-Starforger-s-Glory-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Starforger-s-Glory-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ]
+    },
+    {
+      "name": "S.T.U.N.",
+      "Default_name": "S.T.U.N. Chou",
+      "Splash_url": "Chou-S-T-U-N-Chou.png",
+      "script": "Chou-S-T-U-N-Chou-Backup.zip",
+      "Portrait_url": "Chou-S-T-U-N-Chou.png",
+      "Tags": [
+        "STUN.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-S-T-U-N-Chou-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "King of Muay Thai",
+          "Portrait_url": "Chou-King-of-Muay-Thai.png",
+          "Splash_url": "Chou-King-of-Muay-Thai.png",
+          "script": "Chou-S-T-U-N-Chou-King-of-Muay-Thai.zip",
+          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-S-T-U-N-Chou-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Furious Tiger",
+          "Portrait_url": "Chou-Furious-Tiger.png",
+          "Splash_url": "Chou-Furious-Tiger.png",
+          "script": "Chou-S-T-U-N-Chou-Furious-Tiger.zip",
+          "head_url": "/Heads/Chou-Furious-Tiger.png"
+        },
+        {
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-S-T-U-N-Chou-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Go Ballistic",
+          "Portrait_url": "Chou-Go-Ballistic.png",
+          "Splash_url": "Chou-Go-Ballistic.png",
+          "script": "Chou-S-T-U-N-Chou-Go-Ballistic.zip",
+          "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-S-T-U-N-Chou-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+        },
+        {
+          "name": "Dragon Shiryu",
+          "Portrait_url": "Chou-Dragon-Shiryu.png",
+          "Splash_url": "Chou-Dragon-Shiryu.png",
+          "script": "Chou-S-T-U-N-Chou-Dragon-Shiryu.zip",
+          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+        },
+        {
+          "name": "ECHO",
+          "Portrait_url": "Chou-ECHO.png",
+          "Splash_url": "Chou-ECHO.png",
+          "script": "Chou-S-T-U-N-Chou-ECHO.zip",
+          "head_url": "/Heads/Chou-ECHO.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-S-T-U-N-Chou-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-S-T-U-N-Chou-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-S-T-U-N-Chou-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-S-T-U-N-Chou-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-S-T-U-N-Chou-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-S-T-U-N-Chou-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ],
+      "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+    },
+    {
+      "name": "Saint Seiya",
+      "Default_name": "Dragon Shiryu",
+      "Splash_url": "Chou-Dragon-Shiryu.png",
+      "script": "Chou-Dragon-Shiryu-Backup.zip",
+      "Portrait_url": "Chou-Dragon-Shiryu.png",
+      "Tags": [
+        "Saint Seiya.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-Dragon-Shiryu-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "King of Muay Thai",
+          "Portrait_url": "Chou-King-of-Muay-Thai.png",
+          "Splash_url": "Chou-King-of-Muay-Thai.png",
+          "script": "Chou-Dragon-Shiryu-King-of-Muay-Thai.zip",
+          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Dragon-Shiryu-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Furious Tiger",
+          "Portrait_url": "Chou-Furious-Tiger.png",
+          "Splash_url": "Chou-Furious-Tiger.png",
+          "script": "Chou-Dragon-Shiryu-Furious-Tiger.zip",
+          "head_url": "/Heads/Chou-Furious-Tiger.png"
+        },
+        {
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Dragon-Shiryu-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Go Ballistic",
+          "Portrait_url": "Chou-Go-Ballistic.png",
+          "Splash_url": "Chou-Go-Ballistic.png",
+          "script": "Chou-Dragon-Shiryu-Go-Ballistic.zip",
+          "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Dragon-Shiryu-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+        },
+        {
+          "name": "S.T.U.N. Chou",
+          "Portrait_url": "Chou-S-T-U-N-Chou.png",
+          "Splash_url": "Chou-S-T-U-N-Chou.png",
+          "script": "Chou-Dragon-Shiryu-S-T-U-N-Chou.zip",
+          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+        },
+        {
+          "name": "ECHO",
+          "Portrait_url": "Chou-ECHO.png",
+          "Splash_url": "Chou-ECHO.png",
+          "script": "Chou-Dragon-Shiryu-ECHO.zip",
+          "head_url": "/Heads/Chou-ECHO.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Dragon-Shiryu-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Dragon-Shiryu-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Dragon-Shiryu-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Dragon-Shiryu-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-Dragon-Shiryu-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Dragon-Shiryu-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ],
+      "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+    },
+    {
+      "name": "Champion",
+      "Default_name": "ECHO",
+      "Splash_url": "Chou-ECHO.png",
+      "script": "Chou-ECHO-Backup.zip",
+      "Portrait_url": "Chou-ECHO.png",
+      "Tags": [
+        "Champion.png"
+      ],
+      "targets": [
+        {
+          "name": "Hip-hop Boy",
+          "Portrait_url": "Chou-Hip-hop-Boy.png",
+          "Splash_url": "Chou-Hip-hop-Boy.png",
+          "script": "Chou-ECHO-Hip-hop-Boy.zip",
+          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
+        },
+        {
+          "name": "King of Muay Thai",
+          "Portrait_url": "Chou-King-of-Muay-Thai.png",
+          "Splash_url": "Chou-King-of-Muay-Thai.png",
+          "script": "Chou-ECHO-King-of-Muay-Thai.zip",
+          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-ECHO-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Furious Tiger",
+          "Portrait_url": "Chou-Furious-Tiger.png",
+          "Splash_url": "Chou-Furious-Tiger.png",
+          "script": "Chou-ECHO-Furious-Tiger.zip",
+          "head_url": "/Heads/Chou-Furious-Tiger.png"
+        },
+        {
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-ECHO-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
+          "name": "Go Ballistic",
+          "Portrait_url": "Chou-Go-Ballistic.png",
+          "Splash_url": "Chou-Go-Ballistic.png",
+          "script": "Chou-ECHO-Go-Ballistic.zip",
+          "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-ECHO-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+        },
+        {
+          "name": "S.T.U.N. Chou",
+          "Portrait_url": "Chou-S-T-U-N-Chou.png",
+          "Splash_url": "Chou-S-T-U-N-Chou.png",
+          "script": "Chou-ECHO-S-T-U-N-Chou.zip",
+          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
+        },
+        {
+          "name": "Dragon Shiryu",
+          "Portrait_url": "Chou-Dragon-Shiryu.png",
+          "Splash_url": "Chou-Dragon-Shiryu.png",
+          "script": "Chou-ECHO-Dragon-Shiryu.zip",
+          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+        },
+        {
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-ECHO-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-ECHO-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-ECHO-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-ECHO-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
+        },
+        {
+          "name": "Ken (Outfit 2)",
+          "Portrait_url": "Chou-Ken-Outfit-2.png",
+          "Splash_url": "Chou-Ken-Outfit-2.png",
+          "script": "Chou-ECHO-Ken-Outfit-2.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+        },
+        {
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-ECHO-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+        }
+      ],
+      "head_url": "/Heads/Chou-ECHO.png"
     },
     {
       "name": "Luckybox",
@@ -137,6 +956,13 @@
           "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
         },
         {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Dragon-Boy-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
           "name": "Furious Tiger",
           "Portrait_url": "Chou-Furious-Tiger.png",
           "Splash_url": "Chou-Furious-Tiger.png",
@@ -144,11 +970,11 @@
           "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Dragon-Boy-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Dragon-Boy-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Go Ballistic",
@@ -158,11 +984,11 @@
           "head_url": "/Heads/Chou-Go-Ballistic.png"
         },
         {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Dragon-Boy-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Dragon-Boy-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
         },
         {
           "name": "S.T.U.N. Chou",
@@ -179,13 +1005,6 @@
           "head_url": "/Heads/Chou-Dragon-Shiryu.png"
         },
         {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Dragon-Boy-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
           "name": "ECHO",
           "Portrait_url": "Chou-ECHO.png",
           "Splash_url": "Chou-ECHO.png",
@@ -193,11 +1012,25 @@
           "head_url": "/Heads/Chou-ECHO.png"
         },
         {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Dragon-Boy-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Dragon-Boy-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Dragon-Boy-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Dragon-Boy-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
         },
         {
           "name": "Ken (Outfit 2)",
@@ -207,229 +1040,14 @@
           "head_url": "/Heads/Chou-Ken-Outfit-2.png"
         },
         {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Dragon-Boy-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Dragon-Boy-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Dragon-Boy-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
         }
       ],
       "head_url": "/Heads/Chou-Dragon-Boy.png"
-    },
-    {
-      "name": "Elite",
-      "Default_name": "King of Muay Thai",
-      "Splash_url": "Chou-King-of-Muay-Thai.png",
-      "script": "Chou-King-of-Muay-Thai-Backup.zip",
-      "Portrait_url": "Chou-King-of-Muay-Thai.png",
-      "Tags": [
-        "Elite.png"
-      ],
-      "targets": [
-        {
-          "name": "Hip-hop Boy",
-          "Portrait_url": "Chou-Hip-hop-Boy.png",
-          "Splash_url": "Chou-Hip-hop-Boy.png",
-          "script": "Chou-King-of-Muay-Thai-Hip-hop-Boy.zip",
-          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
-        },
-        {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-King-of-Muay-Thai-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
-          "name": "Furious Tiger",
-          "Portrait_url": "Chou-Furious-Tiger.png",
-          "Splash_url": "Chou-Furious-Tiger.png",
-          "script": "Chou-King-of-Muay-Thai-Furious-Tiger.zip",
-          "head_url": "/Heads/Chou-Furious-Tiger.png"
-        },
-        {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-King-of-Muay-Thai-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
-        },
-        {
-          "name": "Go Ballistic",
-          "Portrait_url": "Chou-Go-Ballistic.png",
-          "Splash_url": "Chou-Go-Ballistic.png",
-          "script": "Chou-King-of-Muay-Thai-Go-Ballistic.zip",
-          "head_url": "/Heads/Chou-Go-Ballistic.png"
-        },
-        {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-King-of-Muay-Thai-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
-        },
-        {
-          "name": "S.T.U.N. Chou",
-          "Portrait_url": "Chou-S-T-U-N-Chou.png",
-          "Splash_url": "Chou-S-T-U-N-Chou.png",
-          "script": "Chou-King-of-Muay-Thai-S-T-U-N-Chou.zip",
-          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-        },
-        {
-          "name": "Dragon Shiryu",
-          "Portrait_url": "Chou-Dragon-Shiryu.png",
-          "Splash_url": "Chou-Dragon-Shiryu.png",
-          "script": "Chou-King-of-Muay-Thai-Dragon-Shiryu.zip",
-          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
-        },
-        {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-King-of-Muay-Thai-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
-          "name": "ECHO",
-          "Portrait_url": "Chou-ECHO.png",
-          "Splash_url": "Chou-ECHO.png",
-          "script": "Chou-King-of-Muay-Thai-ECHO.zip",
-          "head_url": "/Heads/Chou-ECHO.png"
-        },
-        {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-King-of-Muay-Thai-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-        },
-        {
-          "name": "Ken (Outfit 2)",
-          "Portrait_url": "Chou-Ken-Outfit-2.png",
-          "Splash_url": "Chou-Ken-Outfit-2.png",
-          "script": "Chou-King-of-Muay-Thai-Ken-Outfit-2.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-King-of-Muay-Thai-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        }
-      ],
-      "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-    },
-    {
-      "name": "Special",
-      "Default_name": "Furious Tiger",
-      "Splash_url": "Chou-Furious-Tiger.png",
-      "script": "Chou-Furious-Tiger-Backup.zip",
-      "Portrait_url": "Chou-Furious-Tiger.png",
-      "Tags": [
-        "Special.png"
-      ],
-      "targets": [
-        {
-          "name": "Hip-hop Boy",
-          "Portrait_url": "Chou-Hip-hop-Boy.png",
-          "Splash_url": "Chou-Hip-hop-Boy.png",
-          "script": "Chou-Furious-Tiger-Hip-hop-Boy.zip",
-          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
-        },
-        {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Furious-Tiger-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
-          "name": "King of Muay Thai",
-          "Portrait_url": "Chou-King-of-Muay-Thai.png",
-          "Splash_url": "Chou-King-of-Muay-Thai.png",
-          "script": "Chou-Furious-Tiger-King-of-Muay-Thai.zip",
-          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-        },
-        {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Furious-Tiger-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
-        },
-        {
-          "name": "Go Ballistic",
-          "Portrait_url": "Chou-Go-Ballistic.png",
-          "Splash_url": "Chou-Go-Ballistic.png",
-          "script": "Chou-Furious-Tiger-Go-Ballistic.zip",
-          "head_url": "/Heads/Chou-Go-Ballistic.png"
-        },
-        {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Furious-Tiger-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
-        },
-        {
-          "name": "S.T.U.N. Chou",
-          "Portrait_url": "Chou-S-T-U-N-Chou.png",
-          "Splash_url": "Chou-S-T-U-N-Chou.png",
-          "script": "Chou-Furious-Tiger-S-T-U-N-Chou.zip",
-          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-        },
-        {
-          "name": "Dragon Shiryu",
-          "Portrait_url": "Chou-Dragon-Shiryu.png",
-          "Splash_url": "Chou-Dragon-Shiryu.png",
-          "script": "Chou-Furious-Tiger-Dragon-Shiryu.zip",
-          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
-        },
-        {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Furious-Tiger-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
-          "name": "ECHO",
-          "Portrait_url": "Chou-ECHO.png",
-          "Splash_url": "Chou-ECHO.png",
-          "script": "Chou-Furious-Tiger-ECHO.zip",
-          "head_url": "/Heads/Chou-ECHO.png"
-        },
-        {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Furious-Tiger-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-        },
-        {
-          "name": "Ken (Outfit 2)",
-          "Portrait_url": "Chou-Ken-Outfit-2.png",
-          "Splash_url": "Chou-Ken-Outfit-2.png",
-          "script": "Chou-Furious-Tiger-Ken-Outfit-2.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-        },
-        {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Furious-Tiger-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        }
-      ],
-      "head_url": "/Heads/Chou-Furious-Tiger.png"
     },
     {
       "name": "KOF",
@@ -449,18 +1067,18 @@
           "head_url": "/Heads/Chou-Hip-hop-Boy.png"
         },
         {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Iori-Yagami-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
           "name": "King of Muay Thai",
           "Portrait_url": "Chou-King-of-Muay-Thai.png",
           "Splash_url": "Chou-King-of-Muay-Thai.png",
           "script": "Chou-Iori-Yagami-King-of-Muay-Thai.zip",
           "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Iori-Yagami-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Furious Tiger",
@@ -470,6 +1088,13 @@
           "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Iori-Yagami-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
+        },
+        {
           "name": "Go Ballistic",
           "Portrait_url": "Chou-Go-Ballistic.png",
           "Splash_url": "Chou-Go-Ballistic.png",
@@ -477,11 +1102,11 @@
           "head_url": "/Heads/Chou-Go-Ballistic.png"
         },
         {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Iori-Yagami-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Iori-Yagami-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
         },
         {
           "name": "S.T.U.N. Chou",
@@ -498,13 +1123,6 @@
           "head_url": "/Heads/Chou-Dragon-Shiryu.png"
         },
         {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Iori-Yagami-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
           "name": "ECHO",
           "Portrait_url": "Chou-ECHO.png",
           "Splash_url": "Chou-ECHO.png",
@@ -512,11 +1130,25 @@
           "head_url": "/Heads/Chou-ECHO.png"
         },
         {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Iori-Yagami-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Iori-Yagami-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Iori-Yagami-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Iori-Yagami-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
         },
         {
           "name": "Ken (Outfit 2)",
@@ -526,132 +1158,14 @@
           "head_url": "/Heads/Chou-Ken-Outfit-2.png"
         },
         {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Iori-Yagami-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Iori-Yagami-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        }
-      ],
-      "head_url": "/Heads/Chou-Iori-Yagami.png"
-    },
-    {
-      "name": "Starlight",
-      "Default_name": "Go Ballistic",
-      "Splash_url": "Chou-Go-Ballistic.png",
-      "script": "Chou-Go-Ballistic-Backup.zip",
-      "Portrait_url": "Chou-Go-Ballistic.png",
-      "Tags": [
-        "Starlight Star.png"
-      ],
-      "targets": [
-        {
-          "name": "Hip-hop Boy",
-          "Portrait_url": "Chou-Hip-hop-Boy.png",
-          "Splash_url": "Chou-Hip-hop-Boy.png",
-          "script": "Chou-Go-Ballistic-Hip-hop-Boy.zip",
-          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
-        },
-        {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Go-Ballistic-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
-          "name": "King of Muay Thai",
-          "Portrait_url": "Chou-King-of-Muay-Thai.png",
-          "Splash_url": "Chou-King-of-Muay-Thai.png",
-          "script": "Chou-Go-Ballistic-King-of-Muay-Thai.zip",
-          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-        },
-        {
-          "name": "Furious Tiger",
-          "Portrait_url": "Chou-Furious-Tiger.png",
-          "Splash_url": "Chou-Furious-Tiger.png",
-          "script": "Chou-Go-Ballistic-Furious-Tiger.zip",
-          "head_url": "/Heads/Chou-Furious-Tiger.png"
-        },
-        {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Go-Ballistic-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
-        },
-        {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Go-Ballistic-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
-        },
-        {
-          "name": "S.T.U.N. Chou",
-          "Portrait_url": "Chou-S-T-U-N-Chou.png",
-          "Splash_url": "Chou-S-T-U-N-Chou.png",
-          "script": "Chou-Go-Ballistic-S-T-U-N-Chou.zip",
-          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-        },
-        {
-          "name": "Dragon Shiryu",
-          "Portrait_url": "Chou-Dragon-Shiryu.png",
-          "Splash_url": "Chou-Dragon-Shiryu.png",
-          "script": "Chou-Go-Ballistic-Dragon-Shiryu.zip",
-          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
-        },
-        {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Go-Ballistic-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
-          "name": "ECHO",
-          "Portrait_url": "Chou-ECHO.png",
-          "Splash_url": "Chou-ECHO.png",
-          "script": "Chou-Go-Ballistic-ECHO.zip",
-          "head_url": "/Heads/Chou-ECHO.png"
-        },
-        {
           "name": "Ken (Outfit 1)",
           "Portrait_url": "Chou-Ken-Outfit-1.png",
           "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Go-Ballistic-Ken-Outfit-1.zip",
+          "script": "Chou-Iori-Yagami-Ken-Outfit-1.zip",
           "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-        },
-        {
-          "name": "Ken (Outfit 2)",
-          "Portrait_url": "Chou-Ken-Outfit-2.png",
-          "Splash_url": "Chou-Ken-Outfit-2.png",
-          "script": "Chou-Go-Ballistic-Ken-Outfit-2.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-        },
-        {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Go-Ballistic-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Go-Ballistic-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
         }
       ],
-      "head_url": "/Heads/Chou-Go-Ballistic.png"
+      "head_url": "/Heads/Chou-Iori-Yagami.png"
     },
     {
       "name": "Dawning Stars",
@@ -671,18 +1185,18 @@
           "head_url": "/Heads/Chou-Hip-hop-Boy.png"
         },
         {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Thunderfist-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
           "name": "King of Muay Thai",
           "Portrait_url": "Chou-King-of-Muay-Thai.png",
           "Splash_url": "Chou-King-of-Muay-Thai.png",
           "script": "Chou-Thunderfist-King-of-Muay-Thai.zip",
           "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Thunderfist-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Furious Tiger",
@@ -692,11 +1206,11 @@
           "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Thunderfist-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Thunderfist-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Go Ballistic",
@@ -704,6 +1218,13 @@
           "Splash_url": "Chou-Go-Ballistic.png",
           "script": "Chou-Thunderfist-Go-Ballistic.zip",
           "head_url": "/Heads/Chou-Go-Ballistic.png"
+        },
+        {
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Thunderfist-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
         },
         {
           "name": "S.T.U.N. Chou",
@@ -720,13 +1241,6 @@
           "head_url": "/Heads/Chou-Dragon-Shiryu.png"
         },
         {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Thunderfist-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
           "name": "ECHO",
           "Portrait_url": "Chou-ECHO.png",
           "Splash_url": "Chou-ECHO.png",
@@ -734,11 +1248,25 @@
           "head_url": "/Heads/Chou-ECHO.png"
         },
         {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Thunderfist-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Thunderfist-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Thunderfist-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Thunderfist-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
         },
         {
           "name": "Ken (Outfit 2)",
@@ -748,243 +1276,14 @@
           "head_url": "/Heads/Chou-Ken-Outfit-2.png"
         },
         {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Thunderfist-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Thunderfist-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
+          "name": "Ken (Outfit 1)",
+          "Portrait_url": "Chou-Ken-Outfit-1.png",
+          "Splash_url": "Chou-Ken-Outfit-1.png",
+          "script": "Chou-Thunderfist-Ken-Outfit-1.zip",
+          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
         }
       ],
       "head_url": "/Heads/Chou-Thunderfist.png"
-    },
-    {
-      "name": "S.T.U.N.",
-      "Default_name": "S.T.U.N. Chou",
-      "Splash_url": "Chou-S-T-U-N-Chou.png",
-      "script": "Chou-S-T-U-N-Chou-Backup.zip",
-      "Portrait_url": "Chou-S-T-U-N-Chou.png",
-      "Tags": [
-        "STUN.png"
-      ],
-      "targets": [
-        {
-          "name": "Hip-hop Boy",
-          "Portrait_url": "Chou-Hip-hop-Boy.png",
-          "Splash_url": "Chou-Hip-hop-Boy.png",
-          "script": "Chou-S-T-U-N-Chou-Hip-hop-Boy.zip",
-          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
-        },
-        {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-S-T-U-N-Chou-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
-          "name": "King of Muay Thai",
-          "Portrait_url": "Chou-King-of-Muay-Thai.png",
-          "Splash_url": "Chou-King-of-Muay-Thai.png",
-          "script": "Chou-S-T-U-N-Chou-King-of-Muay-Thai.zip",
-          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-        },
-        {
-          "name": "Furious Tiger",
-          "Portrait_url": "Chou-Furious-Tiger.png",
-          "Splash_url": "Chou-Furious-Tiger.png",
-          "script": "Chou-S-T-U-N-Chou-Furious-Tiger.zip",
-          "head_url": "/Heads/Chou-Furious-Tiger.png"
-        },
-        {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-S-T-U-N-Chou-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
-        },
-        {
-          "name": "Go Ballistic",
-          "Portrait_url": "Chou-Go-Ballistic.png",
-          "Splash_url": "Chou-Go-Ballistic.png",
-          "script": "Chou-S-T-U-N-Chou-Go-Ballistic.zip",
-          "head_url": "/Heads/Chou-Go-Ballistic.png"
-        },
-        {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-S-T-U-N-Chou-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
-        },
-        {
-          "name": "Dragon Shiryu",
-          "Portrait_url": "Chou-Dragon-Shiryu.png",
-          "Splash_url": "Chou-Dragon-Shiryu.png",
-          "script": "Chou-S-T-U-N-Chou-Dragon-Shiryu.zip",
-          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
-        },
-        {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-S-T-U-N-Chou-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
-          "name": "ECHO",
-          "Portrait_url": "Chou-ECHO.png",
-          "Splash_url": "Chou-ECHO.png",
-          "script": "Chou-S-T-U-N-Chou-ECHO.zip",
-          "head_url": "/Heads/Chou-ECHO.png"
-        },
-        {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-S-T-U-N-Chou-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-        },
-        {
-          "name": "Ken (Outfit 2)",
-          "Portrait_url": "Chou-Ken-Outfit-2.png",
-          "Splash_url": "Chou-Ken-Outfit-2.png",
-          "script": "Chou-S-T-U-N-Chou-Ken-Outfit-2.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-        },
-        {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-S-T-U-N-Chou-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-S-T-U-N-Chou-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        }
-      ],
-      "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-    },
-    {
-      "name": "Saint Seiya",
-      "Default_name": "Dragon Shiryu",
-      "Splash_url": "Chou-Dragon-Shiryu.png",
-      "script": "Chou-Dragon-Shiryu-Backup.zip",
-      "Portrait_url": "Chou-Dragon-Shiryu.png",
-      "Tags": [
-        "Saint Seiya.png"
-      ],
-      "targets": [
-        {
-          "name": "Hip-hop Boy",
-          "Portrait_url": "Chou-Hip-hop-Boy.png",
-          "Splash_url": "Chou-Hip-hop-Boy.png",
-          "script": "Chou-Dragon-Shiryu-Hip-hop-Boy.zip",
-          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
-        },
-        {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Dragon-Shiryu-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
-          "name": "King of Muay Thai",
-          "Portrait_url": "Chou-King-of-Muay-Thai.png",
-          "Splash_url": "Chou-King-of-Muay-Thai.png",
-          "script": "Chou-Dragon-Shiryu-King-of-Muay-Thai.zip",
-          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-        },
-        {
-          "name": "Furious Tiger",
-          "Portrait_url": "Chou-Furious-Tiger.png",
-          "Splash_url": "Chou-Furious-Tiger.png",
-          "script": "Chou-Dragon-Shiryu-Furious-Tiger.zip",
-          "head_url": "/Heads/Chou-Furious-Tiger.png"
-        },
-        {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Dragon-Shiryu-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
-        },
-        {
-          "name": "Go Ballistic",
-          "Portrait_url": "Chou-Go-Ballistic.png",
-          "Splash_url": "Chou-Go-Ballistic.png",
-          "script": "Chou-Dragon-Shiryu-Go-Ballistic.zip",
-          "head_url": "/Heads/Chou-Go-Ballistic.png"
-        },
-        {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Dragon-Shiryu-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
-        },
-        {
-          "name": "S.T.U.N. Chou",
-          "Portrait_url": "Chou-S-T-U-N-Chou.png",
-          "Splash_url": "Chou-S-T-U-N-Chou.png",
-          "script": "Chou-Dragon-Shiryu-S-T-U-N-Chou.zip",
-          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-        },
-        {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Dragon-Shiryu-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
-          "name": "ECHO",
-          "Portrait_url": "Chou-ECHO.png",
-          "Splash_url": "Chou-ECHO.png",
-          "script": "Chou-Dragon-Shiryu-ECHO.zip",
-          "head_url": "/Heads/Chou-ECHO.png"
-        },
-        {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Dragon-Shiryu-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-        },
-        {
-          "name": "Ken (Outfit 2)",
-          "Portrait_url": "Chou-Ken-Outfit-2.png",
-          "Splash_url": "Chou-Ken-Outfit-2.png",
-          "script": "Chou-Dragon-Shiryu-Ken-Outfit-2.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-        },
-        {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Dragon-Shiryu-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Dragon-Shiryu-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        }
-      ],
-      "head_url": "/Heads/Chou-Dragon-Shiryu.png"
     },
     {
       "name": "Saint Seiya",
@@ -1004,18 +1303,18 @@
           "head_url": "/Heads/Chou-Hip-hop-Boy.png"
         },
         {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Libra-Shiryu-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
           "name": "King of Muay Thai",
           "Portrait_url": "Chou-King-of-Muay-Thai.png",
           "Splash_url": "Chou-King-of-Muay-Thai.png",
           "script": "Chou-Libra-Shiryu-King-of-Muay-Thai.zip",
           "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Libra-Shiryu-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Furious Tiger",
@@ -1025,11 +1324,11 @@
           "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Libra-Shiryu-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Libra-Shiryu-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Go Ballistic",
@@ -1039,11 +1338,11 @@
           "head_url": "/Heads/Chou-Go-Ballistic.png"
         },
         {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Libra-Shiryu-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Libra-Shiryu-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
         },
         {
           "name": "S.T.U.N. Chou",
@@ -1067,11 +1366,25 @@
           "head_url": "/Heads/Chou-ECHO.png"
         },
         {
-          "name": "Ken (Outfit 1)",
-          "Portrait_url": "Chou-Ken-Outfit-1.png",
-          "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-Libra-Shiryu-Ken-Outfit-1.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-1.png"
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Libra-Shiryu-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
+        },
+        {
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Libra-Shiryu-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Libra-Shiryu-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
         },
         {
           "name": "Ken (Outfit 2)",
@@ -1081,132 +1394,14 @@
           "head_url": "/Heads/Chou-Ken-Outfit-2.png"
         },
         {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Libra-Shiryu-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Libra-Shiryu-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        }
-      ],
-      "head_url": "/Heads/Chou-Libra-Shiryu.png"
-    },
-    {
-      "name": "Champion",
-      "Default_name": "ECHO",
-      "Splash_url": "Chou-ECHO.png",
-      "script": "Chou-ECHO-Backup.zip",
-      "Portrait_url": "Chou-ECHO.png",
-      "Tags": [
-        "Champion.png"
-      ],
-      "targets": [
-        {
-          "name": "Hip-hop Boy",
-          "Portrait_url": "Chou-Hip-hop-Boy.png",
-          "Splash_url": "Chou-Hip-hop-Boy.png",
-          "script": "Chou-ECHO-Hip-hop-Boy.zip",
-          "head_url": "/Heads/Chou-Hip-hop-Boy.png"
-        },
-        {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-ECHO-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
-          "name": "King of Muay Thai",
-          "Portrait_url": "Chou-King-of-Muay-Thai.png",
-          "Splash_url": "Chou-King-of-Muay-Thai.png",
-          "script": "Chou-ECHO-King-of-Muay-Thai.zip",
-          "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-        },
-        {
-          "name": "Furious Tiger",
-          "Portrait_url": "Chou-Furious-Tiger.png",
-          "Splash_url": "Chou-Furious-Tiger.png",
-          "script": "Chou-ECHO-Furious-Tiger.zip",
-          "head_url": "/Heads/Chou-Furious-Tiger.png"
-        },
-        {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-ECHO-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
-        },
-        {
-          "name": "Go Ballistic",
-          "Portrait_url": "Chou-Go-Ballistic.png",
-          "Splash_url": "Chou-Go-Ballistic.png",
-          "script": "Chou-ECHO-Go-Ballistic.zip",
-          "head_url": "/Heads/Chou-Go-Ballistic.png"
-        },
-        {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-ECHO-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
-        },
-        {
-          "name": "S.T.U.N. Chou",
-          "Portrait_url": "Chou-S-T-U-N-Chou.png",
-          "Splash_url": "Chou-S-T-U-N-Chou.png",
-          "script": "Chou-ECHO-S-T-U-N-Chou.zip",
-          "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-        },
-        {
-          "name": "Dragon Shiryu",
-          "Portrait_url": "Chou-Dragon-Shiryu.png",
-          "Splash_url": "Chou-Dragon-Shiryu.png",
-          "script": "Chou-ECHO-Dragon-Shiryu.zip",
-          "head_url": "/Heads/Chou-Dragon-Shiryu.png"
-        },
-        {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-ECHO-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
           "name": "Ken (Outfit 1)",
           "Portrait_url": "Chou-Ken-Outfit-1.png",
           "Splash_url": "Chou-Ken-Outfit-1.png",
-          "script": "Chou-ECHO-Ken-Outfit-1.zip",
+          "script": "Chou-Libra-Shiryu-Ken-Outfit-1.zip",
           "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-        },
-        {
-          "name": "Ken (Outfit 2)",
-          "Portrait_url": "Chou-Ken-Outfit-2.png",
-          "Splash_url": "Chou-Ken-Outfit-2.png",
-          "script": "Chou-ECHO-Ken-Outfit-2.zip",
-          "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-        },
-        {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-ECHO-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
-        },
-        {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-ECHO-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
         }
       ],
-      "head_url": "/Heads/Chou-ECHO.png"
+      "head_url": "/Heads/Chou-Libra-Shiryu.png"
     },
     {
       "name": "Street Fighter",
@@ -1226,18 +1421,18 @@
           "head_url": "/Heads/Chou-Hip-hop-Boy.png"
         },
         {
-          "name": "Dragon Boy",
-          "Portrait_url": "Chou-Dragon-Boy.png",
-          "Splash_url": "Chou-Dragon-Boy.png",
-          "script": "Chou-Ken-Outfit-2-Dragon-Boy.zip",
-          "head_url": "/Heads/Chou-Dragon-Boy.png"
-        },
-        {
           "name": "King of Muay Thai",
           "Portrait_url": "Chou-King-of-Muay-Thai.png",
           "Splash_url": "Chou-King-of-Muay-Thai.png",
           "script": "Chou-Ken-Outfit-2-King-of-Muay-Thai.zip",
           "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
+        },
+        {
+          "name": "Undefeated Champion",
+          "Portrait_url": "Chou-Undefeated-Champion.png",
+          "Splash_url": "Chou-Undefeated-Champion.png",
+          "script": "Chou-Ken-Outfit-2-Undefeated-Champion.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Furious Tiger",
@@ -1247,11 +1442,11 @@
           "head_url": "/Heads/Chou-Furious-Tiger.png"
         },
         {
-          "name": "Iori Yagami",
-          "Portrait_url": "Chou-Iori-Yagami.png",
-          "Splash_url": "Chou-Iori-Yagami.png",
-          "script": "Chou-Ken-Outfit-2-Iori-Yagami.zip",
-          "head_url": "/Heads/Chou-Iori-Yagami.png"
+          "name": "Red Tiger",
+          "Portrait_url": "Chou-Red-Tiger.png",
+          "Splash_url": "Chou-Red-Tiger.png",
+          "script": "Chou-Ken-Outfit-2-Red-Tiger.zip",
+          "head_url": "/Heroes/Head/Chou.png"
         },
         {
           "name": "Go Ballistic",
@@ -1261,11 +1456,11 @@
           "head_url": "/Heads/Chou-Go-Ballistic.png"
         },
         {
-          "name": "Thunderfist",
-          "Portrait_url": "Chou-Thunderfist.png",
-          "Splash_url": "Chou-Thunderfist.png",
-          "script": "Chou-Ken-Outfit-2-Thunderfist.zip",
-          "head_url": "/Heads/Chou-Thunderfist.png"
+          "name": "Starforger's Glory",
+          "Portrait_url": "Chou-Starforger-s-Glory.png",
+          "Splash_url": "Chou-Starforger-s-Glory.png",
+          "script": "Chou-Ken-Outfit-2-Starforger-s-Glory.zip",
+          "head_url": "/Heads/Chou-Starforger-s-Glory.png"
         },
         {
           "name": "S.T.U.N. Chou",
@@ -1282,13 +1477,6 @@
           "head_url": "/Heads/Chou-Dragon-Shiryu.png"
         },
         {
-          "name": "Libra Shiryu",
-          "Portrait_url": "Chou-Libra-Shiryu.png",
-          "Splash_url": "Chou-Libra-Shiryu.png",
-          "script": "Chou-Ken-Outfit-2-Libra-Shiryu.zip",
-          "head_url": "/Heads/Chou-Libra-Shiryu.png"
-        },
-        {
           "name": "ECHO",
           "Portrait_url": "Chou-ECHO.png",
           "Splash_url": "Chou-ECHO.png",
@@ -1296,18 +1484,32 @@
           "head_url": "/Heads/Chou-ECHO.png"
         },
         {
-          "name": "Undefeated Champion",
-          "Portrait_url": "Chou-Undefeated-Champion.png",
-          "Splash_url": "Chou - Undefeated Champion.jpg",
-          "script": "Chou-Ken-Outfit-2-Undefeated-Champion.zip",
-          "head_url": "/Heroes/Head/Chou.png"
+          "name": "Dragon Boy",
+          "Portrait_url": "Chou-Dragon-Boy.png",
+          "Splash_url": "Chou-Dragon-Boy.png",
+          "script": "Chou-Ken-Outfit-2-Dragon-Boy.zip",
+          "head_url": "/Heads/Chou-Dragon-Boy.png"
         },
         {
-          "name": "Red Tiger",
-          "Portrait_url": "Chou-Red-Tiger.png",
-          "Splash_url": "Chou-Red-Tiger.png",
-          "script": "Chou-Ken-Outfit-2-Red-Tiger.zip",
-          "head_url": "/Heroes/Head/Chou.png"
+          "name": "Iori Yagami",
+          "Portrait_url": "Chou-Iori-Yagami.png",
+          "Splash_url": "Chou-Iori-Yagami.png",
+          "script": "Chou-Ken-Outfit-2-Iori-Yagami.zip",
+          "head_url": "/Heads/Chou-Iori-Yagami.png"
+        },
+        {
+          "name": "Thunderfist",
+          "Portrait_url": "Chou-Thunderfist.png",
+          "Splash_url": "Chou-Thunderfist.png",
+          "script": "Chou-Ken-Outfit-2-Thunderfist.zip",
+          "head_url": "/Heads/Chou-Thunderfist.png"
+        },
+        {
+          "name": "Libra Shiryu",
+          "Portrait_url": "Chou-Libra-Shiryu.png",
+          "Splash_url": "Chou-Libra-Shiryu.png",
+          "script": "Chou-Ken-Outfit-2-Libra-Shiryu.zip",
+          "head_url": "/Heads/Chou-Libra-Shiryu.png"
         }
       ],
       "head_url": "/Heads/Chou-Ken-Outfit-2.png"
