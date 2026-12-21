@@ -12,6 +12,20 @@
       "Tags": null,
       "targets": [
         {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Bardic-Whisper-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Bardic-Whisper-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
           "name": "Biosoldier",
           "Portrait_url": "Granger-Biosoldier.png",
           "Splash_url": "Granger-Biosoldier.png",
@@ -19,11 +33,32 @@
           "head_url": "/Heads/Granger-Biosoldier.png"
         },
         {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Bardic-Whisper-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
           "name": "Lightborn - Overrider",
           "Portrait_url": "Granger-Lightborn-Overrider.png",
           "Splash_url": "Granger-Lightborn-Overrider.png",
           "script": "Granger-Bardic-Whisper-Lightborn-Overrider.zip",
           "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Bardic-Whisper-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Bardic-Whisper-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
         },
         {
           "name": "Agent Z",
@@ -40,39 +75,11 @@
           "head_url": "/Heads/Granger-Megatron.png"
         },
         {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Bardic-Whisper-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
           "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
           "Splash_url": "Granger-Exorcist-Granger.png",
           "script": "Granger-Bardic-Whisper-Exorcist-Granger.zip",
           "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Bardic-Whisper-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Bardic-Whisper-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Bardic-Whisper-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
         },
         {
           "name": "Cosmic Finality",
@@ -80,6 +87,13 @@
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Bardic-Whisper-Cosmic-Finality.zip",
           "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Bardic-Whisper-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
       ],
       "head_url": "/Heads/Granger-Bardic-Whisper.png"
@@ -109,11 +123,32 @@
           "head_url": "/Heads/Granger-Biosoldier.png"
         },
         {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Doomsday-Terminator-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
           "name": "Lightborn - Overrider",
           "Portrait_url": "Granger-Lightborn-Overrider.png",
           "Splash_url": "Granger-Lightborn-Overrider.png",
           "script": "Granger-Doomsday-Terminator-Lightborn-Overrider.zip",
           "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Doomsday-Terminator-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Doomsday-Terminator-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
         },
         {
           "name": "Agent Z",
@@ -130,25 +165,18 @@
           "head_url": "/Heads/Granger-Megatron.png"
         },
         {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Doomsday-Terminator-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
           "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
           "Splash_url": "Granger-Exorcist-Granger.png",
           "script": "Granger-Doomsday-Terminator-Exorcist-Granger.zip",
           "head_url": "/Heads/Granger-Exorcist-Granger.png"
         },
         {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Doomsday-Terminator-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+          "name": "Cosmic Finality",
+          "Portrait_url": "Granger-Cosmic-Finality.png",
+          "Splash_url": "Granger-Cosmic-Finality.png",
+          "script": "Granger-Doomsday-Terminator-Cosmic-Finality.zip",
+          "head_url": "/Heads/Granger-Cosmic-Finality.png"
         },
         {
           "name": "Starfall Knight",
@@ -158,11 +186,11 @@
           "head_url": "/Heads/Granger-Starfall-Knight.png"
         },
         {
-          "name": "Cosmic Finality",
-          "Portrait_url": "Granger-Cosmic-Finality.png",
-          "Splash_url": "Granger-Cosmic-Finality.png",
-          "script": "Granger-Doomsday-Terminator-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Doomsday-Terminator-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
         }
       ],
       "head_url": "/Heads/Granger-Doomsday-Terminator.png"
@@ -192,11 +220,39 @@
           "head_url": "/Heads/Granger-Doomsday-Terminator.png"
         },
         {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Biosoldier-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Biosoldier-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
           "name": "Lightborn - Overrider",
           "Portrait_url": "Granger-Lightborn-Overrider.png",
           "Splash_url": "Granger-Lightborn-Overrider.png",
           "script": "Granger-Biosoldier-Lightborn-Overrider.zip",
           "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Biosoldier-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Biosoldier-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
         },
         {
           "name": "Agent Z",
@@ -213,32 +269,11 @@
           "head_url": "/Heads/Granger-Megatron.png"
         },
         {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Biosoldier-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
           "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
           "Splash_url": "Granger-Exorcist-Granger.png",
           "script": "Granger-Biosoldier-Exorcist-Granger.zip",
           "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Biosoldier-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Biosoldier-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
         },
         {
           "name": "Cosmic Finality",
@@ -246,362 +281,16 @@
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Biosoldier-Cosmic-Finality.zip",
           "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Biosoldier-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
       ],
       "head_url": "/Heads/Granger-Biosoldier.png"
-    },
-    {
-      "name": "Lightborn",
-      "Default_name": "Lightborn - Overrider",
-      "Splash_url": "Granger-Lightborn-Overrider.png",
-      "script": "Granger-Lightborn-Overrider-Backup.zip",
-      "Portrait_url": "Granger-Lightborn-Overrider.png",
-      "Tags": [
-        "Lightborn.png"
-      ],
-      "targets": [
-        {
-          "name": "Bardic Whisper",
-          "Portrait_url": "Granger-Bardic-Whisper.png",
-          "Splash_url": "Granger-Bardic-Whisper.png",
-          "script": "Granger-Lightborn-Overrider-Bardic-Whisper.zip",
-          "head_url": "/Heads/Granger-Bardic-Whisper.png"
-        },
-        {
-          "name": "Doomsday Terminator",
-          "Portrait_url": "Granger-Doomsday-Terminator.png",
-          "Splash_url": "Granger-Doomsday-Terminator.png",
-          "script": "Granger-Lightborn-Overrider-Doomsday-Terminator.zip",
-          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
-        },
-        {
-          "name": "Biosoldier",
-          "Portrait_url": "Granger-Biosoldier.png",
-          "Splash_url": "Granger-Biosoldier.png",
-          "script": "Granger-Lightborn-Overrider-Biosoldier.zip",
-          "head_url": "/Heads/Granger-Biosoldier.png"
-        },
-        {
-          "name": "Agent Z",
-          "Portrait_url": "Granger-Agent-Z.png",
-          "Splash_url": "Granger-Agent-Z.png",
-          "script": "Granger-Lightborn-Overrider-Agent-Z.zip",
-          "head_url": "/Heads/Granger-Agent-Z.png"
-        },
-        {
-          "name": "Megatron",
-          "Portrait_url": "Granger-Megatron.png",
-          "Splash_url": "Granger-Megatron.png",
-          "script": "Granger-Lightborn-Overrider-Megatron.zip",
-          "head_url": "/Heads/Granger-Megatron.png"
-        },
-        {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Lightborn-Overrider-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
-          "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
-          "Splash_url": "Granger-Exorcist-Granger.png",
-          "script": "Granger-Lightborn-Overrider-Exorcist-Granger.zip",
-          "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Lightborn-Overrider-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Lightborn-Overrider-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Lightborn-Overrider-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
-        },
-        {
-          "name": "Cosmic Finality",
-          "Portrait_url": "Granger-Cosmic-Finality.png",
-          "Splash_url": "Granger-Cosmic-Finality.png",
-          "script": "Granger-Lightborn-Overrider-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
-        }
-      ],
-      "head_url": "/Heads/Granger-Lightborn-Overrider.png"
-    },
-    {
-      "name": "Collector",
-      "Default_name": "Agent Z",
-      "Splash_url": "Granger-Agent-Z.png",
-      "script": "Granger-Agent-Z-Backup.zip",
-      "Portrait_url": "Granger-Agent-Z.png",
-      "Tags": [
-        "Collector.png"
-      ],
-      "targets": [
-        {
-          "name": "Bardic Whisper",
-          "Portrait_url": "Granger-Bardic-Whisper.png",
-          "Splash_url": "Granger-Bardic-Whisper.png",
-          "script": "Granger-Agent-Z-Bardic-Whisper.zip",
-          "head_url": "/Heads/Granger-Bardic-Whisper.png"
-        },
-        {
-          "name": "Doomsday Terminator",
-          "Portrait_url": "Granger-Doomsday-Terminator.png",
-          "Splash_url": "Granger-Doomsday-Terminator.png",
-          "script": "Granger-Agent-Z-Doomsday-Terminator.zip",
-          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
-        },
-        {
-          "name": "Biosoldier",
-          "Portrait_url": "Granger-Biosoldier.png",
-          "Splash_url": "Granger-Biosoldier.png",
-          "script": "Granger-Agent-Z-Biosoldier.zip",
-          "head_url": "/Heads/Granger-Biosoldier.png"
-        },
-        {
-          "name": "Lightborn - Overrider",
-          "Portrait_url": "Granger-Lightborn-Overrider.png",
-          "Splash_url": "Granger-Lightborn-Overrider.png",
-          "script": "Granger-Agent-Z-Lightborn-Overrider.zip",
-          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
-        },
-        {
-          "name": "Megatron",
-          "Portrait_url": "Granger-Megatron.png",
-          "Splash_url": "Granger-Megatron.png",
-          "script": "Granger-Agent-Z-Megatron.zip",
-          "head_url": "/Heads/Granger-Megatron.png"
-        },
-        {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Agent-Z-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
-          "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
-          "Splash_url": "Granger-Exorcist-Granger.png",
-          "script": "Granger-Agent-Z-Exorcist-Granger.zip",
-          "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Agent-Z-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Agent-Z-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Agent-Z-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
-        },
-        {
-          "name": "Cosmic Finality",
-          "Portrait_url": "Granger-Cosmic-Finality.png",
-          "Splash_url": "Granger-Cosmic-Finality.png",
-          "script": "Granger-Agent-Z-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
-        }
-      ],
-      "head_url": "/Heads/Granger-Agent-Z.png"
-    },
-    {
-      "name": "Legend",
-      "Default_name": "Starfall Knight",
-      "Splash_url": "Granger-Starfall-Knight.png",
-      "script": "Granger-Starfall-Knight-Backup.zip",
-      "Portrait_url": "Granger-Starfall-Knight.png",
-      "Tags": [
-        "Legend.png"
-      ],
-      "targets": [
-        {
-          "name": "Bardic Whisper",
-          "Portrait_url": "Granger-Bardic-Whisper.png",
-          "Splash_url": "Granger-Bardic-Whisper.png",
-          "script": "Granger-Starfall-Knight-Bardic-Whisper.zip",
-          "head_url": "/Heads/Granger-Bardic-Whisper.png"
-        },
-        {
-          "name": "Doomsday Terminator",
-          "Portrait_url": "Granger-Doomsday-Terminator.png",
-          "Splash_url": "Granger-Doomsday-Terminator.png",
-          "script": "Granger-Starfall-Knight-Doomsday-Terminator.zip",
-          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
-        },
-        {
-          "name": "Biosoldier",
-          "Portrait_url": "Granger-Biosoldier.png",
-          "Splash_url": "Granger-Biosoldier.png",
-          "script": "Granger-Starfall-Knight-Biosoldier.zip",
-          "head_url": "/Heads/Granger-Biosoldier.png"
-        },
-        {
-          "name": "Lightborn - Overrider",
-          "Portrait_url": "Granger-Lightborn-Overrider.png",
-          "Splash_url": "Granger-Lightborn-Overrider.png",
-          "script": "Granger-Starfall-Knight-Lightborn-Overrider.zip",
-          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
-        },
-        {
-          "name": "Agent Z",
-          "Portrait_url": "Granger-Agent-Z.png",
-          "Splash_url": "Granger-Agent-Z.png",
-          "script": "Granger-Starfall-Knight-Agent-Z.zip",
-          "head_url": "/Heads/Granger-Agent-Z.png"
-        },
-        {
-          "name": "Megatron",
-          "Portrait_url": "Granger-Megatron.png",
-          "Splash_url": "Granger-Megatron.png",
-          "script": "Granger-Starfall-Knight-Megatron.zip",
-          "head_url": "/Heads/Granger-Megatron.png"
-        },
-        {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Starfall-Knight-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
-          "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
-          "Splash_url": "Granger-Exorcist-Granger.png",
-          "script": "Granger-Starfall-Knight-Exorcist-Granger.zip",
-          "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Starfall-Knight-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Starfall-Knight-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Cosmic Finality",
-          "Portrait_url": "Granger-Cosmic-Finality.png",
-          "Splash_url": "Granger-Cosmic-Finality.png",
-          "script": "Granger-Starfall-Knight-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
-        }
-      ],
-      "head_url": "/Heads/Granger-Starfall-Knight.png"
-    },
-    {
-      "name": "Transformers",
-      "Default_name": "Megatron",
-      "Splash_url": "Granger-Megatron.png",
-      "script": "Granger-Megatron-Backup.zip",
-      "Portrait_url": "Granger-Megatron.png",
-      "Tags": [
-        "Transformers.png"
-      ],
-      "targets": [
-        {
-          "name": "Bardic Whisper",
-          "Portrait_url": "Granger-Bardic-Whisper.png",
-          "Splash_url": "Granger-Bardic-Whisper.png",
-          "script": "Granger-Megatron-Bardic-Whisper.zip",
-          "head_url": "/Heads/Granger-Bardic-Whisper.png"
-        },
-        {
-          "name": "Doomsday Terminator",
-          "Portrait_url": "Granger-Doomsday-Terminator.png",
-          "Splash_url": "Granger-Doomsday-Terminator.png",
-          "script": "Granger-Megatron-Doomsday-Terminator.zip",
-          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
-        },
-        {
-          "name": "Biosoldier",
-          "Portrait_url": "Granger-Biosoldier.png",
-          "Splash_url": "Granger-Biosoldier.png",
-          "script": "Granger-Megatron-Biosoldier.zip",
-          "head_url": "/Heads/Granger-Biosoldier.png"
-        },
-        {
-          "name": "Lightborn - Overrider",
-          "Portrait_url": "Granger-Lightborn-Overrider.png",
-          "Splash_url": "Granger-Lightborn-Overrider.png",
-          "script": "Granger-Megatron-Lightborn-Overrider.zip",
-          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
-        },
-        {
-          "name": "Agent Z",
-          "Portrait_url": "Granger-Agent-Z.png",
-          "Splash_url": "Granger-Agent-Z.png",
-          "script": "Granger-Megatron-Agent-Z.zip",
-          "head_url": "/Heads/Granger-Agent-Z.png"
-        },
-        {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Megatron-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Megatron-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Megatron-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Megatron-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
-        },
-        {
-          "name": "Cosmic Finality",
-          "Portrait_url": "Granger-Cosmic-Finality.png",
-          "Splash_url": "Granger-Cosmic-Finality.png",
-          "script": "Granger-Megatron-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
-        }
-      ],
-      "head_url": "/Heads/Granger-Megatron.png"
     },
     {
       "name": "Create",
@@ -628,6 +317,13 @@
           "head_url": "/Heads/Granger-Doomsday-Terminator.png"
         },
         {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Hellbringer-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
           "name": "Biosoldier",
           "Portrait_url": "Granger-Biosoldier.png",
           "Splash_url": "Granger-Biosoldier.png",
@@ -640,6 +336,20 @@
           "Splash_url": "Granger-Lightborn-Overrider.png",
           "script": "Granger-Hellbringer-Lightborn-Overrider.zip",
           "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Hellbringer-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Hellbringer-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
         },
         {
           "name": "Agent Z",
@@ -657,31 +367,10 @@
         },
         {
           "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
           "Splash_url": "Granger-Exorcist-Granger.png",
           "script": "Granger-Hellbringer-Exorcist-Granger.zip",
           "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Alluring Enigma",
-          "Portrait_url": "Granger-Alluring-Enigma.png",
-          "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Hellbringer-Alluring-Enigma.zip",
-          "head_url": "/Heads/Granger-Alluring-Enigma.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Hellbringer-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Hellbringer-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
         },
         {
           "name": "Cosmic Finality",
@@ -689,92 +378,113 @@
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Hellbringer-Cosmic-Finality.zip",
           "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Hellbringer-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
       ],
       "head_url": "/Heads/Granger-Hellbringer.png"
     },
     {
-      "name": "The Exorcists",
-      "Default_name": "Exorcist Granger",
-      "Splash_url": "Granger-Exorcist-Granger.png",
-      "script": "Granger-Exorcist-Granger-Backup.zip",
-      "Portrait_url": "Granger-Exorcist.png",
+      "name": "Lightborn",
+      "Default_name": "Lightborn - Overrider",
+      "Splash_url": "Granger-Lightborn-Overrider.png",
+      "script": "Granger-Lightborn-Overrider-Backup.zip",
+      "Portrait_url": "Granger-Lightborn-Overrider.png",
       "Tags": [
-        "Exorcists.png"
+        "Lightborn.png"
       ],
       "targets": [
         {
           "name": "Bardic Whisper",
           "Portrait_url": "Granger-Bardic-Whisper.png",
           "Splash_url": "Granger-Bardic-Whisper.png",
-          "script": "Granger-Exorcist-Granger-Bardic-Whisper.zip",
+          "script": "Granger-Lightborn-Overrider-Bardic-Whisper.zip",
           "head_url": "/Heads/Granger-Bardic-Whisper.png"
         },
         {
           "name": "Doomsday Terminator",
           "Portrait_url": "Granger-Doomsday-Terminator.png",
           "Splash_url": "Granger-Doomsday-Terminator.png",
-          "script": "Granger-Exorcist-Granger-Doomsday-Terminator.zip",
+          "script": "Granger-Lightborn-Overrider-Doomsday-Terminator.zip",
           "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Lightborn-Overrider-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
         },
         {
           "name": "Biosoldier",
           "Portrait_url": "Granger-Biosoldier.png",
           "Splash_url": "Granger-Biosoldier.png",
-          "script": "Granger-Exorcist-Granger-Biosoldier.zip",
+          "script": "Granger-Lightborn-Overrider-Biosoldier.zip",
           "head_url": "/Heads/Granger-Biosoldier.png"
-        },
-        {
-          "name": "Lightborn - Overrider",
-          "Portrait_url": "Granger-Lightborn-Overrider.png",
-          "Splash_url": "Granger-Lightborn-Overrider.png",
-          "script": "Granger-Exorcist-Granger-Lightborn-Overrider.zip",
-          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
-        },
-        {
-          "name": "Agent Z",
-          "Portrait_url": "Granger-Agent-Z.png",
-          "Splash_url": "Granger-Agent-Z.png",
-          "script": "Granger-Exorcist-Granger-Agent-Z.zip",
-          "head_url": "/Heads/Granger-Agent-Z.png"
         },
         {
           "name": "Hellbringer",
           "Portrait_url": "Granger-Hellbringer.png",
           "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Exorcist-Granger-Hellbringer.zip",
+          "script": "Granger-Lightborn-Overrider-Hellbringer.zip",
           "head_url": "/Heads/Granger-Hellbringer.png"
         },
         {
           "name": "Alluring Enigma",
           "Portrait_url": "Granger-Alluring-Enigma.png",
           "Splash_url": "Granger-Alluring-Enigma.png",
-          "script": "Granger-Exorcist-Granger-Alluring-Enigma.zip",
+          "script": "Granger-Lightborn-Overrider-Alluring-Enigma.zip",
           "head_url": "/Heads/Granger-Alluring-Enigma.png"
         },
         {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Exorcist-Granger-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Lightborn-Overrider-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
         },
         {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Exorcist-Granger-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
+          "name": "Agent Z",
+          "Portrait_url": "Granger-Agent-Z.png",
+          "Splash_url": "Granger-Agent-Z.png",
+          "script": "Granger-Lightborn-Overrider-Agent-Z.zip",
+          "head_url": "/Heads/Granger-Agent-Z.png"
+        },
+        {
+          "name": "Megatron",
+          "Portrait_url": "Granger-Megatron.png",
+          "Splash_url": "Granger-Megatron.png",
+          "script": "Granger-Lightborn-Overrider-Megatron.zip",
+          "head_url": "/Heads/Granger-Megatron.png"
+        },
+        {
+          "name": "Exorcist Granger",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
+          "Splash_url": "Granger-Exorcist-Granger.png",
+          "script": "Granger-Lightborn-Overrider-Exorcist-Granger.zip",
+          "head_url": "/Heads/Granger-Exorcist-Granger.png"
         },
         {
           "name": "Cosmic Finality",
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
-          "script": "Granger-Exorcist-Granger-Cosmic-Finality.zip",
+          "script": "Granger-Lightborn-Overrider-Cosmic-Finality.zip",
           "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Lightborn-Overrider-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
       ],
-      "head_url": "/Heads/Granger-Exorcist-Granger.png"
+      "head_url": "/Heads/Granger-Lightborn-Overrider.png"
     },
     {
       "name": "Valentine",
@@ -801,6 +511,13 @@
           "head_url": "/Heads/Granger-Doomsday-Terminator.png"
         },
         {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Alluring-Enigma-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
           "name": "Biosoldier",
           "Portrait_url": "Granger-Biosoldier.png",
           "Splash_url": "Granger-Biosoldier.png",
@@ -808,11 +525,25 @@
           "head_url": "/Heads/Granger-Biosoldier.png"
         },
         {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Alluring-Enigma-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
           "name": "Lightborn - Overrider",
           "Portrait_url": "Granger-Lightborn-Overrider.png",
           "Splash_url": "Granger-Lightborn-Overrider.png",
           "script": "Granger-Alluring-Enigma-Lightborn-Overrider.zip",
           "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Alluring-Enigma-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
         },
         {
           "name": "Agent Z",
@@ -829,32 +560,11 @@
           "head_url": "/Heads/Granger-Megatron.png"
         },
         {
-          "name": "Hellbringer",
-          "Portrait_url": "Granger-Hellbringer.png",
-          "Splash_url": "Granger-Hellbringer.png",
-          "script": "Granger-Alluring-Enigma-Hellbringer.zip",
-          "head_url": "/Heads/Granger-Hellbringer.png"
-        },
-        {
           "name": "Exorcist Granger",
-          "Portrait_url": "Granger-Exorcist.png",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
           "Splash_url": "Granger-Exorcist-Granger.png",
           "script": "Granger-Alluring-Enigma-Exorcist-Granger.zip",
           "head_url": "/Heads/Granger-Exorcist-Granger.png"
-        },
-        {
-          "name": "Doomsday Punisher",
-          "Portrait_url": "Granger-Doomsday-Punisher.png",
-          "Splash_url": "Granger-Doomsday-Punisher.png",
-          "script": "Granger-Alluring-Enigma-Doomsday-Punisher-Painted-01.zip",
-          "head_url": "/Heroes/Head/Granger.png"
-        },
-        {
-          "name": "Starfall Knight",
-          "Portrait_url": "Granger-Starfall-Knight.png",
-          "Splash_url": "Granger-Starfall-Knight.png",
-          "script": "Granger-Alluring-Enigma-Starfall-Knight.zip",
-          "head_url": "/Heads/Granger-Starfall-Knight.png"
         },
         {
           "name": "Cosmic Finality",
@@ -862,6 +572,13 @@
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Alluring-Enigma-Cosmic-Finality.zip",
           "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Alluring-Enigma-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
       ],
       "head_url": "/Heads/Granger-Alluring-Enigma.png"
@@ -878,6 +595,76 @@
       ],
       "targets": [
         {
+          "name": "Bardic Whisper",
+          "Portrait_url": "Granger-Bardic-Whisper.png",
+          "Splash_url": "Granger-Bardic-Whisper.png",
+          "script": "Granger-Thunder-Ascendant-Bardic-Whisper.zip",
+          "head_url": "/Heads/Granger-Bardic-Whisper.png"
+        },
+        {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Thunder-Ascendant-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Thunder-Ascendant-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Biosoldier",
+          "Portrait_url": "Granger-Biosoldier.png",
+          "Splash_url": "Granger-Biosoldier.png",
+          "script": "Granger-Thunder-Ascendant-Biosoldier.zip",
+          "head_url": "/Heads/Granger-Biosoldier.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Thunder-Ascendant-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
+          "name": "Lightborn - Overrider",
+          "Portrait_url": "Granger-Lightborn-Overrider.png",
+          "Splash_url": "Granger-Lightborn-Overrider.png",
+          "script": "Granger-Thunder-Ascendant-Lightborn-Overrider.zip",
+          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Thunder-Ascendant-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Agent Z",
+          "Portrait_url": "Granger-Agent-Z.png",
+          "Splash_url": "Granger-Agent-Z.png",
+          "script": "Granger-Thunder-Ascendant-Agent-Z.zip",
+          "head_url": "/Heads/Granger-Agent-Z.png"
+        },
+        {
+          "name": "Megatron",
+          "Portrait_url": "Granger-Megatron.png",
+          "Splash_url": "Granger-Megatron.png",
+          "script": "Granger-Thunder-Ascendant-Megatron.zip",
+          "head_url": "/Heads/Granger-Megatron.png"
+        },
+        {
+          "name": "Exorcist Granger",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
+          "Splash_url": "Granger-Exorcist-Granger.png",
+          "script": "Granger-Thunder-Ascendant-Exorcist-Granger.zip",
+          "head_url": "/Heads/Granger-Exorcist-Granger.png"
+        },
+        {
           "name": "Starfall Knight",
           "Portrait_url": "Granger-Starfall-Knight.png",
           "Splash_url": "Granger-Starfall-Knight.png",
@@ -885,6 +672,484 @@
           "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
       ]
+    },
+    {
+      "name": "Collector",
+      "Default_name": "Agent Z",
+      "Splash_url": "Granger-Agent-Z.png",
+      "script": "Granger-Agent-Z-Backup.zip",
+      "Portrait_url": "Granger-Agent-Z.png",
+      "Tags": [
+        "Collector.png"
+      ],
+      "targets": [
+        {
+          "name": "Bardic Whisper",
+          "Portrait_url": "Granger-Bardic-Whisper.png",
+          "Splash_url": "Granger-Bardic-Whisper.png",
+          "script": "Granger-Agent-Z-Bardic-Whisper.zip",
+          "head_url": "/Heads/Granger-Bardic-Whisper.png"
+        },
+        {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Agent-Z-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Agent-Z-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Biosoldier",
+          "Portrait_url": "Granger-Biosoldier.png",
+          "Splash_url": "Granger-Biosoldier.png",
+          "script": "Granger-Agent-Z-Biosoldier.zip",
+          "head_url": "/Heads/Granger-Biosoldier.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Agent-Z-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
+          "name": "Lightborn - Overrider",
+          "Portrait_url": "Granger-Lightborn-Overrider.png",
+          "Splash_url": "Granger-Lightborn-Overrider.png",
+          "script": "Granger-Agent-Z-Lightborn-Overrider.zip",
+          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Agent-Z-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Agent-Z-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
+        },
+        {
+          "name": "Megatron",
+          "Portrait_url": "Granger-Megatron.png",
+          "Splash_url": "Granger-Megatron.png",
+          "script": "Granger-Agent-Z-Megatron.zip",
+          "head_url": "/Heads/Granger-Megatron.png"
+        },
+        {
+          "name": "Exorcist Granger",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
+          "Splash_url": "Granger-Exorcist-Granger.png",
+          "script": "Granger-Agent-Z-Exorcist-Granger.zip",
+          "head_url": "/Heads/Granger-Exorcist-Granger.png"
+        },
+        {
+          "name": "Cosmic Finality",
+          "Portrait_url": "Granger-Cosmic-Finality.png",
+          "Splash_url": "Granger-Cosmic-Finality.png",
+          "script": "Granger-Agent-Z-Cosmic-Finality.zip",
+          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Agent-Z-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
+        }
+      ],
+      "head_url": "/Heads/Granger-Agent-Z.png"
+    },
+    {
+      "name": "Transformers",
+      "Default_name": "Megatron",
+      "Splash_url": "Granger-Megatron.png",
+      "script": "Granger-Megatron-Backup.zip",
+      "Portrait_url": "Granger-Megatron.png",
+      "Tags": [
+        "Transformers.png"
+      ],
+      "targets": [
+        {
+          "name": "Bardic Whisper",
+          "Portrait_url": "Granger-Bardic-Whisper.png",
+          "Splash_url": "Granger-Bardic-Whisper.png",
+          "script": "Granger-Megatron-Bardic-Whisper.zip",
+          "head_url": "/Heads/Granger-Bardic-Whisper.png"
+        },
+        {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Megatron-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Megatron-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Biosoldier",
+          "Portrait_url": "Granger-Biosoldier.png",
+          "Splash_url": "Granger-Biosoldier.png",
+          "script": "Granger-Megatron-Biosoldier.zip",
+          "head_url": "/Heads/Granger-Biosoldier.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Megatron-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
+          "name": "Lightborn - Overrider",
+          "Portrait_url": "Granger-Lightborn-Overrider.png",
+          "Splash_url": "Granger-Lightborn-Overrider.png",
+          "script": "Granger-Megatron-Lightborn-Overrider.zip",
+          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Megatron-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Megatron-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
+        },
+        {
+          "name": "Agent Z",
+          "Portrait_url": "Granger-Agent-Z.png",
+          "Splash_url": "Granger-Agent-Z.png",
+          "script": "Granger-Megatron-Agent-Z.zip",
+          "head_url": "/Heads/Granger-Agent-Z.png"
+        },
+        {
+          "name": "Exorcist Granger",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
+          "Splash_url": "Granger-Exorcist-Granger.png",
+          "script": "Granger-Megatron-Exorcist-Granger.zip",
+          "head_url": "/Heads/Granger-Exorcist-Granger.png"
+        },
+        {
+          "name": "Cosmic Finality",
+          "Portrait_url": "Granger-Cosmic-Finality.png",
+          "Splash_url": "Granger-Cosmic-Finality.png",
+          "script": "Granger-Megatron-Cosmic-Finality.zip",
+          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Megatron-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
+        }
+      ],
+      "head_url": "/Heads/Granger-Megatron.png"
+    },
+    {
+      "name": "The Exorcists",
+      "Default_name": "Exorcist Granger",
+      "Splash_url": "Granger-Exorcist-Granger.png",
+      "script": "Granger-Exorcist-Granger-Backup.zip",
+      "Portrait_url": "Granger-Exorcist-Granger.png",
+      "Tags": [
+        "Exorcists.png"
+      ],
+      "targets": [
+        {
+          "name": "Bardic Whisper",
+          "Portrait_url": "Granger-Bardic-Whisper.png",
+          "Splash_url": "Granger-Bardic-Whisper.png",
+          "script": "Granger-Exorcist-Granger-Bardic-Whisper.zip",
+          "head_url": "/Heads/Granger-Bardic-Whisper.png"
+        },
+        {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Exorcist-Granger-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Exorcist-Granger-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Biosoldier",
+          "Portrait_url": "Granger-Biosoldier.png",
+          "Splash_url": "Granger-Biosoldier.png",
+          "script": "Granger-Exorcist-Granger-Biosoldier.zip",
+          "head_url": "/Heads/Granger-Biosoldier.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Exorcist-Granger-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
+          "name": "Lightborn - Overrider",
+          "Portrait_url": "Granger-Lightborn-Overrider.png",
+          "Splash_url": "Granger-Lightborn-Overrider.png",
+          "script": "Granger-Exorcist-Granger-Lightborn-Overrider.zip",
+          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Exorcist-Granger-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Exorcist-Granger-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
+        },
+        {
+          "name": "Agent Z",
+          "Portrait_url": "Granger-Agent-Z.png",
+          "Splash_url": "Granger-Agent-Z.png",
+          "script": "Granger-Exorcist-Granger-Agent-Z.zip",
+          "head_url": "/Heads/Granger-Agent-Z.png"
+        },
+        {
+          "name": "Megatron",
+          "Portrait_url": "Granger-Megatron.png",
+          "Splash_url": "Granger-Megatron.png",
+          "script": "Granger-Exorcist-Granger-Megatron.zip",
+          "head_url": "/Heads/Granger-Megatron.png"
+        },
+        {
+          "name": "Cosmic Finality",
+          "Portrait_url": "Granger-Cosmic-Finality.png",
+          "Splash_url": "Granger-Cosmic-Finality.png",
+          "script": "Granger-Exorcist-Granger-Cosmic-Finality.zip",
+          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Exorcist-Granger-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
+        }
+      ],
+      "head_url": "/Heads/Granger-Exorcist-Granger.png"
+    },
+    {
+      "name": "Legend",
+      "Default_name": "Cosmic Finality",
+      "Splash_url": "Granger-Cosmic-Finality.png",
+      "script": "Granger-Cosmic-Finality-Backup.zip",
+      "Portrait_url": "Granger-Cosmic-Finality.png",
+      "head_url": "/Heads/Granger-Cosmic-Finality.png",
+      "Tags": [
+        "Legend.png"
+      ],
+      "targets": [
+        {
+          "name": "Bardic Whisper",
+          "Portrait_url": "Granger-Bardic-Whisper.png",
+          "Splash_url": "Granger-Bardic-Whisper.png",
+          "script": "Granger-Cosmic-Finality-Bardic-Whisper.zip",
+          "head_url": "/Heads/Granger-Bardic-Whisper.png"
+        },
+        {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Cosmic-Finality-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Cosmic-Finality-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Biosoldier",
+          "Portrait_url": "Granger-Biosoldier.png",
+          "Splash_url": "Granger-Biosoldier.png",
+          "script": "Granger-Cosmic-Finality-Biosoldier.zip",
+          "head_url": "/Heads/Granger-Biosoldier.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Cosmic-Finality-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
+          "name": "Lightborn - Overrider",
+          "Portrait_url": "Granger-Lightborn-Overrider.png",
+          "Splash_url": "Granger-Lightborn-Overrider.png",
+          "script": "Granger-Cosmic-Finality-Lightborn-Overrider.zip",
+          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Cosmic-Finality-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Agent Z",
+          "Portrait_url": "Granger-Agent-Z.png",
+          "Splash_url": "Granger-Agent-Z.png",
+          "script": "Granger-Cosmic-Finality-Agent-Z.zip",
+          "head_url": "/Heads/Granger-Agent-Z.png"
+        },
+        {
+          "name": "Megatron",
+          "Portrait_url": "Granger-Megatron.png",
+          "Splash_url": "Granger-Megatron.png",
+          "script": "Granger-Cosmic-Finality-Megatron.zip",
+          "head_url": "/Heads/Granger-Megatron.png"
+        },
+        {
+          "name": "Exorcist Granger",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
+          "Splash_url": "Granger-Exorcist-Granger.png",
+          "script": "Granger-Cosmic-Finality-Exorcist-Granger.zip",
+          "head_url": "/Heads/Granger-Exorcist-Granger.png"
+        },
+        {
+          "name": "Starfall Knight",
+          "Portrait_url": "Granger-Starfall-Knight.png",
+          "Splash_url": "Granger-Starfall-Knight.png",
+          "script": "Granger-Cosmic-Finality-Starfall-Knight.zip",
+          "head_url": "/Heads/Granger-Starfall-Knight.png"
+        }
+      ]
+    },
+    {
+      "name": "Legend",
+      "Default_name": "Starfall Knight",
+      "Splash_url": "Granger-Starfall-Knight.png",
+      "script": "Granger-Starfall-Knight-Backup.zip",
+      "Portrait_url": "Granger-Starfall-Knight.png",
+      "Tags": [
+        "Legend.png"
+      ],
+      "targets": [
+        {
+          "name": "Bardic Whisper",
+          "Portrait_url": "Granger-Bardic-Whisper.png",
+          "Splash_url": "Granger-Bardic-Whisper.png",
+          "script": "Granger-Starfall-Knight-Bardic-Whisper.zip",
+          "head_url": "/Heads/Granger-Bardic-Whisper.png"
+        },
+        {
+          "name": "Doomsday Terminator",
+          "Portrait_url": "Granger-Doomsday-Terminator.png",
+          "Splash_url": "Granger-Doomsday-Terminator.png",
+          "script": "Granger-Starfall-Knight-Doomsday-Terminator.zip",
+          "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+        },
+        {
+          "name": "Doomsday Punisher",
+          "Portrait_url": "Granger-Doomsday-Punisher.png",
+          "Splash_url": "Granger-Doomsday-Punisher.png",
+          "script": "Granger-Starfall-Knight-Doomsday-Punisher.zip",
+          "head_url": "/Heads/Granger-Doomsday-Punisher.png"
+        },
+        {
+          "name": "Biosoldier",
+          "Portrait_url": "Granger-Biosoldier.png",
+          "Splash_url": "Granger-Biosoldier.png",
+          "script": "Granger-Starfall-Knight-Biosoldier.zip",
+          "head_url": "/Heads/Granger-Biosoldier.png"
+        },
+        {
+          "name": "Hellbringer",
+          "Portrait_url": "Granger-Hellbringer.png",
+          "Splash_url": "Granger-Hellbringer.png",
+          "script": "Granger-Starfall-Knight-Hellbringer.zip",
+          "head_url": "/Heads/Granger-Hellbringer.png"
+        },
+        {
+          "name": "Lightborn - Overrider",
+          "Portrait_url": "Granger-Lightborn-Overrider.png",
+          "Splash_url": "Granger-Lightborn-Overrider.png",
+          "script": "Granger-Starfall-Knight-Lightborn-Overrider.zip",
+          "head_url": "/Heads/Granger-Lightborn-Overrider.png"
+        },
+        {
+          "name": "Alluring Enigma",
+          "Portrait_url": "Granger-Alluring-Enigma.png",
+          "Splash_url": "Granger-Alluring-Enigma.png",
+          "script": "Granger-Starfall-Knight-Alluring-Enigma.zip",
+          "head_url": "/Heads/Granger-Alluring-Enigma.png"
+        },
+        {
+          "name": "Thunder Ascendant",
+          "Portrait_url": "Granger-Thunder-Ascendant.png",
+          "Splash_url": "Granger-Thunder-Ascendant.png",
+          "script": "Granger-Starfall-Knight-Thunder-Ascendant.zip",
+          "head_url": "/Heads/Granger-Thunder-Ascendant.png"
+        },
+        {
+          "name": "Agent Z",
+          "Portrait_url": "Granger-Agent-Z.png",
+          "Splash_url": "Granger-Agent-Z.png",
+          "script": "Granger-Starfall-Knight-Agent-Z.zip",
+          "head_url": "/Heads/Granger-Agent-Z.png"
+        },
+        {
+          "name": "Megatron",
+          "Portrait_url": "Granger-Megatron.png",
+          "Splash_url": "Granger-Megatron.png",
+          "script": "Granger-Starfall-Knight-Megatron.zip",
+          "head_url": "/Heads/Granger-Megatron.png"
+        },
+        {
+          "name": "Exorcist Granger",
+          "Portrait_url": "Granger-Exorcist-Granger.png",
+          "Splash_url": "Granger-Exorcist-Granger.png",
+          "script": "Granger-Starfall-Knight-Exorcist-Granger.zip",
+          "head_url": "/Heads/Granger-Exorcist-Granger.png"
+        },
+        {
+          "name": "Cosmic Finality",
+          "Portrait_url": "Granger-Cosmic-Finality.png",
+          "Splash_url": "Granger-Cosmic-Finality.png",
+          "script": "Granger-Starfall-Knight-Cosmic-Finality.zip",
+          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+        }
+      ],
+      "head_url": "/Heads/Granger-Starfall-Knight.png"
     }
   ]
 }
