@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.08.115822",
+  "catalog_version": "2026.12.21.140827",
   "data": [
     {
       "enabled": true,
@@ -151,7 +151,7 @@
       "script_file": "Miya-Christmas-Carnival.zip",
       "skin_name": "Christmas Carnival",
       "splash_file": "Miya-Christmas-Carnival.png",
-      "tag_id": "luckybox",
+      "tag_id": "christmas",
       "tier": "Exquisite",
       "head_url": "/Heads/Miya-Christmas-Carnival.png"
     },
@@ -199,5 +199,5 @@
   },
   "release_tag": "visual-miya",
   "schema_version": 1,
-  "updated_at": "2026-12-08T11:58:22Z"
+  "updated_at": "2026-12-21T14:08:27Z"
 }
