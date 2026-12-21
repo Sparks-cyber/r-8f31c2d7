@@ -1,8 +1,22 @@
 {
     "schema_version": 1,
-    "catalog_version": "2026.12.18.052237",
-    "updated_at": "2026-12-18T05:22:37+00:00",
+    "catalog_version": "2026.12.21.142110",
+    "updated_at": "2026-12-21T14:21:10+00:00",
     "data": [
+        {
+            "id": "alpha-nazar-sentinel",
+            "hero_id": 28,
+            "hero_name": "Alpha",
+            "skin_name": "Nazar Sentinel",
+            "tier": "Exceptional",
+            "tag_id": "special",
+            "tag_endpoint": "Heroes/Tags/Special.png",
+            "head_url": "/Heads/Alpha-Nazar-Sentinel.png",
+            "splash_endpoint": "Heroes/Splash/Alpha-Nazar-Sentinel.png",
+            "script_endpoint": "visual-alpha/Alpha-Nazar-Sentinel.zip",
+            "sort_order": 0,
+            "enabled": true
+        },
         {
             "id": "kadita-katara",
             "hero_id": 75,
