@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.21.133831",
+  "catalog_version": "2026.12.21.134634",
   "data": [
     {
       "enabled": true,
@@ -96,7 +96,7 @@
       "script_file": "Granger-Thunder-Ascendant.zip",
       "skin_name": "Thunder Ascendant",
       "splash_file": "Granger-Thunder-Ascendant.png",
-      "tag_id": "elite",
+      "tag_id": "m7",
       "tier": "Deluxe",
       "head_url": "/Heads/Granger-Thunder-Ascendant.png"
     },
@@ -150,7 +150,7 @@
       "script_file": "Granger-Cosmic-Finality.zip",
       "skin_name": "Cosmic Finality",
       "splash_file": "Granger-Cosmic-Finality.png",
-      "tag_id": "legend",
+      "tag_id": "prime",
       "tier": "Grand",
       "head_url": "/Heads/Granger-Cosmic-Finality.png"
     },
@@ -176,5 +176,5 @@
   },
   "release_tag": "visual-granger",
   "schema_version": 1,
-  "updated_at": "2026-12-21T13:38:31Z"
+  "updated_at": "2026-12-21T13:46:34Z"
 }
