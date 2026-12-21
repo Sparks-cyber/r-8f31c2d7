@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.11.07.visual-fix-v1",
+  "catalog_version": "2026.12.21.133831",
   "data": [
     {
       "enabled": true,
@@ -20,7 +20,7 @@
       "skin_name": "Bardic Whisper",
       "splash_file": "Granger-Bardic-Whisper.png",
       "tag_id": null,
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Granger-Bardic-Whisper.png"
     },
     {
@@ -31,8 +31,19 @@
       "skin_name": "Doomsday Terminator",
       "splash_file": "Granger-Doomsday-Terminator.png",
       "tag_id": "elite",
-      "tier": "common",
+      "tier": "Common",
       "head_url": "/Heads/Granger-Doomsday-Terminator.png"
+    },
+    {
+      "enabled": true,
+      "id": "granger-doomsday-punisher-painted-01",
+      "portrait_file": "Granger-Doomsday-Punisher.png",
+      "script_file": "Granger-Doomsday-Punisher.zip",
+      "skin_name": "Doomsday Punisher",
+      "splash_file": "Granger-Doomsday-Punisher.png",
+      "tag_id": "painted",
+      "tier": "Painted",
+      "head_url": "/Heads/Granger-Doomsday-Punisher.png"
     },
     {
       "enabled": true,
@@ -42,52 +53,8 @@
       "skin_name": "Biosoldier",
       "splash_file": "Granger-Biosoldier.png",
       "tag_id": "starlight-star",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Granger-Biosoldier.png"
-    },
-    {
-      "enabled": true,
-      "id": "granger-lightborn-overrider",
-      "portrait_file": "Granger-Lightborn-Overrider.png",
-      "script_file": "Granger-Lightborn-Overrider.zip",
-      "skin_name": "Lightborn - Overrider",
-      "splash_file": "Granger-Lightborn-Overrider.png",
-      "tag_id": "lightborn",
-      "tier": "deluxe",
-      "head_url": "/Heads/Granger-Lightborn-Overrider.png"
-    },
-    {
-      "enabled": true,
-      "id": "granger-agent-z",
-      "portrait_file": "Granger-Agent-Z.png",
-      "script_file": "Granger-Agent-Z.zip",
-      "skin_name": "Agent Z",
-      "splash_file": "Granger-Agent-Z.png",
-      "tag_id": "collector",
-      "tier": "exquisite",
-      "head_url": "/Heads/Granger-Agent-Z.png"
-    },
-    {
-      "enabled": true,
-      "id": "granger-starfall-knight",
-      "portrait_file": "Granger-Starfall-Knight.png",
-      "script_file": "Granger-Starfall-Knight.zip",
-      "skin_name": "Starfall Knight",
-      "splash_file": "Granger-Starfall-Knight.png",
-      "tag_id": "legend",
-      "tier": "supreme",
-      "head_url": "/Heads/Granger-Starfall-Knight.png"
-    },
-    {
-      "enabled": true,
-      "id": "granger-megatron",
-      "portrait_file": "Granger-Megatron.png",
-      "script_file": "Granger-Megatron.zip",
-      "skin_name": "Megatron",
-      "splash_file": "Granger-Megatron.png",
-      "tag_id": "transformers",
-      "tier": "grand",
-      "head_url": "/Heads/Granger-Megatron.png"
     },
     {
       "enabled": true,
@@ -97,19 +64,19 @@
       "skin_name": "Hellbringer",
       "splash_file": "Granger-Hellbringer.png",
       "tag_id": "create",
-      "tier": "exceptional",
+      "tier": "Exceptional",
       "head_url": "/Heads/Granger-Hellbringer.png"
     },
     {
       "enabled": true,
-      "id": "granger-exorcist-granger",
-      "portrait_file": "Granger-Exorcist.png",
-      "script_file": "Granger-Exorcist-Granger.zip",
-      "skin_name": "Exorcist Granger",
-      "splash_file": "Granger-Exorcist-Granger.png",
-      "tag_id": "exorcists",
-      "tier": "grand",
-      "head_url": "/Heads/Granger-Exorcist-Granger.png"
+      "id": "granger-lightborn-overrider",
+      "portrait_file": "Granger-Lightborn-Overrider.png",
+      "script_file": "Granger-Lightborn-Overrider.zip",
+      "skin_name": "Lightborn - Overrider",
+      "splash_file": "Granger-Lightborn-Overrider.png",
+      "tag_id": "lightborn",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Granger-Lightborn-Overrider.png"
     },
     {
       "enabled": true,
@@ -119,7 +86,7 @@
       "skin_name": "Alluring Enigma",
       "splash_file": "Granger-Alluring-Enigma.png",
       "tag_id": "valentine",
-      "tier": "deluxe",
+      "tier": "Deluxe",
       "head_url": "/Heads/Granger-Alluring-Enigma.png"
     },
     {
@@ -129,9 +96,42 @@
       "script_file": "Granger-Thunder-Ascendant.zip",
       "skin_name": "Thunder Ascendant",
       "splash_file": "Granger-Thunder-Ascendant.png",
-      "tag_id": "m7",
-      "tier": "deluxe",
+      "tag_id": "elite",
+      "tier": "Deluxe",
       "head_url": "/Heads/Granger-Thunder-Ascendant.png"
+    },
+    {
+      "enabled": true,
+      "id": "granger-agent-z",
+      "portrait_file": "Granger-Agent-Z.png",
+      "script_file": "Granger-Agent-Z.zip",
+      "skin_name": "Agent Z",
+      "splash_file": "Granger-Agent-Z.png",
+      "tag_id": "collector",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Granger-Agent-Z.png"
+    },
+    {
+      "enabled": true,
+      "id": "granger-megatron",
+      "portrait_file": "Granger-Megatron.png",
+      "script_file": "Granger-Megatron.zip",
+      "skin_name": "Megatron",
+      "splash_file": "Granger-Megatron.png",
+      "tag_id": "transformers",
+      "tier": "Grand",
+      "head_url": "/Heads/Granger-Megatron.png"
+    },
+    {
+      "enabled": true,
+      "id": "granger-exorcist-granger",
+      "portrait_file": "Granger-Exorcist.png",
+      "script_file": "Granger-Exorcist-Granger.zip",
+      "skin_name": "Exorcist Granger",
+      "splash_file": "Granger-Exorcist.png",
+      "tag_id": "exorcists",
+      "tier": "Grand",
+      "head_url": "/Heroes/Head/Granger.png"
     },
     {
       "enabled": true,
@@ -150,20 +150,20 @@
       "script_file": "Granger-Cosmic-Finality.zip",
       "skin_name": "Cosmic Finality",
       "splash_file": "Granger-Cosmic-Finality.png",
-      "tag_id": "prime",
-      "tier": "grand",
+      "tag_id": "legend",
+      "tier": "Grand",
       "head_url": "/Heads/Granger-Cosmic-Finality.png"
     },
     {
       "enabled": true,
-      "id": "granger-doomsday-punisher-painted-01",
-      "portrait_file": "Granger-Doomsday-Punisher.png",
-      "script_file": "Granger-Doomsday-Punisher.zip",
-      "skin_name": "Doomsday Punisher",
-      "splash_file": "Granger-Doomsday-Punisher.png",
-      "tag_id": "painted",
-      "tier": "painted",
-      "head_url": "/Heroes/Head/Granger.png"
+      "id": "granger-starfall-knight",
+      "portrait_file": "Granger-Starfall-Knight.png",
+      "script_file": "Granger-Starfall-Knight.zip",
+      "skin_name": "Starfall Knight",
+      "splash_file": "Granger-Starfall-Knight.png",
+      "tag_id": "legend",
+      "tier": "Supreme",
+      "head_url": "/Heads/Granger-Starfall-Knight.png"
     }
   ],
   "hero": {
@@ -176,5 +176,5 @@
   },
   "release_tag": "visual-granger",
   "schema_version": 1,
-  "updated_at": "2026-11-08"
+  "updated_at": "2026-12-21T13:38:31Z"
 }
