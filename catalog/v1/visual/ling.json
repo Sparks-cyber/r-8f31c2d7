@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.19.070153",
+  "catalog_version": "2026.12.21.141011",
   "data": [
     {
       "enabled": true,
@@ -74,7 +74,7 @@
       "script_file": "Ling-Phantom-Current.zip",
       "skin_name": "Phantom Current",
       "splash_file": "Ling-Phantom-Current.png",
-      "tag_id": "lightborn",
+      "tag_id": "tides",
       "tier": "Deluxe",
       "head_url": "/Heads/Ling-Phantom-Current.png"
     },
@@ -122,5 +122,5 @@
   },
   "release_tag": "visual-ling",
   "schema_version": 1,
-  "updated_at": "2026-12-19T07:01:53Z"
+  "updated_at": "2026-12-21T14:10:11Z"
 }
