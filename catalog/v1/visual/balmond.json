@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.04.074126",
+  "catalog_version": "2026.12.21.140842",
   "data": [
     {
       "enabled": true,
@@ -46,15 +46,15 @@
       "head_url": "/Heads/Balmond-Savage-Hunter.png"
     },
     {
+      "portrait_file": "Balmond-Ironhide-Berserker.png",
+      "splash_file": "Balmond-Ironhide-Berserker.png",
+      "id": "balmond-ironhide-berserker",
       "enabled": true,
-      "id": "balmond-god-of-mountains",
-      "portrait_file": "Balmond-God-of-Mountains.png",
-      "script_file": "Balmond-God-of-Mountains.zip",
-      "skin_name": "God of Mountains",
-      "splash_file": "Balmond-God-of-Mountains.png",
-      "tag_id": "special",
-      "tier": "Exquisite",
-      "head_url": "/Heads/Balmond-God-of-Mountains.png"
+      "tier": "Common",
+      "tag_id": null,
+      "skin_name": "Ironhide Berserker",
+      "script_file": "Balmond-Ironhide-Berserker.zip",
+      "head_url": "/Heads/Balmond-Ironhide-Berserker.png"
     },
     {
       "enabled": true,
@@ -80,6 +80,17 @@
     },
     {
       "enabled": true,
+      "id": "balmond-razor-edge",
+      "portrait_file": "Balmond-Razor-Edge.png",
+      "script_file": "Balmond-Razor-Edge.zip",
+      "skin_name": "Razor Edge",
+      "splash_file": "Balmond-Razor-Edge.png",
+      "tag_id": "special",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Balmond-Razor-Edge.png"
+    },
+    {
+      "enabled": true,
       "id": "balmond-infernal-warlord",
       "portrait_file": "Balmond-Infernal-Warlord.png",
       "script_file": "Balmond-Infernal-Warlord.zip",
@@ -91,14 +102,25 @@
     },
     {
       "enabled": true,
-      "id": "balmond-razor-edge",
-      "portrait_file": "Balmond-Razor-Edge.png",
-      "script_file": "Balmond-Razor-Edge.zip",
-      "skin_name": "Razor Edge",
-      "splash_file": "Balmond-Razor-Edge.png",
-      "tag_id": "epic",
-      "tier": "Exceptional",
-      "head_url": "/Heads/Balmond-Razor-Edge.png"
+      "id": "balmond-god-of-mountains",
+      "portrait_file": "Balmond-God-of-Mountains.png",
+      "script_file": "Balmond-God-of-Mountains.zip",
+      "skin_name": "God of Mountains",
+      "splash_file": "Balmond-God-of-Mountains.png",
+      "tag_id": "collector",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Balmond-God-of-Mountains.png"
+    },
+    {
+      "enabled": true,
+      "id": "balmond-vulcan-lionheart",
+      "portrait_file": "Balmond-Vulcan-Lionheart.png",
+      "script_file": "Balmond-Vulcan-Lionheart.zip",
+      "skin_name": "Vulcan Lionheart",
+      "splash_file": "Balmond-Vulcan-Lionheart.png",
+      "tag_id": "collector-titans",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
     },
     {
       "enabled": true,
@@ -110,17 +132,6 @@
       "tag_id": "starlight-star",
       "tier": "Painted",
       "head_url": "/Heroes/Head/Balmond.png"
-    },
-    {
-      "enabled": true,
-      "id": "balmond-vulcan-lionheart",
-      "portrait_file": "Balmond-Vulcan-Lionheart.png",
-      "script_file": "Balmond-Vulcan-Lionheart.zip",
-      "skin_name": "Vulcan Lionheart",
-      "splash_file": "Balmond-Vulcan-Lionheart.png",
-      "tag_id": "collector",
-      "tier": "Exquisite",
-      "head_url": "/Heads/Balmond-Vulcan-Lionheart.png"
     }
   ],
   "hero": {
@@ -133,5 +144,5 @@
   },
   "release_tag": "visual-balmond",
   "schema_version": 1,
-  "updated_at": "2026-10-04T07:41:26.070527Z"
+  "updated_at": "2026-12-21T14:08:42Z"
 }
