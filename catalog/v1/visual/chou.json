@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.10.04.074126",
+  "catalog_version": "2026.12.21.141300",
   "data": [
     {
       "enabled": true,
@@ -25,17 +25,6 @@
     },
     {
       "enabled": true,
-      "id": "chou-dragon-boy",
-      "portrait_file": "Chou-Dragon-Boy.png",
-      "script_file": "Chou-Dragon-Boy.zip",
-      "skin_name": "Dragon Boy",
-      "splash_file": "Chou-Dragon-Boy.png",
-      "tag_id": "special",
-      "tier": "Exquisite",
-      "head_url": "/Heads/Chou-Dragon-Boy.png"
-    },
-    {
-      "enabled": true,
       "id": "chou-king-of-muay-thai",
       "portrait_file": "Chou-King-of-Muay-Thai.png",
       "script_file": "Chou-King-of-Muay-Thai.zip",
@@ -44,127 +33,6 @@
       "tag_id": "elite",
       "tier": "Common",
       "head_url": "/Heads/Chou-King-of-Muay-Thai.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-furious-tiger",
-      "portrait_file": "Chou-Furious-Tiger.png",
-      "script_file": "Chou-Furious-Tiger.zip",
-      "skin_name": "Furious Tiger",
-      "splash_file": "Chou-Furious-Tiger.png",
-      "tag_id": "special",
-      "tier": "Exceptional",
-      "head_url": "/Heads/Chou-Furious-Tiger.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-iori-yagami",
-      "portrait_file": "Chou-Iori-Yagami.png",
-      "script_file": "Chou-Iori-Yagami.zip",
-      "skin_name": "Iori Yagami",
-      "splash_file": "Chou-Iori-Yagami.png",
-      "tag_id": "kof",
-      "tier": "Grand",
-      "head_url": "/Heads/Chou-Iori-Yagami.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-go-ballistic",
-      "portrait_file": "Chou-Go-Ballistic.png",
-      "script_file": "Chou-Go-Ballistic.zip",
-      "skin_name": "Go Ballistic",
-      "splash_file": "Chou-Go-Ballistic.png",
-      "tag_id": "starlight-star",
-      "tier": "Exceptional",
-      "head_url": "/Heads/Chou-Go-Ballistic.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-thunderfist",
-      "portrait_file": "Chou-Thunderfist.png",
-      "script_file": "Chou-Thunderfist.zip",
-      "skin_name": "Thunderfist",
-      "splash_file": "Chou-Thunderfist.png",
-      "tag_id": "dawning-stars",
-      "tier": "Grand",
-      "head_url": "/Heads/Chou-Thunderfist.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-s-t-u-n-chou",
-      "portrait_file": "Chou-S-T-U-N.png",
-      "script_file": "Chou-S-T-U-N-Chou.zip",
-      "skin_name": "S.T.U.N. Chou",
-      "splash_file": "Chou-S-T-U-N-Chou.png",
-      "tag_id": "stun",
-      "tier": "Deluxe",
-      "head_url": "/Heads/Chou-S-T-U-N-Chou.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-dragon-shiryu",
-      "portrait_file": "Chou-Dragon-Shiryu.png",
-      "script_file": "Chou-Dragon-Shiryu.zip",
-      "skin_name": "Dragon Shiryu",
-      "splash_file": "Chou-Dragon-Shiryu.png",
-      "tag_id": "saint-seiya",
-      "tier": "Deluxe",
-      "head_url": "/Heads/Chou-Dragon-Shiryu.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-libra-shiryu",
-      "portrait_file": "Chou-Libra-Shiryu.png",
-      "script_file": "Chou-Libra-Shiryu.zip",
-      "skin_name": "Libra Shiryu",
-      "splash_file": "Chou-Libra-Shiryu.png",
-      "tag_id": "saint-seiya",
-      "tier": "Grand",
-      "head_url": "/Heads/Chou-Libra-Shiryu.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-echo",
-      "portrait_file": "Chou-ECHO.png",
-      "script_file": "Chou-ECHO.zip",
-      "skin_name": "ECHO",
-      "splash_file": "Chou-ECHO.png",
-      "tag_id": "elite",
-      "tier": "Deluxe",
-      "head_url": "/Heads/Chou-ECHO.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-ken-outfit-1-painted-01",
-      "portrait_file": "Chou-Ken-Outfit-1.png",
-      "script_file": "Chou-Ken-Outfit-1.zip",
-      "skin_name": "Ken (Outfit 1)",
-      "splash_file": "Chou-Ken-Outfit-1.png",
-      "tag_id": "painted",
-      "tier": "Grand",
-      "head_url": "/Heads/Chou-Ken-Outfit-1.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-ken-outfit-2",
-      "portrait_file": "Chou-Ken.png",
-      "script_file": "Chou-Ken-Outfit-2.zip",
-      "skin_name": "Ken (Outfit 2)",
-      "splash_file": "Chou-Ken-Outfit-2.png",
-      "tag_id": "street-fighter",
-      "tier": "Grand",
-      "head_url": "/Heads/Chou-Ken-Outfit-2.png"
-    },
-    {
-      "enabled": true,
-      "id": "chou-starforger-s-glory",
-      "portrait_file": "Chou-Starforger-s-Glory.png",
-      "script_file": "Chou-Starforger-s-Glory.zip",
-      "skin_name": "Starforger's Glory",
-      "splash_file": "Chou-Starforger-s-Glory.png",
-      "tag_id": "10th-anniversary",
-      "tier": "Exceptional",
-      "head_url": "/Heads/Chou-Starforger-s-Glory.png"
     },
     {
       "enabled": true,
@@ -179,6 +47,17 @@
     },
     {
       "enabled": true,
+      "id": "chou-furious-tiger",
+      "portrait_file": "Chou-Furious-Tiger.png",
+      "script_file": "Chou-Furious-Tiger.zip",
+      "skin_name": "Furious Tiger",
+      "splash_file": "Chou-Furious-Tiger.png",
+      "tag_id": "special",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Chou-Furious-Tiger.png"
+    },
+    {
+      "enabled": true,
       "id": "chou-red-tiger-painted-01",
       "portrait_file": "Chou-Red-Tiger.png",
       "script_file": "Chou-Red-Tiger.zip",
@@ -187,6 +66,127 @@
       "tag_id": "painted",
       "tier": "Painted",
       "head_url": "/Heroes/Head/Chou.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-go-ballistic",
+      "portrait_file": "Chou-Go-Ballistic.png",
+      "script_file": "Chou-Go-Ballistic.zip",
+      "skin_name": "Go Ballistic",
+      "splash_file": "Chou-Go-Ballistic.png",
+      "tag_id": "starlight-star",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Chou-Go-Ballistic.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-starforger-s-glory",
+      "portrait_file": "Chou-Starforger-s-Glory.png",
+      "script_file": "Chou-Starforger-s-Glory.zip",
+      "skin_name": "Starforger's Glory",
+      "splash_file": "Chou-Starforger-s-Glory.png",
+      "tag_id": "special-10th",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Chou-Starforger-s-Glory.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-s-t-u-n-chou",
+      "portrait_file": "Chou-S-T-U-N.png",
+      "script_file": "Chou-S-T-U-N-Chou.zip",
+      "skin_name": "S.T.U.N. Chou",
+      "splash_file": "Chou-S-T-U-N.png",
+      "tag_id": "stun",
+      "tier": "Deluxe",
+      "head_url": "/Heroes/Head/Chou.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-dragon-shiryu",
+      "portrait_file": "Chou-Dragon-Shiryu.png",
+      "script_file": "Chou-Dragon-Shiryu.zip",
+      "skin_name": "Dragon Shiryu",
+      "splash_file": "Chou-Dragon-Shiryu.png",
+      "tag_id": "saint-seiya",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Chou-Dragon-Shiryu.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-echo",
+      "portrait_file": "Chou-ECHO.png",
+      "script_file": "Chou-ECHO.zip",
+      "skin_name": "ECHO",
+      "splash_file": "Chou-ECHO.png",
+      "tag_id": "champion",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Chou-ECHO.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-dragon-boy",
+      "portrait_file": "Chou-Dragon-Boy.png",
+      "script_file": "Chou-Dragon-Boy.zip",
+      "skin_name": "Dragon Boy",
+      "splash_file": "Chou-Dragon-Boy.png",
+      "tag_id": "luckybox",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Chou-Dragon-Boy.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-iori-yagami",
+      "portrait_file": "Chou-Iori-Yagami.png",
+      "script_file": "Chou-Iori-Yagami.zip",
+      "skin_name": "Iori Yagami",
+      "splash_file": "Chou-Iori-Yagami.png",
+      "tag_id": "kof",
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Iori-Yagami.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-thunderfist",
+      "portrait_file": "Chou-Thunderfist.png",
+      "script_file": "Chou-Thunderfist.zip",
+      "skin_name": "Thunderfist",
+      "splash_file": "Chou-Thunderfist.png",
+      "tag_id": "dawning-stars",
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Thunderfist.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-libra-shiryu",
+      "portrait_file": "Chou-Libra-Shiryu.png",
+      "script_file": "Chou-Libra-Shiryu.zip",
+      "skin_name": "Libra Shiryu",
+      "splash_file": "Chou-Libra-Shiryu.png",
+      "tag_id": "saint-seiya",
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Libra-Shiryu.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-ken-outfit-2",
+      "portrait_file": "Chou-Ken-Outfit-2.png",
+      "script_file": "Chou-Ken-Outfit-2.zip",
+      "skin_name": "Ken (Outfit 2)",
+      "splash_file": "Chou-Ken-Outfit-2.png",
+      "tag_id": "street-fighter",
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Ken-Outfit-2.png"
+    },
+    {
+      "enabled": true,
+      "id": "chou-ken-outfit-1-painted-01",
+      "portrait_file": "Chou-Ken-Outfit-1.png",
+      "script_file": "Chou-Ken-Outfit-1.zip",
+      "skin_name": "Ken (Outfit 1)",
+      "splash_file": "Chou-Ken-Outfit-1.png",
+      "tag_id": "painted",
+      "tier": "Grand",
+      "head_url": "/Heads/Chou-Ken-Outfit-1.png"
     }
   ],
   "hero": {
@@ -199,5 +199,5 @@
   },
   "release_tag": "visual-chou",
   "schema_version": 1,
-  "updated_at": "2026-10-04T07:41:26.070527Z"
+  "updated_at": "2026-12-21T14:13:00Z"
 }
