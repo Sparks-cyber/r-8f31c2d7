@@ -1,6 +1,390 @@
 {
   "title": "Skin Upgrade Creator",
   "hero": "X.Borg",
-  "role": "",
-  "skins": []
+  "role": "Fighter",
+  "skins": [
+    {
+      "name": "Basic",
+      "Default_name": "Blue Storm",
+      "Splash_url": "X-Borg-Blue-Storm.png",
+      "script": "X-Borg-Blue-Storm-Backup.zip",
+      "Portrait_url": "X-Borg-Blue-Storm.png",
+      "head_url": "/Heads/X-Borg-Blue-Storm.png",
+      "Tags": null,
+      "targets": [
+        {
+          "name": "Moto Drifter",
+          "Portrait_url": "X-Borg-Moto-Drifter.png",
+          "Splash_url": "X-Borg-Moto-Drifter.png",
+          "script": "X-Borg-Blue-Storm-Moto-Drifter.zip",
+          "head_url": "/Heads/X-Borg-Moto-Drifter.png"
+        },
+        {
+          "name": "Pecados Rioter",
+          "Portrait_url": "X-Borg-Pecados-Rioter.png",
+          "Splash_url": "X-Borg-Pecados-Rioter.png",
+          "script": "X-Borg-Blue-Storm-Pecados-Rioter.zip",
+          "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
+        },
+        {
+          "name": "Graffiti Fashion",
+          "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+          "Splash_url": "X-Borg-Graffiti-Fashion.png",
+          "script": "X-Borg-Blue-Storm-Graffiti-Fashion.zip",
+          "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
+        },
+        {
+          "name": "Tesla Maniac",
+          "Portrait_url": "X-Borg-Tesla-Maniac.png",
+          "Splash_url": "X-Borg-Tesla-Maniac.png",
+          "script": "X-Borg-Blue-Storm-Tesla-Maniac.zip",
+          "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
+        },
+        {
+          "name": "Bumblebee",
+          "Portrait_url": "X-Borg-Bumblebee.png",
+          "Splash_url": "X-Borg-Bumblebee.png",
+          "script": "X-Borg-Blue-Storm-Bumblebee.zip",
+          "head_url": "/Heads/X-Borg-Bumblebee.png"
+        },
+        {
+          "name": "Invoker's Flame",
+          "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+          "Splash_url": "X-Borg-Invoker-s-Flame.png",
+          "script": "X-Borg-Blue-Storm-Invoker-s-Flame.zip",
+          "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
+        }
+      ]
+    },
+    {
+      "name": "Elite",
+      "Default_name": "Moto Drifter",
+      "Splash_url": "X-Borg-Moto-Drifter.png",
+      "script": "X-Borg-Moto-Drifter-Backup.zip",
+      "Portrait_url": "X-Borg-Moto-Drifter.png",
+      "head_url": "/Heads/X-Borg-Moto-Drifter.png",
+      "Tags": [
+        "Elite.png"
+      ],
+      "targets": [
+        {
+          "name": "Blue Storm",
+          "Portrait_url": "X-Borg-Blue-Storm.png",
+          "Splash_url": "X-Borg-Blue-Storm.png",
+          "script": "X-Borg-Moto-Drifter-Blue-Storm.zip",
+          "head_url": "/Heads/X-Borg-Blue-Storm.png"
+        },
+        {
+          "name": "Pecados Rioter",
+          "Portrait_url": "X-Borg-Pecados-Rioter.png",
+          "Splash_url": "X-Borg-Pecados-Rioter.png",
+          "script": "X-Borg-Moto-Drifter-Pecados-Rioter.zip",
+          "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
+        },
+        {
+          "name": "Graffiti Fashion",
+          "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+          "Splash_url": "X-Borg-Graffiti-Fashion.png",
+          "script": "X-Borg-Moto-Drifter-Graffiti-Fashion.zip",
+          "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
+        },
+        {
+          "name": "Tesla Maniac",
+          "Portrait_url": "X-Borg-Tesla-Maniac.png",
+          "Splash_url": "X-Borg-Tesla-Maniac.png",
+          "script": "X-Borg-Moto-Drifter-Tesla-Maniac.zip",
+          "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
+        },
+        {
+          "name": "Bumblebee",
+          "Portrait_url": "X-Borg-Bumblebee.png",
+          "Splash_url": "X-Borg-Bumblebee.png",
+          "script": "X-Borg-Moto-Drifter-Bumblebee.zip",
+          "head_url": "/Heads/X-Borg-Bumblebee.png"
+        },
+        {
+          "name": "Invoker's Flame",
+          "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+          "Splash_url": "X-Borg-Invoker-s-Flame.png",
+          "script": "X-Borg-Moto-Drifter-Invoker-s-Flame.zip",
+          "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
+        }
+      ]
+    },
+    {
+      "name": "MCGG",
+      "Default_name": "Pecados Rioter",
+      "Splash_url": "X-Borg-Pecados-Rioter.png",
+      "script": "X-Borg-Pecados-Rioter-Backup.zip",
+      "Portrait_url": "X-Borg-Pecados-Rioter.png",
+      "head_url": "/Heads/X-Borg-Pecados-Rioter.png",
+      "Tags": [
+        "MCGG.png"
+      ],
+      "targets": [
+        {
+          "name": "Blue Storm",
+          "Portrait_url": "X-Borg-Blue-Storm.png",
+          "Splash_url": "X-Borg-Blue-Storm.png",
+          "script": "X-Borg-Pecados-Rioter-Blue-Storm.zip",
+          "head_url": "/Heads/X-Borg-Blue-Storm.png"
+        },
+        {
+          "name": "Moto Drifter",
+          "Portrait_url": "X-Borg-Moto-Drifter.png",
+          "Splash_url": "X-Borg-Moto-Drifter.png",
+          "script": "X-Borg-Pecados-Rioter-Moto-Drifter.zip",
+          "head_url": "/Heads/X-Borg-Moto-Drifter.png"
+        },
+        {
+          "name": "Graffiti Fashion",
+          "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+          "Splash_url": "X-Borg-Graffiti-Fashion.png",
+          "script": "X-Borg-Pecados-Rioter-Graffiti-Fashion.zip",
+          "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
+        },
+        {
+          "name": "Tesla Maniac",
+          "Portrait_url": "X-Borg-Tesla-Maniac.png",
+          "Splash_url": "X-Borg-Tesla-Maniac.png",
+          "script": "X-Borg-Pecados-Rioter-Tesla-Maniac.zip",
+          "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
+        },
+        {
+          "name": "Bumblebee",
+          "Portrait_url": "X-Borg-Bumblebee.png",
+          "Splash_url": "X-Borg-Bumblebee.png",
+          "script": "X-Borg-Pecados-Rioter-Bumblebee.zip",
+          "head_url": "/Heads/X-Borg-Bumblebee.png"
+        },
+        {
+          "name": "Invoker's Flame",
+          "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+          "Splash_url": "X-Borg-Invoker-s-Flame.png",
+          "script": "X-Borg-Pecados-Rioter-Invoker-s-Flame.zip",
+          "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
+        }
+      ]
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Graffiti Fashion",
+      "Splash_url": "X-Borg-Graffiti-Fashion.png",
+      "script": "X-Borg-Graffiti-Fashion-Backup.zip",
+      "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+      "head_url": "/Heads/X-Borg-Graffiti-Fashion.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Blue Storm",
+          "Portrait_url": "X-Borg-Blue-Storm.png",
+          "Splash_url": "X-Borg-Blue-Storm.png",
+          "script": "X-Borg-Graffiti-Fashion-Blue-Storm.zip",
+          "head_url": "/Heads/X-Borg-Blue-Storm.png"
+        },
+        {
+          "name": "Moto Drifter",
+          "Portrait_url": "X-Borg-Moto-Drifter.png",
+          "Splash_url": "X-Borg-Moto-Drifter.png",
+          "script": "X-Borg-Graffiti-Fashion-Moto-Drifter.zip",
+          "head_url": "/Heads/X-Borg-Moto-Drifter.png"
+        },
+        {
+          "name": "Pecados Rioter",
+          "Portrait_url": "X-Borg-Pecados-Rioter.png",
+          "Splash_url": "X-Borg-Pecados-Rioter.png",
+          "script": "X-Borg-Graffiti-Fashion-Pecados-Rioter.zip",
+          "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
+        },
+        {
+          "name": "Tesla Maniac",
+          "Portrait_url": "X-Borg-Tesla-Maniac.png",
+          "Splash_url": "X-Borg-Tesla-Maniac.png",
+          "script": "X-Borg-Graffiti-Fashion-Tesla-Maniac.zip",
+          "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
+        },
+        {
+          "name": "Bumblebee",
+          "Portrait_url": "X-Borg-Bumblebee.png",
+          "Splash_url": "X-Borg-Bumblebee.png",
+          "script": "X-Borg-Graffiti-Fashion-Bumblebee.zip",
+          "head_url": "/Heads/X-Borg-Bumblebee.png"
+        },
+        {
+          "name": "Invoker's Flame",
+          "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+          "Splash_url": "X-Borg-Invoker-s-Flame.png",
+          "script": "X-Borg-Graffiti-Fashion-Invoker-s-Flame.zip",
+          "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
+        }
+      ]
+    },
+    {
+      "name": "Double 11",
+      "Default_name": "Tesla Maniac",
+      "Splash_url": "X-Borg-Tesla-Maniac.png",
+      "script": "X-Borg-Tesla-Maniac-Backup.zip",
+      "Portrait_url": "X-Borg-Tesla-Maniac.png",
+      "head_url": "/Heads/X-Borg-Tesla-Maniac.png",
+      "Tags": [
+        "11.11.png"
+      ],
+      "targets": [
+        {
+          "name": "Blue Storm",
+          "Portrait_url": "X-Borg-Blue-Storm.png",
+          "Splash_url": "X-Borg-Blue-Storm.png",
+          "script": "X-Borg-Tesla-Maniac-Blue-Storm.zip",
+          "head_url": "/Heads/X-Borg-Blue-Storm.png"
+        },
+        {
+          "name": "Moto Drifter",
+          "Portrait_url": "X-Borg-Moto-Drifter.png",
+          "Splash_url": "X-Borg-Moto-Drifter.png",
+          "script": "X-Borg-Tesla-Maniac-Moto-Drifter.zip",
+          "head_url": "/Heads/X-Borg-Moto-Drifter.png"
+        },
+        {
+          "name": "Pecados Rioter",
+          "Portrait_url": "X-Borg-Pecados-Rioter.png",
+          "Splash_url": "X-Borg-Pecados-Rioter.png",
+          "script": "X-Borg-Tesla-Maniac-Pecados-Rioter.zip",
+          "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
+        },
+        {
+          "name": "Graffiti Fashion",
+          "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+          "Splash_url": "X-Borg-Graffiti-Fashion.png",
+          "script": "X-Borg-Tesla-Maniac-Graffiti-Fashion.zip",
+          "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
+        },
+        {
+          "name": "Bumblebee",
+          "Portrait_url": "X-Borg-Bumblebee.png",
+          "Splash_url": "X-Borg-Bumblebee.png",
+          "script": "X-Borg-Tesla-Maniac-Bumblebee.zip",
+          "head_url": "/Heads/X-Borg-Bumblebee.png"
+        },
+        {
+          "name": "Invoker's Flame",
+          "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+          "Splash_url": "X-Borg-Invoker-s-Flame.png",
+          "script": "X-Borg-Tesla-Maniac-Invoker-s-Flame.zip",
+          "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
+        }
+      ]
+    },
+    {
+      "name": "Transformers",
+      "Default_name": "Bumblebee",
+      "Splash_url": "X-Borg-Bumblebee.png",
+      "script": "X-Borg-Bumblebee-Backup.zip",
+      "Portrait_url": "X-Borg-Bumblebee.png",
+      "head_url": "/Heads/X-Borg-Bumblebee.png",
+      "Tags": [
+        "Transformers.png"
+      ],
+      "targets": [
+        {
+          "name": "Blue Storm",
+          "Portrait_url": "X-Borg-Blue-Storm.png",
+          "Splash_url": "X-Borg-Blue-Storm.png",
+          "script": "X-Borg-Bumblebee-Blue-Storm.zip",
+          "head_url": "/Heads/X-Borg-Blue-Storm.png"
+        },
+        {
+          "name": "Moto Drifter",
+          "Portrait_url": "X-Borg-Moto-Drifter.png",
+          "Splash_url": "X-Borg-Moto-Drifter.png",
+          "script": "X-Borg-Bumblebee-Moto-Drifter.zip",
+          "head_url": "/Heads/X-Borg-Moto-Drifter.png"
+        },
+        {
+          "name": "Pecados Rioter",
+          "Portrait_url": "X-Borg-Pecados-Rioter.png",
+          "Splash_url": "X-Borg-Pecados-Rioter.png",
+          "script": "X-Borg-Bumblebee-Pecados-Rioter.zip",
+          "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
+        },
+        {
+          "name": "Graffiti Fashion",
+          "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+          "Splash_url": "X-Borg-Graffiti-Fashion.png",
+          "script": "X-Borg-Bumblebee-Graffiti-Fashion.zip",
+          "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
+        },
+        {
+          "name": "Tesla Maniac",
+          "Portrait_url": "X-Borg-Tesla-Maniac.png",
+          "Splash_url": "X-Borg-Tesla-Maniac.png",
+          "script": "X-Borg-Bumblebee-Tesla-Maniac.zip",
+          "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
+        },
+        {
+          "name": "Invoker's Flame",
+          "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+          "Splash_url": "X-Borg-Invoker-s-Flame.png",
+          "script": "X-Borg-Bumblebee-Invoker-s-Flame.zip",
+          "head_url": "/Heads/X-Borg-Invoker-s-Flame.png"
+        }
+      ]
+    },
+    {
+      "name": "Metro Zero",
+      "Default_name": "Invoker's Flame",
+      "Splash_url": "X-Borg-Invoker-s-Flame.png",
+      "script": "X-Borg-Invoker-s-Flame-Backup.zip",
+      "Portrait_url": "X-Borg-Invoker-s-Flame.png",
+      "head_url": "/Heads/X-Borg-Invoker-s-Flame.png",
+      "Tags": [
+        "Metro Zero.png"
+      ],
+      "targets": [
+        {
+          "name": "Blue Storm",
+          "Portrait_url": "X-Borg-Blue-Storm.png",
+          "Splash_url": "X-Borg-Blue-Storm.png",
+          "script": "X-Borg-Invoker-s-Flame-Blue-Storm.zip",
+          "head_url": "/Heads/X-Borg-Blue-Storm.png"
+        },
+        {
+          "name": "Moto Drifter",
+          "Portrait_url": "X-Borg-Moto-Drifter.png",
+          "Splash_url": "X-Borg-Moto-Drifter.png",
+          "script": "X-Borg-Invoker-s-Flame-Moto-Drifter.zip",
+          "head_url": "/Heads/X-Borg-Moto-Drifter.png"
+        },
+        {
+          "name": "Pecados Rioter",
+          "Portrait_url": "X-Borg-Pecados-Rioter.png",
+          "Splash_url": "X-Borg-Pecados-Rioter.png",
+          "script": "X-Borg-Invoker-s-Flame-Pecados-Rioter.zip",
+          "head_url": "/Heads/X-Borg-Pecados-Rioter.png"
+        },
+        {
+          "name": "Graffiti Fashion",
+          "Portrait_url": "X-Borg-Graffiti-Fashion.png",
+          "Splash_url": "X-Borg-Graffiti-Fashion.png",
+          "script": "X-Borg-Invoker-s-Flame-Graffiti-Fashion.zip",
+          "head_url": "/Heads/X-Borg-Graffiti-Fashion.png"
+        },
+        {
+          "name": "Tesla Maniac",
+          "Portrait_url": "X-Borg-Tesla-Maniac.png",
+          "Splash_url": "X-Borg-Tesla-Maniac.png",
+          "script": "X-Borg-Invoker-s-Flame-Tesla-Maniac.zip",
+          "head_url": "/Heads/X-Borg-Tesla-Maniac.png"
+        },
+        {
+          "name": "Bumblebee",
+          "Portrait_url": "X-Borg-Bumblebee.png",
+          "Splash_url": "X-Borg-Bumblebee.png",
+          "script": "X-Borg-Invoker-s-Flame-Bumblebee.zip",
+          "head_url": "/Heads/X-Borg-Bumblebee.png"
+        }
+      ]
+    }
+  ]
 }
