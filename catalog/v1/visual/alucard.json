@@ -1,5 +1,5 @@
 {
-    "catalog_version": "2026.12.26.152429",
+    "catalog_version": "2026.12.26.152758",
     "data": [
         {
             "enabled": true,
@@ -112,7 +112,7 @@
             "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
         },
         {
-            "enabled": false,
+            "enabled": true,
             "id": "alucard-obsidian-blade",
             "advanced_compatibility": {
                 "type": "second_form",
@@ -143,5 +143,5 @@
     },
     "release_tag": "visual-alucard",
     "schema_version": 1,
-    "updated_at": "2026-12-26T15:24:29+00:00"
+    "updated_at": "2026-12-26T15:27:58+00:00"
 }
