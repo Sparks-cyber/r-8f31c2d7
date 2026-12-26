@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-18T13:54:05+00:00",
+    "generated_at": "2026-12-26T15:24:31+00:00",
     "count": 1584,
     "skins": [
         {
@@ -158,6 +158,17 @@
             "catalog": "balmond.json"
         },
         {
+            "id": "balmond-ironhide-berserker",
+            "hero": "Balmond",
+            "name": "Ironhide Berserker",
+            "tier": "Common",
+            "skin_type": "standard",
+            "tag_id": null,
+            "source": "visual",
+            "image": "/Heroes/Splash/Balmond-Ironhide-Berserker.png",
+            "catalog": "balmond.json"
+        },
+        {
             "id": "balmond-power-source",
             "hero": "Balmond",
             "name": "Power Source",
@@ -288,6 +299,28 @@
             "source": "visual",
             "image": "/Heroes/Splash/Gloo-Verdant-Enchanter.png",
             "catalog": "gloo.json"
+        },
+        {
+            "id": "granger-bardic-whisper",
+            "hero": "Granger",
+            "name": "Bardic Whisper",
+            "tier": "Common",
+            "skin_type": "standard",
+            "tag_id": null,
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Bardic-Whisper.png",
+            "catalog": "granger.json"
+        },
+        {
+            "id": "granger-doomsday-terminator",
+            "hero": "Granger",
+            "name": "Doomsday Terminator",
+            "tier": "Common",
+            "skin_type": "elite",
+            "tag_id": "elite",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Doomsday-Terminator.png",
+            "catalog": "granger.json"
         },
         {
             "id": "grock-royal-guard-painted-01",
@@ -499,6 +532,17 @@
             "catalog": "lancelot.json"
         },
         {
+            "id": "ling-fiery-dance",
+            "hero": "Ling",
+            "name": "Fiery Dance",
+            "tier": "Common",
+            "skin_type": "standard",
+            "tag_id": null,
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Fiery-Dance.png",
+            "catalog": "ling.json"
+        },
+        {
             "id": "lunox-nature-harmony",
             "hero": "Lunox",
             "name": "Nature Harmony",
@@ -664,6 +708,17 @@
             "catalog": "popol-and-kupa.json"
         },
         {
+            "id": "suyou-venerated-vigilance",
+            "hero": "Suyou",
+            "name": "Venerated Vigilance",
+            "tier": "Common",
+            "skin_type": "standard",
+            "tag_id": null,
+            "source": "visual",
+            "image": "/Heroes/Splash/Suyou-Venerated-Vigilance.png",
+            "catalog": "suyou.json"
+        },
+        {
             "id": "vale-cerulean-winds",
             "hero": "Vale",
             "name": "Cerulean Winds",
@@ -695,6 +750,50 @@
             "source": "visual",
             "image": "/Heroes/Splash/Wanwan-Azure-Commander.png",
             "catalog": "wanwan.json"
+        },
+        {
+            "id": "x-borg-blue-storm",
+            "hero": "X.Borg",
+            "name": "Blue Storm",
+            "tier": "Common",
+            "skin_type": "standard",
+            "tag_id": null,
+            "source": "visual",
+            "image": "/Heroes/Splash/X-Borg-Blue-Storm.png",
+            "catalog": "x-borg.json"
+        },
+        {
+            "id": "x-borg-moto-drifter",
+            "hero": "X.Borg",
+            "name": "Moto Drifter",
+            "tier": "Common",
+            "skin_type": "elite",
+            "tag_id": "elite",
+            "source": "visual",
+            "image": "/Heroes/Splash/X-Borg-Moto-Drifter.png",
+            "catalog": "x-borg.json"
+        },
+        {
+            "id": "x-borg-pecados-rioter",
+            "hero": "X.Borg",
+            "name": "Pecados Rioter",
+            "tier": "Common",
+            "skin_type": "mcgg",
+            "tag_id": "mcgg",
+            "source": "visual",
+            "image": "/Heroes/Splash/X-Borg-Pecados-Rioter.png",
+            "catalog": "x-borg.json"
+        },
+        {
+            "id": "xavier-verdict-of-light",
+            "hero": "Xavier",
+            "name": "Verdict of Light",
+            "tier": "Common",
+            "skin_type": "standard",
+            "tag_id": null,
+            "source": "visual",
+            "image": "/Heroes/Splash/Xavier-Verdict-of-Light.png",
+            "catalog": "xavier.json"
         },
         {
             "id": "zilong-blazing-lancer",
@@ -844,8 +943,8 @@
             "hero": "Chou",
             "name": "ECHO",
             "tier": "Deluxe",
-            "skin_type": "elite",
-            "tag_id": "elite",
+            "skin_type": "champion",
+            "tag_id": "champion",
             "source": "visual",
             "image": "/Heroes/Splash/Chou-ECHO.png",
             "catalog": "chou.json"
@@ -858,7 +957,7 @@
             "skin_type": "stun",
             "tag_id": "stun",
             "source": "visual",
-            "image": "/Heroes/Splash/Chou-S-T-U-N-Chou.png",
+            "image": "/Heroes/Splash/Chou-S-T-U-N.png",
             "catalog": "chou.json"
         },
         {
@@ -904,6 +1003,39 @@
             "source": "visual",
             "image": "/Heroes/Splash/Gloo-Patrick.png",
             "catalog": "gloo.json"
+        },
+        {
+            "id": "granger-alluring-enigma",
+            "hero": "Granger",
+            "name": "Alluring Enigma",
+            "tier": "Deluxe",
+            "skin_type": "valentine",
+            "tag_id": "valentine",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Alluring-Enigma.png",
+            "catalog": "granger.json"
+        },
+        {
+            "id": "granger-lightborn-overrider",
+            "hero": "Granger",
+            "name": "Lightborn - Overrider",
+            "tier": "Deluxe",
+            "skin_type": "lightborn",
+            "tag_id": "lightborn",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Lightborn-Overrider.png",
+            "catalog": "granger.json"
+        },
+        {
+            "id": "granger-thunder-ascendant",
+            "hero": "Granger",
+            "name": "Thunder Ascendant",
+            "tier": "Deluxe",
+            "skin_type": "m7",
+            "tag_id": "m7",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Thunder-Ascendant.png",
+            "catalog": "granger.json"
         },
         {
             "id": "gusion-soul-revelation",
@@ -1025,6 +1157,39 @@
             "source": "visual",
             "image": "/Heroes/Splash/Lancelot-Pisces.png",
             "catalog": "lancelot.json"
+        },
+        {
+            "id": "ling-m-world-ling",
+            "hero": "Ling",
+            "name": "M-World Ling",
+            "tier": "Deluxe",
+            "skin_type": "m-world",
+            "tag_id": "m-world",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-M-World.png",
+            "catalog": "ling.json"
+        },
+        {
+            "id": "ling-night-shade",
+            "hero": "Ling",
+            "name": "Night Shade",
+            "tier": "Deluxe",
+            "skin_type": "dragon-tamer",
+            "tag_id": "dragon-tamer",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Night-Shade.png",
+            "catalog": "ling.json"
+        },
+        {
+            "id": "ling-phantom-current",
+            "hero": "Ling",
+            "name": "Phantom Current",
+            "tier": "Deluxe",
+            "skin_type": "tides",
+            "tag_id": "tides",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Phantom-Current.png",
+            "catalog": "ling.json"
         },
         {
             "id": "miya-atomic-pop-miya",
@@ -1394,8 +1559,8 @@
             "hero": "Balmond",
             "name": "Razor Edge",
             "tier": "Exceptional",
-            "skin_type": "epic",
-            "tag_id": "epic",
+            "skin_type": "special",
+            "tag_id": "special",
             "source": "visual",
             "image": "/Heroes/Splash/Balmond-Razor-Edge.png",
             "catalog": "balmond.json"
@@ -1460,8 +1625,8 @@
             "hero": "Chou",
             "name": "Starforger's Glory",
             "tier": "Exceptional",
-            "skin_type": "10th-anniversary",
-            "tag_id": "10th-anniversary",
+            "skin_type": "special-10th",
+            "tag_id": "special-10th",
             "source": "visual",
             "image": "/Heroes/Splash/Chou-Starforger-s-Glory.png",
             "catalog": "chou.json"
@@ -1608,6 +1773,28 @@
             "source": "visual",
             "image": "/Heroes/Splash/Gord-Imperator-Silas.png",
             "catalog": "gord.json"
+        },
+        {
+            "id": "granger-biosoldier",
+            "hero": "Granger",
+            "name": "Biosoldier",
+            "tier": "Exceptional",
+            "skin_type": "starlight-star",
+            "tag_id": "starlight-star",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Biosoldier.png",
+            "catalog": "granger.json"
+        },
+        {
+            "id": "granger-hellbringer",
+            "hero": "Granger",
+            "name": "Hellbringer",
+            "tier": "Exceptional",
+            "skin_type": "create",
+            "tag_id": "create",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Hellbringer.png",
+            "catalog": "granger.json"
         },
         {
             "id": "gusion-cyber-ops",
@@ -1995,6 +2182,28 @@
             "catalog": "layla.json"
         },
         {
+            "id": "ling-cosmo-guard",
+            "hero": "Ling",
+            "name": "Cosmo Guard",
+            "tier": "Exceptional",
+            "skin_type": "special",
+            "tag_id": "special",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Cosmo-Guard.png",
+            "catalog": "ling.json"
+        },
+        {
+            "id": "ling-street-punk",
+            "hero": "Ling",
+            "name": "Street Punk",
+            "tier": "Exceptional",
+            "skin_type": "starlight-star",
+            "tag_id": "starlight-star",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Street-Punk.png",
+            "catalog": "ling.json"
+        },
+        {
             "id": "lolita-pumpkin-smash",
             "hero": "Lolita",
             "name": "Pumpkin Smash",
@@ -2226,6 +2435,17 @@
             "catalog": "popol-and-kupa.json"
         },
         {
+            "id": "suyou-frostblade-duelist",
+            "hero": "Suyou",
+            "name": "Frostblade Duelist",
+            "tier": "Exceptional",
+            "skin_type": "starlight-star",
+            "tag_id": "starlight-star",
+            "source": "visual",
+            "image": "/Heroes/Splash/Suyou-Frostblade-Duelist.png",
+            "catalog": "suyou.json"
+        },
+        {
             "id": "vale-soaring-devata",
             "hero": "Vale",
             "name": "Soaring Devata",
@@ -2270,14 +2490,25 @@
             "catalog": "valir.json"
         },
         {
-            "id": "xavier-lightwave-artificer",
-            "hero": "Xavier",
-            "name": "Lightwave Artificer",
+            "id": "x-borg-graffiti-fashion",
+            "hero": "X.Borg",
+            "name": "Graffiti Fashion",
             "tier": "Exceptional",
             "skin_type": "starlight-star",
             "tag_id": "starlight-star",
             "source": "visual",
-            "image": "/Heroes/Splash/Xavier-Lightwave-Artificer.png",
+            "image": "/Heroes/Splash/X-Borg-Graffiti-Fashion.png",
+            "catalog": "x-borg.json"
+        },
+        {
+            "id": "xavier-hardlight-artificer",
+            "hero": "Xavier",
+            "name": "Hardlight Artificer",
+            "tier": "Exceptional",
+            "skin_type": "starlight-star",
+            "tag_id": "starlight-star",
+            "source": "visual",
+            "image": "/Heroes/Splash/Xavier-Hardlight-Artificer.png",
             "catalog": "xavier.json"
         },
         {
@@ -2461,8 +2692,8 @@
             "hero": "Balmond",
             "name": "God of Mountains",
             "tier": "Exquisite",
-            "skin_type": "special",
-            "tag_id": "special",
+            "skin_type": "collector",
+            "tag_id": "collector",
             "source": "visual",
             "image": "/Heroes/Splash/Balmond-God-of-Mountains.png",
             "catalog": "balmond.json"
@@ -2472,8 +2703,8 @@
             "hero": "Balmond",
             "name": "Vulcan Lionheart",
             "tier": "Exquisite",
-            "skin_type": "collector",
-            "tag_id": "collector",
+            "skin_type": "collector-titans",
+            "tag_id": "collector-titans",
             "source": "visual",
             "image": "/Heroes/Splash/Balmond-Vulcan-Lionheart.png",
             "catalog": "balmond.json"
@@ -2494,8 +2725,8 @@
             "hero": "Chou",
             "name": "Dragon Boy",
             "tier": "Exquisite",
-            "skin_type": "special",
-            "tag_id": "special",
+            "skin_type": "luckybox",
+            "tag_id": "luckybox",
             "source": "visual",
             "image": "/Heroes/Splash/Chou-Dragon-Boy.png",
             "catalog": "chou.json"
@@ -2510,6 +2741,17 @@
             "source": "visual",
             "image": "/Heroes/Splash/Claude-Mecha-Dragon.png",
             "catalog": "claude.json"
+        },
+        {
+            "id": "granger-agent-z",
+            "hero": "Granger",
+            "name": "Agent Z",
+            "tier": "Exquisite",
+            "skin_type": "collector",
+            "tag_id": "collector",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Agent-Z.png",
+            "catalog": "granger.json"
         },
         {
             "id": "grock-titanic-illusion",
@@ -2644,12 +2886,23 @@
             "catalog": "lancelot.json"
         },
         {
+            "id": "ling-serene-plume",
+            "hero": "Ling",
+            "name": "Serene Plume",
+            "tier": "Exquisite",
+            "skin_type": "collector",
+            "tag_id": "collector",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Serene-Plume.png",
+            "catalog": "ling.json"
+        },
+        {
             "id": "miya-christmas-carnival",
             "hero": "Miya",
             "name": "Christmas Carnival",
             "tier": "Exquisite",
-            "skin_type": "luckybox",
-            "tag_id": "luckybox",
+            "skin_type": "christmas",
+            "tag_id": "christmas",
             "source": "visual",
             "image": "/Heroes/Splash/Miya-Christmas-Carnival.png",
             "catalog": "miya.json"
@@ -2752,6 +3005,28 @@
             "source": "visual",
             "image": "/Heroes/Splash/Vale-Supernal-Tempest.png",
             "catalog": "vale.json"
+        },
+        {
+            "id": "xavier-beyond-the-clouds-xavier",
+            "hero": "Xavier",
+            "name": "Beyond the Clouds Xavier",
+            "tier": "Exquisite",
+            "skin_type": "beyond-the-clouds",
+            "tag_id": "beyond-the-clouds",
+            "source": "visual",
+            "image": "/Heroes/Splash/Xavier-Beyond-the-Clouds.png",
+            "catalog": "xavier.json"
+        },
+        {
+            "id": "xavier-sunborn-monarch",
+            "hero": "Xavier",
+            "name": "Sunborn Monarch",
+            "tier": "Exquisite",
+            "skin_type": "collector",
+            "tag_id": "collector",
+            "source": "visual",
+            "image": "/Heroes/Splash/Xavier-Sunborn-Monarch.png",
+            "catalog": "xavier.json"
         },
         {
             "id": "zetian-empress-of-the-sands",
@@ -7781,6 +8056,39 @@
             "catalog": "dyrroth.json"
         },
         {
+            "id": "granger-cosmic-finality",
+            "hero": "Granger",
+            "name": "Cosmic Finality",
+            "tier": "Grand",
+            "skin_type": "prime",
+            "tag_id": "prime",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Cosmic-Finality.png",
+            "catalog": "granger.json"
+        },
+        {
+            "id": "granger-exorcist-granger",
+            "hero": "Granger",
+            "name": "Exorcist Granger",
+            "tier": "Grand",
+            "skin_type": "exorcists",
+            "tag_id": "exorcists",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Exorcist.png",
+            "catalog": "granger.json"
+        },
+        {
+            "id": "granger-megatron",
+            "hero": "Granger",
+            "name": "Megatron",
+            "tier": "Grand",
+            "skin_type": "transformers",
+            "tag_id": "transformers",
+            "source": "visual",
+            "image": "/Heroes/Splash/Granger-Megatron.png",
+            "catalog": "granger.json"
+        },
+        {
             "id": "guinevere-chun-li-outfit-1-painted-01",
             "hero": "Guinevere",
             "name": "Chun-Li (Outfit 1)",
@@ -7924,6 +8232,28 @@
             "catalog": "lancelot.json"
         },
         {
+            "id": "ling-lord-shen",
+            "hero": "Ling",
+            "name": "Lord Shen",
+            "tier": "Grand",
+            "skin_type": "kung-fu-panda",
+            "tag_id": "kung-fu-panda",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Lord-Shen.png",
+            "catalog": "ling.json"
+        },
+        {
+            "id": "ling-neobeast-ling",
+            "hero": "Ling",
+            "name": "Neobeast Ling",
+            "tier": "Grand",
+            "skin_type": "neobeasts",
+            "tag_id": "neobeasts",
+            "source": "visual",
+            "image": "/Heroes/Splash/Ling-Neobeast.png",
+            "catalog": "ling.json"
+        },
+        {
             "id": "lukas-naruto-uzumaki",
             "hero": "Lukas",
             "name": "Naruto Uzumaki",
@@ -8001,6 +8331,17 @@
             "catalog": "selena.json"
         },
         {
+            "id": "suyou-sasuke-uchiha",
+            "hero": "Suyou",
+            "name": "Sasuke Uchiha",
+            "tier": "Grand",
+            "skin_type": "naruto-shippuden",
+            "tag_id": "naruto-shippuden",
+            "source": "visual",
+            "image": "/Heroes/Splash/Suyou-Sasuke-Uchiha.png",
+            "catalog": "suyou.json"
+        },
+        {
             "id": "vale-blizzard-storm",
             "hero": "Vale",
             "name": "Blizzard Storm",
@@ -8012,6 +8353,17 @@
             "catalog": "vale.json"
         },
         {
+            "id": "x-borg-bumblebee",
+            "hero": "X.Borg",
+            "name": "Bumblebee",
+            "tier": "Grand",
+            "skin_type": "transformers",
+            "tag_id": "transformers",
+            "source": "visual",
+            "image": "/Heroes/Splash/X-Borg-Bumblebee.png",
+            "catalog": "x-borg.json"
+        },
+        {
             "id": "x-borg-invoker-s-flame",
             "hero": "X.Borg",
             "name": "Invoker's Flame",
@@ -8021,6 +8373,39 @@
             "source": "visual",
             "image": "/Heroes/Splash/X-Borg-Invoker-s-Flame.png",
             "catalog": "x-borg.json"
+        },
+        {
+            "id": "x-borg-tesla-maniac",
+            "hero": "X.Borg",
+            "name": "Tesla Maniac",
+            "tier": "Grand",
+            "skin_type": "11-11",
+            "tag_id": "11-11",
+            "source": "visual",
+            "image": "/Heroes/Splash/X-Borg-Tesla-Maniac.png",
+            "catalog": "x-borg.json"
+        },
+        {
+            "id": "xavier-satoru-gojo",
+            "hero": "Xavier",
+            "name": "Satoru Gojo",
+            "tier": "Grand",
+            "skin_type": "jujutsu-kaisen",
+            "tag_id": "jujutsu-kaisen",
+            "source": "visual",
+            "image": "/Heroes/Splash/Xavier-Satoru-Gojo.png",
+            "catalog": "xavier.json"
+        },
+        {
+            "id": "yin-eren",
+            "hero": "Yin",
+            "name": "Eren",
+            "tier": "Grand",
+            "skin_type": "attack-on-titan",
+            "tag_id": "attack-on-titan",
+            "source": "visual",
+            "image": "/Heroes/Splash/Yin-Eren.png",
+            "catalog": "yin.json"
         },
         {
             "id": "alpha-galactic-enforcer-painted-01",
@@ -8087,6 +8472,17 @@
             "source": "painted",
             "image": "/Heroes/Splash/Claude-MSC-Mightiest.png",
             "catalog": "claude.json"
+        },
+        {
+            "id": "granger-doomsday-punisher-painted-01",
+            "hero": "Granger",
+            "name": "Doomsday Punisher",
+            "tier": "Painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Granger-Doomsday-Punisher.png",
+            "catalog": "granger.json"
         },
         {
             "id": "gusion-emerald-spider-painted-02",
@@ -8309,6 +8705,28 @@
             "catalog": "popol-and-kupa.json"
         },
         {
+            "id": "xavier-holotech-artificer-painted-02",
+            "hero": "Xavier",
+            "name": "Holotech Artificer",
+            "tier": "Painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Xavier-Holotech-Artificer.png",
+            "catalog": "xavier.json"
+        },
+        {
+            "id": "xavier-lightwave-artificer-painted-01",
+            "hero": "Xavier",
+            "name": "Lightwave Artificer",
+            "tier": "Painted",
+            "skin_type": "painted",
+            "tag_id": "painted",
+            "source": "painted",
+            "image": "/Heroes/Splash/Xavier-Lightwave-Artificer.png",
+            "catalog": "xavier.json"
+        },
+        {
             "id": "zilong-argenta-warrior-painted-01",
             "hero": "Zilong",
             "name": "Argenta Warrior",
@@ -8342,15 +8760,15 @@
             "catalog": "alpha.json"
         },
         {
-            "id": "alucard-obsidian-blade",
-            "hero": "Alucard",
-            "name": "Obsidian Blade",
+            "id": "granger-starfall-knight",
+            "hero": "Granger",
+            "name": "Starfall Knight",
             "tier": "Supreme",
             "skin_type": "legend",
             "tag_id": "legend",
             "source": "visual",
-            "image": "/Heroes/Splash/Alucard-Obsidian-Blade.png",
-            "catalog": "alucard.json"
+            "image": "/Heroes/Splash/Granger-Starfall-Knight.png",
+            "catalog": "granger.json"
         },
         {
             "id": "gusion-cosmic-gleam",
@@ -9244,28 +9662,6 @@
             "catalog": "gord.json"
         },
         {
-            "id": "granger-bardic-whisper",
-            "hero": "Granger",
-            "name": "Bardic Whisper",
-            "tier": "common",
-            "skin_type": "standard",
-            "tag_id": null,
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Bardic-Whisper.png",
-            "catalog": "granger.json"
-        },
-        {
-            "id": "granger-doomsday-terminator",
-            "hero": "Granger",
-            "name": "Doomsday Terminator",
-            "tier": "common",
-            "skin_type": "elite",
-            "tag_id": "elite",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Doomsday-Terminator.png",
-            "catalog": "granger.json"
-        },
-        {
             "id": "grock-ancient-golem",
             "hero": "Grock",
             "name": "Ancient Golem",
@@ -9836,17 +10232,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Lesley-Royal-Musketeer.png",
             "catalog": "lesley.json"
-        },
-        {
-            "id": "ling-fiery-dance",
-            "hero": "Ling",
-            "name": "Fiery Dance",
-            "tier": "common",
-            "skin_type": "standard",
-            "tag_id": null,
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Fiery-Dance.png",
-            "catalog": "ling.json"
         },
         {
             "id": "lolita-soldier-in-training",
@@ -10476,17 +10861,6 @@
             "catalog": "sun.json"
         },
         {
-            "id": "suyou-venerated-vigilance",
-            "hero": "Suyou",
-            "name": "Venerated Vigilance",
-            "tier": "common",
-            "skin_type": "standard",
-            "tag_id": null,
-            "source": "visual",
-            "image": "/Heroes/Splash/Suyou-Venerated-Vigilance.png",
-            "catalog": "suyou.json"
-        },
-        {
             "id": "terizla-abyss-guard",
             "hero": "Terizla",
             "name": "Abyss Guard",
@@ -10705,50 +11079,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Wanwan-Shoujo-Commander.png",
             "catalog": "wanwan.json"
-        },
-        {
-            "id": "x-borg-blue-storm",
-            "hero": "X.Borg",
-            "name": "Blue Storm",
-            "tier": "common",
-            "skin_type": "standard",
-            "tag_id": null,
-            "source": "visual",
-            "image": "/Heroes/Splash/X-Borg-Blue-Storm.png",
-            "catalog": "x-borg.json"
-        },
-        {
-            "id": "x-borg-moto-drifter",
-            "hero": "X.Borg",
-            "name": "Moto Drifter",
-            "tier": "common",
-            "skin_type": "elite",
-            "tag_id": "elite",
-            "source": "visual",
-            "image": "/Heroes/Splash/X-Borg-Moto-Drifter.png",
-            "catalog": "x-borg.json"
-        },
-        {
-            "id": "x-borg-pecados-rioter",
-            "hero": "X.Borg",
-            "name": "Pecados Rioter",
-            "tier": "common",
-            "skin_type": "mcgg",
-            "tag_id": "mcgg",
-            "source": "visual",
-            "image": "/Heroes/Splash/X-Borg-Pecados-Rioter.png",
-            "catalog": "x-borg.json"
-        },
-        {
-            "id": "xavier-verdict-of-light",
-            "hero": "Xavier",
-            "name": "Verdict of Light",
-            "tier": "common",
-            "skin_type": "standard",
-            "tag_id": null,
-            "source": "visual",
-            "image": "/Heroes/Splash/Xavier-Verdict-of-Light.png",
-            "catalog": "xavier.json"
         },
         {
             "id": "yi-sun-shin-apocalypse-agent",
@@ -11367,39 +11697,6 @@
             "catalog": "gord.json"
         },
         {
-            "id": "granger-alluring-enigma",
-            "hero": "Granger",
-            "name": "Alluring Enigma",
-            "tier": "deluxe",
-            "skin_type": "valentine",
-            "tag_id": "valentine",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Alluring-Enigma.png",
-            "catalog": "granger.json"
-        },
-        {
-            "id": "granger-lightborn-overrider",
-            "hero": "Granger",
-            "name": "Lightborn - Overrider",
-            "tier": "deluxe",
-            "skin_type": "lightborn",
-            "tag_id": "lightborn",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Lightborn-Overrider.png",
-            "catalog": "granger.json"
-        },
-        {
-            "id": "granger-thunder-ascendant",
-            "hero": "Granger",
-            "name": "Thunder Ascendant",
-            "tier": "deluxe",
-            "skin_type": "m7",
-            "tag_id": "m7",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Thunder-Ascendant.png",
-            "catalog": "granger.json"
-        },
-        {
             "id": "grock-codename-rhino",
             "hero": "Grock",
             "name": "Codename: Rhino",
@@ -11728,39 +12025,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Lesley-Meowkin-Hunter.png",
             "catalog": "lesley.json"
-        },
-        {
-            "id": "ling-m-world-ling",
-            "hero": "Ling",
-            "name": "M-World Ling",
-            "tier": "deluxe",
-            "skin_type": "m-world",
-            "tag_id": "m-world",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-M-World-Ling.png",
-            "catalog": "ling.json"
-        },
-        {
-            "id": "ling-night-shade",
-            "hero": "Ling",
-            "name": "Night Shade",
-            "tier": "deluxe",
-            "skin_type": "dragon-tamer",
-            "tag_id": "dragon-tamer",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Night-Shade.png",
-            "catalog": "ling.json"
-        },
-        {
-            "id": "ling-phantom-current",
-            "hero": "Ling",
-            "name": "Phantom Current",
-            "tier": "deluxe",
-            "skin_type": "lightborn",
-            "tag_id": "lightborn",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Phantom-Current.png",
-            "catalog": "ling.json"
         },
         {
             "id": "lolita-starwatcher",
@@ -13116,28 +13380,6 @@
             "catalog": "gord.json"
         },
         {
-            "id": "granger-biosoldier",
-            "hero": "Granger",
-            "name": "Biosoldier",
-            "tier": "exceptional",
-            "skin_type": "starlight-star",
-            "tag_id": "starlight-star",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Biosoldier.png",
-            "catalog": "granger.json"
-        },
-        {
-            "id": "granger-hellbringer",
-            "hero": "Granger",
-            "name": "Hellbringer",
-            "tier": "exceptional",
-            "skin_type": "create",
-            "tag_id": "create",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Hellbringer.png",
-            "catalog": "granger.json"
-        },
-        {
             "id": "grock-iceland-golem",
             "hero": "Grock",
             "name": "Iceland Golem",
@@ -13686,28 +13928,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Lesley-Lethal-Lady.png",
             "catalog": "lesley.json"
-        },
-        {
-            "id": "ling-cosmo-guard",
-            "hero": "Ling",
-            "name": "Cosmo Guard",
-            "tier": "exceptional",
-            "skin_type": "special",
-            "tag_id": "special",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Cosmo-Guard.png",
-            "catalog": "ling.json"
-        },
-        {
-            "id": "ling-street-punk",
-            "hero": "Ling",
-            "name": "Street Punk",
-            "tier": "exceptional",
-            "skin_type": "starlight-star",
-            "tag_id": "starlight-star",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Street-Punk.png",
-            "catalog": "ling.json"
         },
         {
             "id": "lolita-angelic-fan",
@@ -14359,17 +14579,6 @@
             "catalog": "sun.json"
         },
         {
-            "id": "suyou-frostblade-duelist",
-            "hero": "Suyou",
-            "name": "Frostblade Duelist",
-            "tier": "exceptional",
-            "skin_type": "starlight-star",
-            "tag_id": "starlight-star",
-            "source": "visual",
-            "image": "/Heroes/Splash/Suyou-Frostblade-Duelist.png",
-            "catalog": "suyou.json"
-        },
-        {
             "id": "terizla-hammer-giant",
             "hero": "Terizla",
             "name": "Hammer Giant",
@@ -14533,28 +14742,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Wanwan-Teen-Pop.png",
             "catalog": "wanwan.json"
-        },
-        {
-            "id": "x-borg-graffiti-fashion",
-            "hero": "X.Borg",
-            "name": "Graffiti Fashion",
-            "tier": "exceptional",
-            "skin_type": "starlight-star",
-            "tag_id": "starlight-star",
-            "source": "visual",
-            "image": "/Heroes/Splash/X-Borg-Graffiti-Fashion.png",
-            "catalog": "x-borg.json"
-        },
-        {
-            "id": "xavier-hardlight-artificer",
-            "hero": "Xavier",
-            "name": "Hardlight Artificer",
-            "tier": "exceptional",
-            "skin_type": "starlight-star",
-            "tag_id": "starlight-star",
-            "source": "visual",
-            "image": "/Heroes/Splash/Xavier-Hardlight-Artificer.png",
-            "catalog": "xavier.json"
         },
         {
             "id": "yi-sun-shin-azure-sentry",
@@ -14975,17 +15162,6 @@
             "catalog": "gord.json"
         },
         {
-            "id": "granger-agent-z",
-            "hero": "Granger",
-            "name": "Agent Z",
-            "tier": "exquisite",
-            "skin_type": "collector",
-            "tag_id": "collector",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Agent-Z.png",
-            "catalog": "granger.json"
-        },
-        {
             "id": "grock-tremor-of-the-deep",
             "hero": "Grock",
             "name": "Tremor of the Deep",
@@ -15226,17 +15402,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Lesley-Stellaris-Ghost.png",
             "catalog": "lesley.json"
-        },
-        {
-            "id": "ling-serene-plume",
-            "hero": "Ling",
-            "name": "Serene Plume",
-            "tier": "exquisite",
-            "skin_type": "collector",
-            "tag_id": "collector",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Serene-Plume.png",
-            "catalog": "ling.json"
         },
         {
             "id": "lunox-butterfly-seraphim",
@@ -15523,28 +15688,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Wanwan-Pixel-Blast.png",
             "catalog": "wanwan.json"
-        },
-        {
-            "id": "xavier-beyond-the-clouds-xavier",
-            "hero": "Xavier",
-            "name": "Beyond the Clouds Xavier",
-            "tier": "exquisite",
-            "skin_type": "beyond-the-clouds",
-            "tag_id": "beyond-the-clouds",
-            "source": "visual",
-            "image": "/Heroes/Splash/Xavier-Beyond-the-Clouds-Xavier.png",
-            "catalog": "xavier.json"
-        },
-        {
-            "id": "xavier-sunborn-monarch",
-            "hero": "Xavier",
-            "name": "Sunborn Monarch",
-            "tier": "exquisite",
-            "skin_type": "special",
-            "tag_id": "special",
-            "source": "visual",
-            "image": "/Heroes/Splash/Xavier-Sunborn-Monarch.png",
-            "catalog": "xavier.json"
         },
         {
             "id": "yi-sun-shin-lone-destructor",
@@ -15899,39 +16042,6 @@
             "catalog": "freya.json"
         },
         {
-            "id": "granger-cosmic-finality",
-            "hero": "Granger",
-            "name": "Cosmic Finality",
-            "tier": "grand",
-            "skin_type": "prime",
-            "tag_id": "prime",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Cosmic-Finality.png",
-            "catalog": "granger.json"
-        },
-        {
-            "id": "granger-exorcist-granger",
-            "hero": "Granger",
-            "name": "Exorcist Granger",
-            "tier": "grand",
-            "skin_type": "exorcists",
-            "tag_id": "exorcists",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Exorcist-Granger.png",
-            "catalog": "granger.json"
-        },
-        {
-            "id": "granger-megatron",
-            "hero": "Granger",
-            "name": "Megatron",
-            "tier": "grand",
-            "skin_type": "transformers",
-            "tag_id": "transformers",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Megatron.png",
-            "catalog": "granger.json"
-        },
-        {
             "id": "guinevere-athena-asamiya",
             "hero": "Guinevere",
             "name": "Athena Asamiya",
@@ -16119,28 +16229,6 @@
             "catalog": "lesley.json"
         },
         {
-            "id": "ling-lord-shen",
-            "hero": "Ling",
-            "name": "Lord Shen",
-            "tier": "grand",
-            "skin_type": "kung-fu-panda",
-            "tag_id": "kung-fu-panda",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Lord-Shen.png",
-            "catalog": "ling.json"
-        },
-        {
-            "id": "ling-neobeast-ling",
-            "hero": "Ling",
-            "name": "Neobeast Ling",
-            "tier": "grand",
-            "skin_type": "neobeasts",
-            "tag_id": "neobeasts",
-            "source": "visual",
-            "image": "/Heroes/Splash/Ling-Neobeast-Ling.png",
-            "catalog": "ling.json"
-        },
-        {
             "id": "lylia-neobeast-lylia",
             "hero": "Lylia",
             "name": "Neobeast Lylia",
@@ -16306,17 +16394,6 @@
             "catalog": "selena.json"
         },
         {
-            "id": "suyou-sasuke-uchiha",
-            "hero": "Suyou",
-            "name": "Sasuke Uchiha",
-            "tier": "grand",
-            "skin_type": "naruto-shippuden",
-            "tag_id": "naruto-shippuden",
-            "source": "visual",
-            "image": "/Heroes/Splash/Suyou-Sasuke-Uchiha.png",
-            "catalog": "suyou.json"
-        },
-        {
             "id": "thamuz-general-kai",
             "hero": "Thamuz",
             "name": "General Kai",
@@ -16392,50 +16469,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Wanwan-Flying-Swallow.png",
             "catalog": "wanwan.json"
-        },
-        {
-            "id": "x-borg-bumblebee",
-            "hero": "X.Borg",
-            "name": "Bumblebee",
-            "tier": "grand",
-            "skin_type": "transformers",
-            "tag_id": "transformers",
-            "source": "visual",
-            "image": "/Heroes/Splash/X-Borg-Bumblebee.png",
-            "catalog": "x-borg.json"
-        },
-        {
-            "id": "x-borg-tesla-maniac",
-            "hero": "X.Borg",
-            "name": "Tesla Maniac",
-            "tier": "grand",
-            "skin_type": "11-11",
-            "tag_id": "11-11",
-            "source": "visual",
-            "image": "/Heroes/Splash/X-Borg-Tesla-Maniac.png",
-            "catalog": "x-borg.json"
-        },
-        {
-            "id": "xavier-satoru-gojo",
-            "hero": "Xavier",
-            "name": "Satoru Gojo",
-            "tier": "grand",
-            "skin_type": "jujutsu-kaisen",
-            "tag_id": "jujutsu-kaisen",
-            "source": "visual",
-            "image": "/Heroes/Splash/Xavier-Satoru-Gojo.png",
-            "catalog": "xavier.json"
-        },
-        {
-            "id": "yin-eren",
-            "hero": "Yin",
-            "name": "Eren",
-            "tier": "grand",
-            "skin_type": "attack-on-titan",
-            "tag_id": "attack-on-titan",
-            "source": "visual",
-            "image": "/Heroes/Splash/Yin-Eren.png",
-            "catalog": "yin.json"
         },
         {
             "id": "yin-yuji-itadori",
@@ -16744,17 +16777,6 @@
             "source": "painted",
             "image": "/Heroes/Splash/Gord%20-%20Imperator%20Stellaris.jpg",
             "catalog": "gord.json"
-        },
-        {
-            "id": "granger-doomsday-punisher-painted-01",
-            "hero": "Granger",
-            "name": "Doomsday Punisher",
-            "tier": "painted",
-            "skin_type": "painted",
-            "tag_id": "painted",
-            "source": "painted",
-            "image": "/Heroes/Splash/Granger-Doomsday-Punisher.png",
-            "catalog": "granger.json"
         },
         {
             "id": "guinevere-scarlet-dance-painted-01",
@@ -17263,17 +17285,6 @@
             "catalog": "uranus.json"
         },
         {
-            "id": "xavier-holotech-artificer-painted-02",
-            "hero": "Xavier",
-            "name": "Holotech Artificer",
-            "tier": "painted",
-            "skin_type": "painted",
-            "tag_id": "painted",
-            "source": "painted",
-            "image": "/Heroes/Splash/Xavier%20-%20Holotech%20Artificer.jpg",
-            "catalog": "xavier.json"
-        },
-        {
             "id": "zetian-elysian-luminance-painted-02",
             "hero": "Zetian",
             "name": "Elysian Luminance",
@@ -17360,17 +17371,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Gord-Conqueror.png",
             "catalog": "gord.json"
-        },
-        {
-            "id": "granger-starfall-knight",
-            "hero": "Granger",
-            "name": "Starfall Knight",
-            "tier": "supreme",
-            "skin_type": "legend",
-            "tag_id": "legend",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Starfall-Knight.png",
-            "catalog": "granger.json"
         },
         {
             "id": "guinevere-psion-of-tomorrow",
