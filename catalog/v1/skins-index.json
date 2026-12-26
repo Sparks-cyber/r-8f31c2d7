@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-26T15:24:31+00:00",
-    "count": 1584,
+    "generated_at": "2026-12-26T15:28:00+00:00",
+    "count": 1585,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8758,6 +8758,17 @@
             "source": "visual",
             "image": "/Heroes/Splash/Alpha-Revenant-of-Roses.png",
             "catalog": "alpha.json"
+        },
+        {
+            "id": "alucard-obsidian-blade",
+            "hero": "Alucard",
+            "name": "Obsidian Blade",
+            "tier": "Supreme",
+            "skin_type": "legend",
+            "tag_id": "legend",
+            "source": "visual",
+            "image": "/Heroes/Splash/Alucard-Obsidian-Blade.png",
+            "catalog": "alucard.json"
         },
         {
             "id": "granger-starfall-knight",
