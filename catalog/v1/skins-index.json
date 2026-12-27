@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:48:42+00:00",
-    "count": 1584,
+    "generated_at": "2026-12-27T16:49:04+00:00",
+    "count": 1583,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8780,17 +8780,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Gusion-Cosmic-Gleam.png",
             "catalog": "gusion.json"
-        },
-        {
-            "id": "kagura-feast-of-eternity",
-            "hero": "Kagura",
-            "name": "Feast of Eternity",
-            "tier": "Supreme",
-            "skin_type": "legend",
-            "tag_id": "legend",
-            "source": "visual",
-            "image": "/Heroes/Splash/Kagura-Feast-of-Eternity.png",
-            "catalog": "kagura.json"
         },
         {
             "id": "layla-midnight-waltz",
