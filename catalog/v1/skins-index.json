@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:50:21+00:00",
-    "count": 1580,
+    "generated_at": "2026-12-27T16:50:44+00:00",
+    "count": 1579,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8065,17 +8065,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Dyrroth-Guile.png",
             "catalog": "dyrroth.json"
-        },
-        {
-            "id": "granger-cosmic-finality",
-            "hero": "Granger",
-            "name": "Cosmic Finality",
-            "tier": "Grand",
-            "skin_type": "prime",
-            "tag_id": "prime",
-            "source": "visual",
-            "image": "/Heroes/Splash/Granger-Cosmic-Finality.png",
-            "catalog": "granger.json"
         },
         {
             "id": "granger-exorcist-granger",
