@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:51:31+00:00",
-    "count": 1577,
+    "generated_at": "2026-12-27T16:52:19+00:00",
+    "count": 1576,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8747,17 +8747,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Layla-Midnight-Waltz.png",
             "catalog": "layla.json"
-        },
-        {
-            "id": "lesley-angelic-agent",
-            "hero": "Lesley",
-            "name": "Angelic Agent",
-            "tier": "Supreme",
-            "skin_type": "legend",
-            "tag_id": "legend",
-            "source": "visual",
-            "image": "/Heroes/Splash/Lesley-Angelic-Agent.png",
-            "catalog": "lesley.json"
         },
         {
             "id": "miya-modena-butterfly",
