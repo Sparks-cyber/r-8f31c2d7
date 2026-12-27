@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:48:21+00:00",
-    "count": 1585,
+    "generated_at": "2026-12-27T16:48:42+00:00",
+    "count": 1584,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8263,17 +8263,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Ling-Neobeast.png",
             "catalog": "ling.json"
-        },
-        {
-            "id": "lukas-naruto-uzumaki",
-            "hero": "Lukas",
-            "name": "Naruto Uzumaki",
-            "tier": "Grand",
-            "skin_type": "naruto-shippuden",
-            "tag_id": "naruto-shippuden",
-            "source": "visual",
-            "image": "/Heroes/Splash/Lukas-Naruto-Uzumaki.png",
-            "catalog": "lukas.json"
         },
         {
             "id": "miya-arrow-of-springs",
