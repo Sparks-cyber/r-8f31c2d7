@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": "2026.08.06.1",
-  "updated_at": "2026-08-06T00:00:00Z",
+  "data_version": "2026.12.27.063548",
+  "updated_at": "2026-12-27T06:35:48Z",
   "data": [
     {
       "id": 1,
@@ -3118,6 +3118,29 @@
       "visual_endpoint": null,
       "upgrade_endpoint": null,
       "has_visual_catalog": false,
+      "enabled": true
+    },
+    {
+      "id": 134,
+      "slug": "dori",
+      "name": "Dori",
+      "skin_name": "Shepherd of Smiles",
+      "roles": [
+        "Mage"
+      ],
+      "primary_role": "Mage",
+      "lanes": [
+        "Mid Lane"
+      ],
+      "primary_lane": "Mid Lane",
+      "short_description": "",
+      "portrait_url": "/Heroes/Portrait/Dori-Default.png",
+      "splash_url": "/Heroes/Splash/Dori-Default.png",
+      "guide_endpoint": "game-data/v2/heroes/dori.json",
+      "builds_endpoint": null,
+      "visual_endpoint": "catalog/v1/visual/dori.json",
+      "upgrade_endpoint": "catalog/v1/upgrade/Dori.json",
+      "has_visual_catalog": true,
       "enabled": true
     }
   ]
