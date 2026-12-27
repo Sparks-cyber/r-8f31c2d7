@@ -1,0 +1,36 @@
+{
+  "release_tag": "visual-dori",
+  "data": [
+    {
+      "skin_name": "Shepherd of Smiles",
+      "splash_file": "Dori-Default.png",
+      "tag_id": null,
+      "portrait_file": "Dori-Default.png",
+      "id": "dori-backup",
+      "enabled": true,
+      "tier": "Default",
+      "script_file": "Dori-Backup.zip",
+      "head_url": "/Heroes/Head/Dori.png"
+    },
+    {
+      "tag_id": null,
+      "script_file": "Dori-Seabreeze-Whimsy.zip",
+      "skin_name": "Seabreeze Whimsy",
+      "enabled": true,
+      "id": "dori-seabreeze-whimsy",
+      "tier": "Common",
+      "splash_file": "Dori-Seabreeze-Whimsy.png",
+      "portrait_file": "Dori-Seabreeze-Whimsy.png",
+      "head_url": "/Heroes/Head/Dori.png"
+    }
+  ],
+  "schema_version": 1,
+  "catalog_version": "2026.12.27.062210",
+  "updated_at": "2026-12-27T06:22:10Z",
+  "hero": {
+    "roles": [],
+    "id": 134,
+    "slug": "dori",
+    "name": "Dori"
+  }
+}
