@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:50:01+00:00",
-    "count": 1581,
+    "generated_at": "2026-12-27T16:50:21+00:00",
+    "count": 1580,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -15940,17 +15940,6 @@
             "tag_id": "the-aspirants",
             "source": "visual",
             "image": "/Heroes/Splash/Fanny-Blade-of-Kibou.png",
-            "catalog": "fanny.json"
-        },
-        {
-            "id": "fanny-galactic-starhawk",
-            "hero": "Fanny",
-            "name": "Galactic Starhawk",
-            "tier": "grand",
-            "skin_type": "legend",
-            "tag_id": "legend",
-            "source": "visual",
-            "image": "/Heroes/Splash/Fanny-Galactic-Starhawk.png",
             "catalog": "fanny.json"
         },
         {
