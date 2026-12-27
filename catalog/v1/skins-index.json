@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:50:44+00:00",
-    "count": 1579,
+    "generated_at": "2026-12-27T16:51:11+00:00",
+    "count": 1578,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8208,17 +8208,6 @@
             "source": "visual",
             "image": "/Heroes/Splash/Kalea-Sakura-Haruno.png",
             "catalog": "kalea.json"
-        },
-        {
-            "id": "lancelot-guardian-of-the-shrine",
-            "hero": "Lancelot",
-            "name": "Guardian of the Shrine",
-            "tier": "Grand",
-            "skin_type": "kishin-densetsu",
-            "tag_id": "kishin-densetsu",
-            "source": "visual",
-            "image": "/Heroes/Splash/Lancelot-Guardian-of-the-Shrine.png",
-            "catalog": "lancelot.json"
         },
         {
             "id": "lancelot-swordmaster",
