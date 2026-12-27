@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:52:19+00:00",
-    "count": 1576,
+    "generated_at": "2026-12-27T16:52:39+00:00",
+    "count": 1575,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8042,17 +8042,6 @@
             "tag_id": "sanrio-characters",
             "source": "visual",
             "image": "/Heroes/Splash/Claude-Bad-Bro.png",
-            "catalog": "claude.json"
-        },
-        {
-            "id": "claude-cosmic-blaze",
-            "hero": "Claude",
-            "name": "Cosmic Blaze",
-            "tier": "Grand",
-            "skin_type": "prime",
-            "tag_id": "prime",
-            "source": "visual",
-            "image": "/Heroes/Splash/Claude-Cosmic-Blaze.png",
             "catalog": "claude.json"
         },
         {
