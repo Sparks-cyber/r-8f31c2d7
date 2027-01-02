@@ -23,7 +23,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-Golden-Flash-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "385740aa58ea57f566cf119ec87769fa8285f1823a4c291f82ccc380bcbb8337"
         },
         {
           "name": "Fullmetal Ronin",
@@ -92,7 +103,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-Force-Warrior-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "84d079c27d7349eb0866e7ac1e256ab858e3ccaee563d30b26120f3da5813713"
         },
         {
           "name": "Fullmetal Ronin",
@@ -199,7 +221,8 @@
           "head_url": "/Heads/Saber-Hound-of-Steel.png"
         }
       ],
-      "head_url": "/Heads/Saber-Codename-Storm.png"
+      "head_url": "/Heads/Saber-Codename-Storm.png",
+      "enabled": true
     },
     {
       "name": "Elite",
@@ -230,7 +253,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-Fullmetal-Ronin-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "2ce87be2b4bd4081667b80f7902b6bb50ee7f69c877571d4bcb0716b3568121a"
         },
         {
           "name": "S.A.B.E.R. Regulator",
@@ -299,7 +333,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-S-A-B-E-R-Regulator-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "516f1e14d0e3af4f18ae1aa6557e5d15fc4a7fc201943fc7090132d154b0bfce"
         },
         {
           "name": "Fullmetal Ronin",
@@ -368,7 +413,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-Onimaru-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a654ff13b54c75ddeef58b7b8d578d35d4cc223c96150c8b707ebdd963574016"
         },
         {
           "name": "Fullmetal Ronin",
@@ -435,7 +491,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-Silver-Edge-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "3bc7b7987caa9a438435c548cc511b51720a328d8ddba3ac22d5f27d8c451fc7"
         },
         {
           "name": "Fullmetal Ronin",
@@ -504,7 +571,18 @@
           "Portrait_url": "Saber-Codename-Storm.png",
           "Splash_url": "Saber-Codename-Storm.png",
           "script": "Saber-Iron-Hound-Codename-Storm.zip",
-          "head_url": "/Heads/Saber-Codename-Storm.png"
+          "head_url": "/Heads/Saber-Codename-Storm.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "244ea80954a047c40a065c152380b70d599dd243a9e955e910d74b707a8a83b3"
         },
         {
           "name": "Fullmetal Ronin",

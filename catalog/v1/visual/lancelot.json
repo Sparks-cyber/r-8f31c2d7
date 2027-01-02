@@ -1,159 +1,169 @@
 {
-    "catalog_version": "2026.12.27.165109",
-    "data": [
-        {
-            "enabled": true,
-            "id": "lancelot-backup",
-            "portrait_file": "Lancelot-Default.png",
-            "script_file": "Lancelot-Backup.zip",
-            "skin_name": "Blade of Roses",
-            "splash_file": "Lancelot-Default.png",
-            "tag_id": null,
-            "tier": "Default",
-            "head_url": "/Heroes/Head/Lancelot.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-masked-knight",
-            "portrait_file": "Lancelot-Masked-Knight.png",
-            "script_file": "Lancelot-Masked-Knight.zip",
-            "skin_name": "Masked Knight",
-            "splash_file": "Lancelot-Masked-Knight.png",
-            "tag_id": null,
-            "tier": "Common",
-            "head_url": "/Heads/Lancelot-Masked-Knight.png"
-        },
-        {
-            "script_file": "Lancelot-Marquess-of-Blades.zip",
-            "tier": "Common",
-            "id": "lancelot-marquess-of-blades",
-            "portrait_file": "Lancelot-Marquess-of-Blades.png",
-            "splash_file": "Lancelot-Marquess-of-Blades.png",
-            "tag_id": "elite",
-            "skin_name": "Marquess of Blades",
-            "enabled": true,
-            "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-christmas-carnival",
-            "portrait_file": "Lancelot-Christmas-Carnival.png",
-            "script_file": "Lancelot-Christmas-Carnival.zip",
-            "skin_name": "Christmas Carnival",
-            "splash_file": "Lancelot-Christmas-Carnival.png",
-            "tag_id": "christmas",
-            "tier": "Exceptional",
-            "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-dark-earl",
-            "portrait_file": "Lancelot-Dark-Earl.png",
-            "script_file": "Lancelot-Dark-Earl.zip",
-            "skin_name": "Dark Earl",
-            "splash_file": "Lancelot-Dark-Earl.png",
-            "tag_id": "starlight-star",
-            "tier": "Exceptional",
-            "head_url": "/Heads/Lancelot-Dark-Earl.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-pisces",
-            "portrait_file": "Lancelot-Pisces.png",
-            "script_file": "Lancelot-Pisces.zip",
-            "skin_name": "Pisces",
-            "splash_file": "Lancelot-Pisces.png",
-            "tag_id": "zodiac",
-            "tier": "Deluxe",
-            "head_url": "/Heads/Lancelot-Pisces.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-floral-knight",
-            "portrait_file": "Lancelot-Floral-Knight.png",
-            "script_file": "Lancelot-Floral-Knight.zip",
-            "skin_name": "Floral Knight",
-            "splash_file": "Lancelot-Floral-Knight.png",
-            "tag_id": "epic",
-            "tier": "Deluxe",
-            "head_url": "/Heads/Lancelot-Floral-Knight.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-bren-esports",
-            "portrait_file": "Lancelot-Bren-Esports.png",
-            "script_file": "Lancelot-Bren-Esports.zip",
-            "skin_name": "Bren Esports",
-            "splash_file": "Lancelot-Bren-Esports.png",
-            "tag_id": "champion",
-            "tier": "Deluxe",
-            "head_url": "/Heads/Lancelot-Bren-Esports.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-empyrean-flame",
-            "portrait_file": "Lancelot-Empyrean-Flame.png",
-            "script_file": "Lancelot-Empyrean-Flame.zip",
-            "skin_name": "Empyrean Flame",
-            "splash_file": "Lancelot-Empyrean-Flame.png",
-            "tag_id": "dragon-tamer",
-            "tier": "Deluxe",
-            "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-royal-matador",
-            "portrait_file": "Lancelot-Royal-Matador.png",
-            "script_file": "Lancelot-Royal-Matador.zip",
-            "skin_name": "Royal Matador",
-            "splash_file": "Lancelot-Royal-Matador.png",
-            "tag_id": "luckybox",
-            "tier": "Exquisite",
-            "head_url": "/Heads/Lancelot-Royal-Matador.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-blade-of-devotion",
-            "portrait_file": "Lancelot-Blade-of-Devotion.png",
-            "script_file": "Lancelot-Blade-of-Devotion.zip",
-            "skin_name": "Blade of Devotion",
-            "splash_file": "Lancelot-Blade-of-Devotion.png",
-            "tag_id": "valentine-2026",
-            "tier": "Exquisite",
-            "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
-        },
-        {
-            "enabled": true,
-            "id": "lancelot-swordmaster",
-            "portrait_file": "Lancelot-Swordmaster.png",
-            "script_file": "Lancelot-Swordmaster.zip",
-            "skin_name": "Swordmaster",
-            "splash_file": "Lancelot-Swordmaster.png",
-            "tag_id": "dawning-stars",
-            "tier": "Grand",
-            "head_url": "/Heads/Lancelot-Swordmaster.png"
-        },
-        {
-            "enabled": false,
-            "id": "lancelot-guardian-of-the-shrine",
-            "portrait_file": "Lancelot-Guardian-of-the-Shrine.png",
-            "script_file": "Lancelot-Guardian-of-the-Shrine.zip",
-            "skin_name": "Guardian of the Shrine",
-            "splash_file": "Lancelot-Guardian-of-the-Shrine.png",
-            "tag_id": "kishin-densetsu",
-            "tier": "Grand",
-            "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
-        }
-    ],
-    "hero": {
-        "id": 47,
-        "name": "Lancelot",
-        "roles": [
-            "Assassin"
-        ],
-        "slug": "lancelot"
+  "catalog_version": "2026.12.27.165109",
+  "data": [
+    {
+      "enabled": true,
+      "id": "lancelot-backup",
+      "portrait_file": "Lancelot-Default.png",
+      "script_file": "Lancelot-Backup.zip",
+      "skin_name": "Blade of Roses",
+      "splash_file": "Lancelot-Default.png",
+      "tag_id": null,
+      "tier": "Default",
+      "head_url": "/Heroes/Head/Lancelot.png"
     },
-    "release_tag": "visual-lancelot",
-    "schema_version": 1,
-    "updated_at": "2026-12-27T16:51:09+00:00"
+    {
+      "enabled": true,
+      "id": "lancelot-masked-knight",
+      "portrait_file": "Lancelot-Masked-Knight.png",
+      "script_file": "Lancelot-Masked-Knight.zip",
+      "skin_name": "Masked Knight",
+      "splash_file": "Lancelot-Masked-Knight.png",
+      "tag_id": null,
+      "tier": "Common",
+      "head_url": "/Heads/Lancelot-Masked-Knight.png"
+    },
+    {
+      "script_file": "Lancelot-Marquess-of-Blades.zip",
+      "tier": "Common",
+      "id": "lancelot-marquess-of-blades",
+      "portrait_file": "Lancelot-Marquess-of-Blades.png",
+      "splash_file": "Lancelot-Marquess-of-Blades.png",
+      "tag_id": "elite",
+      "skin_name": "Marquess of Blades",
+      "enabled": true,
+      "head_url": "/Heads/Lancelot-Marquess-of-Blades.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-christmas-carnival",
+      "portrait_file": "Lancelot-Christmas-Carnival.png",
+      "script_file": "Lancelot-Christmas-Carnival.zip",
+      "skin_name": "Christmas Carnival",
+      "splash_file": "Lancelot-Christmas-Carnival.png",
+      "tag_id": "christmas",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-dark-earl",
+      "portrait_file": "Lancelot-Dark-Earl.png",
+      "script_file": "Lancelot-Dark-Earl.zip",
+      "skin_name": "Dark Earl",
+      "splash_file": "Lancelot-Dark-Earl.png",
+      "tag_id": "starlight-star",
+      "tier": "Exceptional",
+      "head_url": "/Heads/Lancelot-Dark-Earl.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-pisces",
+      "portrait_file": "Lancelot-Pisces.png",
+      "script_file": "Lancelot-Pisces.zip",
+      "skin_name": "Pisces",
+      "splash_file": "Lancelot-Pisces.png",
+      "tag_id": "zodiac",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Lancelot-Pisces.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-floral-knight",
+      "portrait_file": "Lancelot-Floral-Knight.png",
+      "script_file": "Lancelot-Floral-Knight.zip",
+      "skin_name": "Floral Knight",
+      "splash_file": "Lancelot-Floral-Knight.png",
+      "tag_id": "epic",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Lancelot-Floral-Knight.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-bren-esports",
+      "portrait_file": "Lancelot-Bren-Esports.png",
+      "script_file": "Lancelot-Bren-Esports.zip",
+      "skin_name": "Bren Esports",
+      "splash_file": "Lancelot-Bren-Esports.png",
+      "tag_id": "champion",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Lancelot-Bren-Esports.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-empyrean-flame",
+      "portrait_file": "Lancelot-Empyrean-Flame.png",
+      "script_file": "Lancelot-Empyrean-Flame.zip",
+      "skin_name": "Empyrean Flame",
+      "splash_file": "Lancelot-Empyrean-Flame.png",
+      "tag_id": "dragon-tamer",
+      "tier": "Deluxe",
+      "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-royal-matador",
+      "portrait_file": "Lancelot-Royal-Matador.png",
+      "script_file": "Lancelot-Royal-Matador.zip",
+      "skin_name": "Royal Matador",
+      "splash_file": "Lancelot-Royal-Matador.png",
+      "tag_id": "luckybox",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Lancelot-Royal-Matador.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-blade-of-devotion",
+      "portrait_file": "Lancelot-Blade-of-Devotion.png",
+      "script_file": "Lancelot-Blade-of-Devotion.zip",
+      "skin_name": "Blade of Devotion",
+      "splash_file": "Lancelot-Blade-of-Devotion.png",
+      "tag_id": "valentine-2026",
+      "tier": "Exquisite",
+      "head_url": "/Heads/Lancelot-Blade-of-Devotion.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-swordmaster",
+      "portrait_file": "Lancelot-Swordmaster.png",
+      "script_file": "Lancelot-Swordmaster.zip",
+      "skin_name": "Swordmaster",
+      "splash_file": "Lancelot-Swordmaster.png",
+      "tag_id": "dawning-stars",
+      "tier": "Grand",
+      "head_url": "/Heads/Lancelot-Swordmaster.png"
+    },
+    {
+      "enabled": true,
+      "id": "lancelot-guardian-of-the-shrine",
+      "portrait_file": "Lancelot-Guardian-of-the-Shrine.png",
+      "script_file": "Lancelot-Guardian-of-the-Shrine.zip",
+      "skin_name": "Guardian of the Shrine",
+      "splash_file": "Lancelot-Guardian-of-the-Shrine.png",
+      "tag_id": "kishin-densetsu",
+      "tier": "Grand",
+      "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+      "advanced_compatibility": {
+        "type": "second_form",
+        "embedded": true,
+        "route_file": "advanced_route.nxr",
+        "route_format": "nix-advanced-route-v2",
+        "minimum_engine": 2,
+        "premium_required": true,
+        "restoration_protection_required": true
+      },
+      "archive_revision": "fba84c31c7c8c86059b4fecaaf18206d4af4d5866e363cceaab76ce9a7b1f70e"
+    }
+  ],
+  "hero": {
+    "id": 47,
+    "name": "Lancelot",
+    "roles": [
+      "Assassin"
+    ],
+    "slug": "lancelot"
+  },
+  "release_tag": "visual-lancelot",
+  "schema_version": 1,
+  "updated_at": "2026-12-27T16:51:09+00:00"
 }

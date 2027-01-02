@@ -1,92 +1,109 @@
 {
-    "title": "Skin Upgrade Creator",
-    "hero": "Obsidia",
-    "role": "Marksman",
-    "skins": [
+  "title": "Skin Upgrade Creator",
+  "hero": "Obsidia",
+  "role": "Marksman",
+  "skins": [
+    {
+      "name": "Basic",
+      "Default_name": "Undying Remnants",
+      "Splash_url": "Obsidia-Undying-Remnants.png",
+      "script": "Obsidia-Undying-Remnants-Backup.zip",
+      "Portrait_url": "Obsidia-Undying-Remnants.png",
+      "Tags": null,
+      "targets": [
         {
-            "name": "Basic",
-            "Default_name": "Undying Remnants",
-            "Splash_url": "Obsidia-Undying-Remnants.png",
-            "script": "Obsidia-Undying-Remnants-Backup.zip",
-            "Portrait_url": "Obsidia-Undying-Remnants.png",
-            "Tags": null,
-            "targets": [
-                {
-                    "name": "Magitech Wraith",
-                    "Portrait_url": "Obsidia-Magitech-Wraith.png",
-                    "Splash_url": "Obsidia-Magitech-Wraith.png",
-                    "script": "Obsidia-Undying-Remnants-Magitech-Wraith.zip",
-                    "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
-                },
-                {
-                    "name": "Imperatrix Arashi",
-                    "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
-                    "Splash_url": "Obsidia-Imperatrix-Arashi.png",
-                    "script": "Obsidia-Undying-Remnants-Imperatrix-Arashi.zip",
-                    "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
-                    "enabled": false,
-                    "disabled_by_visual": true
-                }
-            ],
-            "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+          "name": "Magitech Wraith",
+          "Portrait_url": "Obsidia-Magitech-Wraith.png",
+          "Splash_url": "Obsidia-Magitech-Wraith.png",
+          "script": "Obsidia-Undying-Remnants-Magitech-Wraith.zip",
+          "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
         },
         {
-            "name": "Starlight",
-            "Default_name": "Magitech Wraith",
-            "Splash_url": "Obsidia-Magitech-Wraith.png",
-            "script": "Obsidia-Magitech-Wraith-Backup.zip",
-            "Portrait_url": "Obsidia-Magitech-Wraith.png",
-            "head_url": "/Heads/Obsidia-Magitech-Wraith.png",
-            "Tags": [
-                "Starlight Star.png"
-            ],
-            "targets": [
-                {
-                    "name": "Undying Remnants",
-                    "Portrait_url": "Obsidia-Undying-Remnants.png",
-                    "Splash_url": "Obsidia-Undying-Remnants.png",
-                    "script": "Obsidia-Magitech-Wraith-Undying-Remnants.zip",
-                    "head_url": "/Heads/Obsidia-Undying-Remnants.png"
-                },
-                {
-                    "name": "Imperatrix Arashi",
-                    "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
-                    "Splash_url": "Obsidia-Imperatrix-Arashi.png",
-                    "script": "Obsidia-Magitech-Wraith-Imperatrix-Arashi.zip",
-                    "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
-                    "enabled": false,
-                    "disabled_by_visual": true
-                }
-            ]
-        },
-        {
-            "name": "The Aspirants",
-            "Default_name": "Imperatrix Arashi",
-            "Splash_url": "Obsidia-Imperatrix-Arashi.png",
-            "script": "Obsidia-Imperatrix-Arashi-Backup.zip",
-            "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
-            "Tags": [
-                "The Aspirants.png"
-            ],
-            "targets": [
-                {
-                    "name": "Undying Remnants",
-                    "Portrait_url": "Obsidia-Undying-Remnants.png",
-                    "Splash_url": "Obsidia-Undying-Remnants.png",
-                    "script": "Obsidia-Imperatrix-Arashi-Undying-Remnants.zip",
-                    "head_url": "/Heads/Obsidia-Undying-Remnants.png"
-                },
-                {
-                    "name": "Magitech Wraith",
-                    "Portrait_url": "Obsidia-Magitech-Wraith.png",
-                    "Splash_url": "Obsidia-Magitech-Wraith.png",
-                    "script": "Obsidia-Imperatrix-Arashi-Magitech-Wraith.zip",
-                    "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
-                }
-            ],
-            "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
-            "enabled": false,
-            "disabled_by_visual": true
+          "name": "Imperatrix Arashi",
+          "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
+          "Splash_url": "Obsidia-Imperatrix-Arashi.png",
+          "script": "Obsidia-Undying-Remnants-Imperatrix-Arashi.zip",
+          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "52744eeb3c9d1eaf4aa1bd1d33d89c616be17e87631c29dd855e7e132638ec73"
         }
-    ]
+      ],
+      "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Magitech Wraith",
+      "Splash_url": "Obsidia-Magitech-Wraith.png",
+      "script": "Obsidia-Magitech-Wraith-Backup.zip",
+      "Portrait_url": "Obsidia-Magitech-Wraith.png",
+      "head_url": "/Heads/Obsidia-Magitech-Wraith.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Undying Remnants",
+          "Portrait_url": "Obsidia-Undying-Remnants.png",
+          "Splash_url": "Obsidia-Undying-Remnants.png",
+          "script": "Obsidia-Magitech-Wraith-Undying-Remnants.zip",
+          "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+        },
+        {
+          "name": "Imperatrix Arashi",
+          "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
+          "Splash_url": "Obsidia-Imperatrix-Arashi.png",
+          "script": "Obsidia-Magitech-Wraith-Imperatrix-Arashi.zip",
+          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "64bdea46ec885d2ea30dcb4d94b6ed6b19127af8ba121e7a07cd0b7e16985384"
+        }
+      ]
+    },
+    {
+      "name": "The Aspirants",
+      "Default_name": "Imperatrix Arashi",
+      "Splash_url": "Obsidia-Imperatrix-Arashi.png",
+      "script": "Obsidia-Imperatrix-Arashi-Backup.zip",
+      "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
+      "Tags": [
+        "The Aspirants.png"
+      ],
+      "targets": [
+        {
+          "name": "Undying Remnants",
+          "Portrait_url": "Obsidia-Undying-Remnants.png",
+          "Splash_url": "Obsidia-Undying-Remnants.png",
+          "script": "Obsidia-Imperatrix-Arashi-Undying-Remnants.zip",
+          "head_url": "/Heads/Obsidia-Undying-Remnants.png"
+        },
+        {
+          "name": "Magitech Wraith",
+          "Portrait_url": "Obsidia-Magitech-Wraith.png",
+          "Splash_url": "Obsidia-Magitech-Wraith.png",
+          "script": "Obsidia-Imperatrix-Arashi-Magitech-Wraith.zip",
+          "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
+        }
+      ],
+      "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
+      "enabled": true
+    }
+  ]
 }

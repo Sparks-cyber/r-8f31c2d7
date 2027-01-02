@@ -27,13 +27,15 @@
             "type": "second_form",
             "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
           "script": "Lukas-Ardent-Roar-Naruto-Uzumaki.zip",
-          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png"
+          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png",
+          "enabled": true,
+          "archive_revision": "b5af1077315b34fb16eafba9c6461fa1c05a718479a674be10e235fa77d2d445"
         },
         {
           "name": "Jadehorn Reckoner",
@@ -71,7 +73,18 @@
           "Portrait_url": "Lukas-Naruto-Uzumaki.png",
           "Splash_url": "Lukas-Naruto-Uzumaki.png",
           "script": "Lukas-Wildfang-Reckoner-Naruto-Uzumaki.zip",
-          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png"
+          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "50fee8e3c1ade4456fa99cd5750e7fb912529e4981798e37ee9d8a9595320dd4"
         }
       ]
     }

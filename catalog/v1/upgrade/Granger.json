@@ -86,7 +86,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Bardic-Whisper-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "09f4e79061e7ba395ba0c8c120c94fddcb961ffd665169c63fcbeb09e6f43654"
         },
         {
           "name": "Starfall Knight",
@@ -176,7 +187,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Doomsday-Terminator-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a046403c0f2292bc1518bdb31c08a10adde77826b4364ae3737746b624f090d2"
         },
         {
           "name": "Starfall Knight",
@@ -280,7 +302,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Biosoldier-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a5a8b080eb8739fdcbbc10beab98b592dfb6f3c89680bbab23e92512a993d233"
         },
         {
           "name": "Starfall Knight",
@@ -377,7 +410,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Hellbringer-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "fe4c7ff3a733db38538c2515e84659e4dce152159ad78c67490ace5e3a7e22b6"
         },
         {
           "name": "Starfall Knight",
@@ -474,7 +518,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Lightborn-Overrider-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "dba6ebb6c09a061673ae7a646331fedf43d0c438f65a54800c2d92159c7e6ecd"
         },
         {
           "name": "Starfall Knight",
@@ -571,7 +626,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Alluring-Enigma-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "22a14b0425456aec3c3ed55b5e4fb65f9c44f625786f38fcf0a3b82e2959e35d"
         },
         {
           "name": "Starfall Knight",
@@ -758,7 +824,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Agent-Z-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "36c63956e86c28e5223eb83d3b127b4e865c1c6abb2bd775a5d7d6b17b1f71cd"
         },
         {
           "name": "Starfall Knight",
@@ -855,7 +932,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Megatron-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "25c79183aacffec4ea850dc8a2ca17f7a46cc36259e6000581041bf645aee9c5"
         },
         {
           "name": "Starfall Knight",
@@ -868,7 +956,7 @@
       "head_url": "/Heads/Granger-Megatron.png"
     },
     {
-      "name": "The Exorcists",
+      "name": "Exorcists",
       "Default_name": "Exorcist Granger",
       "Splash_url": "Granger-Exorcist-Granger.png",
       "script": "Granger-Exorcist-Granger-Backup.zip",
@@ -952,7 +1040,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Exorcist-Granger-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a8095b096d684578b22809e0f4b4122ddb56a1395f9fca3325b9c2894321b2ae"
         },
         {
           "name": "Starfall Knight",
@@ -1052,7 +1151,8 @@
           "script": "Granger-Cosmic-Finality-Starfall-Knight.zip",
           "head_url": "/Heads/Granger-Starfall-Knight.png"
         }
-      ]
+      ],
+      "enabled": true
     },
     {
       "name": "Legend",
@@ -1146,7 +1246,18 @@
           "Portrait_url": "Granger-Cosmic-Finality.png",
           "Splash_url": "Granger-Cosmic-Finality.png",
           "script": "Granger-Starfall-Knight-Cosmic-Finality.zip",
-          "head_url": "/Heads/Granger-Cosmic-Finality.png"
+          "head_url": "/Heads/Granger-Cosmic-Finality.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "ef0bc189ae6c7d9176967ddb4e7a3061f31ad61d37c7f24f9e42e32214847adf"
         }
       ],
       "head_url": "/Heads/Granger-Starfall-Knight.png"

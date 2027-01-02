@@ -1,83 +1,92 @@
 {
-    "title": "Skin Upgrade Creator",
-    "hero": "Lukas",
-    "role": "Fighter",
-    "skins": [
+  "title": "Skin Upgrade Creator",
+  "hero": "Lukas",
+  "role": "Fighter",
+  "skins": [
+    {
+      "name": "Basic",
+      "Default_name": "Ardent Roar",
+      "Splash_url": "Lukas-Ardent-Roar.png",
+      "script": "Lukas-Ardent-Roar-Backup.zip",
+      "Portrait_url": "Lukas-Ardent-Roar.png",
+      "Tags": null,
+      "targets": [
         {
-            "name": "Basic",
-            "Default_name": "Ardent Roar",
-            "Splash_url": "Lukas-Ardent-Roar.png",
-            "script": "Lukas-Ardent-Roar-Backup.zip",
-            "Portrait_url": "Lukas-Ardent-Roar.png",
-            "Tags": null,
-            "targets": [
-                {
-                    "name": "Wildfang Reckoner",
-                    "Portrait_url": "Lukas-Wildfang-Reckoner.png",
-                    "Splash_url": "Lukas-Wildfang-Reckoner.png",
-                    "script": "Lukas-Ardent-Roar-Wildfang-Reckoner.zip",
-                    "archive_revision": "ba0957e8504d69ca6600ba02de11d25f11c21e863866820f3963ebaa06e2cbaf",
-                    "head_url": "/Heads/Lukas-Wildfang-Reckoner.png"
-                },
-                {
-                    "name": "Naruto Uzumaki",
-                    "Portrait_url": "Lukas-Naruto-Uzumaki.png",
-                    "Splash_url": "Lukas-Naruto-Uzumaki.png",
-                    "advanced_compatibility": {
-                        "type": "second_form",
-                        "embedded": true,
-                        "route_file": "advanced_route.nxr",
-                        "route_format": "nix-advanced-route-v1",
-                        "minimum_engine": 2,
-                        "premium_required": true,
-                        "restoration_protection_required": true
-                    },
-                    "script": "Lukas-Ardent-Roar-Naruto-Uzumaki.zip",
-                    "head_url": "/Heads/Lukas-Naruto-Uzumaki.png",
-                    "enabled": false,
-                    "disabled_by_visual": true
-                },
-                {
-                    "name": "Jadehorn Reckoner",
-                    "Portrait_url": "Lukas-Jadehorn-Reckoner.png",
-                    "Splash_url": "Lukas-Wildfang-Reckoner.png",
-                    "script": "Lukas-Ardent-Roar-Jadehorn-Reckoner.zip",
-                    "archive_revision": "ece204fa1eea05f432d3cc86e1463f39df1602fb0e8ed6b60809805fe27d42f8",
-                    "head_url": "/Heroes/Head/Lukas.png"
-                },
-                {
-                    "name": "StarfuryReckoner",
-                    "Portrait_url": "Lukas-Wildfang-Reckoner-Colour02.png",
-                    "Splash_url": "Lukas-Wildfang-Reckoner-Colour02.png",
-                    "script": "Lukas-Ardent-Roar-Wildfang-Reckoner-Colour02.zip",
-                    "archive_revision": "f49e755f887ad1075809168c4b4b9176c5ecc01583f53437db7a90a7a9114ad7",
-                    "enabled": true,
-                    "head_url": "/Heroes/Head/Lukas.png"
-                }
-            ],
-            "head_url": "/Heads/Lukas-Ardent-Roar.png"
+          "name": "Wildfang Reckoner",
+          "Portrait_url": "Lukas-Wildfang-Reckoner.png",
+          "Splash_url": "Lukas-Wildfang-Reckoner.png",
+          "script": "Lukas-Ardent-Roar-Wildfang-Reckoner.zip",
+          "archive_revision": "ba0957e8504d69ca6600ba02de11d25f11c21e863866820f3963ebaa06e2cbaf",
+          "head_url": "/Heads/Lukas-Wildfang-Reckoner.png"
         },
         {
-            "name": "Starlight",
-            "Default_name": "Wildfang Reckoner",
-            "Splash_url": "Lukas-Wildfang-Reckoner.png",
-            "script": "Lukas-Wildfang-Reckoner-Backup.zip",
-            "Portrait_url": "Lukas-Wildfang-Reckoner.png",
-            "head_url": "/Heads/Lukas-Wildfang-Reckoner.png",
-            "Tags": [
-                "Starlight Star.png"
-            ],
-            "targets": [
-                {
-                    "name": "Naruto Uzumaki",
-                    "Portrait_url": "Lukas-Naruto-Uzumaki.png",
-                    "Splash_url": "Lukas-Naruto-Uzumaki.png",
-                    "script": "Lukas-Wildfang-Reckoner-Naruto-Uzumaki.zip",
-                    "head_url": "/Heads/Lukas-Naruto-Uzumaki.png",
-                    "enabled": false,
-                    "disabled_by_visual": true
-                }
-            ]
+          "name": "Naruto Uzumaki",
+          "Portrait_url": "Lukas-Naruto-Uzumaki.png",
+          "Splash_url": "Lukas-Naruto-Uzumaki.png",
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "script": "Lukas-Ardent-Roar-Naruto-Uzumaki.zip",
+          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png",
+          "enabled": true,
+          "archive_revision": "b5af1077315b34fb16eafba9c6461fa1c05a718479a674be10e235fa77d2d445"
+        },
+        {
+          "name": "Jadehorn Reckoner",
+          "Portrait_url": "Lukas-Jadehorn-Reckoner.png",
+          "Splash_url": "Lukas-Wildfang-Reckoner.png",
+          "script": "Lukas-Ardent-Roar-Jadehorn-Reckoner.zip",
+          "archive_revision": "ece204fa1eea05f432d3cc86e1463f39df1602fb0e8ed6b60809805fe27d42f8",
+          "head_url": "/Heroes/Head/Lukas.png"
+        },
+        {
+          "name": "StarfuryReckoner",
+          "Portrait_url": "Lukas-Wildfang-Reckoner-Colour02.png",
+          "Splash_url": "Lukas-Wildfang-Reckoner-Colour02.png",
+          "script": "Lukas-Ardent-Roar-Wildfang-Reckoner-Colour02.zip",
+          "archive_revision": "f49e755f887ad1075809168c4b4b9176c5ecc01583f53437db7a90a7a9114ad7",
+          "enabled": true,
+          "head_url": "/Heroes/Head/Lukas.png"
         }
-    ]
+      ],
+      "head_url": "/Heads/Lukas-Ardent-Roar.png"
+    },
+    {
+      "name": "Starlight",
+      "Default_name": "Wildfang Reckoner",
+      "Splash_url": "Lukas-Wildfang-Reckoner.png",
+      "script": "Lukas-Wildfang-Reckoner-Backup.zip",
+      "Portrait_url": "Lukas-Wildfang-Reckoner.png",
+      "head_url": "/Heads/Lukas-Wildfang-Reckoner.png",
+      "Tags": [
+        "Starlight Star.png"
+      ],
+      "targets": [
+        {
+          "name": "Naruto Uzumaki",
+          "Portrait_url": "Lukas-Naruto-Uzumaki.png",
+          "Splash_url": "Lukas-Naruto-Uzumaki.png",
+          "script": "Lukas-Wildfang-Reckoner-Naruto-Uzumaki.zip",
+          "head_url": "/Heads/Lukas-Naruto-Uzumaki.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "50fee8e3c1ade4456fa99cd5750e7fb912529e4981798e37ee9d8a9595320dd4"
+        }
+      ]
+    }
+  ]
 }

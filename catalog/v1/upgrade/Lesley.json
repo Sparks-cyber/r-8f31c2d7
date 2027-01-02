@@ -67,15 +67,17 @@
           "script": "Lesley-Royal-Musketeer-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "8c4f1a3af476c3cb446cbd2e664b103ed1b5f4ea06d0d2b37a6d2702a27601b5"
         }
       ],
       "head_url": "/Heads/Lesley-Royal-Musketeer.png"
@@ -160,15 +162,17 @@
           "script": "Lesley-General-Rosa-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "3276561220f0cdac7685122ffb6e14f91b9737c908fcb693d9750781f3bfb8a6"
         }
       ],
       "head_url": "/Heads/Lesley-General-Rosa.png"
@@ -253,15 +257,17 @@
           "script": "Lesley-Cheergunner-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "30d9a91735dc68b90b9f6c385a7f1bcd5727010f5e57748cce354cf21140980b"
         }
       ],
       "head_url": "/Heads/Lesley-Cheergunner.png"
@@ -346,15 +352,17 @@
           "script": "Lesley-Dangerous-Love-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "dda0478ddf428970056638b437d46258a76738e27909145706199540f9687f5f"
         }
       ],
       "head_url": "/Heads/Lesley-Dangerous-Love.png"
@@ -446,15 +454,17 @@
           "script": "Lesley-Lethal-Lady-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "eb1f2a7e1dea9b11e8becbff90bf12c45ec239ef72bf237e089445334344f561"
         }
       ],
       "head_url": "/Heads/Lesley-Lethal-Lady.png"
@@ -539,15 +549,17 @@
           "script": "Lesley-Meowkin-Hunter-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "290b1d792365a240c59f475d983451bbd5f9c8edc6e8dddaadcbc205224fbfdc"
         }
       ],
       "head_url": "/Heads/Lesley-Meowkin-Hunter.png"
@@ -630,7 +642,18 @@
           "Portrait_url": "Lesley-Angelic-Agent.png",
           "Splash_url": "Lesley-Angelic-Agent.png",
           "script": "Lesley-Duchess-of-Tides-Angelic-Agent.zip",
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "0c727c21cdefc572ac3891c0cedcfc825349ed11bce26eaa1644b97c1a386216"
         }
       ],
       "head_url": "/Heads/Lesley-Duchess-of-Tides.png"
@@ -715,15 +738,17 @@
           "script": "Lesley-Stellaris-Ghost-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "e55d52e6faeadf1f410c6e0e388ef436a3c3ce6d012564e495f9199ac6e2f55e"
         }
       ],
       "head_url": "/Heads/Lesley-Stellaris-Ghost.png"
@@ -815,15 +840,17 @@
           "script": "Lesley-Falcon-Mistress-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "8ca34d39f161126b1f1abe05e4315875b32ab6a1e666f4c395f573da8d210ab8"
         }
       ],
       "head_url": "/Heads/Lesley-Falcon-Mistress.png"
@@ -915,15 +942,17 @@
           "script": "Lesley-Hawk-eyed-Sniper-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "300584853954d609f8d571c07921636824c1dd46a50ea3823dbccab087a67f02"
         }
       ],
       "head_url": "/Heads/Lesley-Hawk-eyed-Sniper.png"
@@ -1015,15 +1044,17 @@
           "script": "Lesley-Deadeye-Spectre-Angelic-Agent.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "archive_revision": "32e94252c3949e5cc006ed5c3cbcb3d53efe710efc4c7cf8b8c0e57c1a45af97"
         }
       ],
       "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
@@ -1116,7 +1147,8 @@
           "head_url": "/Heads/Lesley-Deadeye-Spectre.png"
         }
       ],
-      "head_url": "/Heroes/Head/Lesley.png"
+      "head_url": "/Heroes/Head/Lesley.png",
+      "enabled": true
     },
     {
       "name": "Basic",
@@ -1132,7 +1164,18 @@
           "Portrait_url": "Lesley-Angelic-Agent.png",
           "Splash_url": "Lesley-Angelic-Agent.png",
           "script": "Lesley-Eye-of-the-Sands-Angelic-Agent.zip",
-          "head_url": "/Heads/Lesley-Angelic-Agent.png"
+          "head_url": "/Heads/Lesley-Angelic-Agent.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "d06ebc6bc58b14f9c768e112a9b8253c1b40b3799db62b3faff4c4fcc57a83d5"
         }
       ]
     }

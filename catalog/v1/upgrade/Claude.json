@@ -100,7 +100,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Golden-Bullet-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "40799b2743029c66dcee007016b953ce846f94faf7cac0d2d0346769ba0c6bc0"
         }
       ],
       "head_url": "/Heads/Claude-Golden-Bullet.png"
@@ -204,7 +215,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Plunderous-Pirate-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "f262fa28dbc2de86f1fc83f74ece707becf2ecf7206b7e73c2e923c42cafa9e5"
         }
       ],
       "head_url": "/Heads/Claude-Plunderous-Pirate.png"
@@ -302,7 +324,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Summer-Chill-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "25a068b6287dfcc976c93a9d34954d69d391ef4a5924dfefb344b082d9c488fa"
         }
       ]
     },
@@ -405,7 +438,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Christmas-Carnival-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "5875acf9c7f749931fa5b60163360a8a12a78b992e626fa11994ba1c55d359c5"
         }
       ],
       "head_url": "/Heads/Claude-Christmas-Carnival.png"
@@ -502,7 +546,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Earth-s-Mightiest-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "11f16d659a26098280ed70df3e131750020a86e711f3b0d7b5762e3822f8ceee"
         }
       ],
       "head_url": "/Heads/Claude-Earth-s-Mightiest.png"
@@ -606,7 +661,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Blazing-Trace-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "6c6413d3dd9501ab9bb1d617d1c0f0c23b1c0389a39bb41d5c6f42b59c16fb3a"
         }
       ],
       "head_url": "/Heads/Claude-Blazing-Trace.png"
@@ -710,7 +776,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Heart-Aflame-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "3897e43d3fa2853417be26b531a7aef3d8148b6b09219c3cd97e43baa378fb74"
         }
       ],
       "head_url": "/Heads/Claude-Heart-Aflame.png"
@@ -807,7 +884,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Challenger-s-Spark-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "f4b597221835bda31e9f4a2620ac95452ca0a2315d88fd3a3aa4fe34b50b91ea"
         }
       ],
       "head_url": "/Heads/Claude-Challenger-s-Spark.png"
@@ -911,13 +999,24 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Mecha-Dragon-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "1ce86a8833409fe68937563959956836ad62109d0db491ac001647d7fc7a2cd2"
         }
       ],
       "head_url": "/Heads/Claude-Mecha-Dragon.png"
     },
     {
-      "name": "Sanrio",
+      "name": "Sanrio Characters",
       "Default_name": "Bad Bro",
       "Splash_url": "Claude-Bad-Bro.png",
       "script": "Claude-Bad-Bro-Backup.zip",
@@ -1015,7 +1114,18 @@
           "Portrait_url": "Claude-Cosmic-Blaze.png",
           "Splash_url": "Claude-Cosmic-Blaze.png",
           "script": "Claude-Bad-Bro-Cosmic-Blaze.zip",
-          "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+          "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "3c7e8b6799584645470c23d6dd3b0f66205c7f30168545dfd19ad74db923b140"
         }
       ],
       "head_url": "/Heads/Claude-Bad-Bro.png"
@@ -1122,7 +1232,8 @@
           "head_url": "/Heads/Claude-Bad-Bro.png"
         }
       ],
-      "head_url": "/Heads/Claude-Cosmic-Blaze.png"
+      "head_url": "/Heads/Claude-Cosmic-Blaze.png",
+      "enabled": true
     }
   ]
 }

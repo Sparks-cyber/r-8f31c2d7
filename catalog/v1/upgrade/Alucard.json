@@ -72,7 +72,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Lone-Hero-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "8859cb2f0bea007b7cc19be6edd9b29d87a35458c213a2d52357d047685d263d"
         }
       ],
       "head_url": "/Heads/Alucard-Lone-Hero.png"
@@ -148,7 +159,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Fiery-Inferno-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "e8d4f556ac8659185bd5cc84ec6fc673adf10690fe1c698ce1dc9955b4bd9b39"
         }
       ],
       "head_url": "/Heads/Alucard-Fiery-Inferno.png"
@@ -222,7 +244,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Empire-Agent-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "4fd3aece8d23ee7d83f418048f1804b46074420d1db7232183563ed672222f29"
         }
       ],
       "head_url": "/Heads/Alucard-Empire-Agent.png"
@@ -298,7 +331,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Viscount-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "f462f1eea9052e6d5df78097e8dcc559b22c67c083b73b7717428fe0a15de7c3"
         }
       ],
       "head_url": "/Heads/Alucard-Viscount.png"
@@ -374,7 +418,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Romantic-Fantasy-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "830540526821df723360fcf337ddd87243a074b57a3f57f83bebd9bfd5c7007e"
         }
       ],
       "head_url": "/Heads/Alucard-Romantic-Fantasy.png"
@@ -450,7 +505,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Demon-s-Bane-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "92fbad8c12b99348c520c286dbec81774fbbb9240bab142b4acd07397771dbdb"
         }
       ],
       "head_url": "/Heads/Alucard-Demon-s-Bane.png"
@@ -526,7 +592,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Lightborn-Striker-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "6f0eefcfe11934c813ff4606db098ea1e7bd9c3ccb4addfa743c39e3b76b0009"
         }
       ],
       "head_url": "/Heads/Alucard-Lightborn-Striker.png"
@@ -602,7 +679,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Child-of-the-Fall-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a339a4ebdd768e9d67f9774ccbaf339e543d7d281fd1daf194e2b364256ee8d3"
         }
       ],
       "head_url": "/Heads/Alucard-Child-of-the-Fall.png"
@@ -678,7 +766,18 @@
           "Portrait_url": "Alucard-Obsidian-Blade.png",
           "Splash_url": "Alucard-Obsidian-Blade.png",
           "script": "Alucard-Obi-Wan-Kenobi-Obsidian-Blade.zip",
-          "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+          "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "895c4032df12c3098410e19f210e25213ea63b3628da9dd7aeb9edf58fcd5f7a"
         }
       ],
       "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
@@ -757,7 +856,8 @@
           "head_url": "/Heads/Alucard-Obi-Wan-Kenobi.png"
         }
       ],
-      "head_url": "/Heads/Alucard-Obsidian-Blade.png"
+      "head_url": "/Heads/Alucard-Obsidian-Blade.png",
+      "enabled": true
     }
   ]
 }

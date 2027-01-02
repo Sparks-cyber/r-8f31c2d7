@@ -87,7 +87,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Masked-Knight-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a034b436e204a43266cedb68943be2712b64b48412ca3b633f1a3cc6336e1091"
         }
       ]
     },
@@ -177,7 +188,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Marquess-of-Blades-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "d4f397eda38841aa57d82eeb7e2dc550fe6424b1321438e35d7c57ed29f5a6c9"
         }
       ]
     },
@@ -266,7 +288,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Christmas-Carnival-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "cf5a7de260ce45fcb91546a989686b2bb6a7e322d478953ed716b9e6b4f33740"
         }
       ],
       "head_url": "/Heads/Lancelot-Christmas-Carnival.png"
@@ -356,7 +389,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Dark-Earl-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "643419f7defdcf7485696a7c374de22cadea03608f8c9e0225c088eb6352af5a"
         }
       ],
       "head_url": "/Heads/Lancelot-Dark-Earl.png"
@@ -446,7 +490,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Pisces-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "a5ef7ad569b92c683081abdcf85b5be11de2db9d76f5eed1d3ffa566bd87de72"
         }
       ],
       "head_url": "/Heads/Lancelot-Pisces.png"
@@ -536,7 +591,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Floral-Knight-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "89377934d840c7514e1be3459b88cf11aeee0afe147e49b5ec549ed79ae03275"
         }
       ],
       "head_url": "/Heads/Lancelot-Floral-Knight.png"
@@ -626,7 +692,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Bren-Esports-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "c98fd3a26bedf8b49b54ce5552c9ee42a34cf54ed5bfedcaedcaff4861cc1f53"
         }
       ],
       "head_url": "/Heads/Lancelot-Bren-Esports.png"
@@ -716,7 +793,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Empyrean-Flame-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "90ecabbae67948ecf06e4a11f32ac3bec9694d7b64ce9126cdc2526da34c0594"
         }
       ],
       "head_url": "/Heads/Lancelot-Empyrean-Flame.png"
@@ -806,7 +894,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Royal-Matador-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "f9561bbaff44c9ce0edaf01de9a629faa80d54291b0e28aa0c6b1978d339b44a"
         }
       ],
       "head_url": "/Heads/Lancelot-Royal-Matador.png"
@@ -897,7 +996,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Blade-of-Devotion-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "75bd842000e6baa18faeca7b59f6dcc04179f20cdfb07dfc108105773c247004"
         }
       ]
     },
@@ -986,7 +1096,18 @@
           "Portrait_url": "Lancelot-Guardian-of-the-Shrine.png",
           "Splash_url": "Lancelot-Guardian-of-the-Shrine.png",
           "script": "Lancelot-Swordmaster-Guardian-of-the-Shrine.zip",
-          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+          "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "32e843eefc1003eff89ce900515bd509dd91b4f37952f061ab265ef95eed47d6"
         }
       ],
       "head_url": "/Heads/Lancelot-Swordmaster.png"
@@ -1079,7 +1200,8 @@
           "head_url": "/Heads/Lancelot-Swordmaster.png"
         }
       ],
-      "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png"
+      "head_url": "/Heads/Lancelot-Guardian-of-the-Shrine.png",
+      "enabled": true
     }
   ]
 }

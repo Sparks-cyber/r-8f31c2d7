@@ -81,15 +81,17 @@
           "script": "Alpha-Fierce-Dragon-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "6a87f22131fd111c03a748d2b485fc438e7c7a8544196786c9f5a00d71106fcb"
         }
       ],
       "head_url": "/Heads/Alpha-Fierce-Dragon.png"
@@ -174,15 +176,17 @@
           "script": "Alpha-Sea-Gladiator-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "c698bab825cf37aba2953ebd0d416cbf4600a5d34c07a9e6a1bfa295e9ee24a3"
         }
       ],
       "head_url": "/Heads/Alpha-Sea-Gladiator.png"
@@ -267,15 +271,17 @@
           "script": "Alpha-Crimson-Warrior-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "3e219de8fe646e44659bfcc4c222bc9008c661b5bdc3527f60ada33c9f383db4"
         }
       ],
       "head_url": "/Heads/Alpha-Crimson-Warrior.png"
@@ -353,15 +359,17 @@
           "script": "Alpha-Star-Enforcer-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "d267d97014c16d3250a05c675a63ec55c19ccaf677ca5027241ab522e94b518c"
         }
       ],
       "head_url": "/Heads/Alpha-Star-Enforcer.png"
@@ -445,7 +453,18 @@
           "Portrait_url": "Alpha-Revenant-of-Roses.png",
           "Splash_url": "Alpha-Revenant-of-Roses.png",
           "script": "Alpha-Nazar-Sentinel-Revenant-of-Roses.zip",
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "308346d240c73f28d1cf1a03753f0673a0aad1511826dae7036ba3d8e320b7f8"
         }
       ]
     },
@@ -528,7 +547,18 @@
           "Portrait_url": "Alpha-Revenant-of-Roses.png",
           "Splash_url": "Alpha-Revenant-of-Roses.png",
           "script": "Alpha-Edict-of-the-Sands-Revenant-of-Roses.zip",
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "38052db3a054ca5005d786d834b6065cd8752e33d81dfb4b5017f33a5ec24a97"
         }
       ]
     },
@@ -612,15 +642,17 @@
           "script": "Alpha-Onimusha-Commander-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "e3a9d793f7b1a67705449476193b93b0c814a6d7c6f09aacee6bceb96066f505"
         }
       ],
       "head_url": "/Heads/Alpha-Onimusha-Commander.png"
@@ -705,15 +737,17 @@
           "script": "Alpha-Mecha-King-Perseus-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "75f12915884a8064ca80265b9ed1052d47df834f466b82dc0a4f947415be1e4b"
         }
       ],
       "head_url": "/Heads/Alpha-Mecha-King-Perseus.png"
@@ -798,15 +832,17 @@
           "script": "Alpha-General-Void-Revenant-of-Roses.zip",
           "advanced_compatibility": {
             "type": "second_form",
-            "status": "coming_soon",
-            "embedded": false,
+            "status": "available",
+            "embedded": true,
             "route_file": "advanced_route.nxr",
-            "route_format": "nix-advanced-route-v1",
+            "route_format": "nix-advanced-route-v2",
             "minimum_engine": 2,
             "premium_required": true,
             "restoration_protection_required": true
           },
-          "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+          "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+          "enabled": true,
+          "archive_revision": "937e1a958776ac72fd96aa29f74a74d5c5c3ff559e9ecfe4913342bca124164d"
         }
       ],
       "head_url": "/Heads/Alpha-General-Void.png"
@@ -892,7 +928,8 @@
           "head_url": "/Heads/Alpha-General-Void.png"
         }
       ],
-      "head_url": "/Heads/Alpha-Revenant-of-Roses.png"
+      "head_url": "/Heads/Alpha-Revenant-of-Roses.png",
+      "enabled": true
     }
   ]
 }

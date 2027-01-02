@@ -23,7 +23,18 @@
           "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
           "Splash_url": "Obsidia-Imperatrix-Arashi.png",
           "script": "Obsidia-Undying-Remnants-Imperatrix-Arashi.zip",
-          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
+          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "52744eeb3c9d1eaf4aa1bd1d33d89c616be17e87631c29dd855e7e132638ec73"
         }
       ],
       "head_url": "/Heads/Obsidia-Undying-Remnants.png"
@@ -51,7 +62,18 @@
           "Portrait_url": "Obsidia-Imperatrix-Arashi.png",
           "Splash_url": "Obsidia-Imperatrix-Arashi.png",
           "script": "Obsidia-Magitech-Wraith-Imperatrix-Arashi.zip",
-          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
+          "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
+          "enabled": true,
+          "advanced_compatibility": {
+            "type": "second_form",
+            "embedded": true,
+            "route_file": "advanced_route.nxr",
+            "route_format": "nix-advanced-route-v2",
+            "minimum_engine": 2,
+            "premium_required": true,
+            "restoration_protection_required": true
+          },
+          "archive_revision": "64bdea46ec885d2ea30dcb4d94b6ed6b19127af8ba121e7a07cd0b7e16985384"
         }
       ]
     },
@@ -80,7 +102,8 @@
           "head_url": "/Heads/Obsidia-Magitech-Wraith.png"
         }
       ],
-      "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png"
+      "head_url": "/Heads/Obsidia-Imperatrix-Arashi.png",
+      "enabled": true
     }
   ]
 }
