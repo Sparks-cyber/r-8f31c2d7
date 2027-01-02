@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T16:52:39+00:00",
-    "count": 1575,
+    "generated_at": "2027-01-02T08:32:48+00:00",
+    "count": 1576,
     "skins": [
         {
             "id": "aamon-night-s-edge",
@@ -8703,6 +8703,17 @@
             "source": "painted",
             "image": "/Heroes/Splash/Zilong-Elite-Warrior.png",
             "catalog": "zilong.json"
+        },
+        {
+            "id": "alpha-revenant-of-roses",
+            "hero": "Alpha",
+            "name": "Revenant of Roses",
+            "tier": "Supreme",
+            "skin_type": "legend",
+            "tag_id": "legend",
+            "source": "visual",
+            "image": "/Heroes/Splash/Alpha-Revenant-of-Roses.png",
+            "catalog": "alpha.json"
         },
         {
             "id": "granger-starfall-knight",
