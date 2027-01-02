@@ -1,5 +1,5 @@
 {
-    "catalog_version": "2026.12.27.165000",
+    "catalog_version": "2027.01.02.083246",
     "data": [
         {
             "enabled": true,
@@ -123,7 +123,7 @@
             "head_url": "/Heads/Alpha-General-Void.png"
         },
         {
-            "enabled": false,
+            "enabled": true,
             "id": "alpha-revenant-of-roses",
             "advanced_compatibility": {
                 "type": "second_form",
@@ -153,5 +153,5 @@
     },
     "release_tag": "visual-alpha",
     "schema_version": 1,
-    "updated_at": "2026-12-27T16:50:00+00:00"
+    "updated_at": "2027-01-02T08:32:46+00:00"
 }
